@@ -44,6 +44,8 @@ final class QaParty {
         Zenith.LOGGER.info("[QA] {} {}: {}", ok ? "PASS" : "FAIL", n, more);
     }
 
+    private static final java.util.Set<String> SEEN = new java.util.LinkedHashSet<>();
+
     private static List<ServerPlayer> all() {
         return s.getPlayerList().getPlayers();
     }
@@ -67,6 +69,16 @@ final class QaParty {
         ZBoss b = boss();
         if (b == null || age % 8 != 0) return;
         ServerPlayer p = all().get(turn++ % all().size());
+        for (Entity e : b.level().getEntitiesOfClass(Entity.class, b.getBoundingBox().inflate(70), x -> x instanceof ZProp || x instanceof Minion || Host.of(x))) {
+            e.invulnerableTime = 0;
+            e.hurt(b.damageSources().playerAttack(p), 22);
+        }
+        if ("silence".equals(b.attack)) {
+            // One of them alone is not enough; then both.
+            int n = age % 400 < 100 ? 1 : 2;
+            for (int i = 0; i < n; i++) all().get(i).teleportTo((ServerLevel) b.level(), b.getX() + i * 2 - 1, b.home().y + .1, b.getZ() + 1, 180, 0);
+        }
+        SEEN.add(b.phase() + ":" + b.attack);
         b.invulnerableTime = 0;
         if (b.getParts() == null) b.hurt(b.damageSources().playerAttack(p), amount);
         else for (var x : b.getParts()) {
@@ -176,6 +188,10 @@ final class QaParty {
             ZBoss b = boss();
             return b == null || b.dying;
         }, 8000);
+        step("scenes", () -> {
+            for (String x : List.of("1:wings", "1:enough", "2:seals", "2:fury", "3:chains", "4:ember", "4:bare", "4:silence")) check("the fight had " + x, SEEN.contains(x), "");
+            Zenith.LOGGER.info("[QA] saw {}", SEEN);
+        }, () -> true, 5);
         step("home", () -> {}, () -> all().stream().allMatch(p -> p.level().dimension() == Level.OVERWORLD), 2400);
         step("spoils", () -> {
             for (ServerPlayer p : all()) check("the goddess gives " + p.getScoreboardName() + " a share", count(p, "flood_scepter") > 0, count(p, "flood_scepter") + " at " + p.position());

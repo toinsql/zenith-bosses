@@ -265,7 +265,7 @@ class Rig:
             for bn in k.split('__and__'):
                 assert bn in s.idx, (name, bn)
                 sc = s.k if kind == 'p' else 1
-                tr.setdefault(bn, {})[kind] = [[key[0], *[round(v*sc, 4) for v in key[1]], (key[2] if len(key) > 2 else 1)] for key in keys]
+                tr.setdefault(bn, {})[kind] = [[round(key[0], 2), *[round(v*sc, 2 if kind == 'r' else 3) for v in key[1]], (key[2] if len(key) > 2 else 1)] for key in keys]
         s.anims[name] = dict(len=length, loop=loop, t=tr)
 
 

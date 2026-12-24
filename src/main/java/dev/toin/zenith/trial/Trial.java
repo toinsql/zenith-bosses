@@ -58,6 +58,10 @@ public final class Trial extends SavedData {
     private Vec3 seatAt = Vec3.ZERO;
     private double seatSize = 40;
 
+    /** When she last fell, in milliseconds of the real clock, and who was there. */
+    private long wonAt;
+    private String champions = "";
+
     private record Home(ResourceKey<Level> level, Vec3 at) {}
 
     public static Trial of(MinecraftServer s) {
@@ -74,6 +78,20 @@ public final class Trial extends SavedData {
 
     public boolean running() {
         return stage != 0;
+    }
+
+    public void victory(List<String> names) {
+        wonAt = System.currentTimeMillis();
+        champions = String.join(",", names);
+        setDirty();
+    }
+
+    public long wonAt() {
+        return wonAt;
+    }
+
+    public List<String> champions() {
+        return champions.isEmpty() ? List.of() : List.of(champions.split(","));
     }
 
     public void throne(ServerLevel w, Vec3 at, double radius) {
@@ -251,7 +269,12 @@ public final class Trial extends SavedData {
                 t.bossSeen = now;
                 t.wake(at);
             }
-        } else if (++t.empty > 1200) {
+        } else if (++t.empty == 240) {
+            // Nobody stands for twelve seconds: this sky begins again. The rift stays open for the rest of the minute.
+            List<Entity> gone = new ArrayList<>();
+            at.getAllEntities().forEach(gone::add);
+            for (Entity x : gone) if (x instanceof ZBoss) x.discard();
+        } else if (t.empty > 1200) {
             t.end(s);
             return;
         }
@@ -310,6 +333,8 @@ public final class Trial extends SavedData {
     private static Trial load(CompoundTag tag, HolderLookup.Provider r) {
         Trial t = new Trial();
         t.stage = tag.getInt("Stage");
+        t.wonAt = tag.getLong("WonAt");
+        t.champions = tag.getString("Champions");
         t.closing = tag.contains("Closing") ? tag.getInt("Closing") : -1;
         t.origin = key(tag.getString("Origin"));
         if (tag.contains("Seat")) {
@@ -334,6 +359,8 @@ public final class Trial extends SavedData {
     public CompoundTag save(CompoundTag tag, HolderLookup.Provider r) {
         tag.putInt("Stage", stage);
         tag.putInt("Closing", closing);
+        tag.putLong("WonAt", wonAt);
+        tag.putString("Champions", champions);
         tag.putString("Origin", origin.location().toString());
         if (seat != null) {
             tag.putString("Seat", seat.location().toString());

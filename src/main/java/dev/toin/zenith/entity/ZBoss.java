@@ -3,6 +3,7 @@ package dev.toin.zenith.entity;
 import dev.toin.zenith.Zenith;
 import dev.toin.zenith.ZenithConfig;
 import dev.toin.zenith.ZenithSounds;
+import dev.toin.zenith.net.Caption;
 import dev.toin.zenith.net.Fx;
 import dev.toin.zenith.rig.Animator;
 import dev.toin.zenith.rig.Rig;
@@ -13,6 +14,7 @@ import java.util.function.Predicate;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
@@ -255,10 +257,34 @@ public abstract class ZBoss extends Monster {
 
     protected void onParty(int players) {}
 
+    /** Everyone who struck it, for the names at the end. */
+    public java.util.Set<java.util.UUID> fighters() {
+        return java.util.Collections.unmodifiableSet(fighters);
+    }
+
     protected void begin(String a) {
         attack = a;
         attackTick = 0;
-        play(a);
+        play(clipOf(a));
+    }
+
+    /** Clip that an attack uses. A long scene may borrow the pose of another one. */
+    protected String clipOf(String a) {
+        return a;
+    }
+
+    protected int lengthOf(String a) {
+        return (int) animator.rig.clips[animator.rig.clip(clipOf(a))].length;
+    }
+
+    /** Ticks without anyone to fight after which it all starts again. */
+    protected int patience() {
+        return 200;
+    }
+
+    /** How much harder it hits. */
+    protected float might() {
+        return 1;
     }
 
     protected void endAttack() {
@@ -314,7 +340,7 @@ public abstract class ZBoss extends Monster {
         }
         if (target == null) {
             // Nobody left to fight: rest and recover, so that a wipe restarts the encounter.
-            if (++lonely == 200 && !dying) {
+            if (++lonely == patience() && !dying) {
                 if (shrine != null) {
                     // Nobody is left: the rite can be done again.
                     if (level().getBlockEntity(shrine) instanceof dev.toin.zenith.shrine.ShrineEntity e) e.abandoned();
@@ -331,7 +357,7 @@ public abstract class ZBoss extends Monster {
         if (attack != null) {
             int t = attackTick++;
             attackTick(attack, t, target);
-            if (attack != null && t >= animator.rig.clips[animator.rig.clip(attack)].length) {
+            if (attack != null && attackTick > t && t >= lengthOf(attack)) {
                 boolean gone = dying && attack.equals("death");
                 if (gone) vanish();
                 else endAttack();
@@ -523,7 +549,7 @@ public abstract class ZBoss extends Monster {
 
     protected boolean strike(Entity e, float dmg, Vec3 push) {
         if (!foe(e)) return false;
-        boolean hit = e.hurt(source(damageType()), dmg * ZenithConfig.damage());
+        boolean hit = e.hurt(source(damageType()), dmg * ZenithConfig.damage() * might());
         if (hit && push != null) {
             e.setDeltaMovement(e.getDeltaMovement().scale(.3).add(push));
             e.hurtMarked = true;
@@ -579,6 +605,32 @@ public abstract class ZBoss extends Monster {
         orb.discard();
     }
 
+    /** Pieces of the real floor jump into the air and fall back. Nothing is broken. */
+    protected void chunks(Vec3 at, double r, int n) {
+        fx(Fx.Kind.CHUNKS, at, Vec3.ZERO, r, n, 0, 40);
+    }
+
+    // ---- words ----
+    protected void say(String key, int life) {
+        if (level() instanceof ServerLevel w) Caption.send(w, position(), new Caption(Caption.Kind.SAY, Component.translatable("say.zenith." + key), Component.empty(), color(), life, 0, 0));
+    }
+
+    /** What to do now: have out of of, with the ticks that are left, or 0 for no clock. */
+    protected void goal(String key, int life, int have, int of) {
+        if (level() instanceof ServerLevel w) Caption.send(w, position(), new Caption(Caption.Kind.GOAL, key.isEmpty() ? Component.empty() : Component.translatable("goal.zenith." + key), Component.empty(), postureColor(), life, have, of));
+    }
+
+    protected void chapter(String key, int color) {
+        if (level() instanceof ServerLevel w) Caption.send(w, position(), new Caption(Caption.Kind.CHAPTER, Component.translatable("chapter.zenith." + key), Component.translatable("chapter.zenith." + key + ".line"), color, 90, 0, 0));
+    }
+
+    /** Players who are fighting now. */
+    protected List<Player> party() {
+        List<Player> l = new ArrayList<>();
+        for (Player p : level().players()) if (p.isAlive() && !p.isSpectator() && !p.isCreative() && p.distanceToSqr(this) < 120 * 120) l.add(p);
+        return l;
+    }
+
     protected void minionFell(Minion m, DamageSource s) {}
 
     protected ZProp prop(int kind, Vec3 at, float hp) {
@@ -589,7 +641,7 @@ public abstract class ZBoss extends Monster {
     }
 
     protected Minion minion(int kind, Vec3 at) {
-        Minion m = (kind == 0 ? dev.toin.zenith.ZenithRegistry.CREW : dev.toin.zenith.ZenithRegistry.FALLEN).get().create(level());
+        Minion m = (kind == 0 ? dev.toin.zenith.ZenithRegistry.CREW : kind == 1 ? dev.toin.zenith.ZenithRegistry.FALLEN : dev.toin.zenith.ZenithRegistry.ECHO).get().create(level());
         if (m == null) return null;
         m.serve(this);
         m.moveTo(at.x, at.y, at.z, random.nextFloat() * 360, 0);

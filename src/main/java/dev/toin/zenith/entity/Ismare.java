@@ -24,9 +24,10 @@ import net.minecraft.world.phys.Vec3;
  * and four crystals that shield her. The fourth is Titan.
  */
 public class Ismare extends ZBoss {
-    public static final int GOLD = 0xffd98a, TIDE = 0x4fd8ff, VEIL = 0xc86bff;
-    public static final String ALLY = "zenith_ally";
-    private static final int SHIELD = 4;
+    public static final int GOLD = 0xffd98a, TIDE = 0x4fd8ff, VEIL = 0xc86bff, ABYSS = 0xff3a4a;
+    /** Marks on the dragon: that it is hers, that the chains hold it, and that it was set free. */
+    public static final String ALLY = "zenith_ally", BOUND = "zenith_bound", FREE = "zenith_free";
+    private static final int SHIELD = 4, FURY = 8, VEILED = 16, SCENE = 32;
     private final List<ZProp> crystals = new ArrayList<>();
     private EnderDragon dragon;
     private int dragonBack = -1, open, sweep = 1;
@@ -34,6 +35,13 @@ public class Ismare extends ZBoss {
     private boolean leaving;
     /** Radius of the open ground around her place. */
     private double reach = 40;
+    final FloodArts arts = new FloodArts(this);
+    final FloodRites rites = new FloodRites(this);
+    final Host host = new Host(this);
+    /** Attacks since the sea last rose, ticks until help comes, length of a short fall, side of the next pass. */
+    private int since, help = 300, brief, side = 1, pass, dive = 160, beats;
+    private boolean beyond;
+    private float might = 1;
 
     public Ismare(EntityType<? extends Ismare> type, Level level) {
         super(type, level, Rig.of("ismare"));
@@ -42,6 +50,113 @@ public class Ismare extends ZBoss {
 
     public static AttributeSupplier.Builder attributes() {
         return Monster.createMonsterAttributes().add(Attributes.MAX_HEALTH, 620).add(Attributes.ARMOR, 8).add(Attributes.KNOCKBACK_RESISTANCE, 1).add(Attributes.STEP_HEIGHT, 3).add(Attributes.FOLLOW_RANGE, 120).add(Attributes.SAFE_FALL_DISTANCE, 1000);
+    }
+
+    double reach() {
+        return reach;
+    }
+
+    public boolean fury() {
+        return (flags() & FURY) != 0;
+    }
+
+    void rage(boolean on) {
+        flag(FURY, on);
+    }
+
+    /** Dissolved in water or high in the sky: neither seen nor hit. */
+    public boolean veiled() {
+        return (flags() & VEILED) != 0;
+    }
+
+    void veiled(boolean on) {
+        flag(VEILED, on);
+    }
+
+    /** Untouchable while a scene lasts. */
+    public boolean untouchable() {
+        return (flags() & SCENE) != 0;
+    }
+
+    void tell(BossEvent.Moment m) {
+        BossEvent.post(this, m);
+    }
+
+    void glide(Vec3 to, double most) {
+        Vec3 d = new Vec3(to.x - getX(), 0, to.z - getZ());
+        double q = d.length();
+        Vec3 v = q < .3 ? Vec3.ZERO : d.scale(Math.min(most * 2.4, q * .16) / q);
+        setDeltaMovement(v.x, getDeltaMovement().y, v.z);
+    }
+
+    /** She falls, and takes far more until she stands again. brief is the length, or 0 for the whole of it. */
+    void collapse(int brief) {
+        clearLoose();
+        this.brief = brief;
+        begin("stagger");
+        sound(ZenithSounds.STAGGER.get(), 5, .9F);
+        fx(Fx.Kind.BURST, center(), Vec3.ZERO, 90, 1.4, color(), 40);
+        fx(Fx.Kind.FLASH, center(), Vec3.ZERO, .4, 0, 0xffffff, 10);
+        chunks(onGround(position()), 6, 24);
+    }
+
+    /** Nothing takes her past a turning point, only the command that kills. */
+    @Override
+    public void setHealth(float h) {
+        if (rites != null && !level().isClientSide && !beyond && rites.gate() > 0) h = Math.max(h, Math.min(getMaxHealth() * rites.gate(), getMaxHealth()));
+        super.setHealth(h);
+    }
+
+    @Override
+    protected float might() {
+        return might;
+    }
+
+    @Override
+    protected int patience() {
+        return 1200;
+    }
+
+    @Override
+    protected void begin(String a) {
+        super.begin(a);
+        flag(SCENE, FloodRites.scene(a));
+        if (!a.equals("vanish") && !a.equals("fan") && !a.equals("plunge") && veiled()) veiled(false);
+    }
+
+    @Override
+    protected String clipOf(String a) {
+        return switch (a) {
+            case "wings", "chains" -> "lift";
+            case "seals" -> "sealed";
+            case "enough" -> "scream";
+            case "rifts", "weight", "prison" -> "cast";
+            default -> a;
+        };
+    }
+
+    @Override
+    protected int lengthOf(String a) {
+        return switch (a) {
+            case "wings", "chains", "seals" -> 1000000;
+            case "vanish" -> 28;
+            case "stagger" -> brief > 0 ? brief : super.lengthOf(a);
+            default -> super.lengthOf(a);
+        };
+    }
+
+    @Override
+    protected void endAttack() {
+        boolean was = "stagger".equals(attack);
+        String a = attack;
+        if (was) {
+            brief = 0;
+            goal("", 0, 0, 0);
+        }
+        super.endAttack();
+        flag(SCENE, false);
+        if (!rites.next.isEmpty()) begin(rites.next.removeFirst());
+        else if ("vanish".equals(a)) begin("fan");
     }
 
     public void setReach(double r) {
@@ -100,7 +215,7 @@ public class Ismare extends ZBoss {
 
     @Override
     public int color() {
-        return phase() == 1 ? TIDE : phase() == 2 ? GOLD : VEIL;
+        return fury() ? ABYSS : phase() == 1 ? TIDE : phase() == 2 ? GOLD : VEIL;
     }
 
     @Override
@@ -115,7 +230,7 @@ public class Ismare extends ZBoss {
 
     @Override
     protected int restTime() {
-        return phase() == 1 ? 18 + random.nextInt(16) : 8 + random.nextInt(12);
+        return fury() ? 1 + random.nextInt(4) : phase() == 1 ? 15 + random.nextInt(9) : 9 + random.nextInt(7);
     }
 
     // ---- between the forms ----
@@ -124,6 +239,8 @@ public class Ismare extends ZBoss {
         setPhase(3);
         scaleHealth(760);
         setHealth(getMaxHealth());
+        rites.step = 0;
+        rage(false);
         awaken();
         clearFire();
         begin("ascend");
@@ -138,6 +255,12 @@ public class Ismare extends ZBoss {
         setHealth(1);
         killer = src;
         clearLoose();
+        rites.clear();
+        arts.clear();
+        host.dismiss();
+        veiled(false);
+        goal("", 0, 0, 0);
+        rites.step = 0;
         if (phase() == 1) {
             setPhase(2);
             var a = getAttribute(Attributes.MAX_HEALTH);
@@ -149,17 +272,34 @@ public class Ismare extends ZBoss {
         }
         // She does not die here: she goes on to the next sky.
         leaving = true;
+        rage(false);
         begin("leave");
         BossEvent.post(this, BossEvent.Moment.LEAVE);
         fx(Fx.Kind.FLASH, center(), Vec3.ZERO, .5, 0, 0xffffff, 16);
         dropCrystals();
-        if (dragon != null) dragon.kill();
+        // The freed one charges her; the one that still serves her falls with her.
+        if (loyal()) charge();
+        else if (dragon != null) dragon.kill();
         if (level() instanceof ServerLevel w) Trial.prepare(w, phase() + 1);
     }
 
     @Override
     public boolean hurt(DamageSource s, float amount) {
-        if (leaving && !s.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) return false;
+        if (s.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) {
+            beyond = true;
+            boolean r = super.hurt(s, amount);
+            beyond = false;
+            return r;
+        }
+        if (leaving || veiled()) return false;
+        if (untouchable()) {
+            if (!level().isClientSide && s.getEntity() instanceof LivingEntity e) {
+                if (e instanceof net.minecraft.world.entity.player.Player p) fighters.add(p.getUUID());
+                fx(Fx.Kind.SEAL, center(), e.position().subtract(position()).normalize(), 3.4, 0, color(), 10);
+                sound(ZenithSounds.CLANG.get(), 1.4F, 1.5F);
+            }
+            return false;
+        }
         if (shielded() && !"stagger".equals(attack)) {
             if (!level().isClientSide && s.getEntity() instanceof LivingEntity) {
                 fx(Fx.Kind.SEAL, center(), s.getEntity().position().subtract(position()).normalize(), 3.4, 0, VEIL, 12);
@@ -194,6 +334,15 @@ public class Ismare extends ZBoss {
 
     @Override
     protected void propBroken(ZProp p) {
+        if (p.kind() == ZProp.BUBBLE) {
+            if (arts.captive != null) arts.captive.heal(4);
+            goal("", 0, 0, 0);
+            return;
+        }
+        if (p.kind() != ZProp.OBELISK) {
+            rites.broken(p);
+            return;
+        }
         crystals.remove(p);
         if (!crystals.isEmpty() || phase() != 3 || leaving) return;
         flag(SHIELD, false);
@@ -214,6 +363,79 @@ public class Ismare extends ZBoss {
         soundAt(home(), net.minecraft.sounds.SoundEvents.ENDER_DRAGON_GROWL, 16, 1);
     }
 
+    /** The chains close on the dragon, over the middle of the arena. */
+    void bind() {
+        if (dragon == null || dragon.isRemoved() || dragon.isDeadOrDying()) callDragon();
+        dragonBack = -1;
+        if (dragon != null) dragon.addTag(BOUND);
+    }
+
+    private boolean loyal() {
+        return dragon != null && dragon.getTags().contains(FREE);
+    }
+
+    void chain(Vec3 from) {
+        if (dragon != null && level() instanceof ServerLevel w) Fx.send(w, Fx.Kind.CHAIN, 0, from, dragon.position().add(0, 1.6, 0), Vec3.ZERO, .3, 0, VEIL, 14);
+    }
+
+    void free() {
+        if (dragon == null) return;
+        dragon.removeTag(BOUND);
+        dragon.addTag(FREE);
+        dragon.setHealth(dragon.getMaxHealth());
+        dive = 200;
+        dropCrystals();
+        open = Integer.MAX_VALUE;
+        fx(Fx.Kind.NOVA, dragon.position(), Vec3.ZERO, 22, 0, GOLD, 26);
+        fx(Fx.Kind.BURST, dragon.position(), Vec3.ZERO, 160, 2, GOLD, 60);
+        soundAt(dragon.position(), net.minecraft.sounds.SoundEvents.ENDER_DRAGON_GROWL, 16, .8F);
+        sound(ZenithSounds.SHATTER.get(), 14, .6F);
+        shake(1.4, 140, 26);
+    }
+
+    /** It hangs in its chains, or turns above the arena and falls on her. */
+    private void steer() {
+        var m = dragon.getPhaseManager();
+        if (dragon.getTags().contains(BOUND)) {
+            if (m.getCurrentPhase().getPhase() != EnderDragonPhase.HOVERING) m.setPhase(EnderDragonPhase.HOVERING);
+            Vec3 to = home().add(Math.sin(tickCount * .11) * 1.2, 19 + Math.sin(tickCount * .07), 9 + Math.cos(tickCount * .09) * 1.2);
+            dragon.setPos(dragon.position().lerp(to, .12));
+            dragon.setDeltaMovement(Vec3.ZERO);
+            if (tickCount % 70 == 0) soundAt(dragon.position(), net.minecraft.sounds.SoundEvents.ENDER_DRAGON_GROWL, 8, 1.3F);
+            return;
+        }
+        var now = m.getCurrentPhase().getPhase();
+        if (now != EnderDragonPhase.HOLDING_PATTERN && now != EnderDragonPhase.CHARGING_PLAYER) m.setPhase(EnderDragonPhase.HOLDING_PATTERN);
+        if (leaving || rising() || "ascend".equals(attack) || veiled()) return;
+        if (dive-- == 0) charge();
+        if (dive < 0 && (dive < -70 || dragon.position().distanceTo(center()) < 11)) {
+            dive = 230;
+            m.setPhase(EnderDragonPhase.HOLDING_PATTERN);
+            fx(Fx.Kind.NOVA, center(), Vec3.ZERO, 13, 0, GOLD, 18);
+            fx(Fx.Kind.BURST, center(), Vec3.ZERO, 110, 1.6, GOLD, 40);
+            fx(Fx.Kind.RIPPLE, center(), Vec3.ZERO, 1, 0, 0, 16);
+            sound(ZenithSounds.IMPACT.get(), 10, .8F);
+            shake(1, 100, 16);
+            setHealth(Math.max(1, getHealth() - getMaxHealth() * .035F));
+            for (var p : party()) {
+                p.heal(8);
+                fx(Fx.Kind.BURST, p.position().add(0, 1, 0), Vec3.ZERO, 14, .4, GOLD, 24);
+            }
+            if (!untouchable()) {
+                collapse(56);
+                goal("strike", 56, 0, 0);
+            }
+        }
+    }
+
+    private void charge() {
+        var m = dragon.getPhaseManager();
+        m.setPhase(EnderDragonPhase.CHARGING_PLAYER);
+        m.getPhase(EnderDragonPhase.CHARGING_PLAYER).setTarget(center());
+        fx(Fx.Kind.LINK, center(), dragon.position(), .2, dragon.getId(), GOLD, 40);
+        soundAt(dragon.position(), net.minecraft.sounds.SoundEvents.ENDER_DRAGON_GROWL, 14, 1.1F);
+    }
+
     /** Blows on the dragon wound her too. */
     public void share(float amount) {
         if (leaving || phase() != 3) return;
@@ -222,6 +444,10 @@ public class Ismare extends ZBoss {
 
     private void companions() {
         if (phase() != 3 || leaving) return;
+        if (dragon != null && !dragon.isRemoved() && (loyal() || dragon.getTags().contains(BOUND))) {
+            steer();
+            return;
+        }
         if (dragon != null && dragon.isRemoved() && dragon.getRemovalReason() != RemovalReason.KILLED) callDragon();
         if (dragon != null && (dragon.isRemoved() || dragon.isDeadOrDying())) {
             dragon = null;
@@ -248,7 +474,7 @@ public class Ismare extends ZBoss {
         if (sweep-- > 0) return;
         LivingEntity p = getTarget();
         if (p == null) return;
-        sweep = 2 + random.nextInt(3);
+        sweep = 4 + random.nextInt(2);
         soundAt(dragon.position(), net.minecraft.sounds.SoundEvents.ENDER_DRAGON_GROWL, 12, .9F);
         if (random.nextInt(3) == 0) {
             m.setPhase(EnderDragonPhase.STRAFE_PLAYER);
@@ -262,6 +488,22 @@ public class Ismare extends ZBoss {
             m.setPhase(EnderDragonPhase.CHARGING_PLAYER);
             m.getPhase(EnderDragonPhase.CHARGING_PLAYER).setTarget(to.add(0, 3, 0));
         });
+        // The strip keeps burning behind it.
+        after(40, () -> {
+            Vec3 a = to.subtract(d.scale(20)), z = to.add(d.scale(16));
+            soundAt(to, ZenithSounds.FIRE.get(), 6, .7F);
+            runKeep(t -> {
+                if (t % 8 == 0) for (int i = 0; i < 9; i++) {
+                    Vec3 g = a.lerp(z, (i + random.nextDouble()) / 9);
+                    if (g.subtract(home()).horizontalDistance() < reach + 2) fx(Fx.Kind.FLAMES, onGround(g), new Vec3(0, .5, 0), 1, 0, 0xb04bff, 20);
+                }
+                if (t % 10 == 0) for (LivingEntity e : prey(90)) {
+                    Vec3 q = e.position().subtract(to);
+                    if (Math.abs(q.x * d.z - q.z * d.x) < 2.8 && Math.abs(q.x * d.x + q.z * d.z) < 22 && e.getY() < to.y + 2) strike(e, 6, null);
+                }
+                return t < 80 && phase() == 3;
+            });
+        });
     }
 
     @Override
@@ -269,12 +511,49 @@ public class Ismare extends ZBoss {
         companions();
         if (open > 0) open--;
         super.customServerAiStep();
+        if (isRemoved() || isNoAi() || dormant()) return;
+        String due = leaving || rising() || attack != null && ("ascend".equals(attack) || FloodRites.scene(attack)) ? null : rites.due();
+        if (due != null && getTarget() != null) rites.start(due);
+        host.tick();
+        beat();
+        boolean calm = attack != null && (rising() || "ascend".equals(attack) || untouchable() || "stagger".equals(attack));
+        if (calm || getTarget() == null) return;
+        if (help-- <= 0) {
+            help = phase() == 1 ? 420 : 320;
+            int cap = Math.min(8, 1 + party().size());
+            for (int i = 0; i < 2 && host.size() < cap; i++) {
+                Vec3 g = arts.within(home().add(dir(random.nextInt(360)).scale(reach * (.4 + random.nextDouble() * .3))));
+                switch (phase()) {
+                    case 1 -> host.call(g, "cataclysm:deepling", "minecraft:drowned");
+                    case 2 -> host.call(g, "cataclysm:deepling", "cataclysm:deepling_brute", "cataclysm:deepling_angler", Host.kind("cataclysm:deepling") == null ? "minecraft:drowned" : "cataclysm:deepling");
+                    default -> host.call(g, "cataclysm:endermaptera", "minecraft:enderman", "zenith:fallen");
+                }
+            }
+        }
+        if (fury() && tickCount % 40 == 0) for (LivingEntity p : prey(80)) arts.jet(p.position(), 18, 2.2, 11);
+        // The storm strikes around the arena.
+        if (phase() == 2 && tickCount % 50 == 0 && random.nextInt(3) > 0) {
+            Vec3 g = home().add(dir(random.nextInt(360)).scale(reach + 8 + random.nextInt(22)));
+            fx(Fx.Kind.BOLT, g.add(random.nextInt(14) - 7, 52, 0), g, .7, 4, fury() ? 0xff8a90 : 0xbfe4ff, 10);
+            soundAt(g, ZenithSounds.THUNDER.get(), 6, .8F);
+        }
+    }
+
+    /** Her heart, faster as she weakens. */
+    private void beat() {
+        if (beats-- > 0) return;
+        beats = fury() ? 11 : (int) (14 + 26 * getHealth() / getMaxHealth());
+        sound(ZenithSounds.HEART.get(), 2.4F, fury() ? 1.25F : .9F);
     }
 
     // ---- brain ----
     @Override
     protected String choose(LivingEntity target, double dist) {
         int n = phase();
+        if (n == 2 && ++since > 7 && !last.equals("flood")) {
+            since = 0;
+            return "flood";
+        }
         if (n == 3 && crystals.isEmpty() && open <= 0 && !last.equals("pact")) return "pact";
         List<String> bag = new ArrayList<>();
         if (dist < 12) add(bag, "trident", 5);
@@ -286,19 +565,51 @@ public class Ismare extends ZBoss {
             add(bag, "feathers", 3);
             add(bag, "dive", dist > 9 ? 5 : 2);
             add(bag, "lances", 3);
-            if (getHealth() < getMaxHealth() * .72F) add(bag, "flood", 3);
+            if (n == 3 && getHealth() < getMaxHealth() * .72F) add(bag, "flood", 2);
         }
-        return draw(bag);
+        add(bag, "tide", 4);
+        add(bag, "hand", dist < 13 ? 9 : 1);
+        add(bag, "geyser", 5);
+        add(bag, "charge", dist > 8 ? 6 : 3);
+        add(bag, "scream", 4);
+        add(bag, "plunge", 10);
+        add(bag, "eruption", 4);
+        // What the torn wings gave back to her.
+        if (n >= 2 || rites.step > 0) {
+            add(bag, "vanish", n == 3 ? 13 : 9);
+            add(bag, "whirl", n == 3 ? 1 : 3);
+        }
+        if (n == 2) {
+            add(bag, "stare", 4);
+            add(bag, "ships", 4);
+        }
+        if (n == 3) {
+            add(bag, "rifts", 5);
+            add(bag, "weight", 4);
+            if (party().size() > 1) add(bag, "prison", 4);
+        }
+        String a = draw(bag);
+        if (a != null) arts.count(a);
+        return a;
     }
 
     @Override
     protected void roam(LivingEntity target, double dist) {
-        face(target.position(), 7);
-        double v = dist > 9 ? phase() >= 2 ? .3 : .22 : dist < 5 ? -.1 : 0;
-        Vec3 d = dir(getYRot()), m = d.scale(v).add(new Vec3(-d.z, 0, d.x).scale(.07 * Math.sin(tickCount * .02)));
-        setDeltaMovement(m.x, getDeltaMovement().y + (horizontalCollision && onGround() ? .5 : 0), m.z);
-        String want = v > 0 ? "walk" : "idle";
-        if (!playing(want)) play(want);
+        // She never stops: a curve that passes beside them, and back on the other side.
+        face(target.position(), 9);
+        Vec3 to = target.position().subtract(position()), d = flat(to), n = new Vec3(-d.z, 0, d.x);
+        if (dist < 6 && pass <= 0) {
+            pass = 26;
+            side = -side;
+        }
+        double v = fury() ? .52 : phase() == 1 ? .3 : phase() == 2 ? .38 : .44, turn = Math.clamp(1.3 - dist / 22, .25, 1.2) * side;
+        Vec3 w = pass-- > 0 ? n.scale(side).add(d.scale(dist < 8 ? -.35 : .2)) : d.scale(Math.cos(turn)).add(n.scale(Math.sin(turn)));
+        // The rim of the arena turns her back in.
+        Vec3 out = position().subtract(home());
+        if (out.horizontalDistance() > reach - 4) w = w.subtract(flat(out).scale(1.2));
+        Vec3 have = getDeltaMovement(), m = new Vec3(have.x, 0, have.z).lerp(flat(w).scale(v), .16);
+        setDeltaMovement(m.x, have.y + (horizontalCollision && onGround() ? .5 : 0), m.z);
+        if (!playing("walk")) play("walk");
     }
 
     private void lunge(Vec3 tp, double most, double gap) {
@@ -323,6 +634,7 @@ public class Ismare extends ZBoss {
         int n = phase();
         boolean two = n >= 2;
         setDeltaMovement(getDeltaMovement().multiply(.5, 1, .5));
+        if (rites.tick(a, t) || arts.tick(a, t, target, tp)) return;
         switch (a) {
             case "spawn" -> {
                 if (t == 2) {
@@ -330,7 +642,21 @@ public class Ismare extends ZBoss {
                     fx(Fx.Kind.GROUND, onGround(position()).add(0, .08, 0), Vec3.ZERO, 14, 0, TIDE, 190);
                     sound(ZenithSounds.CHIME.get(), 8, .6F);
                 }
+                if (t == 0) {
+                    // The dark sphere that held her breaks from below.
+                    ZProp c = prop(ZProp.CRADLE, onGround(position()).add(0, 9.5, 0), 1);
+                    c.play("crack");
+                    c.fade(150);
+                }
+                if (t == 6) say("ismare.wake", 74);
+                if (t == 44 || t == 66 || t == 88) {
+                    sound(ZenithSounds.GLASS.get(), 9, .5F);
+                    fx(Fx.Kind.BURST, position().add(0, 10 + t * .06, 0), Vec3.ZERO, 40, 1, GOLD, 40);
+                    shake(.4 + t * .004, 110, 12);
+                }
                 if (t == 60) sound(ZenithSounds.WAVE.get(), 8, .7F);
+                if (t == 86) say("ismare.sea", 60);
+                if (t == 150) say("ismare.below", 60);
                 if (t == 120) {
                     sound(ZenithSounds.ISMARE_VOICE.get(), 14, 1);
                     fx(Fx.Kind.NOVA, center(), Vec3.ZERO, 30, 0, GOLD, 28);
@@ -420,6 +746,12 @@ public class Ismare extends ZBoss {
             }
             case "ascend" -> {
                 if (t == 2) sound(ZenithSounds.ISMARE_VOICE.get(), 9, .7F);
+                if (t == 4) say(phase() == 3 ? "ismare.kneel" : "ismare.drink", 80);
+                if (t == 100) {
+                    chapter(phase() == 3 ? "end" : "deluge", color());
+                    chunks(onGround(position()), 14, 60);
+                    sound(ZenithSounds.THUNDER.get(), 14, .6F);
+                }
                 if (t == 30) {
                     heal(getMaxHealth());
                     fx(Fx.Kind.SUN, center(), Vec3.ZERO, 5, 0, color(), 68);
@@ -498,6 +830,7 @@ public class Ismare extends ZBoss {
             }
             case "leave" -> {
                 if (t == 4) sound(ZenithSounds.ISMARE_VOICE.get(), 12, .8F);
+                if (t == 6) say(phase() == 2 ? "ismare.small" : "ismare.bottom", 90);
                 if (t == 60) {
                     fx(Fx.Kind.GROUND, onGround(position()).add(0, .1, 0), Vec3.ZERO, 34, 6, phase() == 2 ? VEIL : 0x8fa8ff, 76);
                     sound(ZenithSounds.RIFT.get(), 14, .8F);
@@ -520,6 +853,7 @@ public class Ismare extends ZBoss {
     /** The sea rises over everything. Only the lit circles stay dry, and they move. */
     private void flood(int t) {
         Vec3 c = onGround(home());
+        if (t == 6) goal("flood", 170, 0, 0);
         if (t == 20) {
             sound(ZenithSounds.ISMARE_VOICE.get(), 12, .8F);
             fx(Fx.Kind.RING_WALL, c, Vec3.ZERO, new Vec3(0, reach, 0), reach + 4, 16, TIDE, 170);
@@ -569,6 +903,23 @@ public class Ismare extends ZBoss {
     @Override
     protected void onReset() {
         open = 0;
+        rites.clear();
+        rites.step = 0;
+        arts.clear();
+        host.dismiss();
+        rage(false);
+        veiled(false);
+        since = brief = 0;
+        help = 300;
+        attack = null;
+        flag(SCENE, false);
+        goal("", 0, 0, 0);
+        play("idle");
+    }
+
+    @Override
+    protected void onParty(int n) {
+        might = 1 + .06F * Math.min(8, n - 1);
     }
 
     @Override
@@ -578,6 +929,9 @@ public class Ismare extends ZBoss {
     public void remove(RemovalReason r) {
         if (!level().isClientSide && r.shouldDestroy()) {
             dropCrystals();
+            rites.clear();
+            arts.clear();
+            host.dismiss();
             if (dragon != null && !dragon.isRemoved() && !dragon.isDeadOrDying()) dragon.discard();
         }
         super.remove(r);

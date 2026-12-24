@@ -117,7 +117,7 @@ final class Wonders {
             for (int i = 0; i < 22; i++) {
                 Vec3 v = d.scale(.45 + r.nextDouble() * .75).add(Sparks.ball().scale(.13 * f.p()));
                 if (i % 5 == 0) Sparks.add(Sparks.SMOKE, a.add(d.scale(1.5)), v.scale(.8).add(0, .05, 0), .5, 0x2c211c, 26).grow(2.2).alpha(.4);
-                else Sparks.add(i % 3 == 0 ? Sparks.GLOW : Sparks.FLAME, a.add(Sparks.ball().scale(.3 * f.p())), v, (.45 + r.nextDouble() * .7) * Math.max(1, f.p()), i % 7 == 0 ? 0xffe0a0 : i % 2 == 0 ? 0xff3c0a : c, (int) (f.life() * (.5 + .5 * r.nextDouble()))).grow(1.5).drag(.95).alpha(.5);
+                else Sparks.add(i % 3 == 0 ? Sparks.GLOW : Sparks.FLAME, a.add(Sparks.ball().scale(.3 * f.p())), v, (.45 + r.nextDouble() * .7) * Math.max(1, f.p()), (c & 255) > (c >> 16 & 255) ? i % 7 == 0 ? 0xe6f6ff : i % 2 == 0 ? Effect.shade(c, .6) : c : i % 7 == 0 ? 0xffe0a0 : i % 2 == 0 ? 0xff3c0a : c, (int) (f.life() * (.5 + .5 * r.nextDouble()))).grow(1.5).drag(.95).alpha(.5);
             }
         }
     }

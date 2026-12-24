@@ -45,7 +45,54 @@ final class QaRules {
         return boss.level().getEntitiesOfClass(c, boss.getBoundingBox().inflate(70), Entity::isAlive);
     }
 
+    /** Everything that the boss did since the rule began. */
+    private static final java.util.Set<String> SEEN = new java.util.LinkedHashSet<>();
+    private static int fromTurn;
+
+    /** Strikes whatever a party would strike now: the echoes, the seals, the chains, the star, the heart or her. */
+    private static void play(int i, boolean props) {
+        if (i % 4 != 0) return;
+        var src = boss.damageSources().playerAttack(hero());
+        for (Minion m : all(Minion.class)) {
+            m.invulnerableTime = 0;
+            m.hurt(src, 14);
+        }
+        if (props) for (ZProp p : all(ZProp.class)) if (p.kind() != ZProp.OBELISK || i % 8 == 0) p.hurt(src, 9);
+        if (boss.attack != null && FloodRites.scene(boss.attack)) return;
+        boss.invulnerableTime = 0;
+        if (boss instanceof Titan b) for (var x : b.getParts()) {
+            boss.invulnerableTime = 0;
+            x.hurt(src, 40);
+        }
+        else boss.hurt(src, 30);
+    }
+
+    private static boolean saw(String... a) {
+        return SEEN.containsAll(List.of(a));
+    }
+
     static {
+        LEFT.add(new Rule("ismare", "no single blow skips the wings", i -> {
+            if (i == 230) for (int k = 0; k < 40; k++) {
+                boss.invulnerableTime = 0;
+                boss.hurt(boss.damageSources().playerAttack(hero()), 100000);
+            }
+        }, () -> t > 234 && "wings".equals(boss.attack) && boss.getHealth() >= boss.getMaxHealth() * .54F, 260));
+        LEFT.add(new Rule("ismare", "two forms with the wings, the seals and the fury, up to the way out", i -> play(i, true), () -> saw("wings", "enough", "seals", "fury", "leave") && boss.phase() == 2, 5200));
+        LEFT.add(new Rule("ismare", "seals left alone give her health back", i -> {
+            if (i == 210) {
+                boss.setPhase(2);
+                boss.setHealth(boss.getMaxHealth() * .5F);
+            }
+        }, () -> saw("seals") && !"seals".equals(boss.attack) && boss.getHealth() > boss.getMaxHealth() * .75F, 1200));
+        LEFT.add(new Rule("ismare", "beyond the veil: the chains, the freed dragon and the way out", i -> {
+            if (i == 1) ((Ismare) boss).arrive();
+            play(i, true);
+        }, () -> saw("chains", "leave") && boss.phase() == 3, 5200));
+        LEFT.add(new Rule("titan", "three stars, the open heart, and she comes back when nobody touches it", i -> {
+            play(i, true);
+            if ("silence".equals(boss.attack)) fromTurn = i;
+        }, () -> saw("ember", "bare", "silence") && fromTurn > 0 && !"silence".equals(boss.attack) && boss.getHealth() > 1, 9000));
         LEFT.add(new Rule("maravel", "a harpoon in the bright throat brings her down", i -> {
             force("beam", 170);
             Maravel m = (Maravel) boss;
@@ -112,13 +159,15 @@ final class QaRules {
         if (now == null) {
             if (LEFT.isEmpty()) return true;
             now = LEFT.removeFirst();
+            w.getServer().tickRateManager().setTickRate(200);
             boss = dev.toin.zenith.ZenithCommands.summon(w, ZenithRegistry.boss(now.boss), o, 0, 0);
             golem = EntityType.IRON_GOLEM.create(w);
             golem.setPos(o.add(0, 1, now.boss.equals("titan") ? 6 : 12));
             golem.setInvulnerable(true);
             golem.setNoAi(true);
             w.addFreshEntity(golem);
-            t = 0;
+            t = fromTurn = 0;
+            SEEN.clear();
             before = boss.getHealth();
         }
         t++;
@@ -126,6 +175,7 @@ final class QaRules {
         try {
             if (!boss.isRemoved()) {
                 boss.setTarget(golem);
+                if (boss.attack != null) SEEN.add(boss.attack);
                 now.act.accept(t);
                 ok = now.won.getAsBoolean();
             }
@@ -134,9 +184,9 @@ final class QaRules {
             over = true;
         }
         if (!ok && !over) return false;
-        Zenith.LOGGER.info("[QA] {} {}: {} (tick {}, clip {}, health {} of {})", ok ? "PASS" : "FAIL", now.boss, now.what, t, boss.attack, boss.getHealth(), before);
+        Zenith.LOGGER.info("[QA] {} {}: {} (tick {}, clip {}, health {} of {}, saw {})", ok ? "PASS" : "FAIL", now.boss, now.what, t, boss.attack, boss.getHealth(), before, SEEN);
         List<Entity> gone = new ArrayList<>();
-        for (Entity e : w.getAllEntities()) if (e instanceof ZBoss || e instanceof ZBolt || e instanceof ZProp || e instanceof Minion || e == golem) gone.add(e);
+        for (Entity e : w.getAllEntities()) if (e instanceof ZBoss || e instanceof ZBolt || e instanceof ZProp || e instanceof Minion || Host.of(e) || e instanceof net.minecraft.world.entity.boss.enderdragon.EnderDragon || e == golem) gone.add(e);
         gone.forEach(Entity::discard);
         now = null;
         return false;

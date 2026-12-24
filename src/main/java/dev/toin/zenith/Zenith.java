@@ -2,6 +2,7 @@ package dev.toin.zenith;
 
 import com.mojang.logging.LogUtils;
 import dev.toin.zenith.entity.Heliarch;
+import dev.toin.zenith.entity.Host;
 import dev.toin.zenith.entity.Ignaroth;
 import dev.toin.zenith.entity.Ismare;
 import dev.toin.zenith.entity.Kronvael;
@@ -15,6 +16,7 @@ import dev.toin.zenith.entity.Titan;
 import dev.toin.zenith.entity.Vesper;
 import dev.toin.zenith.entity.ZBoss;
 import dev.toin.zenith.entity.Zephyra;
+import dev.toin.zenith.net.Caption;
 import dev.toin.zenith.net.DodgePayload;
 import dev.toin.zenith.net.Fx;
 import dev.toin.zenith.item.Relic;
@@ -60,6 +62,11 @@ public final class Zenith {
         NeoForge.EVENT_BUS.addListener(Trial::changed);
         NeoForge.EVENT_BUS.addListener(Relic::remember);
         NeoForge.EVENT_BUS.addListener(Zenith::destroy);
+        NeoForge.EVENT_BUS.addListener(Host::drops);
+        NeoForge.EVENT_BUS.addListener(Host::experience);
+        NeoForge.EVENT_BUS.addListener(Host::grief);
+        NeoForge.EVENT_BUS.addListener(Host::fell);
+        NeoForge.EVENT_BUS.addListener(Host::joined);
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> dev.toin.zenith.entity.Orogath.LOADED.removeIf(o -> !o.level().isClientSide));
     }
 
@@ -82,10 +89,12 @@ public final class Zenith {
         e.put(ZenithRegistry.TITAN.get(), Titan.attributes().build());
         e.put(ZenithRegistry.CREW.get(), Minion.attributes().build());
         e.put(ZenithRegistry.FALLEN.get(), Minion.attributes().build());
+        e.put(ZenithRegistry.ECHO.get(), Minion.attributes().build());
     }
 
     private static void payloads(RegisterPayloadHandlersEvent e) {
-        e.registrar("1").playToClient(Fx.TYPE, Fx.CODEC, (fx, c) -> c.enqueueWork(() -> Fx.handler.accept(fx)))
+        e.registrar("2").playToClient(Fx.TYPE, Fx.CODEC, (fx, c) -> c.enqueueWork(() -> Fx.handler.accept(fx)))
+                .playToClient(Caption.TYPE, Caption.CODEC, (x, c) -> c.enqueueWork(() -> Caption.handler.accept(x)))
                 .playToServer(DodgePayload.TYPE, DodgePayload.CODEC, (d, c) -> c.enqueueWork(() -> dodge((ServerPlayer) c.player())));
     }
 
@@ -123,6 +132,12 @@ public final class Zenith {
     }
 
     private static void incoming(LivingIncomingDamageEvent e) {
+        var by = e.getSource().getEntity();
+        // She does not strike those who came for her, and the freed dragon is on the side of the players.
+        if (Host.of(e.getEntity()) && (by instanceof ZBoss || Host.of(by)) || by != null && by.getTags().contains(Ismare.FREE) || e.getEntity().getTags().contains(Ismare.FREE) || e.getEntity().getTags().contains(Ismare.BOUND)) {
+            e.setCanceled(true);
+            return;
+        }
         if (ally(e.getEntity()) && e.getSource().getEntity() instanceof Player) {
             if (bossNear(e.getEntity().level(), new Vec3(0, Trial.FLOOR, 0), 200) instanceof Ismare i) i.share(e.getAmount());
             return;

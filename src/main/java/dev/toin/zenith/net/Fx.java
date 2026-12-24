@@ -61,6 +61,8 @@ public record Fx(Kind kind, int entity, Vec3 a, Vec3 b, Vec3 c, float p, float q
         /** Tint over the whole screen, strength p. */
         TINT,
         PETALS,
+        /** q pieces of the real floor around a, within p, that jump and fall back. */
+        CHUNKS,
         /** Tongue of fire from a towards b, width p. */
         FLAMES,
         BURST, DUST, SMOKE, SHAKE, FLASH, RIPPLE, AFTERIMAGE, DEATH_LIGHT, ROCKS,

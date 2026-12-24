@@ -148,6 +148,11 @@ def tick(): return verb(add(metal(.25, 1650, [1, 1.63, 2.9], .03) * .5, bp(noise
 @sfx
 def cannon(): return verb(sat(add(boom(1.8, 210, 30, 13) * 1.6, lp(noise(int(1.4 * SR)), 1100) * env(int(1.4 * SR), .001, .16) * 1.7, hp(noise(int(.2 * SR)), 1500) * env(int(.2 * SR), .001, .02)), 2.4), 2.4, .4, 2400)
 @sfx
+def heart():
+    """Two beats, far below."""
+    b = lambda f, g: lp(add(boom(.7, f, 34, 16) * g, lp(noise(int(.12 * SR)), 260) * env(int(.12 * SR), .002, .03) * g), 420)
+    return verb(add(b(92, 1.0), at(b(78, .75), .19)), 1.3, .3, 900)
+@sfx
 def fire():
     n = int(1.9 * SR); return verb(add(sweep(noise(n), 260, [300, 1300, 800, 240], .9) * np.interp(t(1.9), [0, .16, .6, 1.9], [0, 1.5, .9, 0]), lp(noise(n), 140) * 3 * env(n, .1, .5), crackle(1.9, 46, 900, 7000) * env(n, .05, .8) * .7), 1, .2, 4000)
 @sfx
@@ -530,6 +535,65 @@ def music_cosmos():
             B = part * 8; line(s, B, SL, choir, .7, 0, .9); line(s, B, SL, brass, .8, .15, .8, -12); line(s, B, SL, strings, .55, -.2, .8, 0)
         for k in range(8): s.put(bell((86, 81, 90, 93, 88, 85, 97, 81)[k], 3), part * 8 + k, 1.5, .3, .7 * np.sin(k * 2), .95)
         turn(s, part * 8, 8, .6 + .1 * part)
+    return s.render(6.0)
+def _storm(bpm, CH, TH, parts, low, drive, anv):
+    """The goddess theme in a storm. drive is how hard the drums push, anv adds iron on the beat."""
+    s = Song(bpm, parts * 8)
+    for part in range(parts):
+        k = part / max(1, parts - 1)
+        for i, (b, c) in enumerate(CH):
+            B = part * 8 + i; a = (c[0], c[2], c[1], c[2], c[0] + 12, c[2], c[1] + 12, c[2])
+            s.put(strings(b, s.d(4.1), .8), B, 0, .85, 0, .4); s.put(organ(b + 12, s.d(4.05)), B, 0, .5 + .3 * low, 0, .5); s.put(brass(b + 12, s.d(2.4)), B, 0, .55 + .25 * k, .2, .5); hold(s, B, c, choir, .34 + .3 * k); hold(s, B, c, men, .3 * low + .15, up=-12)
+            for e in range(16): s.put(stac(a[e % 8] - (12 if e % 4 == 0 else 0), .12), B, e * .25, (.5 + .2 * k) * (1.5 if e % 4 == 0 else .85), -.35 + .7 * (e % 2), .25)
+            for e, g in ((0, 1.2), (.75, .6), (1.5, .8), (2, 1.1), (2.75, .6), (3, .7), (3.25, .5), (3.5, .8), (3.75, .6)): s.put(taiko(.62 + .16 * (e % 1 > 0)), B, e, g * drive, .25 * (e - 1.6), .35)
+            s.put(gran(), B, 0, .7 * drive, 0, .4); s.put(snare(), B, 1, .55 * drive); s.put(snare(), B, 3, .65 * drive)
+            if anv: s.put(anvil(.8), B, 0, .5 * anv, .3, .4); s.put(anvil(1.1), B, 2.5, .35 * anv, -.3, .4)
+        B = part * 8
+        if part % 3 != 0: line(s, B, TH, brass, .85, .15, .6, -12); line(s, B, TH, choir, .6, 0, .9); line(s, B, TH, strings, .6, -.25, .7, 0)
+        if part == parts - 1: line(s, B, TH, solo, .5, .2, .7, 0)
+        turn(s, B, 8, .8 + .1 * part)
+    return s
+def music_deluge():
+    """Second form. The same melody, turned to B minor and driven by the storm."""
+    DK = [(35, (59, 62, 66)), (42, (61, 66, 69)), (43, (59, 62, 67)), (40, (59, 64, 68)), (35, (59, 62, 66)), (31, (59, 62, 67)), (40, (59, 64, 67)), (42, (58, 61, 66))]
+    TD = notes('71:1 74:1 78:2 | 76:1 74:.5 73:.5 69:2 | 74:1 79:1 83:2 | 80:2 76:2 | 78:1 83:1 86:2 | 81:1 79:1 74:2 | 76:1 79:1 83:1 79:1 | 82:3 78:1')
+    return _storm(136, DK, TD, 5, .3, 1.0, 0).render(4.4)
+def music_abyss():
+    """Fury. Half a step lower, iron on every beat and men's voices from the sea floor."""
+    AB = [(34, (58, 61, 65)), (34, (58, 61, 66)), (35, (59, 63, 66)), (34, (58, 61, 65)), (39, (58, 63, 66)), (37, (56, 61, 64)), (35, (59, 63, 66)), (41, (57, 60, 65))]
+    TA = notes('70:1.5 71:.5 73:2 | 77:1.5 75:.5 73:2 | 75:1 78:1 83:2 | 82:3 77:1 | 78:1 75:1 70:2 | 76:1 73:1 68:2 | 71:1 75:1 78:1 83:1 | 81:4')
+    return _storm(152, AB, TA, 4, 1.0, 1.25, 1.0).render(4.4)
+def music_veil():
+    """Third form. Drums as heavy as wings, and a choir that never finds its home chord."""
+    s = Song(112, 40); CH = [(33, (57, 60, 64)), (34, (58, 62, 65)), (33, (57, 60, 64)), (41, (56, 60, 65)), (38, (57, 62, 65)), (39, (58, 63, 67)), (34, (58, 62, 65)), (40, (56, 59, 64))]
+    TH = notes('69:2 72:1 76:1 | 77:2 74:2 | 76:1.5 74:.5 72:2 | 68:3 72:1 | 74:2 77:1 81:1 | 82:2 79:2 | 77:1 74:1 70:2 | 71:2 68:2')
+    for part in range(5):
+        for i, (b, c) in enumerate(CH):
+            B = part * 8 + i; g = .8 + .12 * part; s.put(strings(b, s.d(4.1), .6), B, 0, .9, 0, .5); s.put(organ(b + 12, s.d(4.05)), B, 0, .6, 0, .6); hold(s, B, c, choir, .36 + .09 * part); hold(s, B, c, men, .4, up=-12)
+            for e, v in ((0, 1.4), (1.5, .8), (2, 1.2), (3.33, .6), (3.66, .8)): s.put(taiko(.5), B, e, v * g, .2 * (e - 1.6), .5)
+            s.put(gran(), B, 0, g, 0, .5); s.put(gran(), B, 2, .7 * g, 0, .5)
+            if part: 
+                for e in range(12): s.put(stac((c[0], c[1], c[2], c[1] + 12, c[2], c[1])[e % 6], .16), B, e / 3, .5 * (1.3 if e % 3 == 0 else .8), .4 * np.sin(e), .4)
+                s.put(brass(b + 12, s.d(3)), B, 0, .45 + .1 * part, .2, .5)
+            s.put(bell((81, 82, 81, 80, 86, 87, 82, 83)[i], 3), B, 1, .28, .5 * (-1) ** i, .95)
+        B = part * 8
+        if part == 0: line(s, B, TH, flute, .7, .1, .95)
+        else: line(s, B, TH, brass, .8, .15, .7, -12); line(s, B, TH, choir, .55, 0, .9); line(s, B, TH, strings, .5, -.25, .8, 0)
+        turn(s, B, 8, .7 + .1 * part)
+    return s.render(5.2)
+def music_era():
+    """After her. The theme at last in plain D major, with the sun behind it."""
+    s = Song(96, 24); CH = [(38, (62, 66, 69)), (43, (62, 67, 71)), (45, (61, 64, 69)), (47, (62, 66, 71)), (43, (62, 67, 71)), (38, (62, 66, 69)), (40, (62, 67, 71)), (45, (61, 64, 69))]
+    TH = notes('66:1 69:1 74:2 | 71:1 74:1 79:2 | 76:1.5 74:.5 73:1 76:1 | 78:3 74:1 | 79:1 78:1 74:2 | 78:1 81:1 86:2 | 83:1 81:1 79:1 76:1 | 81:2 85:2')
+    for part in range(3):
+        for i, (b, c) in enumerate(CH):
+            B = part * 8 + i; a = (c[0], c[1], c[2], c[0] + 12, c[1] + 12, c[2] + 12, c[0] + 24, c[2] + 12); s.put(strings(b, s.d(4.1), .5), B, 0, .8, 0, .6); hold(s, B, c, strings, .3 + .1 * part); hold(s, B, c, choir, (.2, .5, .7)[part])
+            for e in range(8): s.put(harp(a[e], 2), B, e * .5, .55, .5 * np.sin(e), .8)
+            if part: s.put(brass(b + 12, s.d(3.4)), B, 0, .5 + .15 * part, .2, .6); s.put(taiko(.7), B, 0, .7 * part, 0, .6); s.put(taiko(.8), B, 2, .5 * part, .2, .6); s.put(gran(), B, 0, .4 * part, 0, .5)
+        B = part * 8; line(s, B, TH, (flute, choir, choir)[part], .8, .1, .9)
+        if part: line(s, B, TH, brass, .8, .15, .8, -12); line(s, B, TH, strings, .6, -.2, .8, 0)
+        turn(s, B, 8, .5 + .2 * part)
+    for m in (50, 57, 62, 66, 69, 74): s.put(choir(m, s.d(6)), 23, 2, .3, 0, .9)
     return s.render(6.0)
 
 def save(name, x, q):

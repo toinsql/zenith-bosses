@@ -115,6 +115,36 @@ def anims(m):
     kn = P(torso=(28, 0, 0), chest=(16, 0, 0), head=(34, 0, 0), arm_r=(-40, 0, -14), fore_r=(-20, 0, 0), scepter=(50, 0, 0), arm_l=(-60, 10, 10), fore_l=(-60, 0, 0))
     c.seq('stagger', 170, [(0, P(torso=(-24, 0, 0), head=(-26, 0, 0), arm_r=(10, 0, -80), arm_l=(10, 0, 80))), (16, kn, 2), (146, dict(kn, torso=(32, 0, 0))), (170, P())], False, [(0, (0, .6, 0)), (16, (0, -1.8, 0), 2), (146, (0, -1.8, 0)), (170, (0, .6, 0))], sea(170, 3, (6, 0, 0), 26, 0, 0, .4, .7))
     c.seq('stagger2', 170, [(0, P(torso=(-24, 0, 0), head=(-26, 0, 0), arm_r=(10, 0, -80), arm_l=(10, 0, 80))), (16, kn, 2), (146, dict(kn, torso=(32, 0, 0))), (170, P())], False, [(0, (0, .6, 0)), (16, (0, -1.8, 0), 2), (146, (0, -1.8, 0)), (170, (0, .6, 0))], sea(170, 3, (6, 0, 0), 26, 1, 5, .4, .7, (34, 0)))
+    # ---- the longer fight: every blow has a pose of its own ----
+    HI = lambda a, b, L, top=3.0: [(0, (0, .6, 0)), (a, (0, top, 0)), (b, (0, top+.3, 0)), (L, (0, .6, 0))]
+    lh0 = P(torso=(-8, 34, 0), chest=(-10, 24, 0), head=(6, -50, 0), arm_l=(-172, 0, 22), fore_l=(-26, 0, 0), hand_l=(-40, 0, 0), arm_r=(24, 0, -44)); lh1 = P(torso=(34, -26, 0), chest=(18, -20, 0), head=(-28, 40, 0), arm_l=(-54, -14, 6), fore_l=(-4, 0, 0), hand_l=(-60, 0, 0), arm_r=(30, 0, -60))
+    curl = P(torso=(26, 0, 0), chest=(22, 0, 0), head=(38, 0, 0), arm_r=(-104, 40, 0), fore_r=(-112, 0, 0), scepter=(-60, 0, 0), arm_l=(-104, -40, 0), fore_l=(-112, 0, 0)); burst = P(torso=(-14, 0, 0), chest=(-20, 0, 0), head=(-40, 0, 0), arm_r=(-24, 0, -104), fore_r=(-6, 0, 0), scepter=(-10, 0, 0), arm_l=(-24, 0, 104), fore_l=(-6, 0, 0))
+    stab0 = P(torso=(-6, 0, 0), chest=(-8, 0, 0), head=(12, 0, 0), arm_r=(-150, 10, 0), fore_r=(-30, 0, 0), scepter=(150, 0, 0), arm_l=(-30, 0, 50)); stab1 = P(torso=(26, 0, 0), chest=(14, 0, 0), head=(-24, 0, 0), arm_r=(-52, 14, 0), fore_r=(-14, 0, 0), scepter=(156, 0, 0), arm_l=(10, 0, 70))
+    back = P(torso=(-26, 0, 0), chest=(-18, 0, 0), head=(26, 0, 0), arm_r=(-60, 30, 0), fore_r=(-100, 0, 0), scepter=(60, 0, 0), arm_l=(-60, -30, 0), fore_l=(-100, 0, 0)); fly = P(torso=(62, 0, 0), chest=(14, 0, 0), head=(-66, 0, 0), arm_r=(60, 0, -24), fore_r=(-6, 0, 0), scepter=(-60, 0, 0), arm_l=(60, 0, 24), fore_l=(-6, 0, 0))
+    tr = lambda p, a, b, q=5: [(a+i*4, dict(p, chest=tuple(v+(q if i % 2 else -q)*(k == 2) for k, v in enumerate(p['chest'])), head=tuple(v+(-q if i % 2 else q)*(k == 1) for k, v in enumerate(p['head']))), 0) for i in range((b-a)//4+1)]
+    for suf, W in (('', 0.), ('2', 1.)):
+        kw = dict(wings=W, amp=12 if W else 0)
+        c.seq('tide'+suf, 58, [(0, P()), (13, curl), (20, curl), (24, open_, 2), (42, open_), (58, P())], False, HI(16, 24, 58, 1.4), sea(58, 2, (-8, 0, 0), 14, spin=1, k=1.7, **kw))
+        c.seq('hand'+suf, 28, [(0, P()), (9, lh0), (12, lh0), (15, lh1, 2), (21, lh1), (28, P())], False, None, sea(28, 1, (-10, 0, 0), 12, spin=.5, k=1.6, **kw))
+        c.seq('geyser'+suf, 78, [(0, P()), (12, stab0), (17, stab1, 2), (25, stab1), (34, stab0), (39, stab1, 2), (47, stab1), (54, stab0), (59, stab1, 2), (66, stab1), (78, P())], False, None, sea(78, 3, (-10, 0, 0), 10, spin=1, k=1.6, **kw))
+        c.seq('charge'+suf, 48, [(0, P()), (16, back), (20, back), (23, fly, 2), (34, fly), (48, P())], False, None, sea(48, 2, (-40, 0, 0), -16, spin=1, k=1.6, tw=(30, 0), **kw))
+        c.seq('scream'+suf, 78, [(0, P()), (13, curl), (20, curl), (24, burst, 2)]+tr(burst, 28, 62)+[(78, P())], False, HI(20, 60, 78, 1.6), sea(78, 3, (-20, 0, 0), 16, spin=2, k=2.0, **kw))
+        c.seq('plunge'+suf, 60, [(0, P()), (6, curl), (13, sky, 2), (30, sky), (34, fly, 2), (44, dict(fly, torso=(46, 0, 0))), (60, P())], False, [(0, (0, .6, 0)), (6, (0, -.6, 0)), (14, (0, 26, 0), 2), (29, (0, 30, 0)), (34, (0, -.9, 0), 2), (44, (0, -.7, 0)), (60, (0, .6, 0))], sea(60, 2, (-26, 0, 0), -12, spin=2, k=1.8, tw=(26, 0), **kw))
+        c.seq('vanish'+suf, 16, [(0, P()), (16, curl)], False, [(0, (0, .6, 0)), (16, (0, -1.6, 0))], sea(16, 1, (-6, 0, 0), 20, spin=1, k=1.6, **kw))
+        c.seq('fan'+suf, 50, [(0, f0), (6, f0), (9, s1, 2), (14, f0, 2), (18, f1, 2), (23, f0, 2), (27, s1, 2), (31, lh0, 2), (35, lh1, 2), (42, lh1), (50, P())], False, None, sea(50, 2, (-12, 0, 0), 10, spin=2, k=1.8, **kw))
+        c.seq('eruption'+suf, 90, [(0, P()), (14, stab0), (19, dict(stab1, arm_l=(-52, -14, 0), fore_l=(-14, 0, 0)), 2)]+tr(dict(stab1, arm_l=(-52, -14, 0)), 23, 71, 3)+[(90, P())], False, None, sea(90, 3, (-8, 0, 0), 16, spin=2, k=1.8, **kw))
+        sway = [(24+i*20, dict(open_, torso=(18, (22 if i % 2 else -22), 0), chest=(14, 0, (10 if i % 2 else -10)), head=(8, 0, 0))) for i in range(6)]
+        c.seq('whirl'+suf, 182, [(0, P())]+sway+[(144, curl), (152, curl), (156, burst, 2), (168, burst), (182, P())], False, HI(24, 150, 182, 3.4), sea(182, 9, (-12, 0, 0), 22, spin=8, k=2.0, **kw))
+        c.seq('cast'+suf, 46, [(0, P()), (12, dict(lh0, torso=(-4, 14, 0))), (18, dict(open_, arm_l=(-96, 0, 10), fore_l=(0, 0, 0), hand_l=(-70, 0, 0)), 2), (32, dict(open_, arm_l=(-96, 0, 10), fore_l=(0, 0, 0), hand_l=(-70, 0, 0))), (46, P())], False, None, sea(46, 2, (-10, 0, 0), 10, spin=1, k=1.4, **kw))
+        c.seq('lift'+suf, 120, [(0, dict(open_, head=(10, 0, 0))), (60, dict(open_, head=(4, 10, 4), arm_r=(-30, 0, -96), arm_l=(-30, 0, 96))), (120, dict(open_, head=(10, 0, 0)))], True, [(0, (0, 9, 0)), (60, (0, 10, 0)), (120, (0, 9, 0))], sea(120, 3, (-12, 0, 0), 20, .75 if not W else 1, 10, 3, 1.5))
+    # Phase two on
+    kw = dict(wings=1, amp=12)
+    c.seq('sealed', 120, [(0, dict(curl, torso=(14, 0, 0))), (60, dict(curl, torso=(20, 0, 0), head=(44, 0, 0))), (120, dict(curl, torso=(14, 0, 0)))], True, [(0, (0, 3, 0)), (60, (0, 3.8, 0)), (120, (0, 3, 0))], sea(120, 3, (-8, 0, 0), 18, .8, 5, 3, 1.4, (-34, 0)))
+    cross = dict(open_, arm_r=(-4, 0, -92), arm_l=(-4, 0, 92), torso=(0, 0, 0), chest=(-4, 0, 0), head=(-2, 0, 0))
+    c.seq('stare', 206, [(0, P()), (16, curl), (28, cross, 2), (190, cross), (206, P())], False, HI(26, 190, 206, 3.0), sea(206, 6, (-12, 0, 0), 14, spin=6, k=1.6, **kw))
+    pull = dict(sky, arm_l=(-164, 0, 16), torso=(-14, 0, 0))
+    c.seq('ships', 150, [(0, P()), (16, pull), (28, dict(pull, torso=(4, 0, 0), arm_r=(-140, 0, -20), arm_l=(-140, 0, 20))), (40, pull), (58, pull), (66, dn, 2), (80, dn), (90, pull), (104, dn, 2), (122, dn), (150, P())], False, HI(20, 100, 150, 2.4), sea(150, 4, (-12, 0, 0), 12, spin=3, k=1.6, **kw))
+    c.seq('fury', 124, [(0, P())]+tr(dict(curl, torso=(34, 0, 0)), 14, 82, 6)+[(84, dict(curl, torso=(40, 0, 0))), (90, burst, 2)]+tr(burst, 94, 110, 4)+[(124, P())], False, [(0, (0, .6, 0)), (20, (0, -.4, 0)), (84, (0, -.2, 0)), (90, (0, 5, 0), 2), (110, (0, 5, 0)), (124, (0, .6, 0))], sea(124, 5, (-10, 0, 0), 24, 1, 16, 8, 2.2))
     # Leaves for the next place: folds into light
     c.seq('leave', 130, [(0, P(torso=(-20, 0, 0), head=(-30, 0, 0), arm_r=(10, 0, -80), arm_l=(10, 0, 80))), (30, kn, 2), (76, dict(kn, head=(40, 0, 0))), (100, sky, 3), (130, sky)], False, [(0, (0, .6, 0)), (30, (0, -.6, 0), 2), (76, (0, -.4, 0)), (130, (0, 12, 0), 2)], sea(130, 4, (-14, 0, 0), 14, 1, 12, 5, 1.6))
     c.seq('death', 150, [(0, kn), (150, kn)], False, None, sea(150, 3, (6, 0, 0), 20, 1, 5, .4, .7))

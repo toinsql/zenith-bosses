@@ -147,8 +147,10 @@ final class Qa {
         clip(boss, clip, clip, dist, cam, to, hud, ticks);
     }
 
-    private static void clip(String boss, String clip, String name, double dist, Vec3 cam, Vec3 to, boolean hud, int... ticks) {
-        if (!want(boss, clip)) return;
+    /** clip may be written attack=clip when an attack borrows its pose. */
+    private static void clip(String boss, String both, String name, double dist, Vec3 cam, Vec3 to, boolean hud, int... ticks) {
+        String clip = both.substring(both.indexOf('=') + 1), attack = both.contains("=") ? both.substring(0, both.indexOf('=')) : both;
+        if (!want(boss, attack)) return;
         for (int i = 0; i < ticks.length; i++) {
             int t = ticks[i], n = i;
             step(boss + " " + name + " " + t, () -> {
@@ -176,7 +178,7 @@ final class Qa {
                     } else if (clip.equals("ascend")) {
                         b.forceAttack("idle");
                         b.setHealth(b.getMaxHealth() * .4F);
-                    } else b.forceAttack(clip.replaceAll("\\d$", ""));
+                    } else b.forceAttack(attack.replaceAll("\\d$", ""));
                 });
                 look(cam.add(0, Y, 0), to.add(0, Y, 0));
                 mc().options.hideGui = !hud;
@@ -381,6 +383,17 @@ final class Qa {
         clip(n, "rain", 14, b, new Vec3(0, 7, 3), false, 40, 90);
         clip(n, "bubble", 13, a, new Vec3(0, 5, 3), false, 50, 90);
         clip(n, "beam", 16, b, new Vec3(0, 6, 4), false, 40, 60, 110);
+        clip(n, "tide", 13, a, new Vec3(0, 5, 3), false, 32);
+        clip(n, "hand", 9, b, new Vec3(0, 4, 4), false, 12, 17);
+        clip(n, "geyser", 17, new Vec3(14, 8, 20), new Vec3(0, 4, 7), false, 38);
+        clip(n, "charge", 16, new Vec3(16, 6, 14), new Vec3(0, 4, 8), false, 19, 27);
+        clip(n, "scream", 14, a, new Vec3(0, 6, 3), false, 40);
+        clip(n, "plunge", 14, b, new Vec3(0, 5, 9), false, 10, 37);
+        clip(n, "eruption", 14, new Vec3(16, 13, 24), new Vec3(0, 3, 2), false, 48);
+        clip(n, "fan", 11, a, new Vec3(0, 4, 5), false, 29);
+        clip(n, "whirl", 17, new Vec3(17, 11, 26), new Vec3(0, 5, 0), true, 90, 160);
+        clip(n, "wings=lift", "wings", 17, new Vec3(16, 9, 30), new Vec3(0, 8, 0), true, 90);
+        clip(n, "wings=lift", "echoes", 17, new Vec3(17, 3, 21), new Vec3(11, 2.4, 11), false, 110);
         clip(n, "stagger", 9, a, new Vec3(0, 3, 0), true, 60);
         clip(n, "ascend", 17, new Vec3(9, 5, 24), new Vec3(0, 9, 0), true, 60, 104, 150);
         clip(n, "idle2", "portrait2", 18, new Vec3(-4, 3, 13), new Vec3(0, 6, 0), false, 50);
@@ -388,6 +401,10 @@ final class Qa {
         clip(n, "dive", 17, b, new Vec3(0, 7, 5), false, 34, 58);
         clip(n, "flood", 15, new Vec3(18, 13, 31), new Vec3(0, 5, 0), false, 60, 120, 180);
         clip(n, "trident2", 9, a, new Vec3(0, 5, 3), false, 26, 50);
+        clip(n, "stare", 17, new Vec3(16, 11, 28), new Vec3(0, 4, 0), true, 80);
+        clip(n, "ships", 17, new Vec3(20, 9, 30), new Vec3(0, 7, 8), false, 62, 84);
+        clip(n, "seals=sealed", "seals", 17, new Vec3(14, 6, 26), new Vec3(0, 6, 0), true, 100);
+        clip(n, "fury", 15, a, new Vec3(0, 6, 0), true, 70, 94, 116);
         clip(n, "leave", 17, b, new Vec3(0, 8, 0), true, 60, 104, 118);
     }
 
@@ -435,6 +452,9 @@ final class Qa {
         clip(n, "beam2", 16, a, new Vec3(0, 6, 4), false, 60, 110);
         clip(n, "wave2", 16, b, new Vec3(0, 5, 4), false, 60);
         clip(n, "rain2", 14, a, new Vec3(0, 8, 3), false, 90);
+        clip(n, "rifts=cast2", "rifts", 15, new Vec3(16, 11, 26), new Vec3(0, 3, 3), false, 44);
+        clip(n, "weight=cast2", "weight", 13, a, new Vec3(0, 4, 5), true, 44);
+        clip(n, "chains=lift2", "chains", 17, new Vec3(20, 10, 34), new Vec3(0, 12, 2), true, 100, 119);
         clip(n, "leave", 17, b, new Vec3(0, 8, 0), true, 80, 116);
     }
 
@@ -454,7 +474,12 @@ final class Qa {
         clip(n, "host", 10, new Vec3(12, 8, 22), new Vec3(0, 8, -6), true, 80);
         clip(n, "nova", 10, a, new Vec3(0, 24, -18), false, 80, 170, 250);
         clip(n, "stagger", 8, b, new Vec3(0, 12, -8), true, 120);
-        clip(n, "death", 10, a, new Vec3(0, 22, -18), true, 130, 254, 310);
+        clip(n, "rays", 10, b, new Vec3(0, 14, -10), false, 42);
+        clip(n, "judge", 10, a, t, true, 70);
+        clip(n, "ember", 14, new Vec3(16, 5, 27), new Vec3(0, 14, -12), true, 60, 130);
+        clip(n, "bare", 9, new Vec3(9, 5, 14), new Vec3(0, 12, -18), true, 60);
+        clip(n, "silence", 9, new Vec3(-10, 5, 15), new Vec3(0, 12, -18), true, 60);
+        clip(n, "death", 10, a, new Vec3(0, 22, -18), true, 130, 254, 330);
     }
 
     private static void relics() {
@@ -711,6 +736,13 @@ final class Qa {
                 if (age > 700 && age % 10 == 0) onBoss(z -> {
                     var p = z.getServer().getPlayerList().getPlayers().getFirst();
                     z.invulnerableTime = 0;
+                    var hit = z.damageSources().playerAttack(p);
+                    for (var x : z.level().getEntitiesOfClass(Entity.class, z.getBoundingBox().inflate(70), q -> q instanceof dev.toin.zenith.entity.ZProp || q instanceof dev.toin.zenith.entity.Minion || dev.toin.zenith.entity.Host.of(q))) {
+                        x.invulnerableTime = 0;
+                        x.hurt(hit, 16);
+                        // The last blow is a touch.
+                        if (x instanceof dev.toin.zenith.entity.ZProp h && h.kind() == dev.toin.zenith.entity.ZProp.HEART && z.animator.clip().equals("silence")) p.teleportTo(h.getX() + 1, h.getY(), h.getZ() + 1);
+                    }
                     if (z.getParts() != null) for (var x : z.getParts()) {
                         z.invulnerableTime = 0;
                         x.hurt(z.damageSources().playerAttack(p), 60);

@@ -88,6 +88,9 @@ public final class ZenithRegistry {
     public static final DeferredHolder<EntityType<?>, EntityType<Minion>> FALLEN = ENTITIES.register("fallen",
             () -> EntityType.Builder.<Minion>of((t, l) -> new Minion(t, l, 1), MobCategory.MONSTER).sized(.8F, 2.4F).eyeHeight(2).fireImmune().clientTrackingRange(10).build("zenith:fallen"));
 
+    public static final DeferredHolder<EntityType<?>, EntityType<Minion>> ECHO = ENTITIES.register("echo",
+            () -> EntityType.Builder.<Minion>of((t, l) -> new Minion(t, l, 2), MobCategory.MONSTER).sized(1.1F, 3.6F).eyeHeight(3.2F).fireImmune().clientTrackingRange(10).build("zenith:echo"));
+
     public static final DeferredBlock<ShrineBlock> SHRINE = block("shrine", ShrineBlock::new, stone().strength(-1, 3600000).lightLevel(s -> 9));
     public static final DeferredBlock<SunMirrorBlock> SUN_MIRROR = block("sun_mirror", SunMirrorBlock::new, stone().strength(-1, 3600000).sound(SoundType.COPPER).noOcclusion().lightLevel(s -> 6));
     public static final DeferredBlock<WindChimeBlock> WIND_CHIME = block("wind_chime", WindChimeBlock::new, stone().strength(-1, 3600000).sound(SoundType.AMETHYST).noOcclusion().lightLevel(s -> 7));

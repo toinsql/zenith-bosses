@@ -35,6 +35,16 @@ public final class ZenithApi {
         Trial.of(level.getServer()).throne(level, pos, radius);
     }
 
+    /** Real time of her last fall in milliseconds, or 0. For a server that lets her sleep for some days. */
+    public static long lastVictory(MinecraftServer server) {
+        return Trial.of(server).wonAt();
+    }
+
+    /** Names of those who made her fall the last time. */
+    public static java.util.List<String> champions(MinecraftServer server) {
+        return Trial.of(server).champions();
+    }
+
     /** Whether the third or fourth phase is being fought beyond the world. */
     public static boolean trialRunning(MinecraftServer server) {
         return Trial.of(server).running();

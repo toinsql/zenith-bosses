@@ -54,7 +54,7 @@ final class PropRenderer<T extends Entity> extends EntityRenderer<T> {
     public void render(T e, float yawIn, float partial, PoseStack stack, MultiBufferSource buffers, int light) {
         Animator an = animator(e);
         Rig rig = an.rig;
-        RigDraw d = draws[e instanceof ZProp p && draws.length > 1 ? p.kind() : 0];
+        RigDraw d = draws[draws.length == 1 ? 0 : e instanceof ZProp p ? p.kind() : ((Minion) e).wing()];
         Matrix4f[] pose = an.pose(e.tickCount - 1 + partial, null);
         float yaw = e instanceof Minion m ? Mth.rotLerp(partial, m.yBodyRotO, m.yBodyRot) : Mth.rotLerp(partial, e.yRotO, e.getYRot());
         Vec3 at = e.getPosition(partial);
@@ -65,8 +65,29 @@ final class PropRenderer<T extends Entity> extends EntityRenderer<T> {
         d.body(rig, pose, local, stack, buffers, b -> false, 0xF000F0, e instanceof Minion m && m.hurtTime > 6, ghost ? .72F : 1, beat * life, .5F);
         FxWorld.late(p -> {
             RigDraw.matter(p, rig, pose, at, local, color, 1);
-            if (e instanceof ZProp z && z.kind() != ZProp.SHIP) {
-                Vec3 c = at.add(0, z.getBbHeight() * .62, 0);
+            if (e instanceof Minion m && m.kind == 2) {
+                Vec3 c = at.add(0, 2.6, 0);
+                p.begin(FxShaders.spark, 0, 0, 0, 0);
+                Effect.star(p, c.add(0, .9, 0), 2.6 * beat, color, .55);
+                Effect.glow(p, c, 3, color, .35);
+                p.end();
+                return;
+            }
+            if (e instanceof ZProp z && z.kind() == ZProp.BUBBLE) {
+                p.begin(FxShaders.shell, 0, 0, 0, 2.3);
+                p.sphere(at.add(0, 1.7, 0), 2.3, color, .8);
+                p.end();
+                return;
+            }
+            if (e instanceof ZProp z && z.kind() != ZProp.SHIP && z.kind() != ZProp.PILLAR && z.kind() != ZProp.WRECK && z.kind() != ZProp.CRADLE) {
+                Vec3 c = at.add(0, z.getBbHeight() * (z.kind() == ZProp.STAR ? .5 : .62), 0);
+                if (z.kind() == ZProp.STAR) {
+                    p.begin(FxShaders.spark, 0, 0, 0, 0);
+                    Effect.star(p, c, 20 * beat, 0xffb060, .7);
+                    Effect.glow(p, c, 13, 0xff6a20, .5);
+                    p.end();
+                    return;
+                }
                 p.begin(FxShaders.spark, 0, 0, 0, 0);
                 Effect.star(p, c, 3.4 * beat, color, .55 * life);
                 Effect.glow(p, c, 4.4, color, .35 * life);

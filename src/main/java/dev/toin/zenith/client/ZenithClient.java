@@ -38,7 +38,10 @@ public final class ZenithClient {
 
     @SubscribeEvent
     static void setup(FMLClientSetupEvent e) {
-        e.enqueueWork(() -> Fx.handler = FxWorld::receive);
+        e.enqueueWork(() -> {
+            Fx.handler = FxWorld::receive;
+            dev.toin.zenith.net.Caption.handler = BossHud::caption;
+        });
     }
 
     @SubscribeEvent
@@ -57,6 +60,7 @@ public final class ZenithClient {
         e.registerEntityRenderer(ZenithRegistry.PROP.get(), c -> new PropRenderer<>(c, dev.toin.zenith.entity.ZProp.NAMES));
         e.registerEntityRenderer(ZenithRegistry.CREW.get(), c -> new PropRenderer<>(c, "crew"));
         e.registerEntityRenderer(ZenithRegistry.FALLEN.get(), c -> new PropRenderer<>(c, "fallen"));
+        e.registerEntityRenderer(ZenithRegistry.ECHO.get(), c -> new PropRenderer<>(c, "echo0", "echo1", "echo2", "echo3"));
         e.registerEntityRenderer(ZenithRegistry.BOLT.get(), BoltRenderer::new);
     }
 
@@ -89,6 +93,7 @@ public final class ZenithClient {
             level = mc.level;
             Orogath.LOADED.removeIf(o -> o.level().isClientSide && o.level() != level);
             FxWorld.clear();
+            Chunk.clear();
             ClientPlay.clear();
             BossHud.clear();
             SkyFx.reset();
@@ -185,6 +190,15 @@ public final class ZenithClient {
                 for (int i = 0; i < 2; i++) Sparks.add(i == 0 ? Sparks.SMOKE : Sparks.GLOW, around(b, r, 2.6, 4), new Vec3(0, .05, 0), i == 0 ? .5 : .12, i == 0 ? 0x2c5a4a : c, 34).grow(i == 0 ? 1.4 : 0).alpha(.5);
             }
             case "ismare" -> {
+                if (((dev.toin.zenith.entity.Ismare) b).veiled()) return;
+                if (b.animator.clip().startsWith("stagger")) {
+                    // Stars turn around her head while she is down.
+                    Vec3 h = b.bone("head").add(0, 1.6, 0);
+                    for (int i = 0; i < 5; i++) {
+                        double q = b.tickCount * .22 + i * Math.TAU / 5;
+                        Sparks.add(Sparks.STAR, h.add(Math.cos(q) * 1.9, Math.sin(q * 2) * .15, Math.sin(q) * 1.9), Vec3.ZERO, .55, i % 2 == 0 ? 0xffe28a : 0xffffff, 5).drag(1);
+                    }
+                }
                 for (int i = 0; i < 4; i++) Sparks.add(i % 2 == 0 ? Sparks.STAR : Sparks.GLOW, around(b, r, b.phase() > 1 ? 12 : 6, 9), new Vec3(0, i == 0 ? -.05 : .05, 0), .15, i == 0 ? 0xffffff : c, 40).drag(1);
             }
             case "titan" -> {

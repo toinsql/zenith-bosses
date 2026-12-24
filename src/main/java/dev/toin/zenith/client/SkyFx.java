@@ -14,9 +14,11 @@ import net.neoforged.neoforge.client.event.ViewportEvent;
 /** The sky of the running fight, with fog and daylight to match. */
 public final class SkyFx {
     private static final Vec3 SUN = new Vec3(.28, .56, .78).normalize();
-    private static final float[] DAY = {.20F, .74F, .55F, .06F, .46F, .42F, .56F, .62F, .60F, .60F, .34F, .72F, .50F, .30F, .24F};
-    private static final float[][] FOG = {{.10F, .05F, .19F}, {.80F, .40F, .14F}, {.20F, .30F, .32F}, {.03F, .012F, .006F}, {.07F, .20F, .24F}, {.24F, .07F, .03F}, {.20F, .28F, .36F}, {.36F, .16F, .24F}, {.16F, .20F, .28F}, {.26F, .19F, .09F}, {.05F, .16F, .13F}, {.62F, .46F, .24F}, {.10F, .30F, .42F}, {.12F, .05F, .20F}, {.02F, .025F, .07F}};
-    private static final int VEIL = 13, COSMOS = 14;
+    private static final float[] DAY = {.20F, .74F, .55F, .06F, .46F, .42F, .56F, .62F, .60F, .60F, .34F, .72F, .50F, .30F, .24F, .16F, .95F};
+    private static final float[][] FOG = {{.10F, .05F, .19F}, {.80F, .40F, .14F}, {.20F, .30F, .32F}, {.03F, .012F, .006F}, {.07F, .20F, .24F}, {.24F, .07F, .03F}, {.20F, .28F, .36F}, {.36F, .16F, .24F}, {.16F, .20F, .28F}, {.26F, .19F, .09F}, {.05F, .16F, .13F}, {.62F, .46F, .24F}, {.10F, .30F, .42F}, {.12F, .05F, .20F}, {.02F, .025F, .07F}, {.16F, .02F, .035F}, {.86F, .62F, .50F}};
+    private static final int VEIL = 13, COSMOS = 14, ABYSS = 15, DAWN = 16;
+    /** The sun has come up among the stars, and stays until they go home. */
+    private static boolean risen;
     private static int mode, before;
     private static float fade, old, turn = 1, oldTurn = 1;
 
@@ -26,7 +28,8 @@ public final class SkyFx {
         old = fade;
         oldTurn = turn;
         var level = Minecraft.getInstance().level;
-        int above = level.dimension() == Trial.VEIL ? VEIL : level.dimension() == Trial.COSMOS ? COSMOS : -1, want = above >= 0 ? above : boss == null ? mode : of(boss);
+        if (boss instanceof dev.toin.zenith.entity.Titan t) risen = t.dawn();
+        int above = level.dimension() == Trial.VEIL ? VEIL : level.dimension() == Trial.COSMOS ? risen ? DAWN : COSMOS : -1, want = above >= 0 ? above : boss == null ? mode : of(boss);
         boolean on = above >= 0 || boss != null && ZenithConfig.sky() && level.dimensionType().hasSkyLight();
         if (above >= 0 && fade <= 0) {
             // These skies are always there.
@@ -54,21 +57,22 @@ public final class SkyFx {
             case "noctavar" -> 8;
             case "kronvael" -> 9;
             case "mordrake" -> 10;
-            case "ismare" -> b.phase() == 1 ? 11 : b.phase() == 2 ? 12 : VEIL;
+            case "ismare" -> b.phase() == 1 ? 11 : b.phase() == 2 ? ((dev.toin.zenith.entity.Ismare) b).fury() ? ABYSS : 12 : VEIL;
             default -> COSMOS;
         };
     }
 
     /** The clear air of the two skies: nothing fades before the edge of the world. */
     static void clear(ViewportEvent.RenderFog e) {
-        if (mode != VEIL && mode != COSMOS || fade() < .5F) return;
-        e.setNearPlaneDistance(mode == COSMOS ? 420 : 120);
-        e.setFarPlaneDistance(mode == COSMOS ? 640 : 320);
+        if (mode != VEIL && mode != COSMOS && mode != DAWN || fade() < .5F) return;
+        e.setNearPlaneDistance(mode != VEIL ? 420 : 120);
+        e.setFarPlaneDistance(mode != VEIL ? 640 : 320);
         e.setCanceled(true);
     }
 
     static void reset() {
         fade = old = 0;
+        risen = false;
         turn = oldTurn = 1;
     }
 

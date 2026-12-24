@@ -21,15 +21,17 @@ import net.minecraft.world.phys.Vec3;
 
 /** Things that belong to a fight and are not alive: crystals, hourglasses, the ghost ship. */
 public class ZProp extends Entity {
-    public static final int OBELISK = 0, HOURGLASS = 1, SHIP = 2;
-    public static final String[] NAMES = {"obelisk", "hourglass", "ship"};
+    public static final int OBELISK = 0, HOURGLASS = 1, SHIP = 2, PILLAR = 3, SEAL = 4, PYLON = 5, WRECK = 6, STAR = 7, HEART = 8, BUBBLE = 9, CRADLE = 10;
+    public static final String[] NAMES = {"obelisk", "hourglass", "ship", "pillar", "seal", "pylon", "wreck", "star", "heart", "bubble", "cradle"};
     private static final EntityDataAccessor<Integer> KIND = SynchedEntityData.defineId(ZProp.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> CLIP = SynchedEntityData.defineId(ZProp.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Float> LIFE = SynchedEntityData.defineId(ZProp.class, EntityDataSerializers.FLOAT);
     public Animator animator;
     private ZBoss owner;
     private float hp = 20, full = 20;
-    private int serial;
+    private int serial, fading = -1;
+    /** Place in its ring, for the ones that turn around her. */
+    int slot;
 
     public ZProp(EntityType<? extends ZProp> type, Level level) {
         super(type, level);
@@ -59,6 +61,11 @@ public class ZProp extends Entity {
         return switch (kind()) {
             case OBELISK -> 0xc86bff;
             case HOURGLASS -> 0xffc24a;
+            case PILLAR, WRECK, CRADLE -> 0x4fd8ff;
+            case SEAL, BUBBLE -> 0x58b4ff;
+            case PYLON -> 0xc86bff;
+            case STAR -> 0xff8a35;
+            case HEART -> 0x8fe6ff;
             default -> 0x3dffb4;
         };
     }
@@ -91,7 +98,13 @@ public class ZProp extends Entity {
     public EntityDimensions getDimensions(Pose p) {
         return switch (kind()) {
             case HOURGLASS -> EntityDimensions.scalable(2.2F, 4);
-            case SHIP -> EntityDimensions.scalable(1, 1);
+            case SHIP, WRECK, CRADLE -> EntityDimensions.scalable(1, 1);
+            case PILLAR -> EntityDimensions.scalable(3.4F, 8);
+            case SEAL -> EntityDimensions.scalable(2.8F, 4);
+            case PYLON -> EntityDimensions.scalable(3.4F, 8);
+            case STAR -> EntityDimensions.scalable(8, 8);
+            case HEART -> EntityDimensions.scalable(3.4F, 5);
+            case BUBBLE -> EntityDimensions.scalable(4.4F, 4.4F);
             default -> EntityDimensions.scalable(2.6F, 6.6F);
         };
     }
@@ -100,7 +113,7 @@ public class ZProp extends Entity {
     public void tick() {
         super.tick();
         if (level().isClientSide) return;
-        if (owner == null || owner.isRemoved() || owner.dying) {
+        if (owner == null || owner.isRemoved() || owner.dying && kind() != HEART) {
             if (kind() == SHIP && owner != null && owner.dying && tickCount < 100000) {
                 // The ship goes down with its captain.
                 if (!animator.clip().equals("sink")) {
@@ -113,7 +126,35 @@ public class ZProp extends Entity {
             discard();
             return;
         }
+        if (fading >= 0 && fading-- == 0) {
+            discard();
+            return;
+        }
+        if (fading == (kind() == WRECK ? 48 : 28) && (kind() == WRECK || kind() == PILLAR)) play("sink");
         if (animator.clip().equals("hurt") && animator.time(tickCount) > 12 || animator.clip().equals("fire") && animator.time(tickCount) > 30) play("idle");
+    }
+
+    /** Goes away by itself after this many ticks. */
+    void fade(int ticks) {
+        fading = ticks;
+    }
+
+    private boolean breakable() {
+        return switch (kind()) {
+            case SHIP, PILLAR, WRECK, CRADLE -> false;
+            default -> true;
+        };
+    }
+
+    /** Whoever is inside hangs in the middle of the water. */
+    @Override
+    protected Vec3 getPassengerAttachmentPoint(Entity e, EntityDimensions d, float scale) {
+        return new Vec3(0, .8, 0);
+    }
+
+    @Override
+    public boolean shouldRiderSit() {
+        return false;
     }
 
     public void sail(Vec3 p, float yaw) {
@@ -123,13 +164,18 @@ public class ZProp extends Entity {
 
     @Override
     public boolean isPickable() {
-        return kind() != SHIP;
+        return breakable();
     }
 
     @Override
     public boolean hurt(DamageSource s, float amount) {
-        if (kind() == SHIP || !(s.getEntity() instanceof Player) || isRemoved()) return false;
+        if (!breakable() || !(s.getEntity() instanceof Player) || isRemoved()) return false;
         if (level().isClientSide) return true;
+        if (kind() == HEART) {
+            play("hurt");
+            if (owner instanceof Titan t) t.pierced(this, s, amount);
+            return true;
+        }
         hp -= Math.min(amount, full * .4F);
         entityData.set(LIFE, Math.max(0, hp / full));
         play("hurt");

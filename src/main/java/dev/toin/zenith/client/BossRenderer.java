@@ -71,6 +71,7 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
     @Override
     public void render(T e, float yawIn, float partial, PoseStack stack, MultiBufferSource buffers, int light) {
         Rig rig = e.animator.rig;
+        if (e instanceof dev.toin.zenith.entity.Ismare i && i.veiled()) return;
         // Clips are sampled so that the frame at the end of a tick matches the pose used for collision in that tick.
         Matrix4f[] pose = e.animator.pose(e.tickCount - 1 + partial, null);
         float yaw = Mth.rotLerp(partial, e.yRotO, e.getYRot());
@@ -209,6 +210,11 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
                 Effect.star(p, spot(rig, pose, at, yaw, false, "blade_b", 0, 0, 0), 2.6 * beat, 0xffffff, .6);
                 p.end();
                 Trails.draw(p, e);
+                if (e instanceof dev.toin.zenith.entity.Ismare i && i.untouchable()) {
+                    p.begin(FxShaders.shell, 0, 0, 0, 3);
+                    p.sphere(spot(rig, pose, at, yaw, false, "chest", 0, -.4, 0), 6.2, i.fury() ? dev.toin.zenith.entity.Ismare.ABYSS : 0x58b4ff, .55);
+                    p.end();
+                }
                 if (e instanceof dev.toin.zenith.entity.Ismare i && i.shielded()) {
                     p.begin(FxShaders.shell, 0, 0, 0, 3);
                     p.sphere(at.add(0, 4.6, 0), 5.4, dev.toin.zenith.entity.Ismare.VEIL, .5);
@@ -226,6 +232,7 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
                     if (!o.broken(i)) Effect.star(p, spot(rig, pose, at, yaw, false, i == 0 ? "seal_r" : "seal_l", 0, .6, 0), 9 * beat, 0xffdf9a, .7);
                 }
                 Effect.glow(p, spot(rig, pose, at, yaw, false, "core", 0, 0, 0), 22, c, .3);
+                if (o.open()) Effect.star(p, spot(rig, pose, at, yaw, false, "core", 0, 0, 1.4), 26 * beat, 0x8fe6ff, .9);
                 p.end();
             }
             default -> {}

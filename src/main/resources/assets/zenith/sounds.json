@@ -242,6 +242,15 @@
    }
   ]
  },
+ "heart": {
+  "subtitle": "subtitles.zenith.heart",
+  "sounds": [
+   {
+    "name": "zenith:heart",
+    "attenuation_distance": 96
+   }
+  ]
+ },
  "fire": {
   "subtitle": "subtitles.zenith.fire",
   "sounds": [
@@ -451,6 +460,38 @@
   "sounds": [
    {
     "name": "zenith:music_cosmos",
+    "stream": true
+   }
+  ]
+ },
+ "music_deluge": {
+  "sounds": [
+   {
+    "name": "zenith:music_deluge",
+    "stream": true
+   }
+  ]
+ },
+ "music_abyss": {
+  "sounds": [
+   {
+    "name": "zenith:music_abyss",
+    "stream": true
+   }
+  ]
+ },
+ "music_veil": {
+  "sounds": [
+   {
+    "name": "zenith:music_veil",
+    "stream": true
+   }
+  ]
+ },
+ "music_era": {
+  "sounds": [
+   {
+    "name": "zenith:music_era",
     "stream": true
    }
   ]

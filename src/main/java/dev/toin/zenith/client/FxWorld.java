@@ -72,6 +72,7 @@ public final class FxWorld {
                 tint = f;
                 tintAge = 0;
             }
+            case CHUNKS -> Chunk.burst(f);
             case PETALS, FLAMES -> Wonders.burst(f);
             case BURST, DUST, ROCKS, SMOKE -> Effect.burst(f);
             case AFTERIMAGE -> {
