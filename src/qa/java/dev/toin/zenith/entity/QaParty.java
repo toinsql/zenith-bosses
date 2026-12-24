@@ -146,7 +146,10 @@ final class QaParty {
                 ZBoss b = boss();
                 return b != null && b.phase() > ph;
             }, 5000);
-            if (ph >= 2) step("crossing " + ph, () -> {}, () -> age > 100, 120);
+            if (ph >= 2) step("crossing " + ph, () -> {}, () -> {
+                spare();
+                return age > 100;
+            }, 120);
             if (ph >= 2) step("together " + ph, () -> {
                 var want = ph == 2 ? Trial.VEIL : Trial.COSMOS;
                 for (ServerPlayer p : all()) check(p.getScoreboardName() + " crossed to phase " + (ph + 1), p.level().dimension() == want, p.level().dimension().location() + " " + p.position());
@@ -156,11 +159,14 @@ final class QaParty {
                 step("the rift", () -> all().get(1).teleportTo(s.overworld(), m.x, m.y + .5, m.z, 0, 0), () -> all().get(1).level().dimension() == Trial.VEIL || age > 300, 320);
                 step("back in", () -> check("the rift takes the fallen back", all().get(1).level().dimension() == Trial.VEIL, all().get(1).level().dimension().location() + ""), () -> true, 5);
                 step("both fall", () -> all().forEach(ServerPlayer::kill), () -> age > 320 && all().size() > 1 && all().stream().allMatch(p -> p.isAlive() && p.level().dimension() == Level.OVERWORLD), 900);
-                step("both return", () -> all().forEach(p -> p.teleportTo(s.overworld(), m.x, m.y + .5, m.z, 0, 0)), () -> age > 160, 200);
+                step("both return", () -> all().forEach(p -> p.teleportTo(s.overworld(), m.x, m.y + .5, m.z, 0, 0)), () -> {
+                    spare();
+                    return age > 160;
+                }, 200);
                 step("one goddess", () -> {
                     int n = 0;
                     for (var e : s.getLevel(Trial.VEIL).getAllEntities()) if (e instanceof ZBoss) n++;
-                    check("after everyone fell there is still one goddess", n == 1 && all().stream().allMatch(p -> p.level().dimension() == Trial.VEIL), n + " of her");
+                    check("after everyone fell there is still one goddess", n == 1 && all().stream().allMatch(p -> p.level().dimension() == Trial.VEIL), n + " of her, " + all().stream().map(p -> p.level().dimension().location() + " " + p.position()).toList());
                 }, () -> true, 5);
             }
         }
