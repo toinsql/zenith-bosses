@@ -18,7 +18,91 @@ final class QaRules {
     private static final List<Rule> LEFT = new ArrayList<>();
     private static Rule now;
     private static ZBoss boss;
-    private static IronGolem golem;
+    private static net.minecraft.world.entity.Mob golem;
+    private static Vec3 spot = Vec3.ZERO;
+    private static int leap = -1;
+    private static float still, moved;
+    /** Height of a player's jump, tick by tick. */
+    private static final double[] JUMP = {.42, .75, 1.0, 1.17, 1.25, 1.24, 1.16, 1.0, .76, .44, .04};
+
+    /** The dummy walks no faster than a player who sprints. */
+    private static void go(double x, double z) {
+        Vec3 to = boss.home().add(x, 0, z), d = new Vec3(to.x - golem.getX(), 0, to.z - golem.getZ());
+        double q = d.length();
+        if (q < .02) return;
+        Vec3 v = d.scale(Math.min(.28, q) / q);
+        spot = spot.add(v);
+        golem.setDeltaMovement(v);
+    }
+
+    private static void stand(double z) {
+        spot = boss.home().add(0, 0, z);
+        golem.setPos(spot);
+        golem.setDeltaMovement(Vec3.ZERO);
+        golem.setHealth(golem.getMaxHealth());
+        golem.invulnerableTime = 0;
+        leap = -1;
+        boss.setPos(boss.home());
+        boss.setYRot(0);
+        boss.getRandom().setSeed(7);
+    }
+
+    /** The same blow twice: whoever stands still is struck, and whoever answers it the right way is not. */
+    private static Rule dodge(String attack, int phase, int len, double z, IntConsumer move) {
+        return new Rule("ismare", attack + " hits who stands still and misses who answers it", i -> {
+            if (i < 60) return;
+            int a = 60, b = 100 + len;
+            if (i == a) {
+                boss.tasksOff();
+                boss.setPhase(phase);
+                golem.discard();
+                golem = EntityType.ZOMBIE.create(boss.level());
+                golem.setNoAi(true);
+                golem.setSilent(true);
+                golem.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH).setBaseValue(1000);
+                golem.setItemSlot(net.minecraft.world.entity.EquipmentSlot.HEAD, net.minecraft.world.item.Items.IRON_HELMET.getDefaultInstance());
+                boss.level().addFreshEntity(golem);
+                boss.setTarget(golem);
+            }
+            if (i == a || i == b) {
+                boss.setNoAi(false);
+                stand(z);
+                boss.forceAttack(attack);
+            }
+            if (i > b && i < b + len) move.accept(i - b - 1);
+            double up = 0;
+            if (leap >= 0) {
+                up = JUMP[leap];
+                if (++leap >= JUMP.length) leap = -1;
+            }
+            golem.setPos(spot.add(0, up, 0));
+            golem.setOnGround(up == 0);
+            if (i == a + len || i == b + len) {
+                float lost = golem.getMaxHealth() - golem.getHealth();
+                if (i == a + len) still = lost;
+                else {
+                    moved = lost;
+                    Zenith.LOGGER.info("[QA] {}: {} lost standing still, {} lost moving", attack, still, moved);
+                }
+                boss.tasksOff();
+                boss.setNoAi(true);
+            }
+        }, () -> t > 100 + 2 * len + 2 && still > 0 && moved == 0, 100 + 2 * len + 10);
+    }
+
+    private static void hop(int t, int... at) {
+        for (int x : at) if (t == x) leap = 0;
+    }
+
+    private static void behindStone(int t) {
+        if (t < 18) return;
+        ZProp best = null;
+        for (ZProp p : all(ZProp.class)) if (p.kind() == ZProp.PILLAR && (best == null || p.distanceToSqr(golem) < best.distanceToSqr(golem))) best = p;
+        if (best == null) return;
+        Vec3 d = best.position().subtract(boss.home());
+        d = d.add(ZBoss.flat(d).scale(3.2));
+        go(d.x, d.z);
+    }
     private static int t;
     private static float before;
 
@@ -72,6 +156,25 @@ final class QaRules {
     }
 
     static {
+        LEFT.add(dodge("tide", 1, 58, 12, i -> hop(i, 34)));
+        LEFT.add(dodge("scream", 1, 78, 12, i -> hop(i, 32, 44, 56)));
+        LEFT.add(dodge("hand", 1, 27, 9, i -> {
+            if (i > 5) go(-8, 9);
+        }));
+        LEFT.add(dodge("geyser", 1, 100, 12, i -> {
+            if (i > 21) go(i < 43 ? 5 : -2, 12);
+        }));
+        LEFT.add(dodge("charge", 1, 48, 12, i -> {
+            if (i > 11) go(8, 12);
+        }));
+        LEFT.add(dodge("plunge", 1, 60, 12, i -> {
+            if (i > 17) go(12, 12);
+            hop(i, 38);
+        }));
+        LEFT.add(dodge("eruption", 1, 90, 12.1, i -> {
+            if (i > 38) go(0, 11.75);
+        }));
+        LEFT.add(dodge("stare", 2, 205, 12, QaRules::behindStone));
         LEFT.add(new Rule("ismare", "no single blow skips the wings", i -> {
             if (i == 230) for (int k = 0; k < 40; k++) {
                 boss.invulnerableTime = 0;
@@ -161,6 +264,7 @@ final class QaRules {
             now = LEFT.removeFirst();
             w.getServer().tickRateManager().setTickRate(200);
             boss = dev.toin.zenith.ZenithCommands.summon(w, ZenithRegistry.boss(now.boss), o, 0, 0);
+            still = moved = 0;
             golem = EntityType.IRON_GOLEM.create(w);
             golem.setPos(o.add(0, 1, now.boss.equals("titan") ? 6 : 12));
             golem.setInvulnerable(true);
@@ -186,7 +290,7 @@ final class QaRules {
         if (!ok && !over) return false;
         Zenith.LOGGER.info("[QA] {} {}: {} (tick {}, clip {}, health {} of {}, saw {})", ok ? "PASS" : "FAIL", now.boss, now.what, t, boss.attack, boss.getHealth(), before, SEEN);
         List<Entity> gone = new ArrayList<>();
-        for (Entity e : w.getAllEntities()) if (e instanceof ZBoss || e instanceof ZBolt || e instanceof ZProp || e instanceof Minion || Host.of(e) || e instanceof net.minecraft.world.entity.boss.enderdragon.EnderDragon || e == golem) gone.add(e);
+        for (Entity e : w.getAllEntities()) if (e instanceof ZBoss || e instanceof ZBolt || e instanceof ZProp || e instanceof Minion || Host.of(e) || e instanceof net.minecraft.world.entity.boss.enderdragon.EnderDragon || e == golem || e instanceof net.minecraft.world.entity.monster.Zombie) gone.add(e);
         gone.forEach(Entity::discard);
         now = null;
         return false;

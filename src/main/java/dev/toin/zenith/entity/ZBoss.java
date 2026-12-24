@@ -418,6 +418,12 @@ public abstract class ZBoss extends Monster {
         tasks.removeIf(t -> !t.keep);
     }
 
+    /** For the tests: nothing that was started goes on. */
+    void tasksOff() {
+        tasks.clear();
+        attack = null;
+    }
+
     protected void clearTasks() {
         tasks.clear();
     }
