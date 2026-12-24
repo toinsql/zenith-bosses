@@ -1,0 +1,59 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = mod_version
+group = 'dev.toin.zenith'
+base { archivesName = 'zenith-bosses-neoforge-1.21.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// The qa source set drives automated screenshots and checks in dev runs. It is never packed in the jar.
+sourceSets {
+    qa {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.runtimeClasspath
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        shots {
+            client()
+            gameDirectory = project.file('run/shots')
+            systemProperty 'zenith.qa', 'true'
+            systemProperty 'zenith.qa.scenes', providers.gradleProperty('scenes').getOrElse('all')
+            programArguments.addAll('--username', 'Toin', '--width', '960', '--height', '540')
+            jvmArgument '-Xmx3G'
+        }
+    }
+    mods { zenith { sourceSet(sourceSets.main); sourceSet(sourceSets.qa) } }
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xmaxerrs' << '500'
+}
+
+// Prints public API signatures of a few game classes, to check calls against the real 1.21.1 names.
+tasks.register('apiDump') {
+    def cp = sourceSets.main.compileClasspath
+    inputs.files(cp)
+    doLast {
+        def names = file('ci/api-classes.txt').readLines().findAll { it && !it.startsWith('#') }
+        def out = file('build/api.txt'); out.parentFile.mkdirs(); out.text = ''
+        names.each { n ->
+            def p = new ProcessBuilder('javap', '-protected', '-cp', cp.asPath, n).redirectErrorStream(true).start()
+            out << p.inputStream.text + '\n'
+            p.waitFor()
+        }
+    }
+}
