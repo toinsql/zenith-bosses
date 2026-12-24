@@ -1,0 +1,2 @@
+uniform float Time; uniform vec4 P;
+void main(){ vec2 p=uv; float r=length(p); if(r>1.)discard; float rs=.20*P.x; vec3 c=col.rgb; float ti=P.y; vec2 q=vec2(p.x,p.y/ti); float dr=length(q); float disc=ss(rs*1.35,rs*1.7,dr)*ss(rs*3.9,rs*1.9,dr); float hole=ss(rs*1.06,rs*.98,r); float vis=mix(1.-hole,1.,step(p.y,0.)); vec3 e=mix(c,vec3(1.),.4)*(disc*vis*.8+ln(r-rs*1.2,rs*.25)*.8)+c*pow(max(1.-r,0.),3.)*.35; fragColor=vec4(e*P.x,ss(1.,.82,r)); }

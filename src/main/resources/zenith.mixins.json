@@ -3,7 +3,7 @@
   "minVersion": "0.8",
   "package": "dev.toin.zenith.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
-  "client": [],
+  "mixins": ["EntityCollideMixin", "ClimbMixin"],
+  "client": ["SkyMixin", "CloudMixin"],
   "injectors": { "defaultRequire": 1 }
 }

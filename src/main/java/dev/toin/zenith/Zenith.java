@@ -1,8 +1,97 @@
 package dev.toin.zenith;
 
+import com.mojang.logging.LogUtils;
+import dev.toin.zenith.entity.Heliarch;
+import dev.toin.zenith.entity.Orogath;
+import dev.toin.zenith.entity.Vesper;
+import dev.toin.zenith.entity.ZBoss;
+import dev.toin.zenith.net.DodgePayload;
+import dev.toin.zenith.net.Fx;
+import java.util.Map;
+import java.util.UUID;
+import java.util.concurrent.ConcurrentHashMap;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.config.ModConfig;
+import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
+import net.neoforged.neoforge.event.entity.living.LivingFallEvent;
+import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
+import org.slf4j.Logger;
 
 @Mod(Zenith.ID)
 public final class Zenith {
     public static final String ID = "zenith";
+    public static final Logger LOGGER = LogUtils.getLogger();
+    public static final int DODGE_TICKS = 9, DODGE_COOLDOWN = 17;
+    private static final Map<UUID, Long> DODGING = new ConcurrentHashMap<>();
+
+    public Zenith(IEventBus bus, ModContainer mod) {
+        ZenithRegistry.register(bus);
+        ZenithSounds.SOUNDS.register(bus);
+        mod.registerConfig(ModConfig.Type.COMMON, ZenithConfig.COMMON);
+        mod.registerConfig(ModConfig.Type.CLIENT, ZenithConfig.CLIENT);
+        bus.addListener(Zenith::attributes);
+        bus.addListener(Zenith::payloads);
+        NeoForge.EVENT_BUS.addListener(Zenith::incoming);
+        NeoForge.EVENT_BUS.addListener(Zenith::fall);
+        NeoForge.EVENT_BUS.addListener(ZenithCommands::register);
+    }
+
+    public static ResourceLocation id(String path) {
+        return ResourceLocation.fromNamespaceAndPath(ID, path);
+    }
+
+    private static void attributes(EntityAttributeCreationEvent e) {
+        e.put(ZenithRegistry.VESPER.get(), Vesper.attributes().build());
+        e.put(ZenithRegistry.HELIARCH.get(), Heliarch.attributes().build());
+        e.put(ZenithRegistry.OROGATH.get(), Orogath.attributes().build());
+    }
+
+    private static void payloads(RegisterPayloadHandlersEvent e) {
+        e.registrar("1").playToClient(Fx.TYPE, Fx.CODEC, (fx, c) -> c.enqueueWork(() -> Fx.handler.accept(fx)))
+                .playToServer(DodgePayload.TYPE, DodgePayload.CODEC, (d, c) -> c.enqueueWork(() -> dodge((ServerPlayer) c.player())));
+    }
+
+    /** The nearest living boss, or null. */
+    public static ZBoss bossNear(Level level, Vec3 p, double range) {
+        ZBoss best = null;
+        double d = range * range;
+        for (ZBoss b : level.getEntitiesOfClass(ZBoss.class, new net.minecraft.world.phys.AABB(p, p).inflate(range))) {
+            double q = b.distanceToSqr(p);
+            if (q < d) {
+                d = q;
+                best = b;
+            }
+        }
+        return best;
+    }
+
+    private static void dodge(ServerPlayer p) {
+        long now = p.level().getGameTime();
+        Long last = DODGING.get(p.getUUID());
+        if (!ZenithConfig.dodge() || last != null && now - last < DODGE_COOLDOWN - 2 || bossNear(p.level(), p.position(), 128) == null) return;
+        DODGING.put(p.getUUID(), now);
+        p.causeFoodExhaustion(.25F);
+        Fx.send(p.serverLevel(), Fx.Kind.AFTERIMAGE, p.getId(), p.position(), Vec3.ZERO, Vec3.ZERO, 0, 0, 0xbfd8ff, 12);
+        p.level().playSound(null, p.getX(), p.getY(), p.getZ(), ZenithSounds.DODGE.get(), p.getSoundSource(), .8F, 1);
+    }
+
+    private static void incoming(LivingIncomingDamageEvent e) {
+        if (!(e.getEntity() instanceof Player p) || !(e.getSource().getEntity() instanceof ZBoss)) return;
+        Long t = DODGING.get(p.getUUID());
+        if (t != null && p.level().getGameTime() - t <= DODGE_TICKS) e.setCanceled(true);
+    }
+
+    /** Falling off the colossus hurts, but it is part of the climb and should not end the fight by itself. */
+    private static void fall(LivingFallEvent e) {
+        if (e.getDistance() > 18 && e.getEntity() instanceof Player p && bossNear(p.level(), p.position(), 90) instanceof Orogath) e.setDistance(18);
+    }
 }
