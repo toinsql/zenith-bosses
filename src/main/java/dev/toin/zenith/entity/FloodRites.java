@@ -37,7 +37,8 @@ final class FloodRites {
     /** Share of health that nothing takes her below until the next turning point is over. */
     float gate() {
         return switch (b.phase()) {
-            case 1 -> step == 0 ? .55F : 0;
+            // She has to stand up again before the last quarter.
+            case 1 -> step == 0 ? .55F : step == 1 ? .25F : 0;
             case 2 -> step == 0 ? .70F : step == 1 ? .36F : 0;
             case 3 -> step == 0 ? .58F : 0;
             default -> 0;
@@ -46,7 +47,7 @@ final class FloodRites {
 
     String due() {
         float g = gate();
-        if (g <= 0 || b.getHealth() > b.getMaxHealth() * g + .5F) return null;
+        if (g <= 0 || b.phase() == 1 && step > 0 || b.getHealth() > b.getMaxHealth() * g + .5F) return null;
         return switch (b.phase()) {
             case 1 -> "wings";
             case 2 -> step == 0 ? "seals" : "fury";
@@ -78,6 +79,7 @@ final class FloodRites {
                 if (t == 2) b.say("ismare.enough", 50);
                 if (t == 10) b.sound(ZenithSounds.CHARGE.get(), 9, .7F);
                 if (t == 24) {
+                    step++;
                     Vec3 g = b.onGround(b.position());
                     b.fx(Fx.Kind.NOVA, b.center(), Vec3.ZERO, 26, 0, b.color(), 22);
                     b.fx(Fx.Kind.FLASH, g, Vec3.ZERO, .5, 0, 0xffffff, 12);
@@ -117,7 +119,7 @@ final class FloodRites {
         for (int i = 0; i < 4; i++) if (t == 24 + i * 12) {
             Vec3 g = corner(i, 18);
             int c = Minion.WINGS[i];
-            b.fx(Fx.Kind.PILLAR, g, Vec3.ZERO, 2, 0, c, 60);
+            b.fx(Fx.Kind.PILLAR, g, Vec3.ZERO, .7, 0, c, 44);
             b.fx(Fx.Kind.GROUND, g.add(0, .1, 0), Vec3.ZERO, 4, 5, c, 80);
             b.soundAt(g, ZenithSounds.PILLAR.get(), 5, .8F + i * .1F);
             echoes[i] = echo(i, g);

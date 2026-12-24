@@ -118,6 +118,13 @@ final class BossHud {
         if (ClientPlay.showStamina > 0) ring(g);
     }
 
+    /** The same colour, light enough to read on any sky. */
+    private static int pale(int c) {
+        int r = 0;
+        for (int k = 0; k <= 16; k += 8) r |= (int) ((c >> k & 255) * .55 + 255 * .45) << k;
+        return r;
+    }
+
     private static int fade(int rgb, float a) {
         return (int) (Math.clamp(a, 0, 1) * 255) << 24 | rgb & 0xffffff;
     }
@@ -127,11 +134,11 @@ final class BossHud {
         float a = Math.clamp(Math.min(t / 6, (say.life() + 20 - t) / 16), 0, 1);
         if (a <= .02F) return;
         String s = say.text().getString();
-        int n = Math.min(s.length(), (int) (t * 1.15F) + 1), cx = g.guiWidth() / 2, cy = g.guiHeight() - 82, w = Math.min(g.guiWidth() / 2 - 8, font.width(s) / 2 + 40);
+        int n = Math.min(s.length(), (int) (t * 1.15F) + 1), cx = g.guiWidth() / 2, cy = g.guiHeight() - 62, w = Math.min(g.guiWidth() / 2 - 8, font.width(s) / 2 + 40);
         g.fillGradient(cx - w, cy - 8, cx + w, cy + 6, fade(0, 0), fade(0x02040a, a * .62F));
         g.fillGradient(cx - w, cy + 6, cx + w, cy + 20, fade(0x02040a, a * .62F), fade(0, 0));
         // The line keeps its place while it is being written.
-        g.drawString(font, Component.literal(s.substring(0, n)).withStyle(net.minecraft.ChatFormatting.ITALIC), cx - font.width(s) / 2, cy + 2, fade(Effect.shade(say.color(), 1.9), a), true);
+        g.drawString(font, Component.literal(s.substring(0, n)).withStyle(net.minecraft.ChatFormatting.ITALIC), cx - font.width(s) / 2, cy + 2, fade(pale(say.color()), a), true);
     }
 
     /** What to do now, and how long is left for it. */
@@ -198,7 +205,7 @@ final class BossHud {
         }
         if (goddess) {
             Component form = Component.translatable(fury ? "phase.zenith.fury" : "phase.zenith." + Math.clamp(last.phase(), 1, 4));
-            g.drawString(font, form, bx + in - 42 - font.width(form), y - 7, fade(Effect.shade(c, 1.35), Math.max(a, .02F)), true);
+            g.drawString(font, form, bx + in - 42 - font.width(form), y - 7, fade(pale(c), Math.max(a, .02F)), true);
         }
         if (goddess) for (int i = 0; i < 4; i++) {
             // One diamond for each of her forms; the ones behind her are spent.

@@ -392,11 +392,11 @@ final class FloodArts {
             start = b.yawTo(tp) + 70;
             spin = (r.nextBoolean() ? 1 : -1) * 2.3F;
             // Thin lines first: this is where they start.
-            for (int i = 0; i < 2; i++) b.fx(Fx.Kind.CUT, o, o.add(ZBoss.dir(start + i * 180).scale(b.reach() + 6)), .3, 14, b.color(), 16);
+            for (int i = 0; i < 2; i++) b.fx(Fx.Kind.CUT, o, o.add(ZBoss.dir(start + i * 180).scale(b.reach() + 6)), .3, 14, 0x58b4ff, 16);
         }
         if (t == 40) {
-            b.fx(Fx.Kind.BEAM_CROSS, o, new Vec3(start, spin, b.reach() + 6), 2, .75, b.color(), 146);
-            b.fx(Fx.Kind.BEAM, b.position().add(0, 10.4, 0), o, .8, 0, b.color(), 146);
+            b.fx(Fx.Kind.BEAM_CROSS, o, new Vec3(start, spin, b.reach() + 6), 2, .6, 0x58b4ff, 146);
+            b.fx(Fx.Kind.BEAM, b.position().add(0, 10.4, 0), o, .5, 0, 0x58b4ff, 146);
             b.sound(ZenithSounds.BEAM.get(), 12, .8F);
         }
         if (t >= 40 && t < 184) {
@@ -472,7 +472,7 @@ final class FloodArts {
         Vec3 g = within(v.position());
         b.say("ismare.weight", 60);
         b.fx(Fx.Kind.GROUND, g.add(0, .1, 0), Vec3.ZERO, 4.6, 5, Ismare.GOLD, 72);
-        b.fx(Fx.Kind.PILLAR, g, Vec3.ZERO, 1.6, 0, Ismare.GOLD, 72);
+        b.fx(Fx.Kind.PILLAR, g, Vec3.ZERO, .5, 0, Ismare.GOLD, 72);
         b.goal("weight", 70, 0, 0);
         b.soundAt(g, ZenithSounds.BELL.get(), 6, .8F);
         b.runKeep(t -> {
@@ -487,7 +487,7 @@ final class FloodArts {
             else for (LivingEntity e : in) b.strike(e, Math.min(34, 17F * Math.min(4, n) / in.size()), new Vec3(0, .35, 0));
             slam(g, 4.6, 0, 0);
             b.fx(Fx.Kind.NOVA, g, Vec3.ZERO, 8, 0, Ismare.GOLD, 16);
-            b.fx(Fx.Kind.BEAM, g.add(0, 60, 0), g, 2.4, 0, Ismare.GOLD, 16);
+            b.fx(Fx.Kind.BEAM, g.add(0, 60, 0), g, 1, 0, Ismare.GOLD, 16);
             return false;
         });
     }

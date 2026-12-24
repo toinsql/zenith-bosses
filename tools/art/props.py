@@ -185,7 +185,7 @@ def bubble():
 
 def cradle():
     """The dark sphere she sleeps in. It breaks from the bottom up."""
-    m = Rig('cradle', 7); m.mat = 'tide'; S = stone(ramp('04060e', '080d1a', '0e172a', '18263e', '2a3f5c'), None, 2.6, hexc('ffd98a')); E = glowm('ffd98a', 'ffffff', .4); B, X, C = m.bone, m.box, m.cbox; B('root', None, (0, 0, 0)); tr = {}; R = 5.4; cy = 6.2; rows = 9; rg = np.random.default_rng(9)
+    m = Rig('cradle', 7, 1.28); m.mat = 'tide'; S = stone(ramp('04060e', '080d1a', '0e172a', '18263e', '2a3f5c'), None, 2.6, hexc('ffd98a')); E = glowm('ffd98a', 'ffffff', .4); B, X, C = m.bone, m.box, m.cbox; B('root', None, (0, 0, 0)); tr = {}; R = 5.4; cy = 6.2; rows = 9; rg = np.random.default_rng(9)
     for j in range(rows):
         th = math.pi*(j+.5)/rows; r = R*math.sin(th); y = cy-R*math.cos(th); n = max(4, round(2*math.pi*r/2.0)); w = 2*math.pi*r/n
         for i in range(n):

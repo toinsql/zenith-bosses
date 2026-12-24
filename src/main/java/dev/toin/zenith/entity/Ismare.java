@@ -644,7 +644,7 @@ public class Ismare extends ZBoss {
                 }
                 if (t == 0) {
                     // The dark sphere that held her breaks from below.
-                    ZProp c = prop(ZProp.CRADLE, onGround(position()).add(0, 9.5, 0), 1);
+                    ZProp c = prop(ZProp.CRADLE, onGround(position()).add(0, 8, 0), 1);
                     c.play("crack");
                     c.fade(150);
                 }
@@ -748,7 +748,7 @@ public class Ismare extends ZBoss {
                 if (t == 2) sound(ZenithSounds.ISMARE_VOICE.get(), 9, .7F);
                 if (t == 4) say(phase() == 3 ? "ismare.kneel" : "ismare.drink", 80);
                 if (t == 100) {
-                    chapter(phase() == 3 ? "end" : "deluge", color());
+                    chapter(phase() == 3 ? "end" : "deluge", phase() == 3 ? VEIL : TIDE);
                     chunks(onGround(position()), 14, 60);
                     sound(ZenithSounds.THUNDER.get(), 14, .6F);
                 }
