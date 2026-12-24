@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "dug=0": {
+      "model": "zenith:block/x_mark_0"
+    },
+    "dug=1": {
+      "model": "zenith:block/x_mark_1"
+    },
+    "dug=2": {
+      "model": "zenith:block/x_mark_2"
+    },
+    "dug=3": {
+      "model": "zenith:block/x_mark_3"
+    }
+  }
+}

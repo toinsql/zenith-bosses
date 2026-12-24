@@ -20,7 +20,7 @@ final class QaServer {
     private static int t, clip;
     private static ZBoss boss;
     private static IronGolem golem;
-    private static List<String> left = List.of("vesper", "heliarch", "orogath");
+    private static List<String> left = List.copyOf(ZenithRegistry.BOSSES.keySet());
 
     private QaServer() {}
 
@@ -51,7 +51,7 @@ final class QaServer {
             Zenith.LOGGER.info("[QA] {} on the dedicated server", n);
         }
         boss.setTarget(golem);
-        if (t % 45 != 0) return;
+        if (t % 25 != 0) return;
         if (clip >= boss.animator.rig.clips.length) {
             boss.discard();
             golem.discard();

@@ -8,20 +8,20 @@
   ],
   "key": {
     "C": {
-      "item": "minecraft:mossy_stone_bricks"
+      "item": "minecraft:gold_ingot"
     },
     "S": {
-      "item": "minecraft:emerald"
+      "item": "minecraft:amethyst_shard"
     },
     "X": {
-      "item": "minecraft:heart_of_the_sea"
+      "item": "minecraft:compass"
     },
     "N": {
-      "item": "minecraft:diamond"
+      "item": "minecraft:ender_pearl"
     }
   },
   "result": {
-    "id": "zenith:orogath_sigil",
+    "id": "zenith:zenith_compass",
     "count": 1
   }
 }

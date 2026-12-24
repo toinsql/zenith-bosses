@@ -350,6 +350,11 @@ public class ShrineEntity extends BlockEntity {
         }
     }
 
+    /** The chime that has to ring next, or -1 while the song is still being played. */
+    public int nextNote() {
+        return playing < tune.length ? -1 : tune[step];
+    }
+
     void note(Player p, int note) {
         if (!ready(p)) return;
         if (playing < tune.length) {

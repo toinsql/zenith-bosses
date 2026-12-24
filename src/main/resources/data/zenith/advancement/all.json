@@ -1,0 +1,159 @@
+{
+  "parent": "zenith:root",
+  "display": {
+    "icon": {
+      "id": "zenith:eclipse_blade"
+    },
+    "title": {
+      "translate": "advancements.zenith.all.title"
+    },
+    "description": {
+      "translate": "advancements.zenith.all.desc"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "vesper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:vesper"
+            }
+          }
+        ]
+      }
+    },
+    "heliarch": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:heliarch"
+            }
+          }
+        ]
+      }
+    },
+    "orogath": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:orogath"
+            }
+          }
+        ]
+      }
+    },
+    "maravel": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:maravel"
+            }
+          }
+        ]
+      }
+    },
+    "ignaroth": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:ignaroth"
+            }
+          }
+        ]
+      }
+    },
+    "zephyra": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:zephyra"
+            }
+          }
+        ]
+      }
+    },
+    "sylvaris": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:sylvaris"
+            }
+          }
+        ]
+      }
+    },
+    "noctavar": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:noctavar"
+            }
+          }
+        ]
+      }
+    },
+    "kronvael": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:kronvael"
+            }
+          }
+        ]
+      }
+    },
+    "mordrake": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:mordrake"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "zenith:block/shrine_top_4",
+    "bottom": "zenith:block/shrine_side",
+    "side": "zenith:block/shrine_side"
+  }
+}

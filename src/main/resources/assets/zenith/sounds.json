@@ -170,6 +170,195 @@
    }
   ]
  },
+ "thunder": {
+  "subtitle": "subtitles.zenith.thunder",
+  "sounds": [
+   {
+    "name": "zenith:thunder",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "wave": {
+  "subtitle": "subtitles.zenith.wave",
+  "sounds": [
+   {
+    "name": "zenith:wave",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "splash": {
+  "subtitle": "subtitles.zenith.splash",
+  "sounds": [
+   {
+    "name": "zenith:splash",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "bell": {
+  "subtitle": "subtitles.zenith.bell",
+  "sounds": [
+   {
+    "name": "zenith:bell",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "chime": {
+  "subtitle": "subtitles.zenith.chime",
+  "sounds": [
+   {
+    "name": "zenith:chime",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "glass": {
+  "subtitle": "subtitles.zenith.glass",
+  "sounds": [
+   {
+    "name": "zenith:glass",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "tick": {
+  "subtitle": "subtitles.zenith.tick",
+  "sounds": [
+   {
+    "name": "zenith:tick",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "cannon": {
+  "subtitle": "subtitles.zenith.cannon",
+  "sounds": [
+   {
+    "name": "zenith:cannon",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "fire": {
+  "subtitle": "subtitles.zenith.fire",
+  "sounds": [
+   {
+    "name": "zenith:fire",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "hiss": {
+  "subtitle": "subtitles.zenith.hiss",
+  "sounds": [
+   {
+    "name": "zenith:hiss",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "vine": {
+  "subtitle": "subtitles.zenith.vine",
+  "sounds": [
+   {
+    "name": "zenith:vine",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "gust": {
+  "subtitle": "subtitles.zenith.gust",
+  "sounds": [
+   {
+    "name": "zenith:gust",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "rift": {
+  "subtitle": "subtitles.zenith.rift",
+  "sounds": [
+   {
+    "name": "zenith:rift",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "maravel_voice": {
+  "subtitle": "subtitles.zenith.maravel_voice",
+  "sounds": [
+   {
+    "name": "zenith:maravel_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "ignaroth_voice": {
+  "subtitle": "subtitles.zenith.ignaroth_voice",
+  "sounds": [
+   {
+    "name": "zenith:ignaroth_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "zephyra_voice": {
+  "subtitle": "subtitles.zenith.zephyra_voice",
+  "sounds": [
+   {
+    "name": "zenith:zephyra_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "sylvaris_voice": {
+  "subtitle": "subtitles.zenith.sylvaris_voice",
+  "sounds": [
+   {
+    "name": "zenith:sylvaris_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "noctavar_voice": {
+  "subtitle": "subtitles.zenith.noctavar_voice",
+  "sounds": [
+   {
+    "name": "zenith:noctavar_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "kronvael_voice": {
+  "subtitle": "subtitles.zenith.kronvael_voice",
+  "sounds": [
+   {
+    "name": "zenith:kronvael_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "mordrake_voice": {
+  "subtitle": "subtitles.zenith.mordrake_voice",
+  "sounds": [
+   {
+    "name": "zenith:mordrake_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "ismare_voice": {
+  "subtitle": "subtitles.zenith.ismare_voice",
+  "sounds": [
+   {
+    "name": "zenith:ismare_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
  "music_vesper": {
   "sounds": [
    {
@@ -190,6 +379,78 @@
   "sounds": [
    {
     "name": "zenith:music_orogath",
+    "stream": true
+   }
+  ]
+ },
+ "music_maravel": {
+  "sounds": [
+   {
+    "name": "zenith:music_maravel",
+    "stream": true
+   }
+  ]
+ },
+ "music_ignaroth": {
+  "sounds": [
+   {
+    "name": "zenith:music_ignaroth",
+    "stream": true
+   }
+  ]
+ },
+ "music_zephyra": {
+  "sounds": [
+   {
+    "name": "zenith:music_zephyra",
+    "stream": true
+   }
+  ]
+ },
+ "music_sylvaris": {
+  "sounds": [
+   {
+    "name": "zenith:music_sylvaris",
+    "stream": true
+   }
+  ]
+ },
+ "music_noctavar": {
+  "sounds": [
+   {
+    "name": "zenith:music_noctavar",
+    "stream": true
+   }
+  ]
+ },
+ "music_kronvael": {
+  "sounds": [
+   {
+    "name": "zenith:music_kronvael",
+    "stream": true
+   }
+  ]
+ },
+ "music_mordrake": {
+  "sounds": [
+   {
+    "name": "zenith:music_mordrake",
+    "stream": true
+   }
+  ]
+ },
+ "music_ismare": {
+  "sounds": [
+   {
+    "name": "zenith:music_ismare",
+    "stream": true
+   }
+  ]
+ },
+ "music_cosmos": {
+  "sounds": [
+   {
+    "name": "zenith:music_cosmos",
     "stream": true
    }
   ]

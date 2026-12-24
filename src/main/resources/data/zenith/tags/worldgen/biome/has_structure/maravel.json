@@ -1,0 +1,19 @@
+{
+  "values": [
+    "minecraft:ocean",
+    "minecraft:deep_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:cold_ocean",
+    "minecraft:deep_cold_ocean",
+    "minecraft:warm_ocean",
+    {
+      "id": "tpirateswg:mar_heliotropio",
+      "required": false
+    },
+    {
+      "id": "tpirateswg:mar_salmoura",
+      "required": false
+    }
+  ]
+}

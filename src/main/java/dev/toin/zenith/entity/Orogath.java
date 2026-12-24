@@ -36,7 +36,9 @@ public class Orogath extends ZBoss implements BossPart.Parted {
     /** By identity: in single player the server and the client hold two entities with the same id, which count as equal. */
     public static final Set<Orogath> LOADED = Collections.synchronizedSet(Collections.newSetFromMap(new java.util.IdentityHashMap<>()));
 
-    private final BossPart[] parts = new BossPart[5];
+    /** The five sigils, then the rough stone that can only be struck in its sleep. */
+    private final BossPart[] parts = new BossPart[9];
+    private static final String[] STONE = {"hand_r", "shin_l", "shin_r", "foot_l"};
     private final float[] hp = new float[5];
     /** Solid shape at the end of the last tick, and the one before it. */
     public ColossusShape shape, before;
@@ -48,6 +50,7 @@ public class Orogath extends ZBoss implements BossPart.Parted {
     public Orogath(EntityType<? extends Orogath> type, Level level) {
         super(type, level, Rig.OROGATH);
         for (int i = 0; i < 5; i++) parts[i] = new BossPart(this, i, BONES[i], i == CROWN ? 3.2F : 2.9F, i == CROWN ? 4 : 3.3F);
+        for (int i = 0; i < 4; i++) parts[5 + i] = new BossPart(this, 5 + i, STONE[i], i == 0 ? 9 : 8, i == 0 ? 9 : 10);
         setId(ENTITY_COUNTER.getAndAdd(parts.length + 1) + 1);
         setNoGravity(true);
         noPhysics = true;
@@ -103,7 +106,7 @@ public class Orogath extends ZBoss implements BossPart.Parted {
         if (before == null) before = shape;
         for (BossPart p : parts) {
             Vector3f v = shape.world[animator.rig.bone(p.bone)].getTranslation(new Vector3f());
-            p.active = !broken(p.index);
+            p.active = p.index > CROWN ? dormant() : !dormant() && !broken(p.index);
             p.place(shape.origin.add(v.x, v.y + (p.index == CROWN ? .8 : p.index >= PAD_R ? .4 : 0), v.z));
         }
         if (!level().isClientSide) countRiders();
@@ -135,8 +138,9 @@ public class Orogath extends ZBoss implements BossPart.Parted {
     @Override
     public boolean hurtPart(BossPart part, DamageSource s, float amount) {
         if (level().isClientSide) return true;
+        if (dormant()) return hurt(s, amount);
         int i = part.index;
-        if (dying || broken(i) || rising() || s.getEntity() instanceof ZBoss) return false;
+        if (i > CROWN || dying || broken(i) || rising() || s.getEntity() instanceof ZBoss) return false;
         if (i == CROWN && sealed()) {
             soundAt(part.position(), ZenithSounds.CLANG.get(), 2, .8F);
             fx(Fx.Kind.BURST, part.position().add(0, 1.5, 0), Vec3.ZERO, 8, .5, TEAL, 14);
@@ -260,7 +264,7 @@ public class Orogath extends ZBoss implements BossPart.Parted {
         Vec3 tp = target == null ? position().add(dir(getYRot()).scale(20)) : target.position();
         boolean two = phase() >= 2;
         switch (a) {
-            case "spawn" -> {
+            case "spawn", "wake" -> {
                 if (t < 90 && t % 6 == 0) {
                     fx(Fx.Kind.ROCKS, onGround(position()), Vec3.ZERO, 14, 40, 0x6a6e72, 50);
                     fx(Fx.Kind.DUST, onGround(position()), Vec3.ZERO, 16, 60, 0x9a9484, 60);

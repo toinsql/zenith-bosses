@@ -48,7 +48,8 @@ import org.joml.Vector3f;
 final class Qa {
     private static final boolean ON = Boolean.getBoolean("zenith.qa");
     private static final Set<String> WANT = new TreeSet<>(Arrays.asList(System.getProperty("zenith.qa.scenes", "all").split(",")));
-    private static final double Y = -60;
+    private static double Y = -60;
+    private static final boolean WILD = WANT.contains("wild");
     private static final List<Step> STEPS = new ArrayList<>();
     private static int at = -1, age, wait, frames;
     private static boolean opened, spoken;
@@ -75,7 +76,8 @@ final class Qa {
         MinecraftServer s = mc().getSingleplayerServer();
         s.execute(() -> {
             try {
-                c.accept(s.overworld());
+                var l = s.getPlayerList().getPlayers();
+                c.accept(l.isEmpty() ? s.overworld() : l.getFirst().serverLevel());
             } catch (RuntimeException x) {
                 Zenith.LOGGER.error("[QA] FAIL server step", x);
             }
@@ -83,17 +85,17 @@ final class Qa {
     }
 
     private static void cmd(String c, double x, double y, double z) {
-        server(w -> w.getServer().getCommands().performPrefixedCommand(w.getServer().createCommandSourceStack().withPosition(new Vec3(x, y, z)).withRotation(new Vec2(0, 180)), c));
+        server(w -> w.getServer().getCommands().performPrefixedCommand(w.getServer().createCommandSourceStack().withLevel(w).withPosition(new Vec3(x, y, z)).withRotation(new Vec2(0, 180)), c));
     }
 
     private static ZBoss boss() {
-        for (Entity e : mc().level.entitiesForRendering()) if (e instanceof ZBoss b) return b;
+        for (Entity e : mc().level.entitiesForRendering()) if (e instanceof ZBoss b && !b.isCopy()) return b;
         return null;
     }
 
     private static void onBoss(Consumer<ZBoss> c) {
         server(w -> {
-            for (Entity e : w.getAllEntities()) if (e instanceof ZBoss b) {
+            for (Entity e : w.getAllEntities()) if (e instanceof ZBoss b && !b.isCopy()) {
                 c.accept(b);
                 return;
             }
@@ -136,13 +138,8 @@ final class Qa {
     }
 
     private static void bossIn(String name, double ahead) {
-        step(name + " arena", () -> {
-            rate(20);
-            cmd("zenith clear", 0, Y, 0);
-            cmd("zenith arena " + name, 0, Y, 0);
-            me(p -> p.teleportTo(0, Y, 14));
-        }, () -> ++wait > 60, 80);
-        step(name + " spawn", () -> cmd("zenith spawn " + name, 0, Y, ahead), () -> boss() != null && boss().animator.rig.name.equals(name), 200);
+        placeIn(name, -60);
+        wakeIn(name);
     }
 
     /** Runs one clip with fixed camera and takes pictures at the given ticks. */
@@ -164,17 +161,20 @@ final class Qa {
                     p.connection.teleport(0, Y, dist, 180, 0);
                 });
                 onBoss(b -> {
-                    if (clip.equals("spawn")) return;
+                    if (clip.equals("spawn") || clip.equals("sleep")) return;
                     b.setNoAi(false);
                     b.setYRot(0);
                     b.teleportTo(0, Y, 0);
                     if (clip.equals("death")) {
                         b.setHealth(1);
                         b.die(b.damageSources().genericKill());
+                    } else if (clip.equals("leave")) {
+                        b.setHealth(b.getMaxHealth() * .05F);
+                        b.forceAttack("idle");
                     } else if (clip.equals("ascend")) {
                         b.forceAttack("idle");
                         b.setHealth(b.getMaxHealth() * .4F);
-                    } else b.forceAttack(clip);
+                    } else b.forceAttack(clip.replaceAll("\\d$", ""));
                 });
                 look(cam.add(0, Y, 0), to.add(0, Y, 0));
                 mc().options.hideGui = !hud;
@@ -196,9 +196,493 @@ final class Qa {
         if (all || WANT.stream().anyMatch(s -> s.startsWith("vesper"))) vesper();
         if (all || WANT.stream().anyMatch(s -> s.startsWith("heliarch"))) heliarch();
         if (all || WANT.stream().anyMatch(s -> s.startsWith("orogath"))) orogath();
+        for (String n : List.of("maravel", "ignaroth", "zephyra", "sylvaris", "noctavar", "kronvael", "mordrake")) if (all || WANT.stream().anyMatch(q -> q.startsWith(n))) seven(n);
+        if (all || WANT.stream().anyMatch(q -> q.startsWith("ismare"))) ismare();
+        if (all || WANT.stream().anyMatch(q -> q.startsWith("veil"))) veil();
+        if (all || WANT.stream().anyMatch(q -> q.startsWith("titan"))) titan();
+        if (all || WANT.contains("relics")) relics();
+        if (WILD) wild();
         if (all || WANT.contains("ride")) ride();
         if (all || WANT.contains("items")) items();
-        if (all || WANT.contains("soak")) for (String b : new String[] {"vesper", "heliarch", "orogath"}) soak(b);
+        if (all || WANT.contains("soak")) for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (!b.equals("ismare")) soak(b);
+        for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (WANT.contains("soak_" + b)) soak(b);
+        if (WANT.contains("trial")) trial();
+    }
+
+    // ---- round two ----
+    /** Builds the place, shows it asleep, then does the rite. */
+    private static void placeIn(String name, double base) {
+        step(name + " place", () -> {
+            Y = base;
+            rate(20);
+            cmd("zenith clear", 0, Y, 0);
+            cmd("zenith arena " + name, 0, Y, 0);
+            cmd(name.equals("vesper") || name.equals("noctavar") || name.equals("mordrake") ? "time set 18000" : "time set 3000", 0, Y, 0);
+            me(p -> p.teleportTo(0, Y, 14));
+        }, () -> ++wait > 90, 120);
+    }
+
+    private static void wakeIn(String name) {
+        step(name + " wake", () -> {
+            rate(8);
+            FxWorld.clear();
+            cmd("zenith awaken", 0, Y, 5);
+        }, () -> boss() != null && !boss().dormant(), 200);
+    }
+
+    /** One picture without waiting for a clip. */
+    private static void still(String group, String name, Vec3 cam, Vec3 to, boolean hud, int after) {
+        if (!want(group, name)) return;
+        step(group + " " + name, () -> {
+            look(cam.add(0, Y, 0), to.add(0, Y, 0));
+            mc().options.hideGui = !hud;
+        }, () -> {
+            if (++wait == after) shot = group + "_" + name;
+            return wait > after + 2;
+        }, after + 20);
+    }
+
+    private static void seven(String n) {
+        boolean sea = n.equals("maravel") || n.equals("mordrake");
+        placeIn(n, sea ? 20 : -60);
+        still(n, "place", new Vec3(38, 27, 44), new Vec3(0, 1, 0), false, 60);
+        still(n, "door", new Vec3(-7, 3.2, 25), new Vec3(0, 3.5, 0), false, 50);
+        wakeIn(n);
+        Vec3 a, b;
+        switch (n) {
+            case "maravel" -> {
+                a = new Vec3(20, 9, 30);
+                b = new Vec3(-26, 14, 27);
+                clip(n, "spawn", 21, a, new Vec3(0, 9, 0), true, 50, 84, 130);
+                clip(n, "bite", 14, b, new Vec3(0, 6, 5), false, 28, 42);
+                clip(n, "beam", 20, a, new Vec3(0, 8, 4), false, 40, 95, 140);
+                clip(n, "tail", 18, b, new Vec3(0, 5, 4), false, 32, 54);
+                clip(n, "tide", 21, a, new Vec3(0, 6, 4), false, 36, 60);
+                clip(n, "orbs", 19, b, new Vec3(0, 8, 4), false, 50, 80);
+                clip(n, "breach", 17, a, new Vec3(0, 9, 3), false, 26, 40, 62);
+                clip(n, "whirl", 19, b, new Vec3(0, 3, 0), false, 60, 130);
+                clip(n, "stagger", 14, a, new Vec3(0, 4, 5), true, 60);
+                clip(n, "ascend", 19, b, new Vec3(0, 9, 0), true, 50, 100);
+                clip(n, "death", 19, a, new Vec3(0, 7, 0), true, 60, 130);
+            }
+            case "ignaroth" -> {
+                a = new Vec3(11, 5, 17);
+                b = new Vec3(-13, 7, 16);
+                clip(n, "spawn", 13, a, new Vec3(0, 4.5, 0), true, 40, 84);
+                clip(n, "slam", 8, b, new Vec3(0, 3, 3), false, 28, 34);
+                clip(n, "sweep", 8, a, new Vec3(0, 3, 3), false, 33, 56);
+                clip(n, "triple", 9, b, new Vec3(0, 3, 4), false, 32, 90);
+                clip(n, "stomp", 9, a, new Vec3(0, 3, 3), false, 34);
+                clip(n, "breath", 12, b, new Vec3(0, 3, 5), false, 45, 80);
+                clip(n, "slagball", 14, a, new Vec3(0, 6, 4), false, 40, 62);
+                clip(n, "charge", 16, b, new Vec3(0, 3, 6), false, 40, 58);
+                clip(n, "eruption", 13, new Vec3(17, 13, 22), new Vec3(0, 2, 0), false, 50, 82, 122);
+                clip(n, "stagger", 9, a, new Vec3(0, 3, 0), true, 60);
+                clip(n, "ascend", 12, b, new Vec3(0, 5, 0), true, 40, 76);
+                clip(n, "death", 11, a, new Vec3(0, 3, 0), true, 60, 134);
+            }
+            case "zephyra" -> {
+                a = new Vec3(13, 6, 18);
+                b = new Vec3(-14, 4, 17);
+                clip(n, "spawn", 14, a, new Vec3(0, 7, 0), true, 40, 66);
+                clip(n, "orb", 14, b, new Vec3(0, 6, 5), false, 36, 48);
+                clip(n, "dive", 15, a, new Vec3(0, 5, 6), false, 34, 53);
+                clip(n, "javelin", 16, b, new Vec3(0, 7, 4), false, 22, 46);
+                clip(n, "lightning", 13, a, new Vec3(0, 7, 2), false, 40, 64, 102);
+                clip(n, "cyclone", 13, b, new Vec3(0, 6, 0), false, 50, 100);
+                clip(n, "gust", 11, a, new Vec3(0, 5, 4), false, 40);
+                clip(n, "eye", 16, new Vec3(18, 13, 27), new Vec3(0, 7, 0), false, 70, 140, 200);
+                clip(n, "stagger", 9, b, new Vec3(0, 2, 0), true, 60);
+                clip(n, "ascend", 14, a, new Vec3(0, 8, 0), true, 30, 66);
+                clip(n, "death", 13, b, new Vec3(0, 5, 0), true, 60, 104);
+            }
+            case "sylvaris" -> {
+                a = new Vec3(14, 7, 20);
+                b = new Vec3(-16, 6, 18);
+                clip(n, "spawn", 14, a, new Vec3(0, 7, 0), true, 60, 102);
+                clip(n, "whip", 12, b, new Vec3(0, 4, 4), false, 32, 58);
+                clip(n, "spin", 12, a, new Vec3(0, 4, 0), false, 50);
+                clip(n, "thorns", 15, b, new Vec3(0, 4, 5), false, 36, 70);
+                clip(n, "pollen", 13, a, new Vec3(0, 6, 0), false, 60, 114);
+                clip(n, "petals", 15, new Vec3(17, 11, 24), new Vec3(0, 5, 0), false, 60, 124);
+                clip(n, "swallow", 9, b, new Vec3(0, 6, 3), false, 30, 50);
+                clip(n, "stagger", 11, a, new Vec3(0, 6, 0), true, 80);
+                clip(n, "ascend", 14, b, new Vec3(0, 7, 0), true, 40, 80);
+                clip(n, "death", 13, a, new Vec3(0, 6, 0), true, 60, 140);
+            }
+            case "noctavar" -> {
+                a = new Vec3(6.5, 3, 10);
+                b = new Vec3(-7, 3.4, 10);
+                clip(n, "spawn", 9, a, new Vec3(0, 2.6, 0), true, 30, 54);
+                clip(n, "thrusts", 6, b, new Vec3(0, 2, 2), false, 30, 55);
+                clip(n, "slash", 7, a, new Vec3(0, 2, 3), false, 23, 37);
+                clip(n, "shards", 10, b, new Vec3(0, 3, 3), false, 30, 48);
+                clip(n, "split", 9, new Vec3(10, 6, 15), new Vec3(0, 2, 0), false, 30, 64);
+                clip(n, "laser", 12, new Vec3(-12, 8, 17), new Vec3(0, 2, 0), false, 30, 60, 100);
+                clip(n, "waltz", 10, new Vec3(11, 7, 16), new Vec3(0, 2, 0), false, 60, 141);
+                clip(n, "stagger", 7, a, new Vec3(0, 1.6, 0), true, 50);
+                clip(n, "ascend", 9, b, new Vec3(0, 3, 0), true, 30, 60);
+                clip(n, "death", 8, a, new Vec3(0, 2.4, 0), true, 50, 100);
+            }
+            case "kronvael" -> {
+                a = new Vec3(10, 6, 15);
+                b = new Vec3(-12, 5, 14);
+                clip(n, "spawn", 13, a, new Vec3(0, 5, 0), true, 50, 80);
+                clip(n, "tick", 9, b, new Vec3(0, 4, 3), false, 28, 48);
+                clip(n, "hands", 12, new Vec3(14, 15, 21), new Vec3(0, 1, 0), false, 50, 110);
+                clip(n, "freeze", 13, a, new Vec3(0, 4, 4), false, 40, 109);
+                clip(n, "gears", 14, b, new Vec3(0, 4, 4), false, 32, 64);
+                clip(n, "sand", 13, a, new Vec3(0, 5, 3), false, 50, 90);
+                clip(n, "rewind", 13, b, new Vec3(0, 5, 0), true, 80, 180);
+                clip(n, "stagger", 9, a, new Vec3(0, 3, 0), true, 60);
+                clip(n, "ascend", 12, b, new Vec3(0, 6, 0), true, 40, 70);
+                clip(n, "death", 12, a, new Vec3(0, 5, 0), true, 60, 150);
+            }
+            default -> {
+                a = new Vec3(7.5, 3.6, 11);
+                b = new Vec3(-8, 4, 12);
+                clip(n, "spawn", 10, a, new Vec3(0, 3, 0), true, 40, 64);
+                clip(n, "combo", 6, b, new Vec3(0, 2.4, 2), false, 24, 40, 63);
+                clip(n, "anchor", 9, a, new Vec3(0, 3, 3), false, 30, 48);
+                clip(n, "barrage", 14, new Vec3(12, 8, 22), new Vec3(0, 4, 2), false, 40, 70, 96);
+                clip(n, "dash", 13, b, new Vec3(0, 2, 5), false, 22, 32);
+                clip(n, "crew", 11, new Vec3(10, 6, 16), new Vec3(0, 2, 0), false, 60);
+                clip(n, "tentacles", 13, new Vec3(-13, 9, 19), new Vec3(0, 3, 2), false, 45, 90);
+                clip(n, "keelhaul", 14, new Vec3(14, 10, 22), new Vec3(0, 4, 0), false, 50, 122, 158);
+                clip(n, "stagger", 7, a, new Vec3(0, 2, 0), true, 50);
+                clip(n, "ascend", 10, b, new Vec3(0, 3.4, 0), true, 40, 70);
+                clip(n, "death", 9, a, new Vec3(0, 2.6, 0), true, 60, 120);
+            }
+        }
+    }
+
+    private static void ismare() {
+        String n = "ismare";
+        placeIn(n, 40);
+        still(n, "place", new Vec3(58, 34, 66), new Vec3(0, 2, 0), false, 80);
+        still(n, "door", new Vec3(-9, 3.4, 38), new Vec3(0, 8, 0), false, 50);
+        step("goddess", () -> {
+            rate(8);
+            cmd("zenith goddess here 40", 0, Y, 0);
+            cmd("zenith goddess awaken", 0, Y, 0);
+        }, () -> boss() != null, 200);
+        Vec3 a = new Vec3(11, 5, 19), b = new Vec3(-12, 7, 18);
+        clip(n, "spawn", 18, a, new Vec3(0, 6, 0), true, 50, 124, 180);
+        clip(n, "idle", "portrait", 18, new Vec3(3.4, 3, 12), new Vec3(0, 5, 0), false, 50);
+        clip(n, "trident", 9, b, new Vec3(0, 4, 3), false, 26, 40, 50);
+        clip(n, "wave", 16, a, new Vec3(0, 5, 5), false, 46, 74);
+        clip(n, "rain", 14, b, new Vec3(0, 7, 3), false, 40, 90);
+        clip(n, "bubble", 13, a, new Vec3(0, 5, 3), false, 50, 90);
+        clip(n, "beam", 16, b, new Vec3(0, 6, 4), false, 40, 60, 110);
+        clip(n, "stagger", 9, a, new Vec3(0, 3, 0), true, 60);
+        clip(n, "ascend", 17, new Vec3(9, 5, 24), new Vec3(0, 9, 0), true, 60, 104, 150);
+        clip(n, "idle2", "portrait2", 18, new Vec3(-4, 3, 13), new Vec3(0, 6, 0), false, 50);
+        clip(n, "feathers", 16, a, new Vec3(0, 7, 3), false, 50, 98);
+        clip(n, "dive", 17, b, new Vec3(0, 7, 5), false, 34, 58);
+        clip(n, "flood", 15, new Vec3(18, 13, 31), new Vec3(0, 5, 0), false, 60, 120, 180);
+        clip(n, "trident2", 9, a, new Vec3(0, 5, 3), false, 26, 50);
+        clip(n, "leave", 17, b, new Vec3(0, 8, 0), true, 60, 104, 118);
+    }
+
+    private static void sky(int stage, String rig) {
+        step("phase " + stage, () -> {
+            rate(20);
+            mc().setCameraEntity(mc().player);
+            cmd("zenith clear", 0, Y, 0);
+            cmd("zenith goddess phase " + stage, 0, Y, 0);
+            me(p -> p.server.getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), "zenith goddess phase " + stage));
+            Y = dev.toin.zenith.trial.Trial.FLOOR + 1;
+        }, () -> boss() != null && boss().animator.rig.name.equals(rig), 400);
+        step("slow", () -> {
+            rate(8);
+            FxWorld.clear();
+        }, () -> true, 5);
+    }
+
+    private static void veil() {
+        String n = "veil";
+        sky(3, "ismare");
+        still(n, "sky", new Vec3(4, 3, 26), new Vec3(0, 12, -20), true, 40);
+        still(n, "place", new Vec3(46, 34, 58), new Vec3(0, 2, 0), false, 30);
+        Vec3 a = new Vec3(11, 5, 19), b = new Vec3(-12, 7, 18);
+        clip(n, "idle2", 17, new Vec3(6, 3, 17), new Vec3(0, 7, 0), true, 40);
+        clip(n, "pact", 17, new Vec3(15, 5, 32), new Vec3(0, 12, 0), true, 60, 130);
+        clip(n, "lances", 15, b, new Vec3(0, 6, 3), false, 50, 102);
+        clip(n, "beam2", 16, a, new Vec3(0, 6, 4), false, 60, 110);
+        clip(n, "wave2", 16, b, new Vec3(0, 5, 4), false, 60);
+        clip(n, "rain2", 14, a, new Vec3(0, 8, 3), false, 90);
+        clip(n, "leave", 17, b, new Vec3(0, 8, 0), true, 80, 116);
+    }
+
+    private static void titan() {
+        String n = "titan";
+        sky(4, "titan");
+        Vec3 a = new Vec3(5, 4, 27), b = new Vec3(-24, 12, 34), t = new Vec3(0, 20, -20);
+        clip(n, "spawn", 12, a, t, true, 60, 140, 200);
+        still(n, "place", new Vec3(60, 46, 74), new Vec3(0, 12, -14), false, 30);
+        clip(n, "idle", "portrait", 12, new Vec3(2, 3, 20), new Vec3(0, 26, -26), true, 60);
+        clip(n, "slam_r", 8, b, new Vec3(0, 14, -10), false, 50, 60, 100);
+        clip(n, "sweep_l", 8, a, new Vec3(0, 12, -14), false, 48, 62);
+        clip(n, "clap", 8, b, new Vec3(0, 14, -10), false, 44, 56);
+        clip(n, "gaze", 10, a, t, false, 40, 70, 104);
+        clip(n, "planets", 10, b, new Vec3(0, 22, -16), false, 60, 120);
+        clip(n, "stars", 10, a, new Vec3(0, 26, -16), false, 60, 130);
+        clip(n, "host", 10, new Vec3(12, 8, 22), new Vec3(0, 8, -6), true, 80);
+        clip(n, "nova", 10, a, new Vec3(0, 24, -18), false, 80, 170, 250);
+        clip(n, "stagger", 8, b, new Vec3(0, 12, -8), true, 120);
+        clip(n, "death", 10, a, new Vec3(0, 22, -18), true, 130, 254, 310);
+    }
+
+    private static void relics() {
+        step("relics arena", () -> {
+            Y = -60;
+            cmd("zenith clear", 0, Y, 0);
+            cmd("zenith arena zephyra", 0, Y, 0);
+            cmd("time set 18000", 0, Y, 0);
+            rate(20);
+        }, () -> ++wait > 80, 100);
+        String[] names = {"tide_horn", "ember_hammer", "storm_plume", "bloom_heart", "mirror_rapier", "last_hour", "captain_lantern", "flood_scepter"};
+        for (String n : names) step("relic " + n, () -> {
+            rate(8);
+            FxWorld.clear();
+            cmd("kill @e[type=zombie]", 0, Y, 0);
+            cmd("summon zombie 0 " + (Y + .1) + " 6 {NoAI:1b,PersistenceRequired:1b,IsBaby:0b}", 0, Y, 0);
+            me(p -> {
+                p.setHealth(10);
+                p.connection.teleport(0, Y, 13, 180, 0);
+                p.getInventory().setItem(0, net.minecraft.core.registries.BuiltInRegistries.ITEM.get(Zenith.id(n)).getDefaultInstance());
+            });
+            mc().player.getInventory().selected = 0;
+            mc().options.hideGui = false;
+            look(new Vec3(6.5, Y + 3, 18), new Vec3(-.5, Y + 1.6, 9));
+        }, () -> {
+            if (++wait < 40) return false;
+            if (wait == 40) mc().options.keyUse.setDown(true);
+            if (wait == 46) shot = "relic_" + n + "0";
+            if (wait == 48) mc().options.keyUse.setDown(false);
+            if (wait == 58) shot = "relic_" + n + "1";
+            return wait > 90;
+        }, 200);
+        step("day", () -> cmd("time set 1000", 0, Y, 0), () -> true, 5);
+    }
+
+    // ---- a real world: places, rites and fights as a player finds them ----
+    private static final List<net.minecraft.core.BlockPos> FOUND = new ArrayList<>();
+
+    private static void touch(ServerPlayer p, net.minecraft.core.BlockPos b) {
+        var hit = new net.minecraft.world.phys.BlockHitResult(Vec3.atCenterOf(b), net.minecraft.core.Direction.UP, b, false);
+        p.setPos(b.getX() + .5, b.getY() + 1.2, b.getZ() + 2.4);
+        p.gameMode.useItemOn(p, p.serverLevel(), p.getMainHandItem(), net.minecraft.world.InteractionHand.MAIN_HAND, hit);
+    }
+
+    /** One act of the rite, as a real player would do it. Called every few ticks with a counter. */
+    private static void act(int who, ServerPlayer p, net.minecraft.core.BlockPos m, int n) {
+        ServerLevel w = p.serverLevel();
+        var hand = net.minecraft.world.InteractionHand.MAIN_HAND;
+        ZBoss b = null;
+        for (Entity e : w.getAllEntities()) if (e instanceof ZBoss z && z.distanceToSqr(Vec3.atCenterOf(m)) < 60 * 60) b = z;
+        p.setItemInHand(hand, net.minecraft.world.item.ItemStack.EMPTY);
+        switch (who) {
+            case 0 -> {
+                if (b != null) b.interact(p, hand);
+            }
+            case 1 -> {
+                for (int i = 0; i < 4; i++) {
+                    var q = m.offset(i == 0 || i == 3 ? 15 : -15, 1, i < 2 ? 15 : -15);
+                    var s = w.getBlockState(q);
+                    if (s.getBlock() instanceof dev.toin.zenith.shrine.SunMirrorBlock && s.getValue(dev.toin.zenith.shrine.SunMirrorBlock.TURN) != dev.toin.zenith.shrine.SunMirrorBlock.towards(q, m.below())) {
+                        touch(p, q);
+                        return;
+                    }
+                }
+            }
+            case 2 -> {
+                if (b != null && b.getParts() != null) for (var x : b.getParts()) if (x.isPickable()) {
+                    p.attack(x);
+                    return;
+                }
+            }
+            case 3 -> {
+                if (n % 6 == 0) for (var q : net.minecraft.core.BlockPos.betweenClosed(m.offset(-30, -4, -30), m.offset(30, 14, 30))) if (w.getBlockState(q).getBlock() instanceof dev.toin.zenith.shrine.DrownedBellBlock) {
+                    touch(p, q.immutable());
+                    return;
+                }
+            }
+            case 4 -> {
+                p.setItemInHand(hand, Items.FLINT_AND_STEEL.getDefaultInstance());
+                for (int i = 0; i < 4; i++) {
+                    var q = m.offset(i == 0 ? 8 : i == 2 ? -8 : 0, 0, i == 1 ? 8 : i == 3 ? -8 : 0);
+                    var s = w.getBlockState(q);
+                    if (s.is(net.minecraft.world.level.block.Blocks.CAMPFIRE) && !s.getValue(net.minecraft.world.level.block.CampfireBlock.LIT)) {
+                        touch(p, q);
+                        return;
+                    }
+                }
+                if (b != null) p.attack(b);
+            }
+            case 5 -> {
+                if (n == 0) touch(p, m.below());
+                else if (n >= 12) {
+                    var x = dev.toin.zenith.shrine.ShrineEntity.near(w, m, 8, 5);
+                    int k = x == null ? -1 : x.nextNote();
+                    if (k >= 0) touch(p, m.offset(k == 0 ? 11 : k == 2 ? -11 : 0, 2, k == 1 ? 11 : k == 3 ? -11 : 0));
+                }
+            }
+            case 6 -> {
+                p.setItemInHand(hand, new net.minecraft.world.item.ItemStack(Items.BONE_MEAL, 16));
+                if (b != null) b.interact(p, hand);
+            }
+            case 7 -> {}
+            case 8 -> touch(p, m.below());
+            default -> {
+                p.setItemInHand(hand, Items.IRON_SHOVEL.getDefaultInstance());
+                touch(p, m);
+            }
+        }
+    }
+
+    private static void wild() {
+        step("scatter", () -> {
+            rate(20);
+            me(p -> p.setGameMode(GameType.CREATIVE));
+            server(w -> {
+                var o = w.getSharedSpawnPos();
+                w.getServer().getCommands().performPrefixedCommand(w.getServer().createCommandSourceStack().withPosition(Vec3.atBottomCenterOf(o)), "zenith scatter 1500");
+            });
+        }, () -> {
+            if (++wait % 40 == 0) server(w -> {
+                FOUND.clear();
+                for (int i = 0; i < 10; i++) FOUND.add(dev.toin.zenith.shrine.SiteBook.of(w).nearest(i, w.getSharedSpawnPos()));
+            });
+            return FOUND.size() == 10 && !FOUND.contains(null);
+        }, 6000);
+        step("places", () -> {
+            for (int i = 0; i < FOUND.size(); i++) check("site of " + dev.toin.zenith.shrine.Sites.NAMES.get(i), FOUND.get(i) != null, "at " + FOUND.get(i));
+            server(w -> {
+                for (int i = 0; i < 10; i++) {
+                    long t = System.currentTimeMillis();
+                    var h = w.registryAccess().registryOrThrow(Registries.STRUCTURE).getHolder(Zenith.id(dev.toin.zenith.shrine.Sites.NAMES.get(i)));
+                    if (h.isEmpty()) {
+                        check("structure", false, "no structure named " + dev.toin.zenith.shrine.Sites.NAMES.get(i));
+                        continue;
+                    }
+                    var f = w.getChunkSource().getGenerator().findNearestMapStructure(w, net.minecraft.core.HolderSet.direct(h.get()), w.getSharedSpawnPos(), 100, false);
+                    check("structure " + dev.toin.zenith.shrine.Sites.NAMES.get(i), f != null, f == null ? "not found" : "at " + f.getFirst() + " in " + (System.currentTimeMillis() - t) + " ms");
+                }
+            });
+        }, () -> ++wait > 40, 60);
+        for (int i = 0; i < 10; i++) {
+            int who = i;
+            String n = dev.toin.zenith.shrine.Sites.NAMES.get(i);
+            if (WANT.stream().anyMatch(q -> q.startsWith("wild_")) && !WANT.contains("wild_" + n)) continue;
+            step("go " + n, () -> {
+                rate(20);
+                mc().setCameraEntity(mc().player);
+                var c = dev.toin.zenith.shrine.Sites.core(who);
+                var f = FOUND.get(who);
+                spot = f == null ? Vec3.ZERO : new Vec3(f.getX() - c.getX() + .5, f.getY() - c.getY() + 1, f.getZ() - c.getZ() + .5);
+                Y = spot.y;
+                boolean night = who == 0 || who == 9 || who == 7;
+                cmd("time set " + (night ? 18000 : 3000), 0, Y, 0);
+                me(p -> {
+                    p.setGameMode(GameType.CREATIVE);
+                    p.getAbilities().flying = true;
+                    p.onUpdateAbilities();
+                    p.teleportTo(p.serverLevel(), spot.x, spot.y + 2, spot.z + 14, 180, 10);
+                });
+            }, () -> ++wait > 160, 200);
+            double r = dev.toin.zenith.shrine.Sites.radius(i);
+            step("look " + n, () -> {
+                look(spot.add(r * 1.05, r * .85, r * 1.25), spot.add(0, 1, 0));
+                mc().options.hideGui = true;
+            }, () -> {
+                if (++wait == 60) shot = "wild_" + n + "_0";
+                if (wait == 64) look(spot.add(-r * .28, 3.4, r * .8), spot.add(0, 4, 0));
+                if (wait == 110) shot = "wild_" + n + "_1";
+                return wait > 112;
+            }, 140);
+            step("rite " + n, () -> {
+                me(p -> {
+                    p.setGameMode(GameType.SURVIVAL);
+                    p.setHealth(p.getMaxHealth());
+                    p.teleportTo(p.serverLevel(), spot.x, spot.y + .2, spot.z + (who == 7 ? -11 : 9), who == 7 ? 180 : 180, 0);
+                });
+                mc().setCameraEntity(mc().player);
+                mc().options.setCameraType(CameraType.FIRST_PERSON);
+                mc().options.hideGui = false;
+            }, () -> {
+                ZBoss b = boss();
+                if (b != null && !b.dormant() && b.distanceToSqr(spot) < 90 * 90) {
+                    check("rite of " + n, true, "after " + wait + " ticks: " + b.animator.clip());
+                    return true;
+                }
+                if (++wait % 12 == 0) {
+                    int k = wait / 12 - 1;
+                    var m = net.minecraft.core.BlockPos.containing(spot);
+                    me(p -> act(who, p, m, k));
+                }
+                if (wait == 30) shot = "wild_" + n + "_2";
+                if (wait == 780) check("rite of " + n, false, "nothing woke");
+                return wait > 780;
+            }, 800);
+            step("wake " + n, () -> {
+                look(spot.add(r * .42, 5, r * .8), spot.add(0, who == 2 ? 20 : 6, 0));
+            }, () -> {
+                if (++wait == 70) shot = "wild_" + n + "_3";
+                if (wait == 130) shot = "wild_" + n + "_4";
+                return wait > 134;
+            }, 200);
+            step("end " + n, () -> onBoss(b -> {
+                b.forceAttack("idle");
+                b.setHealth(1);
+                b.die(b.damageSources().genericKill());
+            }), () -> ++wait > 30 && boss() == null, 600);
+            step("rest " + n, () -> server(w -> {
+                var x = dev.toin.zenith.shrine.ShrineEntity.near(w, net.minecraft.core.BlockPos.containing(spot), 40, who);
+                check("shrine of " + n + " rests", x != null, "");
+            }), () -> true, 10);
+        }
+    }
+
+    /** The whole trial from her first breath to the way home, with every change of place. */
+    private static void trial() {
+        step("trial", () -> {
+            Y = -60;
+            rate(60);
+            cmd("zenith clear", 0, Y, 0);
+            cmd("zenith arena ismare", 0, Y, 0);
+            me(p -> p.teleportTo(0, Y, 14));
+            mc().setCameraEntity(mc().player);
+            mc().options.setCameraType(CameraType.FIRST_PERSON);
+        }, () -> ++wait > 80, 120);
+        step("trial wake", () -> {
+            cmd("zenith goddess here 40", 0, Y, 0);
+            cmd("zenith goddess awaken", 0, Y, 0);
+        }, () -> boss() != null, 100);
+        for (int k = 1; k <= 4; k++) {
+            int ph = k;
+            step("trial phase " + k, SEEN::clear, () -> {
+                ZBoss b = boss();
+                if (b != null) SEEN.add(b.phase() + ":" + b.animator.clip());
+                if (age % 60 == 0) me(p -> p.setHealth(p.getMaxHealth()));
+                if (age == 500) shot = "trial_" + ph;
+                // Wear her down the way a party would, never at once.
+                if (age > 700 && age % 10 == 0) onBoss(z -> {
+                    var p = z.getServer().getPlayerList().getPlayers().getFirst();
+                    z.invulnerableTime = 0;
+                    if (z.getParts() != null) for (var x : z.getParts()) {
+                        z.invulnerableTime = 0;
+                        x.hurt(z.damageSources().playerAttack(p), 60);
+                    }
+                    else z.hurt(z.damageSources().playerAttack(p), 40);
+                });
+                if (ph < 4) return b != null && b.phase() > ph;
+                return b != null && b.animator.clip().equals("death");
+            }, 9000);
+            step("trial phase " + k + " result", () -> check("phase " + ph + " ends", ph == 4 ? boss() != null && boss().animator.clip().equals("death") : boss() != null && boss().phase() == ph + 1, SEEN + " in " + mc().level.dimension().location()), () -> true, 5);
+        }
+        step("trial home", () -> {}, () -> mc().level.dimension() == net.minecraft.world.level.Level.OVERWORLD, 2000);
+        step("trial result", () -> check("back home", mc().level.dimension() == net.minecraft.world.level.Level.OVERWORLD, "at " + mc().player.position()), () -> true, 5);
     }
 
     private static void vesper() {
@@ -427,7 +911,8 @@ final class Qa {
     /** Lets the boss fight on its own for a while, to catch errors and see which attacks it picks. */
     private static void soak(String name) {
         double ahead = name.equals("orogath") ? 34 : 12;
-        bossIn(name, ahead);
+        placeIn(name, name.equals("maravel") || name.equals("mordrake") ? 20 : -60);
+        wakeIn(name);
         step(name + " soak", () -> {
             SEEN.clear();
             rate(60);
@@ -439,7 +924,7 @@ final class Qa {
             if (age % 80 == 0) me(p -> {
                 p.setHealth(p.getMaxHealth());
                 double a = p.getRandom().nextDouble() * 6.28, r = ahead * (.4 + p.getRandom().nextDouble());
-                if (p.position().horizontalDistance() > 45 || p.getRandom().nextInt(3) == 0) p.connection.teleport(Math.cos(a) * r, Y, Math.sin(a) * r, 0, 0);
+                if (p.position().horizontalDistance() > 45 || p.getY() < Y - 2 || p.getRandom().nextInt(3) == 0) p.connection.teleport(Math.cos(a) * r, Y, Math.sin(a) * r, 0, 0);
             });
             if (age == 1100) onBoss(z -> {
                 if (z instanceof Orogath o) for (int i = 0; i < 4; i++) o.debugBreak(i);
@@ -483,7 +968,7 @@ final class Qa {
             var o = mc.options;
             o.onboardAccessibility = false;
             o.pauseOnLostFocus = false;
-            o.renderDistance().set(9);
+            o.renderDistance().set(WILD ? 8 : 9);
             o.simulationDistance().set(8);
             o.framerateLimit().set(260);
             o.enableVsync().set(false);
@@ -499,10 +984,10 @@ final class Qa {
             r.getRule(GameRules.RULE_ANNOUNCE_ADVANCEMENTS).set(false, null);
             r.getRule(GameRules.RULE_KEEPINVENTORY).set(true, null);
             mc.createWorldOpenFlows().createFreshLevel("qa" + System.currentTimeMillis(), new LevelSettings("qa", GameType.SURVIVAL, false, Difficulty.NORMAL, true, r, WorldDataConfiguration.DEFAULT),
-                    new WorldOptions(7, false, false), a -> a.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), mc.screen);
+                    new WorldOptions(7, WILD, false), a -> a.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WILD ? WorldPresets.NORMAL : WorldPresets.FLAT).value().createWorldDimensions(), mc.screen);
             return;
         }
-        if (System.currentTimeMillis() - began > 1000L * 60 * 22) {
+        if (System.currentTimeMillis() - began > 1000L * 60 * 31) {
             log("FAIL out of time at " + (at < 0 || at >= STEPS.size() ? "start" : STEPS.get(at).name));
             mc.stop();
             opened = false;
@@ -522,9 +1007,9 @@ final class Qa {
                 p.getInventory().setItem(0, ZenithRegistry.ECLIPSE_BLADE.toStack());
                 p.getInventory().setItem(1, ZenithRegistry.HELIO_STAFF.toStack());
                 p.getInventory().setItem(2, ZenithRegistry.TITAN_FIST.toStack());
-                p.getInventory().setItem(3, ZenithRegistry.VESPER_SIGIL.toStack());
-                p.getInventory().setItem(4, ZenithRegistry.HELIARCH_SIGIL.toStack());
-                p.getInventory().setItem(5, ZenithRegistry.OROGATH_SIGIL.toStack());
+                p.getInventory().setItem(3, ZenithRegistry.SIGILS.get("vesper").toStack());
+                p.getInventory().setItem(4, ZenithRegistry.SIGILS.get("heliarch").toStack());
+                p.getInventory().setItem(5, ZenithRegistry.SIGILS.get("orogath").toStack());
             });
             log("world open, " + STEPS.size() + " steps");
             next();

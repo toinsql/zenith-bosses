@@ -1,0 +1,13 @@
+{
+  "type": "zenith:cosmos",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "zenith:cosmos",
+      "lakes": false,
+      "features": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}

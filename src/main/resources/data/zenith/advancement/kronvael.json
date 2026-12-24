@@ -1,0 +1,33 @@
+{
+  "parent": "zenith:root",
+  "display": {
+    "icon": {
+      "id": "zenith:kronvael_sigil"
+    },
+    "title": {
+      "translate": "advancements.zenith.kronvael.title"
+    },
+    "description": {
+      "translate": "advancements.zenith.kronvael.desc"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:kronvael"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

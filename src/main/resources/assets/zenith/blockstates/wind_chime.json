@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "note=0": {
+      "model": "zenith:block/wind_chime_0"
+    },
+    "note=1": {
+      "model": "zenith:block/wind_chime_1"
+    },
+    "note=2": {
+      "model": "zenith:block/wind_chime_2"
+    },
+    "note=3": {
+      "model": "zenith:block/wind_chime_3"
+    }
+  }
+}

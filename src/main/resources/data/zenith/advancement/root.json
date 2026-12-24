@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "zenith:zenith_compass"
+    },
+    "title": {
+      "translate": "advancements.zenith.root.title"
+    },
+    "description": {
+      "translate": "advancements.zenith.root.desc"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "background": "minecraft:textures/block/crying_obsidian.png"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

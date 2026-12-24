@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "boss=0": {
+      "model": "zenith:block/shrine_0"
+    },
+    "boss=1": {
+      "model": "zenith:block/shrine_1"
+    },
+    "boss=2": {
+      "model": "zenith:block/shrine_2"
+    },
+    "boss=3": {
+      "model": "zenith:block/shrine_3"
+    },
+    "boss=4": {
+      "model": "zenith:block/shrine_4"
+    },
+    "boss=5": {
+      "model": "zenith:block/shrine_5"
+    },
+    "boss=6": {
+      "model": "zenith:block/shrine_6"
+    },
+    "boss=7": {
+      "model": "zenith:block/shrine_7"
+    },
+    "boss=8": {
+      "model": "zenith:block/shrine_8"
+    },
+    "boss=9": {
+      "model": "zenith:block/shrine_9"
+    },
+    "boss=10": {
+      "model": "zenith:block/shrine_10"
+    }
+  }
+}

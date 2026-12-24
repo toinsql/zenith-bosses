@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:plains",
+    "minecraft:meadow",
+    "minecraft:sunflower_plains",
+    "minecraft:savanna",
+    {
+      "id": "tpirateswg:plainsnew",
+      "required": false
+    }
+  ]
+}

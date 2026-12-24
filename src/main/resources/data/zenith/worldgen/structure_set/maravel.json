@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "zenith:maravel",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 46,
+    "separation": 20,
+    "salt": 7312952
+  }
+}

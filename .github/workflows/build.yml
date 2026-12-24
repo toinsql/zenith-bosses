@@ -10,7 +10,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
+    outputs:
+      scenes: ${{ steps.plan.outputs.scenes }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -18,7 +20,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { cache-read-only: false }
       - name: Build
-        id: build
         run: |
           mkdir -p out
           set -o pipefail
@@ -26,23 +27,11 @@ jobs:
       - name: API signatures
         if: ${{ !cancelled() && contains(github.event.head_commit.message, '[api]') }}
         run: ./gradlew apiDump && cp build/api.txt out/
-      - name: Screenshots
-        if: ${{ contains(github.event.head_commit.message, '[shots') }}
-        env:
-          MSG: ${{ github.event.head_commit.message }}
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 >/dev/null
-          SCENES=$(printf '%s' "$MSG" | sed -n 's/.*\[shots:\([a-z0-9_,]*\)\].*/\1/p' | head -1)
-          export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null
-          timeout 1500 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runShots -Pscenes="${SCENES:-all}" > out/shots.log 2>&1 || echo "exit $?" >> out/shots.log
-          cp -r run/shots/screenshots out/ 2>/dev/null || true
-          cp -r run/shots/crash-reports out/ 2>/dev/null || true
-          cp run/shots/logs/latest.log out/ 2>/dev/null || true
       - name: Dedicated server start
         if: ${{ contains(github.event.head_commit.message, '[server]') }}
         run: |
           mkdir -p run && echo eula=true > run/eula.txt
-          timeout 240 ./gradlew runServer -Pqaserver --console=plain > out/server.log 2>&1 || echo "exit $?" >> out/server.log
+          timeout 600 ./gradlew runServer -Pqaserver --console=plain > out/server.log 2>&1 || echo "exit $?" >> out/server.log
       - name: Publish outputs to the ci-out branch
         if: ${{ !cancelled() }}
         run: |
@@ -51,3 +40,46 @@ jobs:
           git config user.name ci && git config user.email ci@users.noreply.github.com
           git add -A && git commit -q -m "ci output for ${GITHUB_SHA}"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" ci-out
+      # [shots:a,b/c,d] in the commit message runs the scenes a and b on one machine, c and d on another.
+      - name: Plan the pictures
+        id: plan
+        env:
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          S=$(printf '%s' "$MSG" | sed -n 's/.*\[shots:\([a-z0-9_,/]*\)\].*/\1/p' | head -1)
+          python3 -c "import json,sys; s=[x for x in sys.argv[1].split('/') if x]; print('scenes='+json.dumps([{'n':i,'s':x} for i,x in enumerate(s)]))" "$S" >> "$GITHUB_OUTPUT"
+  shots:
+    needs: build
+    if: ${{ needs.build.outputs.scenes != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.build.outputs.scenes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Screenshots
+        env:
+          SCENES: ${{ matrix.part.s }}
+        run: |
+          mkdir -p out
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
+          export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null
+          timeout 2100 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runShots -Pscenes="$SCENES" > out/shots.log 2>&1 || echo "exit $?" >> out/shots.log
+          mkdir -p out/screenshots
+          for f in run/shots/screenshots/*.png; do convert "$f" -quality 93 "out/screenshots/$(basename "$f" .png).jpg"; done || true
+          cp -r run/shots/crash-reports out/ 2>/dev/null || true
+          cp run/shots/logs/latest.log out/ 2>/dev/null || true
+      - name: Publish the pictures
+        if: ${{ !cancelled() }}
+        env:
+          B: ci-shots-${{ matrix.part.n }}
+        run: |
+          cd out && git init -q && git checkout -q -b $B
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "pictures for ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" $B

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:snowy_plains",
+    "minecraft:ice_spikes",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest",
+    {
+      "id": "tpirateswg:birchnew",
+      "required": false
+    }
+  ]
+}

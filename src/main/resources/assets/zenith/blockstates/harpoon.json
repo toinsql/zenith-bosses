@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "loaded=true": {
+      "model": "zenith:block/harpoon"
+    },
+    "loaded=false": {
+      "model": "zenith:block/harpoon_empty"
+    }
+  }
+}

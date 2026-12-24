@@ -1,0 +1,13 @@
+{
+  "type": "zenith:veil",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "zenith:veil",
+      "lakes": false,
+      "features": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}

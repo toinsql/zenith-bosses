@@ -36,7 +36,7 @@ public class SunMirrorBlock extends Block {
     }
 
     /** The turn that points from pos to the shrine. */
-    static int towards(BlockPos pos, BlockPos to) {
+    public static int towards(BlockPos pos, BlockPos to) {
         double yaw = Math.toDegrees(Math.atan2(pos.getX() - to.getX(), to.getZ() - pos.getZ()));
         return Math.floorMod((int) Math.round(yaw / 45), 8);
     }

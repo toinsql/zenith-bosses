@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "zenith:vesper",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 46,
+    "separation": 20,
+    "salt": 7310021
+  }
+}

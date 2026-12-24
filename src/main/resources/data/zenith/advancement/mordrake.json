@@ -1,0 +1,33 @@
+{
+  "parent": "zenith:root",
+  "display": {
+    "icon": {
+      "id": "zenith:mordrake_sigil"
+    },
+    "title": {
+      "translate": "advancements.zenith.mordrake.title"
+    },
+    "description": {
+      "translate": "advancements.zenith.mordrake.desc"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "zenith:mordrake"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
