@@ -101,7 +101,7 @@ public final class ClientPlay {
     private static boolean carry(LocalPlayer p, Orogath o, ColossusShape a, ColossusShape b) {
         AABB box = p.getBoundingBox();
         int[] found = {-1};
-        double reach = bone >= 0 && lost < 5 && p.getDeltaMovement().y <= .05 ? 1.1 : .12;
+        double reach = bone >= 0 && lost < 6 && p.getDeltaMovement().y <= .05 ? 1.4 : .12;
         double top = a.top(box.deflate(.03, 0, .03), box.minY - reach, box.minY + .3, found);
         boolean footed = found[0] >= 0 && p.getDeltaMovement().y <= .05;
         int fur = a.fur(box.inflate(.16, 0, .16));
@@ -109,10 +109,11 @@ public final class ClientPlay {
         int now = footed ? found[0] : hanging ? fur : -1;
         if (now < 0) {
             // Pushed by a limb without standing on it.
-            unstick(p, b);
+            unstick(p, b, true);
             if (++lost > 4) bone = -1;
             return bone >= 0;
         }
+        boolean hold = p.input.shiftKeyDown && stamina > 0, pinned = hold && p.input.forwardImpulse == 0 && p.input.leftImpulse == 0;
         bone = now;
         lost = 0;
         Vec3 pos = p.position(), to = a.carry(b, now, pos), d = to.subtract(pos);
@@ -124,7 +125,7 @@ public final class ClientPlay {
         }
         if (footed) {
             // Snap back to the surface when it drops away faster than gravity pulls.
-            double t = b.top(p.getBoundingBox().deflate(.03, 0, .03), p.getY() - 1.2, p.getY() + .8, null);
+            double t = b.top(p.getBoundingBox().deflate(.03, 0, .03), p.getY() - 2.6, p.getY() + 1.2, null);
             if (t > -1e8 && Math.abs(t - p.getY()) > 1e-4 && p.level().noCollision(p, p.getBoundingBox().move(0, t - p.getY(), 0))) p.setPos(p.getX(), t, p.getZ());
             p.setOnGround(true);
             p.resetFallDistance();
@@ -139,8 +140,8 @@ public final class ClientPlay {
                 showStamina = 30;
             }
         }
-        unstick(p, b);
-        boolean hold = p.input.shiftKeyDown && stamina > 0;
+        unstick(p, b, !pinned);
+        if (pinned) p.setDeltaMovement(Vec3.ZERO);
         if (o.bucking()) {
             if (hold) {
                 gripping = true;
@@ -161,7 +162,7 @@ public final class ClientPlay {
     }
 
     /** Lifts or pushes the player out of a limb that moved into them. */
-    private static void unstick(LocalPlayer p, ColossusShape s) {
+    private static void unstick(LocalPlayer p, ColossusShape s, boolean push) {
         AABB in = p.getBoundingBox().deflate(.08, .02, .08);
         if (s.solid(in) < 0) return;
         double top = s.top(in, p.getY(), p.getY() + 1.7, null);
@@ -169,6 +170,7 @@ public final class ClientPlay {
             p.setPos(p.getX(), top + .001, p.getZ());
             return;
         }
+        if (!push) return;
         Vec3 best = null;
         for (int r = 1; r <= 6 && best == null; r++) for (int i = 0; i < 12; i++) {
             double q = i * Math.TAU / 12;

@@ -19,4 +19,4 @@ float ss(float a,float b,float x){x=clamp((x-a)/(b-a),0.,1.);return x*x*(3.-2.*x
 float ang(float a,float k,float s,float y){return fbm3(vec3(cos(a)*k+s,sin(a)*k-s,y));}
 float angn(float a,float k,float y){return n3(vec3(cos(a)*k,sin(a)*k,y));}
 uniform sampler2D Sampler0; uniform vec4 P; uniform vec4 Tint; uniform float Time; // P: aberration, vignette, ripple x, ripple strength
-void main(){ vec2 d=uv-.5; float r=length(d); vec2 o=d*r*P.x*.06; float rp=P.w*ln(r-P.z,.07)*.05; vec2 u=uv+normalize(d+1e-4)*rp; vec3 c=vec3(texture(Sampler0,u+o).r,texture(Sampler0,u).g,texture(Sampler0,u-o).b); c=mix(c,Tint.rgb,Tint.a); c*=1.-P.y*ss(.35,.95,r); fragColor=vec4(c,1.); }
+void main(){ vec2 d=uv-.5; float r=length(d); vec2 o=d*r*P.x*.06; float rp=P.w*ln(r-P.z,.07)*.05; vec2 u=uv+normalize(d+1e-4)*rp; vec3 c=vec3(texture(Sampler0,u+o).r,texture(Sampler0,u).g,texture(Sampler0,u-o).b); c+=Tint.rgb*Tint.a*(1.-c*.55)*1.05; c*=1.-P.y*ss(.35,.95,r); fragColor=vec4(c,1.); }

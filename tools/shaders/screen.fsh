@@ -1,2 +1,2 @@
 uniform sampler2D Sampler0; uniform vec4 P; uniform vec4 Tint; uniform float Time; // P: aberration, vignette, ripple x, ripple strength
-void main(){ vec2 d=uv-.5; float r=length(d); vec2 o=d*r*P.x*.06; float rp=P.w*ln(r-P.z,.07)*.05; vec2 u=uv+normalize(d+1e-4)*rp; vec3 c=vec3(texture(Sampler0,u+o).r,texture(Sampler0,u).g,texture(Sampler0,u-o).b); c=mix(c,Tint.rgb,Tint.a); c*=1.-P.y*ss(.35,.95,r); fragColor=vec4(c,1.); }
+void main(){ vec2 d=uv-.5; float r=length(d); vec2 o=d*r*P.x*.06; float rp=P.w*ln(r-P.z,.07)*.05; vec2 u=uv+normalize(d+1e-4)*rp; vec3 c=vec3(texture(Sampler0,u+o).r,texture(Sampler0,u).g,texture(Sampler0,u-o).b); c+=Tint.rgb*Tint.a*(1.-c*.55)*1.05; c*=1.-P.y*ss(.35,.95,r); fragColor=vec4(c,1.); }

@@ -296,12 +296,14 @@ final class Qa {
             log(name + " starts at " + mc().player.position() + " on bone " + ClientPlay.bone);
             onBoss(b -> b.forceAttack(clip));
             if (grip) mc().options.keyShift.setDown(true);
+            if (name.contains("strut")) mc().options.keyUp.setDown(true);
         }, () -> {
             Orogath o = oro();
             double t = o.animator.time(o.tickCount);
             if (!o.animator.clip().equals(clip)) return age > 60;
             if (t >= from) {
                 total++;
+                if (total % 8 == 0) log(name + " t" + (int) t + " bone " + ClientPlay.bone + " at " + mc().player.position());
                 if (ClientPlay.bone >= 0) kept++;
                 AABB b = mc().player.getBoundingBox();
                 double top = o.shape.top(b, b.minY - 3, b.minY + 1.5, null);
@@ -312,6 +314,7 @@ final class Qa {
         }, 500);
         step(name + " result", () -> {
             mc().options.keyShift.setDown(false);
+            mc().options.keyUp.setDown(false);
             double part = kept / Math.max(1.0, total);
             check(name, stay ? part > .9 && drift < .9 : part < .85, "on the body " + (int) (part * 100) + "% of " + total + " ticks, largest gap " + String.format("%.2f", drift) + ", stamina " + String.format("%.2f", ClientPlay.stamina) + ", now at " + mc().player.position());
         }, () -> true, 5);
@@ -321,8 +324,9 @@ final class Qa {
         bossIn("orogath", 34);
         step("wake", () -> onBoss(b -> b.forceAttack("idle")), () -> ++wait > 10, 30);
         riding("shoulder_walk", "walk", "pad_r", 0, false, true, 4, 90, 40);
-        riding("hand_idle", "idle", "hand_r", 0, false, true, 4, 80, 40);
-        riding("shoulder_slam", "slam", "pad_l", 0, false, true, 4, 120, 47);
+        riding("strut", "idle", "chest", 5, false, true, 4, 26, 20);
+        riding("shoulder_slam", "slam", "pad_r", 0, false, true, 4, 120, 47);
+        riding("slam_grip", "slam", "pad_l", 0, true, true, 4, 120, 47);
         riding("back_grip", "shake", "pad_r", 0, true, true, 4, 88, 50);
         riding("back_loose", "shake", "pad_r", 0, false, false, 24, 110, 60);
         step("climb place", () -> {
@@ -336,11 +340,15 @@ final class Qa {
         step("climb find", () -> {
             Orogath o = oro();
             Vec3 best = null;
-            for (double z = -14; z < 14 && best == null; z += .25) for (double x = -14; x < 14; x += .25) {
-                AABB q = new AABB(x - .3, Y, z - .3, x + .3, Y + 1.8, z + .3);
-                if (o.shape.solid(q.inflate(.05)) < 0 && o.shape.fur(q.expandTowards(0, 0, .3)) >= 0) {
-                    best = new Vec3(x, Y, z);
-                    break;
+            for (double z = -14; z < 14 && best == null; z += .25) {
+                int run = 0;
+                for (double x = -14; x < 14; x += .25) {
+                    AABB q = new AABB(x - .3, Y, z - .3, x + .3, Y + 1.8, z + .3);
+                    if (o.shape.solid(q.inflate(.05)) < 0 && o.shape.fur(q.expandTowards(0, 0, .3)) >= 0) run++;
+                    else if (run > 6) {
+                        best = new Vec3(x - run * .125 - .125, Y, z);
+                        break;
+                    } else run = 0;
                 }
             }
             check("fur within reach of the ground", best != null, "at " + best);
@@ -353,13 +361,14 @@ final class Qa {
             mc().options.keyJump.setDown(true);
         }, () -> {
             y0 = Math.max(y0, mc().player.getY());
-            if (age == 70) shot = "ride_climb";
-            return age > 260;
-        }, 300);
+            if (age == 70 || age == 170) shot = "ride_climb" + age;
+            if (age % 20 == 0) log("climb " + age + " at " + mc().player.position() + " bone " + ClientPlay.bone + " stamina " + ClientPlay.stamina);
+            return age > 420;
+        }, 450);
         step("climb result", () -> {
             mc().options.keyUp.setDown(false);
             mc().options.keyJump.setDown(false);
-            check("climbing the fur", y0 - Y > 6, "gained " + String.format("%.1f", y0 - Y) + " blocks, stamina " + String.format("%.2f", ClientPlay.stamina));
+            check("climbing the fur", y0 - Y > 25, "gained " + String.format("%.1f", y0 - Y) + " blocks, stamina " + String.format("%.2f", ClientPlay.stamina));
         }, () -> true, 5);
         step("sigil", () -> {
             onBoss(b -> {
