@@ -393,10 +393,9 @@ final class Qa {
 
     private static void sky(int stage, String rig) {
         step("phase " + stage, () -> {
-            rate(20);
+            rate(8);
             mc().setCameraEntity(mc().player);
             cmd("zenith clear", 0, Y, 0);
-            cmd("zenith goddess phase " + stage, 0, Y, 0);
             me(p -> p.server.getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), "zenith goddess phase " + stage));
             Y = dev.toin.zenith.trial.Trial.FLOOR + 1;
         }, () -> boss() != null && boss().animator.rig.name.equals(rig), 400);
@@ -411,6 +410,24 @@ final class Qa {
         sky(3, "ismare");
         still(n, "sky", new Vec3(4, 3, 26), new Vec3(0, 12, -20), true, 40);
         still(n, "place", new Vec3(46, 34, 58), new Vec3(0, 2, 0), false, 30);
+        for (int i = 0; i < 3; i++) {
+            int k = i;
+            if (want(n, "dragon")) step("dragon " + i, () -> {
+                rate(10);
+                mc().options.hideGui = k > 0;
+            }, () -> {
+                if (taken) return shot == null && ++wait > 60;
+                for (Entity e : mc().level.entitiesForRendering()) if (e instanceof net.minecraft.world.entity.boss.enderdragon.EnderDragon d && d.position().distanceTo(new Vec3(0, Y, 0)) < (k == 0 ? 48 : 26)) {
+                    Vec3 at = d.position();
+                    look(at.add(at.x > 0 ? -17 : 17, 3 + Math.max(0, Y + 4 - at.y), 17), at.add(0, 2, 0));
+                    if (++wait > 2) {
+                        shot = n + "_dragon" + k;
+                        taken = true;
+                    }
+                }
+                return false;
+            }, 1500);
+        }
         Vec3 a = new Vec3(11, 5, 19), b = new Vec3(-12, 7, 18);
         clip(n, "idle2", 17, new Vec3(6, 3, 17), new Vec3(0, 7, 0), true, 40);
         clip(n, "pact", 17, new Vec3(15, 5, 32), new Vec3(0, 12, 0), true, 60, 130);
@@ -1024,6 +1041,7 @@ final class Qa {
             cmd("time set 1000", 0, Y, 0);
             me(p -> {
                 p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, -1, 4, false, false));
+                p.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, -1, 0, false, false));
                 p.setItemSlot(EquipmentSlot.HEAD, Items.NETHERITE_HELMET.getDefaultInstance());
                 p.setItemSlot(EquipmentSlot.CHEST, Items.NETHERITE_CHESTPLATE.getDefaultInstance());
                 p.setItemSlot(EquipmentSlot.LEGS, Items.NETHERITE_LEGGINGS.getDefaultInstance());

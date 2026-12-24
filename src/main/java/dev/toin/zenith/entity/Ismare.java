@@ -29,7 +29,7 @@ public class Ismare extends ZBoss {
     private static final int SHIELD = 4;
     private final List<ZProp> crystals = new ArrayList<>();
     private EnderDragon dragon;
-    private int dragonBack = -1, open;
+    private int dragonBack = -1, open, sweep = 1;
     private Vec3 aim = Vec3.ZERO, from = Vec3.ZERO, to = Vec3.ZERO;
     private boolean leaving;
     /** Radius of the open ground around her place. */
@@ -150,7 +150,7 @@ public class Ismare extends ZBoss {
         leaving = true;
         begin("leave");
         BossEvent.post(this, BossEvent.Moment.LEAVE);
-        fx(Fx.Kind.FLASH, center(), Vec3.ZERO, .8, 0, 0xffffff, 20);
+        fx(Fx.Kind.FLASH, center(), Vec3.ZERO, .5, 0, 0xffffff, 16);
         dropCrystals();
         if (dragon != null) dragon.kill();
         if (level() instanceof ServerLevel w) Trial.prepare(w, phase() + 1);
@@ -232,9 +232,34 @@ public class Ismare extends ZBoss {
         if (dragon == null && dragonBack >= 0 && dragonBack-- == 0) callDragon();
         if (dragon != null && tickCount % 40 == 0) {
             fx(Fx.Kind.LINK, center(), dragon.position(), .3, dragon.getId(), VEIL, 41);
-            if (dragon.getPhaseManager().getCurrentPhase().getPhase() == EnderDragonPhase.HOVERING) dragon.getPhaseManager().setPhase(EnderDragonPhase.HOLDING_PATTERN);
+            command();
         }
         if (tickCount % 20 == 0) for (ZProp c : crystals) fx(Fx.Kind.LINK, center(), c.position().add(0, 4.6, 0), .34, c.getId(), VEIL, 21);
+    }
+
+    /** The dragon does not circle on its own: she sends it through the arena again and again. */
+    private void command() {
+        var m = dragon.getPhaseManager();
+        var now = m.getCurrentPhase().getPhase();
+        if (now == EnderDragonPhase.HOVERING || now == EnderDragonPhase.LANDING_APPROACH || now == EnderDragonPhase.LANDING || now == EnderDragonPhase.TAKEOFF) m.setPhase(EnderDragonPhase.HOLDING_PATTERN);
+        else if (now != EnderDragonPhase.HOLDING_PATTERN) return;
+        if (sweep-- > 0) return;
+        LivingEntity p = getTarget();
+        if (p == null) return;
+        sweep = 2 + random.nextInt(3);
+        soundAt(dragon.position(), net.minecraft.sounds.SoundEvents.ENDER_DRAGON_GROWL, 12, .9F);
+        if (random.nextInt(3) == 0) {
+            m.setPhase(EnderDragonPhase.STRAFE_PLAYER);
+            m.getPhase(EnderDragonPhase.STRAFE_PLAYER).setTarget(p);
+            return;
+        }
+        Vec3 to = onGround(p.position()), d = flat(to.subtract(dragon.position()), true);
+        fx(Fx.Kind.WARN_LINE, to.subtract(d.scale(26)).add(0, .12, 0), to.add(d.scale(20)).add(0, .12, 0), 3.4, 0, 0xff3b6b, 38);
+        after(12, () -> {
+            if (dragon == null || dragon.isRemoved()) return;
+            m.setPhase(EnderDragonPhase.CHARGING_PLAYER);
+            m.getPhase(EnderDragonPhase.CHARGING_PLAYER).setTarget(to.add(0, 3, 0));
+        });
     }
 
     @Override

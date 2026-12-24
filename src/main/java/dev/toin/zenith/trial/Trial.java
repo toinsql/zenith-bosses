@@ -109,7 +109,7 @@ public final class Trial extends SavedData {
         for (ServerPlayer p : w.players()) if (sky(w) || p.distanceToSqr(boss) < 110 * 110) go.add(p);
         if (!sky(w)) {
             t.origin = w.dimension();
-            t.gate = boss.position();
+            t.gate = boss.home();
             t.homes.clear();
         }
         t.stage = stage;

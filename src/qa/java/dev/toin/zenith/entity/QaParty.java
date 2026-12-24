@@ -103,6 +103,7 @@ final class QaParty {
             return b == null || b.dying;
         }, 2400);
         step(name + " spoils", () -> {}, () -> boss() == null && age > 80, 600);
+        step(name + " pick up", () -> {}, () -> age > 60, 80);
         step(name + " share", () -> {
             for (ServerPlayer p : all()) check(name + " gives " + p.getScoreboardName() + " a share", count(p, relic) > 0, count(p, relic) + " of " + relic);
         }, () -> true, 5);

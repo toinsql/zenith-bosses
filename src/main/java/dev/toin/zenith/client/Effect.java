@@ -379,6 +379,12 @@ final class Effect {
     }
 
     private static void sprite(Pen p, int kind, Vec3 c, double s, int rgb, double a) {
+        if (s > 1.4) {
+            // Big flares move towards the eye at the same apparent size, so the floor does not cut them in a straight line.
+            double far = c.distanceTo(p.cam), q = Math.min(.8, s * .8 / Math.max(.1, far));
+            c = c.lerp(p.cam, q);
+            s *= 1 - q;
+        }
         Vec3 r = p.right.scale(s), u = p.up.scale(s);
         int o = kind * 2;
         p.v(c.subtract(r).subtract(u), o + .001, 0, rgb, a);

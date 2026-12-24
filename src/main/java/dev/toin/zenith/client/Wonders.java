@@ -114,10 +114,10 @@ final class Wonders {
             }
         } else {
             Vec3 d = f.b().normalize();
-            for (int i = 0; i < 16; i++) {
-                Vec3 v = d.scale(.55 + r.nextDouble() * .55).add(Sparks.ball().scale(.13 * f.p()));
+            for (int i = 0; i < 26; i++) {
+                Vec3 v = d.scale(.45 + r.nextDouble() * .75).add(Sparks.ball().scale(.13 * f.p()));
                 if (i % 5 == 0) Sparks.add(Sparks.SMOKE, a.add(d.scale(1.5)), v.scale(.8).add(0, .05, 0), .5, 0x2c211c, 26).grow(2.2).alpha(.4);
-                else Sparks.add(i % 3 == 0 ? Sparks.GLOW : Sparks.FLAME, a.add(Sparks.ball().scale(.3 * f.p())), v, .35 + r.nextDouble() * .5, i % 4 == 0 ? 0xffe0a0 : c, (int) (f.life() * (.5 + .5 * r.nextDouble()))).grow(.9).drag(.95);
+                else Sparks.add(i % 3 == 0 ? Sparks.GLOW : Sparks.FLAME, a.add(Sparks.ball().scale(.3 * f.p())), v, (.45 + r.nextDouble() * .7) * Math.max(1, f.p()), i % 4 == 0 ? 0xffe0a0 : c, (int) (f.life() * (.5 + .5 * r.nextDouble()))).grow(1.5).drag(.95);
             }
         }
     }
@@ -238,7 +238,7 @@ final class Wonders {
     private static void wave(Fx f, Pen p, double t, double life, double seed) {
         Vec3 v = f.b(), d = v.normalize(), s = new Vec3(-d.z, 0, d.x), o = f.a().add(v.scale(t));
         double w = f.p(), h = f.c().z * grow(t, life), gap = f.c().x, open = f.c().y;
-        int n = Math.max(8, (int) (w * 1.1));
+        int n = Math.max(12, (int) (w * 1.7));
         p.dim = .10;
         // Three sheets, one behind the other, give the wall a body and a curling crest.
         for (int l = 0; l < 3; l++) {
@@ -251,7 +251,7 @@ final class Wonders {
                     if (x0 < gap - open && x1 > gap - open) x1 = gap - open;
                     if (x0 < gap + open && x1 > gap + open) x0 = gap + open;
                 }
-                double e0 = edge(x0, w, gap, open), e1 = edge(x1, w, gap, open), b0 = bend(x0, seed, t), b1 = bend(x1, seed, t);
+                double e0 = edge(x0, w, gap, open) * crest(x0, seed + l, t), e1 = edge(x1, w, gap, open) * crest(x1, seed + l, t), b0 = bend(x0, seed, t), b1 = bend(x1, seed, t);
                 Vec3 p0 = o.add(s.scale(x0)).add(d.scale(back + b0)), p1 = o.add(s.scale(x1)).add(d.scale(back + b1));
                 int m = 4;
                 for (int j = 0; j < m; j++) {
@@ -272,15 +272,21 @@ final class Wonders {
     }
 
     private static double edge(double x, double w, double gap, double open) {
-        double q = Math.min(1, (w - Math.abs(x)) / 4 + .15);
-        return open > 0 ? q * Math.min(1, .45 + (Math.abs(x - gap) - open) / 3) : q;
+        double q = Math.clamp((w - Math.abs(x)) / 7 + .04, 0, 1);
+        q = Math.sin(q * Math.PI / 2);
+        return open > 0 ? q * Math.min(1, .3 + (Math.abs(x - gap) - open) / 4) : q;
+    }
+
+    private static double crest(double x, double seed, double t) {
+        return .86 + .10 * Math.sin(x * .55 + seed * 3 + t * .13) + .07 * Math.sin(x * 1.37 - t * .21 + seed);
     }
 
     private static void spikes(Fx f, Pen p, double t, double life, double seed) {
         Random r = new Random((long) (seed * 991));
         double up = out((t + .8) / 3.4) * Math.clamp((life - t) / 7, 0, 1), R = f.p(), H = f.q();
         int n = (int) Math.clamp(4 + R * 2.2, 5, 16);
-        p.dim = .2;
+        p.dim = .14;
+        int root = shade(f.color(), .22), waist = shade(f.color(), .62);
         p.begin(FxShaders.galaxy, 1.1, f.life() >> 16, 0, 0);
         for (int i = 0; i < n; i++) {
             double q = Math.TAU * i / n + r.nextDouble() * .6, d = i == 0 ? 0 : R * (.35 + .5 * r.nextDouble()), h = H * (i == 0 ? 1 : .45 + .4 * r.nextDouble()) * up, w = .22 + H * .055;
@@ -288,18 +294,22 @@ final class Wonders {
             for (int j = 0; j < 4; j++) {
                 double a0 = Math.PI / 2 * j + q, a1 = a0 + Math.PI / 2;
                 Vec3 x0 = new Vec3(Math.cos(a0) * w, 0, Math.sin(a0) * w), x1 = new Vec3(Math.cos(a1) * w, 0, Math.sin(a1) * w);
-                p.v(b.add(x0), 0, 1, f.color(), 1);
-                p.v(b.add(x1), 1, 1, f.color(), 1);
-                p.v(mid.add(x1.scale(.62)), 1, .5, f.color(), 1);
-                p.v(mid.add(x0.scale(.62)), 0, .5, f.color(), 1);
-                p.v(mid.add(x0.scale(.62)), 0, .5, f.color(), 1);
-                p.v(mid.add(x1.scale(.62)), 1, .5, f.color(), 1);
+                p.v(b.add(x0), 0, 1, root, 1);
+                p.v(b.add(x1), 1, 1, root, 1);
+                p.v(mid.add(x1.scale(.62)), 1, .5, waist, 1);
+                p.v(mid.add(x0.scale(.62)), 0, .5, waist, 1);
+                p.v(mid.add(x0.scale(.62)), 0, .5, waist, 1);
+                p.v(mid.add(x1.scale(.62)), 1, .5, waist, 1);
                 p.v(tip, .55, 0, f.color(), 1);
                 p.v(tip, .45, 0, f.color(), 1);
             }
         }
         p.end();
         p.dim = .46;
+    }
+
+    private static int shade(int c, double k) {
+        return (int) ((c >> 16 & 255) * k) << 16 | (int) ((c >> 8 & 255) * k) << 8 | (int) ((c & 255) * k);
     }
 
     private static void ground(Effect e, Pen p, double t, double life, double k, double seed) {

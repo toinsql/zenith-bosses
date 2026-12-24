@@ -45,6 +45,8 @@ final class QaGuest {
         if (b == null) {
             o.keyUp.setDown(false);
             o.keyLeft.setDown(false);
+            o.keyRight.setDown(false);
+            o.keyDown.setDown(false);
             return;
         }
         t++;

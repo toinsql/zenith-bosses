@@ -258,7 +258,8 @@ public class Ignaroth extends ZBoss {
                 if (t >= 40 && t < 104) {
                     float y = getYRot() - 34 + 68 * (t - 40) / 64F;
                     Vec3 d = dir(y), m = bone("core");
-                    if (t % 2 == 0) fx(Fx.Kind.FLAMES, m.add(d.scale(1.4)), d.add(0, -.16, 0), 1.2, 0, EMBER, 20);
+                    fx(Fx.Kind.FLAMES, m.add(d.scale(1.4)), d.add(0, -.13, 0), 1.35, 0, t % 3 == 0 ? 0xffb347 : EMBER, 22);
+                    if (t % 4 == 0) fx(Fx.Kind.CRACK, onGround(position().add(d.scale(6 + random.nextInt(8)))).add(0, .06, 0), Vec3.ZERO, 2.4, 0, EMBER, 40);
                     if (t % 5 == 0) for (LivingEntity e : prey(20)) {
                         Vec3 r = flat(e.position().subtract(position()), false);
                         if (r.length() < 16 && r.normalize().dot(d) > .93 && strike(e, 8, d.scale(.3))) e.igniteForSeconds(4);

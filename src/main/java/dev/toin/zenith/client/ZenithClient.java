@@ -100,12 +100,22 @@ public final class ZenithClient {
         for (Entity x : mc.level.entitiesForRendering()) {
             if (x instanceof ZBoss z && !z.dormant()) ambient(z);
             else if (x instanceof dev.toin.zenith.entity.ZBolt o) BoltRenderer.trail(o);
+            else if (x instanceof net.minecraft.world.entity.boss.enderdragon.EnderDragon d && dev.toin.zenith.trial.Trial.sky(mc.level)) wake(d);
         }
         FxWorld.tick();
         SkyFx.tick(b);
         BossHud.tick(b);
         BossMusic.tick(b);
         ClientPlay.tick(mc, b);
+    }
+
+    /** Violet light that the dragon of the goddess leaves in the air. */
+    private static void wake(net.minecraft.world.entity.boss.enderdragon.EnderDragon d) {
+        var r = Sparks.RND;
+        for (var p : d.getSubEntities()) {
+            Vec3 c = p.getBoundingBox().getCenter().add(Sparks.ball().scale(p.getBbWidth() * .6));
+            Sparks.add(r.nextInt(4) == 0 ? Sparks.STAR : Sparks.FLAME, c, new Vec3(0, .02, 0), .35 + r.nextDouble() * .5, r.nextInt(3) == 0 ? 0xffd8ff : 0xb04bff, 34).drag(.98);
+        }
     }
 
     private static void ambient(ZBoss b) {
