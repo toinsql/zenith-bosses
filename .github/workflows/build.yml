@@ -5,8 +5,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: build-${{ github.ref }}
-  cancel-in-progress: true
+  group: build-${{ github.run_id }}
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -42,7 +41,7 @@ jobs:
           MSG: ${{ github.event.head_commit.message }}
         run: |
           S=$(printf '%s' "$MSG" | sed -n 's/.*\[shots:\([a-z0-9_,/]*\)\].*/\1/p' | head -1)
-          python3 -c "import json,sys; s=[x for x in sys.argv[1].split('/') if x]; print('scenes='+json.dumps([{'n':i,'s':x} for i,x in enumerate(s)]))" "$S" >> "$GITHUB_OUTPUT"
+          python3 -c "import json,sys; s=[x for x in sys.argv[1].split('/') if x]; print('scenes='+json.dumps([{'n':i+1+10*(int(sys.argv[2])%2),'s':x} for i,x in enumerate(s)]))" "$S" "$GITHUB_RUN_NUMBER" >> "$GITHUB_OUTPUT"
   shots:
     needs: build
     if: ${{ needs.build.outputs.scenes != '[]' }}

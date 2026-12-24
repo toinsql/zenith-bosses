@@ -51,7 +51,8 @@ public final class ZenithCommands {
                         if (x != null && (best == null || x.getBlockPos().distToCenterSqr(c.getSource().getPosition()) < best.getBlockPos().distToCenterSqr(c.getSource().getPosition()))) best = x;
                     }
                     if (best == null) return fail(c.getSource(), "commands.zenith.none");
-                    best.force(c.getSource().getPlayerOrException());
+                    var p = c.getSource().getPlayer();
+                    best.force(p != null ? p : w.getNearestPlayer(best.getBlockPos().getX(), best.getBlockPos().getY(), best.getBlockPos().getZ(), 120, false));
                     return 1;
                 }))
                 .then(Commands.literal("goddess")

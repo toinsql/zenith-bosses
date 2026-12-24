@@ -168,6 +168,8 @@ final class Qa {
                     if (clip.equals("death")) {
                         b.setHealth(1);
                         b.die(b.damageSources().genericKill());
+                    } else if (b instanceof dev.toin.zenith.entity.Ismare && (clip.equals("ascend") || clip.equals("leave"))) {
+                        b.die(b.damageSources().genericKill());
                     } else if (clip.equals("leave")) {
                         b.setHealth(b.getMaxHealth() * .05F);
                         b.forceAttack("idle");
@@ -246,7 +248,7 @@ final class Qa {
         boolean sea = n.equals("maravel") || n.equals("mordrake");
         placeIn(n, sea ? 20 : -60);
         still(n, "place", new Vec3(38, 27, 44), new Vec3(0, 1, 0), false, 60);
-        still(n, "door", new Vec3(-7, 3.2, 25), new Vec3(0, 3.5, 0), false, 50);
+        still(n, "door", n.equals("noctavar") ? new Vec3(-9, 4, 16) : new Vec3(-7, 3.2, 25), new Vec3(0, 3.5, 0), false, 50);
         wakeIn(n);
         Vec3 a, b;
         switch (n) {

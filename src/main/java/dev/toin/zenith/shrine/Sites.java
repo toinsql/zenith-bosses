@@ -338,15 +338,24 @@ public final class Sites {
             int h = 3 + (i == 0 ? 12 : i);
             s.pillar(a, 28, h, 2, Blocks.TUFF_BRICKS, i % 3 == 0 ? Blocks.GOLD_BLOCK : Blocks.WAXED_CUT_COPPER);
         }
-        for (int g = 0; g < 3; g++) {
-            double a = g * Math.TAU / 3 + .6, cx = Math.cos(a) * 21, cz = Math.sin(a) * 21, R = 3.4 + g * .7;
-            // Fallen gears, half sunk in the floor
-            for (double q = 0; q < Math.TAU; q += .09) {
-                double rr = R + (((int) (q / Math.TAU * 20)) % 2 == 0 ? 1 : 0);
-                double px = cx + Math.cos(q) * rr * -Math.sin(a), pz = cz + Math.cos(q) * rr * Math.cos(a), py = 1.4 + Math.sin(q) * rr;
-                if (py >= 1) s.set((int) Math.round(px), (int) Math.round(py), (int) Math.round(pz), Blocks.WAXED_COPPER_BLOCK);
+        // Gears of the clock that fell, half sunk in the floor
+        gear(s, .52, 27, 8.4, 3.2);
+        gear(s, 2.62, 26.5, 6.6, 2);
+        gear(s, 4.05, 27.5, 5.2, 1.4);
+        gear(s, 5.5, 26.5, 7.2, 1);
+    }
+
+    private static void gear(Site s, double a, double d, double R, double up) {
+        double cx = Math.cos(a) * d, cz = Math.sin(a) * d;
+        int teeth = (int) Math.round(R * 1.7), t = (int) Math.ceil(R + 3);
+        for (int x = (int) cx - t; x <= cx + t; x++) for (int z = (int) cz - t; z <= cz + t; z++) {
+            double u = -Math.sin(a) * (x - cx) + Math.cos(a) * (z - cz), w = Math.cos(a) * (x - cx) + Math.sin(a) * (z - cz);
+            if (Math.abs(w) > 1) continue;
+            for (int y = 1; y <= up + R + 3; y++) {
+                double v = y - up, r = Math.sqrt(u * u + v * v), q = Math.atan2(v, u);
+                boolean tooth = Math.sin(q * teeth) > 0 && r < R + 1.7, rim = r > R - 1.7 && r < R + .3, hub = r < 1.7, spoke = r < R && Math.abs(Math.sin(q * 2.5)) * r < .75;
+                if (rim || tooth && r >= R || hub || spoke) s.set(x, y, z, hub ? Blocks.GOLD_BLOCK : rim ? Blocks.WAXED_CUT_COPPER : s.r.nextInt(5) == 0 ? Blocks.WAXED_EXPOSED_COPPER : Blocks.WAXED_COPPER_BLOCK);
             }
-            s.line(cx, 1, cz, cx, 1 + R, cz, .4, Blocks.WAXED_CUT_COPPER.defaultBlockState());
         }
     }
 
