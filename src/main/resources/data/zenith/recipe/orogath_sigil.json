@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CSC",
+    "SXS",
+    "CNC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:mossy_stone_bricks"
+    },
+    "S": {
+      "item": "minecraft:emerald"
+    },
+    "X": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "N": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "zenith:orogath_sigil",
+    "count": 1
+  }
+}

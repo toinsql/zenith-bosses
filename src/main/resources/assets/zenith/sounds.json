@@ -1,0 +1,197 @@
+{
+ "slash": {
+  "subtitle": "subtitles.zenith.slash",
+  "sounds": [
+   {
+    "name": "zenith:slash",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "charge": {
+  "subtitle": "subtitles.zenith.charge",
+  "sounds": [
+   {
+    "name": "zenith:charge",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "black_hole": {
+  "subtitle": "subtitles.zenith.black_hole",
+  "sounds": [
+   {
+    "name": "zenith:black_hole",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "implode": {
+  "subtitle": "subtitles.zenith.implode",
+  "sounds": [
+   {
+    "name": "zenith:implode",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "impact": {
+  "subtitle": "subtitles.zenith.impact",
+  "sounds": [
+   {
+    "name": "zenith:impact",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "cut": {
+  "subtitle": "subtitles.zenith.cut",
+  "sounds": [
+   {
+    "name": "zenith:cut",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "moon": {
+  "subtitle": "subtitles.zenith.moon",
+  "sounds": [
+   {
+    "name": "zenith:moon",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "beam": {
+  "subtitle": "subtitles.zenith.beam",
+  "sounds": [
+   {
+    "name": "zenith:beam",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "pillar": {
+  "subtitle": "subtitles.zenith.pillar",
+  "sounds": [
+   {
+    "name": "zenith:pillar",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "clang": {
+  "subtitle": "subtitles.zenith.clang",
+  "sounds": [
+   {
+    "name": "zenith:clang",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "shatter": {
+  "subtitle": "subtitles.zenith.shatter",
+  "sounds": [
+   {
+    "name": "zenith:shatter",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "rumble": {
+  "subtitle": "subtitles.zenith.rumble",
+  "sounds": [
+   {
+    "name": "zenith:rumble",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "footstep": {
+  "subtitle": "subtitles.zenith.footstep",
+  "sounds": [
+   {
+    "name": "zenith:footstep",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "dodge": {
+  "subtitle": "subtitles.zenith.dodge",
+  "sounds": [
+   {
+    "name": "zenith:dodge",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "stagger": {
+  "subtitle": "subtitles.zenith.stagger",
+  "sounds": [
+   {
+    "name": "zenith:stagger",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "felled": {
+  "subtitle": "subtitles.zenith.felled",
+  "sounds": [
+   {
+    "name": "zenith:felled",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "vesper_voice": {
+  "subtitle": "subtitles.zenith.vesper_voice",
+  "sounds": [
+   {
+    "name": "zenith:vesper_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "heliarch_voice": {
+  "subtitle": "subtitles.zenith.heliarch_voice",
+  "sounds": [
+   {
+    "name": "zenith:heliarch_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "orogath_voice": {
+  "subtitle": "subtitles.zenith.orogath_voice",
+  "sounds": [
+   {
+    "name": "zenith:orogath_voice",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "music_vesper": {
+  "sounds": [
+   {
+    "name": "zenith:music_vesper",
+    "stream": true
+   }
+  ]
+ },
+ "music_heliarch": {
+  "sounds": [
+   {
+    "name": "zenith:music_heliarch",
+    "stream": true
+   }
+  ]
+ },
+ "music_orogath": {
+  "sounds": [
+   {
+    "name": "zenith:music_orogath",
+    "stream": true
+   }
+  ]
+ }
+}
