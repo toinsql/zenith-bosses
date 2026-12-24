@@ -357,7 +357,9 @@ final class Effect {
                     p.beam(a, a.add(d.scale(f.p() * (1.2 + 3 * k))), f.p() * (.04 + .06 * k), .75, i % 3 == 0 ? 0xffffff : c, 0, i);
                 }
                 p.begin(FxShaders.spark, 0, 0, 0, 0);
-                glow(p, a, f.p() * (.6 + 1.4 * k), c, .9);
+                p.lift = true;
+                glow(p, a, f.p() * (.45 + .75 * k), c, .55 + .25 * k);
+                p.lift = false;
                 p.end();
             }
             case AFTERIMAGE -> {
@@ -379,7 +381,7 @@ final class Effect {
     }
 
     private static void sprite(Pen p, int kind, Vec3 c, double s, int rgb, double a) {
-        if (s > 1.4) {
+        if (p.lift) {
             // Big flares move towards the eye at the same apparent size, so the floor does not cut them in a straight line.
             double far = c.distanceTo(p.cam), q = Math.min(.8, s * .8 / Math.max(.1, far));
             c = c.lerp(p.cam, q);

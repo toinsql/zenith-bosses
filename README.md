@@ -11,13 +11,13 @@ A **Bússola do Zênite** (receita no livro) aponta para o lugar de cada um. Aga
 | Vesper, Lâmina do Eclipse | De noite, toque nela ajoelhada | Duelo de espada, buracos negros, uma lua que cai | Crescente de Vesper |
 | Heliarch, Serafim do Sol Partido | De dia, vire os 4 espelhos para o centro | Luta aérea, feixes, supernova | Lança de Heliarch |
 | Orogath, Portador do Céu | A montanha dorme: bata 5 vezes | Colosso em que você anda; quebre os 5 selos | Punho do Titã |
-| Maravel, Rainha dos Afogados (água) | Toque o sino afogado 3 vezes, esperando o eco | Prenda-a com os arpões quando ela emergir | Trompa de Maravel |
-| Ignaroth, a Forja Viva (fogo) | Acenda as 4 fogueiras e bata no ferro | A armadura só racha quando ele pisa na água fria | Martelo de Ignaroth |
-| Zephyra, Imperatriz da Tormenta (ar) | Ouça a melodia dos sinos e repita | Rebata os raios dela de volta para derrubá-la | Pluma de Zephyra |
-| Sylvaris, a Flor Faminta (terra) | 5 farinhas de osso no botão | Corte as raízes para ela abrir | Coração de Sylvaris |
-| Noctavar, o Duelista do Espelho | Encare o próprio olhar no espelho | Ache o verdadeiro entre os reflexos | Florete de Noctavar |
-| Kronvael, Guardião da Última Hora | Leve o relógio até o meio-dia | Ele rebobina a luta: quebre a ampulheta | A Última Hora |
-| Capitão Mordrake | Cave o X três vezes com uma pá | Rebata as balas de canhão contra o navio | Lanterna do Capitão |
+| Maravel, Rainha dos Afogados (água) | Toque o sino afogado 3 vezes, esperando o eco | A garganta brilha antes do grande jato: um arpão ali derruba ela | Trompa de Maravel |
+| Ignaroth, a Forja Viva (fogo) | Acenda as 4 fogueiras e bata no ferro | Ferro quente não corta: atraia ele pros jatos de água fria (bola de neve e água também esfriam) | Martelo de Ignaroth |
+| Zephyra, Imperatriz da Tormenta (ar) | Ouça a melodia dos sinos e repita | Rebata o orbe de raio até ela errar | Pluma de Zephyra |
+| Sylvaris, a Flor Faminta (terra) | 5 farinhas de osso no botão | Corte as 4 raízes para a flor cair aberta | Coração de Sylvaris |
+| Noctavar, o Duelista do Espelho | Encare o próprio olhar no espelho | Ache o verdadeiro entre os reflexos: repare na mão do florete | Florete de Noctavar |
+| Kronvael, Guardião da Última Hora | Leve o relógio até o meio-dia | Ele volta no tempo e se cura: quebre as ampulhetas antes | A Última Hora |
+| Capitão Mordrake | Cave o X três vezes com uma pá | É fantasma: só a luz da lanterna de um marujo caído dá carne a ele | Lanterna do Capitão |
 
 Os lugares nascem sozinhos em mundos normais. Em mundos cujo gerador não cria estruturas (como o dos piratas): `/zenith scatter 3000` espalha os dez em volta de você; `/zenith arena <boss>` põe um onde você está.
 

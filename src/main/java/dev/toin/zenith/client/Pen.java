@@ -18,6 +18,8 @@ final class Pen {
     boolean mask;
     /** Share of the light that feeds the glow. */
     double dim = .46;
+    /** Draws flares in front of what they touch, so that the floor does not cut them. */
+    boolean lift;
     private ShaderInstance shader;
     private BufferBuilder buf;
 

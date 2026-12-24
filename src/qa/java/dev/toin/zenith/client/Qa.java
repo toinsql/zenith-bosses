@@ -681,7 +681,7 @@ final class Qa {
             step("rest " + n, () -> server(w -> {
                 var x = dev.toin.zenith.shrine.ShrineEntity.near(w, net.minecraft.core.BlockPos.containing(spot), 40, who);
                 check("shrine of " + n + " rests", x != null, "");
-            }), () -> true, 10);
+            }), () -> ++wait > 10, 20);
         }
     }
 

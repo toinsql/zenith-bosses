@@ -505,7 +505,7 @@ public class Ismare extends ZBoss {
                     fx(Fx.Kind.NOVA, center(), Vec3.ZERO, 40, 0, color(), 26);
                     shake(1.6, 140, 30);
                 }
-                if (t == 114) fx(Fx.Kind.FLASH, center(), Vec3.ZERO, 1.4, 0, 0xffffff, 40);
+                if (t == 114) fx(Fx.Kind.FLASH, center(), Vec3.ZERO, .95, 0, phase() == 2 ? 0xc79bff : 0x8ea6ff, 36);
                 if (t == 126 && level() instanceof ServerLevel w) {
                     Trial.cross(w, this, phase() + 1);
                     discard();

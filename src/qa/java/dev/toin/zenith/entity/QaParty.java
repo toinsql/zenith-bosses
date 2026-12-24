@@ -109,6 +109,11 @@ final class QaParty {
         }, () -> true, 5);
     }
 
+    /** The bots do not dodge: only the damage is spared, so that both see the end. */
+    private static void spare() {
+        for (ServerPlayer p : all()) p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 4, false, false));
+    }
+
     private static void plan() {
         step("ready", () -> {
             s.getGameRules().getRule(GameRules.RULE_KEEPINVENTORY).set(true, s);
@@ -136,6 +141,7 @@ final class QaParty {
         for (int k = 1; k < 4; k++) {
             int ph = k;
             step("phase " + ph, () -> {}, () -> {
+                if (ph >= 3) spare();
                 if (age > 450) strike(80);
                 ZBoss b = boss();
                 return b != null && b.phase() > ph;
@@ -152,6 +158,7 @@ final class QaParty {
             }
         }
         step("phase 4", () -> {}, () -> {
+            spare();
             if (age > 700) strike(80);
             ZBoss b = boss();
             return b == null || b.dying;

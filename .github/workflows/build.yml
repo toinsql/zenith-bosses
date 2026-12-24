@@ -89,7 +89,7 @@ jobs:
       - name: Dedicated server
         run: |
           mkdir -p out run && echo eula=true > run/eula.txt
-          timeout 800 ./gradlew runServer -Pqaserver --console=plain > out/server.log 2>&1 || echo "exit $?" >> out/server.log
+          timeout 1080 ./gradlew runServer -Pqaserver --console=plain > out/server.log 2>&1 || echo "exit $?" >> out/server.log
       - name: Publish the log
         if: ${{ !cancelled() }}
         run: |

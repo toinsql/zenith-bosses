@@ -9,7 +9,7 @@ displayName="Zenith"
 authors="Toin"
 logoFile="zenith_logo.png"
 logoBlur=false
-description='''Three colossal boss fights: Vesper, the Eclipse Blade; Heliarch, Seraph of the Broken Sun; and Orogath, Bearer of the Sky.'''
+description='''Ten colossal boss fights, each one awakened in its own way at its own place, and Ismaré, Mother of the Flood: a last boss in four phases, from her island to the stars.'''
 
 [[mixins]]
 config="zenith.mixins.json"

@@ -35,6 +35,7 @@ final class QaServer {
         if (t < 60) return;
         if (boss == null) {
             if (left.isEmpty()) {
+                if (!QaRules.run(w, Vec3.atBottomCenterOf(o))) return;
                 Zenith.LOGGER.info("[QA] PASS dedicated server");
                 e.getServer().halt(false);
                 return;

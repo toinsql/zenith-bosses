@@ -468,7 +468,7 @@ public abstract class ZBoss extends Monster {
         List<ServerPlayer> took = new ArrayList<>();
         for (ServerPlayer p : w.players()) if (!p.isSpectator() && (fighters.contains(p.getUUID()) && p.distanceToSqr(this) < 200 * 200 || p.distanceToSqr(this) < 48 * 48)) took.add(p);
         for (ServerPlayer p : took) net.minecraft.advancements.CriteriaTriggers.PLAYER_KILLED_ENTITY.trigger(p, this, s);
-        if (took.size() < 2 || !ZenithConfig.shareLoot()) {
+        if (took.isEmpty() || !ZenithConfig.shareLoot()) {
             dropAllDeathLoot(w, s);
             return;
         }
