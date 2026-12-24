@@ -24,9 +24,10 @@ public abstract class DragonMixin {
 
     @Shadow @Final private EnderDragonRenderer.DragonModel model;
 
+    // The first pop closes the rays of a dying dragon, the second one the body.
     // Not required: another mod may have replaced the dragon's renderer, and the light is only decoration.
     @Inject(method = "render(Lnet/minecraft/world/entity/boss/enderdragon/EnderDragon;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V",
-            at = @At(value = "INVOKE", target = "Lcom/mojang/blaze3d/vertex/PoseStack;popPose()V", ordinal = 0), require = 0)
+            at = @At(value = "INVOKE", target = "Lcom/mojang/blaze3d/vertex/PoseStack;popPose()V", ordinal = 1), require = 0)
     private void zenith$veins(EnderDragon d, float yaw, float partial, PoseStack pose, MultiBufferSource buffers, int light, CallbackInfo ci) {
         if (!Trial.sky(d.level()) || d.dragonDeathTime > 0) return;
         float k = .72F + .28F * Mth.sin((d.tickCount + partial) * .09F);
