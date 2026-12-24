@@ -29,7 +29,7 @@ public class Titan extends PartedBoss {
     private final List<Minion> host = new ArrayList<>();
     private Vec3 from = Vec3.ZERO, to = Vec3.ZERO;
     private float bow;
-    private int fallen, step, combo, help = 380, beats, openFor;
+    private int fallen, step, combo, help = 380, beats, openFor = 140;
     private float might = 1;
     private boolean beyond, over;
     private ZProp star, heart;
@@ -104,11 +104,12 @@ public class Titan extends PartedBoss {
     /** At the end she does not die: she stops. The last blow is a touch, and it takes everyone. */
     @Override
     public void die(DamageSource src) {
-        if (level().isClientSide || dying || "silence".equals(attack)) return;
+        if (level().isClientSide || dying) return;
         if (over || src.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) {
             super.die(src);
             return;
         }
+        if ("silence".equals(attack)) return;
         super.setHealth(1);
         killer = src;
         clearLoose();

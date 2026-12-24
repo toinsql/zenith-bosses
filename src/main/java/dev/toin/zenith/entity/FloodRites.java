@@ -132,6 +132,7 @@ final class FloodRites {
             if (!fallen[i] && (e == null || e.isRemoved() || !e.isAlive())) {
                 // One wing is torn from her.
                 fallen[i] = true;
+                team(i, null, false);
                 b.fx(Fx.Kind.FLASH, b.center(), Vec3.ZERO, .4, 0, c, 14);
                 b.fx(Fx.Kind.NOVA, b.center(), Vec3.ZERO, 11, 0, c, 18);
                 b.fx(Fx.Kind.BURST, b.center().add(0, 7, 0), Vec3.ZERO, 120, 1.6, c, 50);
@@ -177,8 +178,24 @@ final class FloodRites {
             m.getAttribute(Attributes.KNOCKBACK_RESISTANCE).setBaseValue(.5);
             m.setHealth(m.getMaxHealth());
             e = m;
-        } else e.setGlowingTag(true);
+        } else {
+            // A borrowed creature shines in the colour of its wing.
+            e.setGlowingTag(true);
+            team(i, e, true);
+        }
         return e;
+    }
+
+    private void team(int i, LivingEntity e, boolean in) {
+        if (!(b.level() instanceof ServerLevel w)) return;
+        var board = w.getScoreboard();
+        String n = "zenith_wing" + i;
+        var t = board.getPlayerTeam(n);
+        if (in) {
+            if (t == null) t = board.addPlayerTeam(n);
+            t.setColor(new net.minecraft.ChatFormatting[] {net.minecraft.ChatFormatting.AQUA, net.minecraft.ChatFormatting.GREEN, net.minecraft.ChatFormatting.LIGHT_PURPLE, net.minecraft.ChatFormatting.GOLD}[i]);
+            board.addPlayerToTeam(e.getStringUUID(), t);
+        } else if (t != null) board.removePlayerTeam(t);
     }
 
     // ---- the seals ----
@@ -341,7 +358,10 @@ final class FloodRites {
 
     /** Everything that a scene left behind. */
     void clear() {
-        for (LivingEntity e : echoes) if (e != null) Host.leave(e);
+        for (int i = 0; i < 4; i++) if (echoes[i] != null) {
+            Host.leave(echoes[i]);
+            team(i, null, false);
+        }
         java.util.Arrays.fill(echoes, null);
         for (ZProp p : seals) p.discard();
         seals.clear();

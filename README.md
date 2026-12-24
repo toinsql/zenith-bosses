@@ -23,12 +23,39 @@ Os lugares nascem sozinhos em mundos normais. Em mundos cujo gerador não cria e
 
 ## Ismaré, Mãe do Dilúvio
 
-Fases 1 e 2 onde ela despertar, fase 3 no Véu (céu do fim, com o dragão ao lado dela), fase 4 no espaço. Quem morrer volta pela fenda aberta onde a luta começou.
+Quatro barras cheias. A vida dela para em pontos fixos e só continua depois do evento daquele ponto.
+
+| Fase | Onde | Eventos |
+| --- | --- | --- |
+| 1. A Divindade | Onde ela despertar | **Asas (55%)**: derrotem os 4 Ecos; ela cai e apanha mais. Depois disso ela também some e puxa a água |
+| 2. O Dilúvio | O mesmo lugar | **Selos (70%)**: 32 s pra quebrar os cristais, senão ela se cura. **Abismo (36%)**: fúria |
+| 3. O Fim | O Véu, com o dragão e os cristais | **Correntes (58%)**: soltem o dragão; em grupo elas caem aos pares, com 10 s entre uma e outra. Depois ele luta por vocês |
+| 4. O Silêncio | O espaço, com ela gigante | **Estrela (80%, 55% e 28%)**: 17 s pra destruir; o coração dela fica exposto. **Último toque (0%)**: todos tocam no coração em 14 s |
+
+- Quebrar os selos das duas mãos continua fazendo ela se curvar na fase 4.
+- Sempre há um aviso no chão antes de cada golpe: círculo, faixa ou anel. Anel e maré baixa se pulam; no Olhar, escondam-se atrás das pedras.
+- Quem morrer volta pela fenda aberta onde a luta começou. Sem ninguém de pé: 1 minuto nas fases 1 e 2 e a luta recomeça; no céu, a fase recomeça em 12 s e a fenda fecha em 1 minuto.
+- Cada jogador a mais aumenta a vida (`healthPerExtraPlayer`) e em 6% o dano.
+- Os reforços usam Afogado, Enderman e Phantom. Com o L_Ender's Cataclysm instalado, entram também Deepling, Deepling Brute, Deepling Angler e Endermaptera, e os 4 Ecos viram Coralssus, Ender Golem, The Prowler e Ignited Revenant. Sem ele, o Zenith usa os próprios.
+
+Onde ela desperta:
 
 - Ilha do Zenith: `/zenith arena ismare`.
 - Em qualquer outro lugar (por exemplo a ilha do mod do SMP): fique no centro e use `/zenith goddess here <raio>`; depois `/zenith goddess awaken`. O raio é o tamanho do chão livre.
 - Pelo código: `ZenithApi.awakenGoddess(level, pos, raio)` ou `setGoddessPlace` + `awakenGoddess(server)`.
-- `BossEvent` (evento do NeoForge) avisa `AWAKEN`, `PHASE`, `LEAVE` e `DEFEATED` de todos os bosses, para o mod do SMP encaixar as cenas dele. O Zenith não mexe na câmera.
+
+Para o mod do SMP (câmera, funções, Reis dos Mares, coroa, 7 dias), o Zenith só avisa, pelo `BossEvent` do NeoForge, com o boss e quem lutou (`fighters()`):
+
+| Momento | Quando |
+| --- | --- |
+| `AWAKEN`, `PHASE`, `LEAVE`, `DEFEATED` | Acordou, virou de fase, está saindo pra outro céu, caiu |
+| `WINGS`, `WINGS_FALLEN` | Os Ecos aparecem; ela despenca |
+| `SEALS`, `SEALS_BROKEN`, `SEALS_LOST`, `FURY` | Escudo de selos, quebrado ou não; o Abismo |
+| `CHAINS`, `DRAGON_FREE` | Correntes; dragão do lado dos jogadores |
+| `STAR`, `STAR_BROKEN`, `STAR_LOST`, `HEART` | Estrela caindo, destruída ou não; coração aberto |
+| `LAST_TOUCH`, `LAST_TOUCH_LOST`, `NEW_ERA` | Último toque; faltou alguém; a Nova Era |
+
+`ZenithApi.lastVictory(server)` dá a hora real da última vitória e `ZenithApi.champions(server)` os nomes, pra regra dos 7 dias.
 
 ## Jogar
 
@@ -44,7 +71,7 @@ Comandos de teste (precisa de OP): `/zenith awaken` acorda o boss mais perto, `/
 
 - `tools/art`: modelos, texturas e animações, gerados em Python para `assets/zenith/rig` e `textures`.
 - `tools/shaders`: GLSL dos efeitos; `tools/gen_shaders.py` monta os arquivos do jogo.
-- `tools/audio/synth.py`: todos os sons e as doze músicas.
+- `tools/audio/synth.py`: todos os sons e as dezesseis músicas.
 - `tools/gen_data.py`: textos, receitas, estruturas, dimensões, conquistas.
 - `src/qa`: testes automáticos com fotos do jogo (`./gradlew runShots -Pscenes=maravel`). Não vai no `.jar`.
 - `./gradlew build` gera o `.jar` em `build/libs`; `./gradlew runClient` abre o jogo.
