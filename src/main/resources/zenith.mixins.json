@@ -4,6 +4,6 @@
   "package": "dev.toin.zenith.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": ["EntityCollideMixin", "ClimbMixin"],
-  "client": ["SkyMixin", "CloudMixin"],
+  "client": ["SkyMixin", "CloudMixin", "DragonMixin"],
   "injectors": { "defaultRequire": 1 }
 }

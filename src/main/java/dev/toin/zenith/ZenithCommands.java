@@ -123,6 +123,11 @@ public final class ZenithCommands {
 
     // ---- places ----
     public static void place(ServerLevel w, BlockPos floor, int who) {
+        // A place set over another one takes over: two shrines in one arena would both answer.
+        for (int i = 0; i < 10; i++) {
+            ShrineEntity old = ShrineEntity.near(w, floor, 32, i);
+            if (old != null) w.removeBlock(old.getBlockPos(), false);
+        }
         Site s = Sites.of(who, floor.asLong() ^ w.getSeed());
         s.write(w, floor, null);
     }
