@@ -29,11 +29,13 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.saveddata.SavedData;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
+import net.neoforged.neoforge.items.ItemHandlerHelper;
 
 /** Leads everyone through the skies of the goddess: who came, from where, and how they get back. */
 public final class Trial extends SavedData {
@@ -203,9 +205,26 @@ public final class Trial extends SavedData {
         setDirty();
     }
 
+    // ---- the share of the victors ----
+    private static final Map<UUID, List<ItemStack>> OWED = new HashMap<>();
+
+    /** Puts something in the hands of a player as soon as they stand. */
+    public static void owe(ServerPlayer p, ItemStack i) {
+        OWED.computeIfAbsent(p.getUUID(), k -> new ArrayList<>()).add(i);
+    }
+
+    private static void pay(MinecraftServer s) {
+        for (ServerPlayer p : s.getPlayerList().getPlayers()) {
+            if (!p.isAlive()) continue;
+            List<ItemStack> l = OWED.remove(p.getUUID());
+            if (l != null) for (ItemStack i : l) ItemHandlerHelper.giveItemToPlayer(p, i);
+        }
+    }
+
     // ---- every tick ----
     public static void tick(ServerTickEvent.Post e) {
         MinecraftServer s = e.getServer();
+        if (!OWED.isEmpty()) pay(s);
         ServerLevel veil = s.getLevel(VEIL), cosmos = s.getLevel(COSMOS);
         if (veil == null || cosmos == null) return;
         Trial t = of(s);

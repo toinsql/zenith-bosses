@@ -467,6 +467,9 @@ public abstract class ZBoss extends Monster {
         if (shrine != null && w.getBlockEntity(shrine) instanceof dev.toin.zenith.shrine.ShrineEntity e) e.defeated();
         List<ServerPlayer> took = new ArrayList<>();
         for (ServerPlayer p : w.players()) if (!p.isSpectator() && (fighters.contains(p.getUUID()) && p.distanceToSqr(this) < 200 * 200 || p.distanceToSqr(this) < 48 * 48)) took.add(p);
+        boolean sky = dev.toin.zenith.trial.Trial.sky(w);
+        // Beyond the veil nobody who fought is left out, not even whoever fell a moment before the end.
+        if (sky) for (ServerPlayer p : w.getServer().getPlayerList().getPlayers()) if (p.level() != w && fighters.contains(p.getUUID())) took.add(p);
         for (ServerPlayer p : took) net.minecraft.advancements.CriteriaTriggers.PLAYER_KILLED_ENTITY.trigger(p, this, s);
         if (took.isEmpty() || !ZenithConfig.shareLoot()) {
             dropAllDeathLoot(w, s);
@@ -474,11 +477,26 @@ public abstract class ZBoss extends Monster {
         }
         Vec3 at = position();
         for (ServerPlayer p : took) {
-            setPos(p.position());
+            if (p.level() == w) setPos(p.position());
+            captureDrops(new ArrayList<>());
             dropFromLootTable(s, true);
-            net.minecraft.world.entity.ExperienceOrb.award(w, p.position(), xpReward);
+            for (var i : captureDrops(null)) {
+                if (sky) {
+                    // Nothing may be lost to the void: it goes to the hand.
+                    dev.toin.zenith.trial.Trial.owe(p, i.getItem());
+                    continue;
+                }
+                i.setPos(p.getX(), p.getY() + .3, p.getZ());
+                i.setDeltaMovement(0, .12, 0);
+                i.setTarget(p.getUUID());
+                i.setUnlimitedLifetime();
+                i.setGlowingTag(true);
+                w.addFreshEntity(i);
+            }
+            if (sky) p.giveExperiencePoints(xpReward);
+            else net.minecraft.world.entity.ExperienceOrb.award(w, p.position(), xpReward);
+            setPos(at);
         }
-        setPos(at);
     }
 
     @Override
