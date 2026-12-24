@@ -53,10 +53,15 @@ public final class ZenithClient {
 
     @SubscribeEvent
     static void renderers(EntityRenderersEvent.RegisterRenderers e) {
-        e.<Vesper>registerEntityRenderer(ZenithRegistry.VESPER.get(), c -> new BossRenderer<>(c, "vesper"));
-        e.<Heliarch>registerEntityRenderer(ZenithRegistry.HELIARCH.get(), c -> new BossRenderer<>(c, "heliarch"));
-        e.<Orogath>registerEntityRenderer(ZenithRegistry.OROGATH.get(), c -> new BossRenderer<>(c, "orogath"));
+        ZenithRegistry.BOSSES.forEach((n, t) -> boss(e, t.get(), n));
+        e.registerEntityRenderer(ZenithRegistry.PROP.get(), c -> new PropRenderer<>(c, dev.toin.zenith.entity.ZProp.NAMES));
+        e.registerEntityRenderer(ZenithRegistry.CREW.get(), c -> new PropRenderer<>(c, "crew"));
+        e.registerEntityRenderer(ZenithRegistry.FALLEN.get(), c -> new PropRenderer<>(c, "fallen"));
         e.registerEntityRenderer(ZenithRegistry.BOLT.get(), BoltRenderer::new);
+    }
+
+    private static <T extends ZBoss> void boss(EntityRenderersEvent.RegisterRenderers e, net.minecraft.world.entity.EntityType<T> t, String name) {
+        e.registerEntityRenderer(t, c -> new BossRenderer<>(c, name));
     }
 
     @SubscribeEvent
@@ -67,7 +72,7 @@ public final class ZenithClient {
     private static ZBoss nearest(Minecraft mc) {
         ZBoss best = null;
         double d = 150 * 150;
-        for (Entity x : mc.level.entitiesForRendering()) if (x instanceof ZBoss b) {
+        for (Entity x : mc.level.entitiesForRendering()) if (x instanceof ZBoss b && !b.dormant() && !b.isCopy()) {
             double q = b.distanceToSqr(mc.player);
             if (q < d) {
                 d = q;
@@ -92,7 +97,10 @@ public final class ZenithClient {
         if (mc.level == null || mc.player == null || mc.isPaused()) return;
         if (!mc.level.tickRateManager().runsNormally()) return;
         ZBoss b = nearest(mc);
-        for (Entity x : mc.level.entitiesForRendering()) if (x instanceof ZBoss z) ambient(z);
+        for (Entity x : mc.level.entitiesForRendering()) {
+            if (x instanceof ZBoss z && !z.dormant()) ambient(z);
+            else if (x instanceof dev.toin.zenith.entity.ZBolt o) BoltRenderer.trail(o);
+        }
         FxWorld.tick();
         SkyFx.tick(b);
         BossHud.tick(b);
@@ -124,6 +132,58 @@ public final class ZenithClient {
                 Sparks.add(Sparks.STAR, p, Sparks.ball().scale(.05), .3, Orogath.TEAL, 34).drag(.99);
             }
             if (r.nextInt(3) == 0) Sparks.add(Sparks.ROCK, o.center().add((r.nextDouble() - .5) * 26, r.nextDouble() * 8, (r.nextDouble() - .5) * 12), Vec3.ZERO, .14, 0x55595c, 60).grav(.03).drag(.99).alpha(.99);
+        } else ambientMore(b, r);
+    }
+
+    private static Vec3 around(ZBoss b, java.util.Random r, double w, double h) {
+        return b.position().add((r.nextDouble() - .5) * w, r.nextDouble() * h, (r.nextDouble() - .5) * w);
+    }
+
+    private static void ambientMore(ZBoss b, java.util.Random r) {
+        String n = b.animator.rig.name;
+        int c = b.color();
+        if (b.animator.rig.has("blade_a")) Trails.tick(b);
+        switch (n) {
+            case "maravel" -> {
+                for (int i = 0; i < 3; i++) Sparks.add(Sparks.STREAK, b.bone("s" + (6 + r.nextInt(9))).add(Sparks.ball().scale(1.4)), new Vec3(0, -.1, 0), .07, i == 0 ? 0xffffff : c, 16).grav(.03);
+                double q = r.nextDouble() * Math.TAU;
+                Sparks.add(Sparks.SMOKE, b.position().add(Math.cos(q) * 8, .2, Math.sin(q) * 8), new Vec3(0, .05, 0), .8, 0xd8f2f6, 40).grow(2).alpha(.3);
+            }
+            case "ignaroth" -> {
+                for (int i = 0; i < 3; i++) Sparks.add(i == 0 ? Sparks.FLAME : Sparks.GLOW, around(b, r, 5, 8), new Vec3(0, .08 + r.nextDouble() * .08, 0), i == 0 ? .4 : .12, i == 1 ? 0xffd27a : c, 30).drag(.99);
+                if (b.tickCount % 3 == 0) Sparks.add(Sparks.SMOKE, b.position().add((r.nextDouble() - .5) * 3, 8.4, (r.nextDouble() - .5) * 3), new Vec3(0, .12, 0), .8, 0x2a2220, 50).grow(2.6).alpha(.4);
+                float cold = b.posture();
+                for (int i = 0; i < cold * 5; i++) Sparks.add(Sparks.SMOKE, around(b, r, 5, 8), new Vec3(0, .1, 0), .5, 0xe8f6ff, 30).grow(1.8).alpha(.45);
+            }
+            case "zephyra" -> {
+                for (int i = 0; i < 4; i++) {
+                    double q = b.tickCount * .3 + i * Math.PI / 2, R = 1.6 + r.nextDouble() * 1.6;
+                    Sparks.add(Sparks.STREAK, b.position().add(Math.cos(q) * R, r.nextDouble() * 5, Math.sin(q) * R), new Vec3(-Math.sin(q), .15, Math.cos(q)).scale(.5), .07, i == 0 ? 0xffffff : c, 12);
+                }
+            }
+            case "sylvaris" -> {
+                if (b.tickCount % 2 == 0) Sparks.add(Sparks.SHARD, around(b, r, 9, 11), new Vec3((r.nextDouble() - .5) * .1, -.03, (r.nextDouble() - .5) * .1), .14, r.nextInt(4) == 0 ? 0xffffff : c, 70).drag(.99).grav(.002);
+                Sparks.add(Sparks.GLOW, around(b, r, 22, 4), new Vec3(0, .02, 0), .1, 0xffe08a, 50).drag(1);
+            }
+            case "noctavar" -> {
+                if (b.tickCount % 2 == 0) Sparks.add(Sparks.SHARD, around(b, r, 3.4, 5.4), new Vec3(0, .02, 0), .1, r.nextInt(3) == 0 ? 0xffffff : c, 30).drag(1);
+            }
+            case "kronvael" -> {
+                for (int i = 0; i < 2; i++) Sparks.add(i == 0 ? Sparks.STAR : Sparks.GLOW, around(b, r, 6, 10), new Vec3(0, -.04, 0), .12, i == 0 ? 0xfff0c4 : c, 34).drag(1);
+            }
+            case "mordrake" -> {
+                for (int i = 0; i < 2; i++) Sparks.add(i == 0 ? Sparks.SMOKE : Sparks.GLOW, around(b, r, 2.6, 4), new Vec3(0, .05, 0), i == 0 ? .5 : .12, i == 0 ? 0x2c5a4a : c, 34).grow(i == 0 ? 1.4 : 0).alpha(.5);
+            }
+            case "ismare" -> {
+                for (int i = 0; i < 4; i++) Sparks.add(i % 2 == 0 ? Sparks.STAR : Sparks.GLOW, around(b, r, b.phase() > 1 ? 12 : 6, 9), new Vec3(0, i == 0 ? -.05 : .05, 0), .15, i == 0 ? 0xffffff : c, 40).drag(1);
+            }
+            case "titan" -> {
+                for (int i = 0; i < 5; i++) {
+                    Vec3 p = b.position().add((r.nextDouble() - .5) * 130, r.nextDouble() * 70 - 14, -30 - r.nextDouble() * 60);
+                    Sparks.add(Sparks.STAR, p, new Vec3(0, .06, 0), .5 + r.nextDouble() * .6, i == 0 ? 0xffdf9a : i == 1 ? 0xffffff : c, 60).drag(1);
+                }
+            }
+            default -> {}
         }
     }
 
@@ -136,6 +196,11 @@ public final class ZenithClient {
     @SubscribeEvent
     static void fog(ViewportEvent.ComputeFogColor e) {
         SkyFx.fog(e);
+    }
+
+    @SubscribeEvent
+    static void clear(ViewportEvent.RenderFog e) {
+        SkyFx.clear(e);
     }
 
     @SubscribeEvent

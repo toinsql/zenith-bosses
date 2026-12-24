@@ -10,7 +10,7 @@ import net.minecraft.client.renderer.ShaderInstance;
 import net.neoforged.neoforge.client.event.RegisterShadersEvent;
 
 final class FxShaders {
-    static ShaderInstance spark, beam, slash, decal, shell, astro, blackhole, blackholeGlow, galaxy, sky, blur, bloom, screen;
+    static ShaderInstance spark, beam, slash, decal, shell, astro, blackhole, blackholeGlow, galaxy, sky, sky2, ground, wall, blur, bloom, screen;
 
     private FxShaders() {}
 
@@ -25,6 +25,9 @@ final class FxShaders {
         add(e, "blackhole_glow", s -> blackholeGlow = s);
         add(e, "galaxy", s -> galaxy = s);
         add(e, "sky", s -> sky = s);
+        add(e, "sky2", s -> sky2 = s);
+        add(e, "ground", s -> ground = s);
+        add(e, "wall", s -> wall = s);
         post(e, "blur", s -> blur = s);
         post(e, "bloom", s -> bloom = s);
         post(e, "screen", s -> screen = s);

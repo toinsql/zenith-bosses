@@ -29,6 +29,8 @@ final class BossHud {
     private static int titleAge;
     private static float shown = 1, trail = 1, seen;
     private static ZBoss last;
+    private static Fx hint;
+    private static int hintAge;
 
     private BossHud() {}
 
@@ -37,7 +39,13 @@ final class BossHud {
         titleAge = 0;
     }
 
+    static void hint(Fx f) {
+        hint = f;
+        hintAge = 0;
+    }
+
     static void clear() {
+        hint = null;
         title = null;
         last = null;
         seen = 0;
@@ -45,13 +53,14 @@ final class BossHud {
 
     static void tick(ZBoss b) {
         if (title != null && ++titleAge > title.life()) title = null;
+        if (hint != null && ++hintAge > hint.life()) hint = null;
         if (b != last) {
             if (b != null) {
                 last = b;
                 shown = trail = b.barProgress();
             }
         }
-        boolean on = b != null && !b.animator.clip().equals("spawn");
+        boolean on = b != null && !b.rising();
         seen = Math.clamp(seen + (on ? .06F : -.05F), 0, 1);
         if (last != null) {
             float now = last.animator.clip().equals("death") || last.isRemoved() ? 0 : last.barProgress();
@@ -65,7 +74,10 @@ final class BossHud {
         Minecraft mc = Minecraft.getInstance();
         if (mc.options.hideGui || mc.level == null) return;
         if (ZenithConfig.bar() && last != null && seen > .01F) bar(g, mc.font);
-        if (title != null) card(g, mc.font, titleAge + d.getGameTimeDeltaPartialTick(false));
+        float pt = d.getGameTimeDeltaPartialTick(false);
+        if (FxWorld.tint != null) tint(g, FxWorld.tintAge + pt);
+        if (title != null) card(g, mc.font, titleAge + pt);
+        else if (hint != null) riddle(g, mc.font, hintAge + pt);
         if (ClientPlay.showStamina > 0) ring(g);
     }
 
@@ -94,7 +106,16 @@ final class BossHud {
             }
         } else {
             int pw = (int) ((in - 60) * last.posture()), px = g.guiWidth() / 2;
-            if (pw > 0) g.fill(px - pw / 2, by + 11, px + pw / 2 + 1, by + 13, fade(last.posture() > .75F ? 0xff7a3c : 0xf2c14e, a));
+            if (pw > 0) g.fill(px - pw / 2, by + 11, px + pw / 2 + 1, by + 13, fade(last.posture() > .75F && last.postureColor() == 0xf2c14e ? 0xff7a3c : last.postureColor(), a));
+        }
+        boolean goddess = last.animator.rig.name.equals("ismare") || last.animator.rig.name.equals("titan");
+        if (goddess) for (int i = 0; i < 4; i++) {
+            // One diamond for each of her forms; the ones behind her are spent.
+            int cx = bx + in - 34 + i * 10, cy = y - 3, col = i + 1 < last.phase() ? 0x3a3a48 : i + 1 == last.phase() ? 0xffffff : c;
+            for (int k = 0; k < 3; k++) {
+                g.fill(cx - k, cy - 2 + k, cx + k + 1, cy - 1 + k, fade(col, a));
+                g.fill(cx - k, cy + 2 - k, cx + k + 1, cy + 3 - k, fade(col, a));
+            }
         }
         RenderSystem.enableBlend();
         g.setColor(1, 1, 1, a);
@@ -134,6 +155,39 @@ final class BossHud {
             int lw = (int) (Math.min(1, t / 30) * 110);
             g.fill(cx - lw, cy + 9, cx + lw, cy + 10, fade(color, a * .8F));
         }
+    }
+
+    /** Name and riddle of a sleeping place. */
+    private static void riddle(GuiGraphics g, Font font, float t) {
+        float a = Math.clamp(Math.min(t / 16, (hint.life() - t) / 26), 0, 1);
+        if (a <= .02F) return;
+        String n = dev.toin.zenith.shrine.Sites.NAMES.get(Math.clamp((int) hint.q(), 0, 10));
+        Component place = Component.translatable("shrine.zenith.place." + n), line = Component.translatable(hint.p() > 0 ? "shrine.zenith.quiet" : "shrine.zenith.hint." + n);
+        int cx = g.guiWidth() / 2, cy = g.guiHeight() / 4, c = Effect.shade(hint.color(), 1.3), w = (int) (Math.min(1, t / 24) * 90);
+        g.fillGradient(cx - 170, cy - 26, cx + 170, cy, fade(0, 0), fade(0, a * .5F));
+        g.fillGradient(cx - 170, cy, cx + 170, cy + 28, fade(0, a * .5F), fade(0, 0));
+        var ps = g.pose();
+        ps.pushPose();
+        ps.translate(cx, cy - 14, 0);
+        ps.scale(1.5F, 1.5F, 1);
+        g.drawString(font, place, -font.width(place) / 2, 0, fade(c, a), true);
+        ps.popPose();
+        g.fill(cx - w, cy + 2, cx + w, cy + 3, fade(c, a * .8F));
+        int yy = cy + 8;
+        for (var l : font.split(line, 300)) {
+            g.drawString(font, l, cx - font.width(l) / 2, yy, fade(0xe6dfcf, a), true);
+            yy += 10;
+        }
+    }
+
+    private static void tint(GuiGraphics g, float t) {
+        Fx f = FxWorld.tint;
+        float a = Math.clamp(Math.min(t / 10, (f.life() - t) / 12), 0, 1) * f.p();
+        if (a <= .01F) return;
+        int w = g.guiWidth(), h = g.guiHeight();
+        g.fillGradient(0, 0, w, h / 3, fade(f.color(), a * .55F), fade(f.color(), a * .12F));
+        g.fill(0, h / 3, w, h * 2 / 3, fade(f.color(), a * .12F));
+        g.fillGradient(0, h * 2 / 3, w, h, fade(f.color(), a * .12F), fade(f.color(), a * .55F));
     }
 
     /** Ring around the crosshair, as in the games that this fight salutes. */

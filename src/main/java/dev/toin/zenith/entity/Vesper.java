@@ -63,10 +63,10 @@ public class Vesper extends ZBoss {
         return bag.isEmpty() ? null : bag.get(random.nextInt(bag.size()));
     }
 
-    private void add(List<String> bag, String a, int w) {
-        if (a.equals(last) && !a.equals("combo")) return;
-        if (a.equals(last2)) w = Math.max(1, w / 2);
-        for (int i = 0; i < w; i++) bag.add(a);
+    @Override
+    protected void add(List<String> bag, String a, int w) {
+        if (a.equals("combo") && last.equals(a)) last = "";
+        super.add(bag, a, w);
     }
 
     @Override
@@ -425,10 +425,6 @@ public class Vesper extends ZBoss {
             p.setDeltaMovement(v.x, v.y, v.z);
             if (p instanceof Player) p.hurtMarked = true;
         }
-    }
-
-    private List<LivingEntity> prey(double range) {
-        return level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(range, 40, range), e -> foe(e) && e instanceof Player || e == getTarget());
     }
 
     private void burst(double speed, int n) {

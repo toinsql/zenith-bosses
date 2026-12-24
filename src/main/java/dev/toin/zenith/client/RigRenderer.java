@@ -59,7 +59,7 @@ final class RigRenderer {
     }
 
     /** Boxes with the given flag, in world space, for the effect shaders. */
-    static void solid(Pen pen, Rig rig, Matrix4f[] pose, Vec3 at, float yaw, int need, int rgb, double a) {
-        walk(rig, root(yaw), pose, need, 0, b -> false, (x, y, z, u, v, nx, ny, nz, fu, fv) -> pen.v(at.x + x, at.y + y, at.z + z, fu, fv, rgb, a));
+    static void solid(Pen pen, Rig rig, Matrix4f[] pose, Vec3 at, Matrix4f root, int need, int rgb, double a) {
+        walk(rig, root, pose, need, 0, b -> false, (x, y, z, u, v, nx, ny, nz, fu, fv) -> pen.v(at.x + x, at.y + y, at.z + z, fu, fv, rgb, a));
     }
 }

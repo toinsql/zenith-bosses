@@ -3,9 +3,8 @@ package dev.toin.zenith.client;
 import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
 import dev.toin.zenith.ZenithConfig;
-import dev.toin.zenith.entity.Heliarch;
-import dev.toin.zenith.entity.Vesper;
 import dev.toin.zenith.entity.ZBoss;
+import dev.toin.zenith.trial.Trial;
 import net.minecraft.client.Minecraft;
 import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
@@ -15,8 +14,9 @@ import net.neoforged.neoforge.client.event.ViewportEvent;
 /** The sky of the running fight, with fog and daylight to match. */
 public final class SkyFx {
     private static final Vec3 SUN = new Vec3(.28, .56, .78).normalize();
-    private static final float[] DAY = {.20F, .74F, .55F, .06F};
-    private static final float[][] FOG = {{.10F, .05F, .19F}, {.80F, .40F, .14F}, {.20F, .30F, .32F}, {.03F, .012F, .006F}};
+    private static final float[] DAY = {.20F, .74F, .55F, .06F, .46F, .42F, .56F, .62F, .60F, .60F, .34F, .72F, .50F, .30F, .24F};
+    private static final float[][] FOG = {{.10F, .05F, .19F}, {.80F, .40F, .14F}, {.20F, .30F, .32F}, {.03F, .012F, .006F}, {.07F, .20F, .24F}, {.24F, .07F, .03F}, {.20F, .28F, .36F}, {.36F, .16F, .24F}, {.16F, .20F, .28F}, {.26F, .19F, .09F}, {.05F, .16F, .13F}, {.62F, .46F, .24F}, {.10F, .30F, .42F}, {.12F, .05F, .20F}, {.02F, .025F, .07F}};
+    private static final int VEIL = 13, COSMOS = 14;
     private static int mode, before;
     private static float fade, old, turn = 1, oldTurn = 1;
 
@@ -25,8 +25,14 @@ public final class SkyFx {
     static void tick(ZBoss boss) {
         old = fade;
         oldTurn = turn;
-        int want = boss instanceof Vesper ? 0 : boss instanceof Heliarch h ? (h.flags() & 2) != 0 ? 3 : 1 : 2;
-        boolean on = boss != null && ZenithConfig.sky() && Minecraft.getInstance().level.dimensionType().hasSkyLight();
+        var level = Minecraft.getInstance().level;
+        int above = level.dimension() == Trial.VEIL ? VEIL : level.dimension() == Trial.COSMOS ? COSMOS : -1, want = above >= 0 ? above : boss == null ? mode : of(boss);
+        boolean on = above >= 0 || boss != null && ZenithConfig.sky() && level.dimensionType().hasSkyLight();
+        if (above >= 0 && fade <= 0) {
+            // These skies are always there.
+            mode = above;
+            fade = old = 1;
+        }
         turn = Math.min(1, turn + .045F);
         if (on && want != mode && turn >= 1) {
             before = mode;
@@ -34,6 +40,31 @@ public final class SkyFx {
             turn = oldTurn = fade <= 0 ? 1 : 0;
         }
         fade = on ? Math.min(1, fade + .02F) : Math.max(0, fade - .025F);
+    }
+
+    private static int of(ZBoss b) {
+        return switch (b.animator.rig.name) {
+            case "vesper" -> 0;
+            case "heliarch" -> (b.flags() & 2) != 0 ? 3 : 1;
+            case "orogath" -> 2;
+            case "maravel" -> 4;
+            case "ignaroth" -> 5;
+            case "zephyra" -> 6;
+            case "sylvaris" -> 7;
+            case "noctavar" -> 8;
+            case "kronvael" -> 9;
+            case "mordrake" -> 10;
+            case "ismare" -> b.phase() == 1 ? 11 : b.phase() == 2 ? 12 : VEIL;
+            default -> COSMOS;
+        };
+    }
+
+    /** The clear air of the two skies: nothing fades before the edge of the world. */
+    static void clear(ViewportEvent.RenderFog e) {
+        if (mode != VEIL && mode != COSMOS || fade() < .5F) return;
+        e.setNearPlaneDistance(mode == COSMOS ? 420 : 120);
+        e.setFarPlaneDistance(mode == COSMOS ? 640 : 320);
+        e.setCanceled(true);
     }
 
     static void reset() {
@@ -81,7 +112,7 @@ public final class SkyFx {
         RenderSystem.disableCull();
         RenderSystem.enableBlend();
         RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ZERO, GlStateManager.DestFactor.ONE);
-        FxShaders.sky.safeGetUniform("Dir").set((float) SUN.x, (float) SUN.y, (float) SUN.z);
+        for (var s : new net.minecraft.client.renderer.ShaderInstance[] {FxShaders.sky, FxShaders.sky2}) s.safeGetUniform("Dir").set((float) SUN.x, (float) SUN.y, (float) SUN.z);
         float k = turn();
         if (k < 1) box(p, before, f);
         box(p, mode, f * k);
@@ -95,7 +126,7 @@ public final class SkyFx {
     }
 
     private static void box(Pen p, int mode, float fade) {
-        p.begin(FxShaders.sky, mode, fade, 0, 0);
+        p.begin(mode < 4 ? FxShaders.sky : FxShaders.sky2, mode < 4 ? mode : mode - 4, fade, 0, 0);
         double s = 60;
         for (int face = 0; face < 6; face++) {
             Vec3 n = switch (face) {

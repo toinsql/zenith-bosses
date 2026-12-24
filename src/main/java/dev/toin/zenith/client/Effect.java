@@ -13,7 +13,7 @@ final class Effect {
     final Fx f;
     final double seed = Sparks.RND.nextDouble() * 50;
     int age;
-    private Ground ground;
+    Ground ground;
     private Matrix4f[] ghost;
     private float ghostYaw;
     private dev.toin.zenith.rig.Rig ghostRig;
@@ -23,6 +23,7 @@ final class Effect {
         double pad = switch (f.kind()) {
             case WARN_CIRCLE, WARN_CONE, CRACK -> f.p() * 1.02;
             case SHOCK -> f.p() * 1.08;
+            case GROUND -> f.b().equals(Vec3.ZERO) && f.life() > 22 ? f.p() * 1.01 : 0;
             default -> 0;
         };
         if (pad > 0) ground = new Ground(f.a(), pad);
@@ -49,10 +50,20 @@ final class Effect {
     }
 
     private Vec3 origin(float partial) {
+        String n = Minecraft.getInstance().level != null && Minecraft.getInstance().level.getEntity(f.entity()) instanceof ZBoss b ? b.animator.rig.name : "";
+        return switch (n) {
+            case "heliarch" -> origin(partial, 0, 1.5F, 1.6F);
+            case "orogath" -> origin(partial, 0, 4.2F, 5.6F);
+            case "maravel" -> origin(partial, 0, 1, 4.4F);
+            default -> origin(partial, 0, 0, 0);
+        };
+    }
+
+    Vec3 origin(float partial, float ox, float oy, float oz) {
         var l = Minecraft.getInstance().level;
         if (l != null && l.getEntity(f.entity()) instanceof ZBoss b) {
             Matrix4f[] m = b.animator.pose(b.tickCount - 1 + partial, null);
-            Vector3f v = m[(int) f.q()].transformPosition(b instanceof Heliarch ? new Vector3f(0, 1.5F, 1.6F) : new Vector3f(0, 4.2F, 5.6F));
+            Vector3f v = m[(int) f.q()].transformPosition(new Vector3f(ox, oy, oz));
             double r = Math.toRadians(-net.minecraft.util.Mth.rotLerp(partial, b.yRotO, b.getYRot())), c = Math.cos(r), s = Math.sin(r);
             Vec3 p = b.getPosition(partial);
             return new Vec3(p.x + v.x * c + v.z * s, p.y + v.y, p.z - v.x * s + v.z * c);
@@ -131,7 +142,7 @@ final class Effect {
                 double q = r.nextDouble() * Math.TAU;
                 Sparks.add(Sparks.STAR, p.add(Math.cos(q) * f.p(), .2, Math.sin(q) * f.p()), new Vec3(0, .12, 0), .18, col, 24).drag(1);
             }
-            default -> {}
+            default -> Wonders.tick(f, age);
         }
         age++;
     }
@@ -188,7 +199,7 @@ final class Effect {
 
     // ---- drawing ----
     void draw(Pen p) {
-        double t = age - 1 + p.partial, life = f.life();
+        double t = age - 1 + p.partial, life = f.ticks();
         if (t < 0) t = 0;
         double k = Math.clamp(t / life, 0, 1);
         int c = f.color();
@@ -351,11 +362,11 @@ final class Effect {
             }
             case AFTERIMAGE -> {
                 if (ghost == null) return;
-                p.begin(FxShaders.galaxy, 1.1, 0, 0, 0);
-                RigRenderer.solid(p, ghostRig, ghost, a, ghostYaw, 0, c, .55 * (1 - k));
+                p.begin(FxShaders.galaxy, 1.1, ghostRig.material, 0, 0);
+                RigRenderer.solid(p, ghostRig, ghost, a, RigRenderer.root(ghostYaw), 0, c, .55 * (1 - k));
                 p.end();
             }
-            default -> {}
+            default -> Wonders.draw(this, p, t, life, k, seed);
         }
     }
 

@@ -2,11 +2,23 @@ package dev.toin.zenith;
 
 import com.mojang.logging.LogUtils;
 import dev.toin.zenith.entity.Heliarch;
+import dev.toin.zenith.entity.Ignaroth;
+import dev.toin.zenith.entity.Ismare;
+import dev.toin.zenith.entity.Kronvael;
+import dev.toin.zenith.entity.Maravel;
+import dev.toin.zenith.entity.Minion;
+import dev.toin.zenith.entity.Mordrake;
+import dev.toin.zenith.entity.Noctavar;
 import dev.toin.zenith.entity.Orogath;
+import dev.toin.zenith.entity.Sylvaris;
+import dev.toin.zenith.entity.Titan;
 import dev.toin.zenith.entity.Vesper;
 import dev.toin.zenith.entity.ZBoss;
+import dev.toin.zenith.entity.Zephyra;
 import dev.toin.zenith.net.DodgePayload;
 import dev.toin.zenith.net.Fx;
+import dev.toin.zenith.item.Relic;
+import dev.toin.zenith.trial.Trial;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -43,6 +55,11 @@ public final class Zenith {
         NeoForge.EVENT_BUS.addListener(Zenith::incoming);
         NeoForge.EVENT_BUS.addListener(Zenith::fall);
         NeoForge.EVENT_BUS.addListener(ZenithCommands::register);
+        NeoForge.EVENT_BUS.addListener(ZenithCommands::tick);
+        NeoForge.EVENT_BUS.addListener(Trial::tick);
+        NeoForge.EVENT_BUS.addListener(Trial::changed);
+        NeoForge.EVENT_BUS.addListener(Relic::remember);
+        NeoForge.EVENT_BUS.addListener(Zenith::destroy);
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> dev.toin.zenith.entity.Orogath.LOADED.removeIf(o -> !o.level().isClientSide));
     }
 
@@ -54,6 +71,17 @@ public final class Zenith {
         e.put(ZenithRegistry.VESPER.get(), Vesper.attributes().build());
         e.put(ZenithRegistry.HELIARCH.get(), Heliarch.attributes().build());
         e.put(ZenithRegistry.OROGATH.get(), Orogath.attributes().build());
+        e.put(ZenithRegistry.MARAVEL.get(), Maravel.attributes().build());
+        e.put(ZenithRegistry.IGNAROTH.get(), Ignaroth.attributes().build());
+        e.put(ZenithRegistry.ZEPHYRA.get(), Zephyra.attributes().build());
+        e.put(ZenithRegistry.SYLVARIS.get(), Sylvaris.attributes().build());
+        e.put(ZenithRegistry.NOCTAVAR.get(), Noctavar.attributes().build());
+        e.put(ZenithRegistry.KRONVAEL.get(), Kronvael.attributes().build());
+        e.put(ZenithRegistry.MORDRAKE.get(), Mordrake.attributes().build());
+        e.put(ZenithRegistry.ISMARE.get(), Ismare.attributes().build());
+        e.put(ZenithRegistry.TITAN.get(), Titan.attributes().build());
+        e.put(ZenithRegistry.CREW.get(), Minion.attributes().build());
+        e.put(ZenithRegistry.FALLEN.get(), Minion.attributes().build());
     }
 
     private static void payloads(RegisterPayloadHandlersEvent e) {
@@ -85,7 +113,20 @@ public final class Zenith {
         p.level().playSound(null, p.getX(), p.getY(), p.getZ(), ZenithSounds.DODGE.get(), p.getSoundSource(), .8F, 1);
     }
 
+    private static boolean ally(net.minecraft.world.entity.Entity e) {
+        return e instanceof net.minecraft.world.entity.boss.enderdragon.EnderDragon && e.getTags().contains(Ismare.ALLY);
+    }
+
+    /** The dragon that serves the goddess leaves the arena whole. */
+    private static void destroy(net.neoforged.neoforge.event.entity.living.LivingDestroyBlockEvent e) {
+        if (ally(e.getEntity())) e.setCanceled(true);
+    }
+
     private static void incoming(LivingIncomingDamageEvent e) {
+        if (ally(e.getEntity()) && e.getSource().getEntity() instanceof Player) {
+            if (bossNear(e.getEntity().level(), new Vec3(0, Trial.FLOOR, 0), 200) instanceof Ismare i) i.share(e.getAmount());
+            return;
+        }
         if (!(e.getEntity() instanceof Player p) || !(e.getSource().getEntity() instanceof ZBoss)) return;
         Long t = DODGING.get(p.getUUID());
         if (t != null && p.level().getGameTime() - t <= DODGE_TICKS) e.setCanceled(true);

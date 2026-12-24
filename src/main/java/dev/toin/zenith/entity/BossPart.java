@@ -15,6 +15,8 @@ public class BossPart extends PartEntity<ZBoss> {
     public final int index;
     private final EntityDimensions size;
     public boolean active = true;
+    /** Offset of the middle of the box in the space of its bone. */
+    public final org.joml.Vector3f off = new org.joml.Vector3f();
 
     public BossPart(ZBoss parent, int index, String bone, float w, float h) {
         super(parent);

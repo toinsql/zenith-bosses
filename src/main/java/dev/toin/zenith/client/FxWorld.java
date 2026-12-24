@@ -41,6 +41,8 @@ public final class FxWorld {
     private static boolean broken;
     static float flash, flashDecay, ripple = 2, rippleStrength;
     static int flashColor = 0xffffff;
+    static Fx tint;
+    static int tintAge;
 
     private record Glow(Rig rig, Matrix4f root, Matrix4f[] pose, ResourceLocation tex, IntPredicate hidden, float power) {}
 
@@ -65,6 +67,12 @@ public final class FxWorld {
             }
             case SHAKE -> ClientPlay.shake(f);
             case INTRO, FELLED -> BossHud.title(f);
+            case HINT -> BossHud.hint(f);
+            case TINT -> {
+                tint = f;
+                tintAge = 0;
+            }
+            case PETALS, FLAMES -> Wonders.burst(f);
             case BURST, DUST, ROCKS, SMOKE -> Effect.burst(f);
             case AFTERIMAGE -> {
                 Effect.burst(f);
@@ -80,9 +88,10 @@ public final class FxWorld {
         for (int i = 0; i < LIST.size(); i++) {
             Effect e = LIST.get(i);
             e.tick();
-            if (e.age > e.f.life() + 1) LIST.remove(i--);
+            if (e.age > e.f.ticks() + 1) LIST.remove(i--);
         }
         Sparks.tick();
+        if (tint != null && ++tintAge > tint.life()) tint = null;
         flash = Math.max(0, flash - flashDecay);
         if (ripple < 2) ripple += .075F;
     }
@@ -92,6 +101,7 @@ public final class FxWorld {
         Sparks.clear();
         flash = 0;
         ripple = 2;
+        tint = null;
     }
 
     static void late(Consumer<Pen> c) {
@@ -189,12 +199,13 @@ public final class FxWorld {
             state();
         }
         // Ground marks first, then light, so that telegraphs never cover the attack itself.
-        for (int pass = 0; pass < 2; pass++) for (Effect x : LIST) {
-            boolean flat = switch (x.f.kind()) {
-                case WARN_CIRCLE, WARN_CONE, WARN_LINE, CRACK, SHOCK, SEAL -> true;
-                default -> false;
+        for (int pass = 0; pass < 3; pass++) for (Effect x : LIST) {
+            int at = switch (x.f.kind()) {
+                case WARN_CIRCLE, WARN_CONE, WARN_LINE, CRACK, SHOCK, SEAL -> 1;
+                case GROUND -> 0;
+                default -> 2;
             };
-            if (flat == (pass == 0)) x.draw(pen);
+            if (at == pass) x.draw(pen);
         }
         Sparks.draw(pen);
     }

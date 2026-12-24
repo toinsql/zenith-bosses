@@ -58,6 +58,13 @@ public abstract class ZBoss extends Monster {
     protected String last = "", last2 = "";
     protected boolean dying;
     private int lonely;
+    /** Asleep at its own place until someone performs the rite. */
+    protected static final int DORMANT = 1 << 20;
+    /** Centre of the arena, and the shrine that called it, or null. */
+    protected Vec3 home;
+    protected BlockPos shrine;
+    /** Everyone who fought, for the spoils. */
+    protected final java.util.Set<java.util.UUID> fighters = new java.util.HashSet<>();
     private Matrix4f[] scratch;
 
     private static final class Task {
@@ -101,11 +108,16 @@ public abstract class ZBoss extends Monster {
         }
     }
 
-    public final void play(String clip) {
+    public void play(String clip) {
         int i = animator.rig.clip(clip);
         serial = serial + 1 & 255;
         animator.play(i, tickCount, 0);
         entityData.set(CLIP, level().getGameTime() << 16 | (long) serial << 8 | i);
+    }
+
+    /** Whether this clip, or the form of it that suits the phase, is running. */
+    protected boolean playing(String clip) {
+        return animator.clip().equals(clip);
     }
 
     public int phase() {
@@ -128,6 +140,41 @@ public abstract class ZBoss extends Monster {
         entityData.set(FLAGS, on ? flags() | bit : flags() & ~bit);
     }
 
+    public boolean dormant() {
+        return (flags() & DORMANT) != 0;
+    }
+
+    /** Puts the boss to sleep at its shrine. */
+    public void sleep(BlockPos shrine) {
+        this.shrine = shrine;
+        home = position();
+        flag(DORMANT, true);
+        play(hasClip("sleep") ? "sleep" : "spawn");
+    }
+
+    /** Entrance clip: the way out of the sleep, or the usual one. */
+    private String entrance() {
+        return dormant() && hasClip("wake") ? "wake" : "spawn";
+    }
+
+    /** A reflection of the real one: no bar, no spoils. */
+    public boolean isCopy() {
+        return false;
+    }
+
+    public boolean rising() {
+        return "spawn".equals(attack) || "wake".equals(attack);
+    }
+
+    /** Someone struck or touched the sleeper. */
+    protected void stirred(Player p, boolean struck) {
+        if (shrine != null && level().getBlockEntity(shrine) instanceof dev.toin.zenith.shrine.ShrineEntity e) e.stirred(this, p, struck);
+    }
+
+    public Vec3 home() {
+        return home == null ? position() : home;
+    }
+
     // ---- contract ----
     /** Picks the next clip to use as an attack, or null to wait. */
     protected abstract String choose(LivingEntity target, double dist);
@@ -143,6 +190,11 @@ public abstract class ZBoss extends Monster {
 
     public abstract int color();
 
+    /** Colour of the small bar under the health. */
+    public int postureColor() {
+        return 0xf2c14e;
+    }
+
     /** 0 to 1, for the bar on the screen. */
     public float barProgress() {
         return getHealth() / getMaxHealth();
@@ -150,6 +202,11 @@ public abstract class ZBoss extends Monster {
 
     protected int restTime() {
         return phase() >= 2 ? 10 + random.nextInt(12) : 20 + random.nextInt(18);
+    }
+
+    /** Most of the health that one hit can take. */
+    protected float hitCap() {
+        return .08F;
     }
 
     protected float staggerLength() {
@@ -166,15 +223,37 @@ public abstract class ZBoss extends Monster {
 
     /** Called once, right after the entity is placed by an item, an egg or a command. */
     public void awaken() {
-        begin("spawn");
+        String in = entrance();
+        flag(DORMANT, false);
+        if (home == null) home = position();
+        scaleParty();
+        begin(in);
         LivingEntity t = getTarget();
         if (t == null) t = findTarget();
         if (t != null) {
             setTarget(t);
-            setYRot(yawTo(t.position()));
+            if (in.equals("spawn") && turnsOnSpawn()) setYRot(yawTo(t.position()));
         }
+        dev.toin.zenith.api.BossEvent.post(this, dev.toin.zenith.api.BossEvent.Moment.AWAKEN);
         fx(Fx.Kind.INTRO, position(), Vec3.ZERO, 0, 0, color(), 130);
     }
+
+    protected boolean turnsOnSpawn() {
+        return true;
+    }
+
+    /** More health for each player beyond the first. */
+    private void scaleParty() {
+        int n = 0;
+        for (Player p : level().players()) if (!p.isSpectator() && !p.isCreative() && p.distanceToSqr(this) < 80 * 80) n++;
+        var a = getAttribute(Attributes.MAX_HEALTH);
+        if (a == null || n < 2) return;
+        a.setBaseValue(a.getBaseValue() * (1 + ZenithConfig.party() * (Math.min(n, 12) - 1)));
+        setHealth(getMaxHealth());
+        onParty(n);
+    }
+
+    protected void onParty(int players) {}
 
     protected void begin(String a) {
         attack = a;
@@ -183,7 +262,7 @@ public abstract class ZBoss extends Monster {
     }
 
     protected void endAttack() {
-        if (!"spawn".equals(attack) && !"stagger".equals(attack)) {
+        if (!rising() && !"stagger".equals(attack)) {
             last2 = last;
             last = attack == null ? "" : attack;
         }
@@ -222,7 +301,12 @@ public abstract class ZBoss extends Monster {
             Task t = tasks.get(i);
             if (!t.run.test(t.age++)) tasks.remove(i--);
         }
-        if (isNoAi()) return;
+        if (shrine != null && tickCount % 40 == 0 && level().isLoaded(shrine) && !(level().getBlockEntity(shrine) instanceof dev.toin.zenith.shrine.ShrineEntity e && e.owns(this))) {
+            // Its place called another one, or is gone.
+            discard();
+            return;
+        }
+        if (isNoAi() || dormant()) return;
         LivingEntity target = getTarget();
         if (target == null || !target.isAlive() || target.distanceTo(this) > 110 || tickCount % 60 == 0 || target instanceof Player p && (p.isCreative() || p.isSpectator())) {
             LivingEntity n = findTarget();
@@ -231,8 +315,15 @@ public abstract class ZBoss extends Monster {
         if (target == null) {
             // Nobody left to fight: rest and recover, so that a wipe restarts the encounter.
             if (++lonely == 200 && !dying) {
+                if (shrine != null) {
+                    // Nobody is left: the rite can be done again.
+                    if (level().getBlockEntity(shrine) instanceof dev.toin.zenith.shrine.ShrineEntity e) e.abandoned();
+                    fx(Fx.Kind.BURST, center(), Vec3.ZERO, 60, 1, color(), 40);
+                    discard();
+                    return;
+                }
                 heal(getMaxHealth());
-                setPhase(1);
+                setPhase(firstPhase());
                 onReset();
             }
         } else lonely = 0;
@@ -248,13 +339,14 @@ public abstract class ZBoss extends Monster {
             return;
         }
         if (target == null) {
-            if (!animator.clip().equals("idle")) play("idle");
+            if (!playing("idle")) play("idle");
             return;
         }
         double dist = Math.sqrt(horizontal(target.position()));
         if (phase() == 1 && barProgress() < phaseThreshold() && hasClip("ascend")) {
             setPhase(2);
             onPhase(2);
+            dev.toin.zenith.api.BossEvent.post(this, dev.toin.zenith.api.BossEvent.Moment.PHASE);
             begin("ascend");
             return;
         }
@@ -267,6 +359,10 @@ public abstract class ZBoss extends Monster {
             }
         }
         roam(target, dist);
+    }
+
+    protected int firstPhase() {
+        return 1;
     }
 
     protected float phaseThreshold() {
@@ -292,6 +388,10 @@ public abstract class ZBoss extends Monster {
         });
     }
 
+    protected void clearLoose() {
+        tasks.removeIf(t -> !t.keep);
+    }
+
     protected void clearTasks() {
         tasks.clear();
     }
@@ -300,13 +400,25 @@ public abstract class ZBoss extends Monster {
     @Override
     public boolean hurt(DamageSource src, float amount) {
         if (src.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return super.hurt(src, amount);
-        if (dying || "spawn".equals(attack) || "ascend".equals(attack)) return false;
+        if (dormant()) {
+            if (src.getEntity() instanceof Player p && !level().isClientSide) stirred(p, true);
+            return false;
+        }
+        if (dying || rising() || "ascend".equals(attack)) return false;
+        if (src.getEntity() instanceof Player p) fighters.add(p.getUUID());
         if (src.is(DamageTypeTags.IS_FALL) || src.is(DamageTypeTags.IS_DROWNING) || src.getEntity() instanceof ZBoss) return false;
         boolean down = "stagger".equals(attack);
         if (down) amount *= 1.5F;
-        boolean hit = super.hurt(src, Math.min(amount, getMaxHealth() * .08F));
+        boolean hit = super.hurt(src, Math.min(amount, getMaxHealth() * hitCap()));
         if (hit && !level().isClientSide && !down && maxPosture() > 0) addPosture(amount / maxPosture());
         return hit;
+    }
+
+    @Override
+    protected net.minecraft.world.InteractionResult mobInteract(Player p, net.minecraft.world.InteractionHand hand) {
+        if (!dormant()) return super.mobInteract(p, hand);
+        if (hand == net.minecraft.world.InteractionHand.MAIN_HAND && !level().isClientSide) stirred(p, false);
+        return net.minecraft.world.InteractionResult.sidedSuccess(level().isClientSide);
     }
 
     protected void addPosture(float v) {
@@ -334,19 +446,39 @@ public abstract class ZBoss extends Monster {
         onDying();
     }
 
-    private DamageSource killer;
+    protected DamageSource killer;
 
     protected void onDying() {}
 
-    private void vanish() {
+    protected void vanish() {
+        dev.toin.zenith.api.BossEvent.post(this, dev.toin.zenith.api.BossEvent.Moment.DEFEATED);
         fx(Fx.Kind.FELLED, position(), Vec3.ZERO, 0, 0, color(), 150);
         fx(Fx.Kind.BURST, center(), Vec3.ZERO, 160, 1.8, color(), 60);
         fx(Fx.Kind.NOVA, center(), Vec3.ZERO, 18, 0, color(), 26);
         fx(Fx.Kind.SHAKE, position(), Vec3.ZERO, 1.6, 90, 0, 24);
         sound(ZenithSounds.FELLED.get(), 6, 1);
         DamageSource s = killer == null ? damageSources().genericKill() : killer;
-        if (level() instanceof ServerLevel) dropAllDeathLoot((ServerLevel) level(), s);
+        if (level() instanceof ServerLevel w) spoils(w, s);
         discard();
+    }
+
+    /** Every player who took part gets a share of the loot at their feet. */
+    protected void spoils(ServerLevel w, DamageSource s) {
+        if (shrine != null && w.getBlockEntity(shrine) instanceof dev.toin.zenith.shrine.ShrineEntity e) e.defeated();
+        List<ServerPlayer> took = new ArrayList<>();
+        for (ServerPlayer p : w.players()) if (!p.isSpectator() && (fighters.contains(p.getUUID()) && p.distanceToSqr(this) < 200 * 200 || p.distanceToSqr(this) < 48 * 48)) took.add(p);
+        for (ServerPlayer p : took) net.minecraft.advancements.CriteriaTriggers.PLAYER_KILLED_ENTITY.trigger(p, this, s);
+        if (took.size() < 2 || !ZenithConfig.shareLoot()) {
+            dropAllDeathLoot(w, s);
+            return;
+        }
+        Vec3 at = position();
+        for (ServerPlayer p : took) {
+            setPos(p.position());
+            dropFromLootTable(s, true);
+            net.minecraft.world.entity.ExperienceOrb.award(w, p.position(), xpReward);
+        }
+        setPos(at);
     }
 
     @Override
@@ -419,6 +551,155 @@ public abstract class ZBoss extends Monster {
             }
             return t < life;
         });
+    }
+
+    /** A crystal, an hourglass or another piece of the fight was destroyed. */
+    protected void propBroken(ZProp p) {}
+
+    /** An orb came back. */
+    protected void orbBack(ZBolt orb) {
+        orb.discard();
+    }
+
+    protected void minionFell(Minion m, DamageSource s) {}
+
+    protected ZProp prop(int kind, Vec3 at, float hp) {
+        ZProp p = new ZProp(dev.toin.zenith.ZenithRegistry.PROP.get(), level()).setup(this, kind, hp);
+        p.setPos(at);
+        level().addFreshEntity(p);
+        return p;
+    }
+
+    protected Minion minion(int kind, Vec3 at) {
+        Minion m = (kind == 0 ? dev.toin.zenith.ZenithRegistry.CREW : dev.toin.zenith.ZenithRegistry.FALLEN).get().create(level());
+        if (m == null) return null;
+        m.serve(this);
+        m.moveTo(at.x, at.y, at.z, random.nextFloat() * 360, 0);
+        level().addFreshEntity(m);
+        fx(Fx.Kind.BURST, at.add(0, 1, 0), Vec3.ZERO, 26, .7, m.color(), 26);
+        return m;
+    }
+
+    // ---- shared moves ----
+    /** Adds an attack to the bag, never twice in a row. */
+    protected void add(List<String> bag, String a, int w) {
+        if (a.equals(last)) return;
+        if (a.equals(last2)) w = Math.max(1, w / 2);
+        for (int i = 0; i < w; i++) bag.add(a);
+    }
+
+    protected String draw(List<String> bag) {
+        return bag.isEmpty() ? null : bag.get(random.nextInt(bag.size()));
+    }
+
+    /** Players in range, and the current target if it is something else. */
+    protected List<LivingEntity> prey(double range) {
+        return level().getEntitiesOfClass(LivingEntity.class, new AABB(position(), position()).inflate(range, 60, range), e -> foe(e) && e instanceof Player || e == getTarget() && foe(e));
+    }
+
+    protected void crush(Vec3 c, double r, float dmg, double wave, int dust) {
+        circle(c, r, 3.5, dmg, 1, .5);
+        if (wave > 0) shock(c, wave, .85, dmg * .55F, color());
+        fx(Fx.Kind.CRACK, c.add(0, .05, 0), Vec3.ZERO, r * 1.35, 0, color(), 70);
+        fx(Fx.Kind.ROCKS, c, Vec3.ZERO, r * .6, 10 + r * 2.4, dust, 40);
+        fx(Fx.Kind.DUST, c, Vec3.ZERO, r, 14 + r * 3, dust, 36);
+        fx(Fx.Kind.BURST, c.add(0, .4, 0), Vec3.ZERO, 30 + r * 3, .9, color(), 30);
+        fx(Fx.Kind.RIPPLE, c, Vec3.ZERO, .4, 0, 0, 12);
+        fx(Fx.Kind.SHAKE, c, Vec3.ZERO, Math.min(1.8, .4 + r * .13), 50, 0, 14);
+        soundAt(c, ZenithSounds.IMPACT.get(), 4, 1);
+    }
+
+    protected void warn(Vec3 g, double r, int life) {
+        fx(Fx.Kind.WARN_CIRCLE, g.add(0, .09, 0), Vec3.ZERO, r, 0, 0xff3b4b, life);
+    }
+
+    protected void warnLine(Vec3 a, Vec3 b, double half, int life) {
+        fx(Fx.Kind.WARN_LINE, a.add(0, .1, 0), b.add(0, .1, 0), half, 0, 0xff3b4b, life);
+    }
+
+    /** Something falls from the sky on a marked spot. */
+    protected void meteor(Vec3 at, int delay, double r, float dmg, double size) {
+        Vec3 g = onGround(at);
+        warn(g, r, delay);
+        fx(Fx.Kind.METEOR, g.add(random.nextDouble() * 16 - 8, 40, random.nextDouble() * 16 - 8), g, size, 0, color(), delay);
+        after(delay, () -> {
+            circle(g, r, 3, dmg, .5, .35);
+            fx(Fx.Kind.BURST, g.add(0, .3, 0), Vec3.ZERO, 16, .7, color(), 22);
+            fx(Fx.Kind.CRACK, g.add(0, .05, 0), Vec3.ZERO, r * 1.2, 0, color(), 40);
+            soundAt(g, ZenithSounds.CUT.get(), 1.6F, .8F);
+        });
+    }
+
+    protected void drag(Vec3 to, double range, double force) {
+        for (LivingEntity p : prey(range)) {
+            Vec3 d = to.subtract(p.position());
+            p.setDeltaMovement(p.getDeltaMovement().add(flat(d).scale(force * (1.25 - Math.min(1, d.length() / range)))));
+            p.hurtMarked = true;
+        }
+    }
+
+    /**
+     * A wall of water that runs along dir. Players pass through its gap, or jump clean over a low one.
+     * Half width w, height h, gap centre along the wall and gap half width.
+     */
+    protected void wave(Vec3 from, Vec3 dir, double w, double h, double gap, double open, double speed, int life, float dmg) {
+        Vec3 f = flat(dir), side = new Vec3(-f.z, 0, f.x);
+        fx(Fx.Kind.WAVE, from, f.scale(speed), new Vec3(gap, open, h), w, 0, color(), life);
+        java.util.Set<Integer> done = new java.util.HashSet<>();
+        runKeep(t -> {
+            Vec3 c = from.add(f.scale(speed * t));
+            for (LivingEntity p : prey(110)) {
+                Vec3 d = p.position().subtract(c);
+                double along = d.dot(f), lat = d.dot(side);
+                if (Math.abs(along) > speed * .6 + .8 || Math.abs(lat) > w || Math.abs(lat - gap) < open || d.y > h * .8 || d.y < -3 || !done.add(p.getId())) continue;
+                strike(p, dmg, f.scale(1.3).add(0, .55, 0));
+            }
+            return t < life;
+        });
+    }
+
+    /** Spikes that burst out of the ground after a warning. */
+    protected void spikes(Vec3 at, int delay, double r, double h, float dmg, int material) {
+        Vec3 g = onGround(at);
+        warn(g, r, delay);
+        after(delay, () -> {
+            circle(g, r, h, dmg, .3, .75);
+            fx(Fx.Kind.SPIKES, g, Vec3.ZERO, r, h, color(), 26 | material << 16);
+            fx(Fx.Kind.ROCKS, g, Vec3.ZERO, r * .6, 8, 0x6a5c4a, 30);
+            soundAt(g, ZenithSounds.IMPACT.get(), 1.4F, 1.5F);
+        });
+    }
+
+    protected void lightning(Vec3 at, int delay, double r, float dmg) {
+        Vec3 g = onGround(at);
+        warn(g, r, delay);
+        after(delay, () -> {
+            circle(g, r, 6, dmg, .4, .4);
+            fx(Fx.Kind.BOLT, g.add(random.nextDouble() * 10 - 5, 44, random.nextDouble() * 10 - 5), g, .55, 3, color(), 9);
+            fx(Fx.Kind.BURST, g.add(0, .4, 0), Vec3.ZERO, 20, .9, color(), 20);
+            fx(Fx.Kind.CRACK, g.add(0, .05, 0), Vec3.ZERO, r * 1.3, 0, color(), 40);
+            fx(Fx.Kind.FLASH, g, Vec3.ZERO, .10, 0, color(), 5);
+            soundAt(g, ZenithSounds.THUNDER.get(), 3, 1.1F);
+        });
+    }
+
+    protected ZBolt bolt(int kind, Vec3 from, Vec3 v, LivingEntity prey, float dmg) {
+        ZBolt b = new ZBolt(dev.toin.zenith.ZenithRegistry.BOLT.get(), level());
+        b.setup(this, kind, prey, dmg);
+        b.setPos(from);
+        b.setDeltaMovement(v);
+        level().addFreshEntity(b);
+        return b;
+    }
+
+    /** Speed that lands on g after T ticks under gravity k. */
+    protected static Vec3 lob(Vec3 from, Vec3 g, double T, double k) {
+        return new Vec3((g.x - from.x) / T, (g.y - from.y) / T + k * (T + 1) / 2, (g.z - from.z) / T);
+    }
+
+    /** A sample of the target's path a few ticks ahead. */
+    protected static Vec3 lead(LivingEntity e, double ticks) {
+        return e.position().add(new Vec3(e.getDeltaMovement().x, 0, e.getDeltaMovement().z).scale(ticks));
     }
 
     // ---- geometry ----
@@ -540,6 +821,12 @@ public abstract class ZBoss extends Monster {
         return false;
     }
 
+    /** Sleepers belong to their shrine, which lays them down again. */
+    @Override
+    public boolean shouldBeSaved() {
+        return !dormant() && super.shouldBeSaved();
+    }
+
     @Override
     public void checkDespawn() {}
 
@@ -584,6 +871,12 @@ public abstract class ZBoss extends Monster {
         super.addAdditionalSaveData(tag);
         tag.putByte("Phase", (byte) phase());
         tag.putInt("BossFlags", flags());
+        if (shrine != null) tag.putLong("Shrine", shrine.asLong());
+        if (home != null) {
+            tag.putDouble("HomeX", home.x);
+            tag.putDouble("HomeY", home.y);
+            tag.putDouble("HomeZ", home.z);
+        }
     }
 
     @Override
@@ -591,6 +884,9 @@ public abstract class ZBoss extends Monster {
         super.readAdditionalSaveData(tag);
         if (tag.contains("Phase")) setPhase(Math.max(1, tag.getByte("Phase")));
         entityData.set(FLAGS, tag.getInt("BossFlags"));
+        if (tag.contains("Shrine")) shrine = BlockPos.of(tag.getLong("Shrine"));
+        if (tag.contains("HomeX")) home = new Vec3(tag.getDouble("HomeX"), tag.getDouble("HomeY"), tag.getDouble("HomeZ"));
+        if (dormant()) play(hasClip("sleep") ? "sleep" : "spawn");
     }
 
     protected void scaleHealth(double base) {

@@ -4,15 +4,19 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 
 public final class ZenithConfig {
     public static final ModConfigSpec COMMON, CLIENT;
-    private static final ModConfigSpec.DoubleValue HEALTH, DAMAGE;
+    private static final ModConfigSpec.DoubleValue HEALTH, DAMAGE, PARTY;
+    private static final ModConfigSpec.IntValue COOLDOWN;
     private static final ModConfigSpec.DoubleValue SHAKE, BLOOM, FLASH;
-    private static final ModConfigSpec.BooleanValue SKY, BAR, MUSIC, DODGE;
+    private static final ModConfigSpec.BooleanValue SKY, BAR, MUSIC, DODGE, SHARE;
 
     static {
         var b = new ModConfigSpec.Builder();
         HEALTH = b.comment("Multiplies the health of every Zenith boss").defineInRange("bossHealth", 1.0, .1, 20);
         DAMAGE = b.comment("Multiplies the damage of every Zenith boss").defineInRange("bossDamage", 1.0, 0, 20);
         DODGE = b.comment("Allows the dodge step near a Zenith boss").define("dodge", true);
+        PARTY = b.comment("Extra health of a boss for each player beyond the first").defineInRange("healthPerExtraPlayer", .55, 0, 5);
+        SHARE = b.comment("Every player who fought gets a share of the loot").define("shareLoot", true);
+        COOLDOWN = b.comment("Minutes until a defeated boss can be awakened again at the same place").defineInRange("shrineCooldown", 60, 0, 100000);
         COMMON = b.build();
         b = new ModConfigSpec.Builder();
         SHAKE = b.comment("Camera shake strength").defineInRange("cameraShake", 1.0, 0, 2);
@@ -36,6 +40,9 @@ public final class ZenithConfig {
 
     public static float health() { return (float) get(COMMON, HEALTH); }
     public static float damage() { return (float) get(COMMON, DAMAGE); }
+    public static float party() { return (float) get(COMMON, PARTY); }
+    public static boolean shareLoot() { return get(COMMON, SHARE); }
+    public static int cooldown() { return COMMON.isLoaded() ? COOLDOWN.get() : COOLDOWN.getDefault(); }
     public static boolean dodge() { return get(COMMON, DODGE); }
     public static float shake() { return (float) get(CLIENT, SHAKE); }
     public static float bloom() { return (float) get(CLIENT, BLOOM); }

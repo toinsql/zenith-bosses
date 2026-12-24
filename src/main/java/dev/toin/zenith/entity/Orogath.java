@@ -136,7 +136,7 @@ public class Orogath extends ZBoss implements BossPart.Parted {
     public boolean hurtPart(BossPart part, DamageSource s, float amount) {
         if (level().isClientSide) return true;
         int i = part.index;
-        if (dying || broken(i) || "spawn".equals(attack) || s.getEntity() instanceof ZBoss) return false;
+        if (dying || broken(i) || rising() || s.getEntity() instanceof ZBoss) return false;
         if (i == CROWN && sealed()) {
             soundAt(part.position(), ZenithSounds.CLANG.get(), 2, .8F);
             fx(Fx.Kind.BURST, part.position().add(0, 1.5, 0), Vec3.ZERO, 8, .5, TEAL, 14);
@@ -226,11 +226,6 @@ public class Orogath extends ZBoss implements BossPart.Parted {
         if (dist > 14) add(bag, "gaze", two ? 4 : 2);
         if (two) add(bag, "roar", 2);
         return bag.isEmpty() ? null : bag.get(random.nextInt(bag.size()));
-    }
-
-    private void add(List<String> bag, String a, int w) {
-        if (a.equals(last)) return;
-        for (int i = 0; i < w; i++) bag.add(a);
     }
 
     @Override

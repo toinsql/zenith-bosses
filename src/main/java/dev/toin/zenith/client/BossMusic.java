@@ -2,8 +2,6 @@ package dev.toin.zenith.client;
 
 import dev.toin.zenith.ZenithConfig;
 import dev.toin.zenith.ZenithSounds;
-import dev.toin.zenith.entity.Heliarch;
-import dev.toin.zenith.entity.Vesper;
 import dev.toin.zenith.entity.ZBoss;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.resources.sounds.AbstractTickableSoundInstance;
@@ -36,7 +34,7 @@ final class BossMusic extends AbstractTickableSoundInstance {
         if (playing != null && playing.isStopped()) playing = null;
         if (boss == null || playing != null || !ZenithConfig.music() || boss.animator.clip().equals("death")) return;
         Minecraft.getInstance().getMusicManager().stopPlaying();
-        SoundEvent s = (boss instanceof Vesper ? ZenithSounds.MUSIC_VESPER : boss instanceof Heliarch ? ZenithSounds.MUSIC_HELIARCH : ZenithSounds.MUSIC_OROGATH).get();
+        SoundEvent s = ZenithSounds.theme(boss.animator.rig.name);
         Minecraft.getInstance().getSoundManager().play(playing = new BossMusic(s, boss.getClass()));
     }
 

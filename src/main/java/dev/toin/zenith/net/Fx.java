@@ -40,9 +40,39 @@ public record Fx(Kind kind, int entity, Vec3 a, Vec3 b, Vec3 c, float p, float q
         METEOR,
         /** Space cut a to b: a thin line for q ticks, then the cut of width p. */
         CUT,
+        /** Wall of water from a, moving by b each tick. p half width; c = gap centre, gap half width, height. */
+        WAVE,
+        /** Spikes at a, radius p, height q. The material is packed above the life. */
+        SPIKES,
+        /** Lightning a to b, width p, q forks. */
+        BOLT,
+        /** Living mark on the ground at a, radius p, mode q, moving by b; c = two free values. */
+        GROUND,
+        /** Turning column at a moving by b, radius p, height q, wall mode c.x. */
+        TORNADO,
+        /** Ring wall at a, radius from p to c.y, height q, wall mode c.x. */
+        RING_WALL,
+        /** Column of water and steam at a, radius p, height q. */
+        GEYSER,
+        /** Bond between the entity and the entity with id q, width p. */
+        LINK,
+        /** Chain from the bone q of the entity to b. */
+        CHAIN,
+        /** Tint over the whole screen, strength p. */
+        TINT,
+        PETALS,
+        /** Tongue of fire from a towards b, width p. */
+        FLAMES,
         BURST, DUST, SMOKE, SHAKE, FLASH, RIPPLE, AFTERIMAGE, DEATH_LIGHT, ROCKS,
         /** Full-screen text: intro and victory. */
-        INTRO, FELLED
+        INTRO, FELLED,
+        /** Name and riddle of a sleeping place; q is the index of the boss. */
+        HINT
+    }
+
+    /** Ticks that the cue lasts. */
+    public int ticks() {
+        return kind == Kind.SPIKES ? life & 0xffff : life;
     }
 
     public static final Type<Fx> TYPE = new Type<>(Zenith.id("fx"));

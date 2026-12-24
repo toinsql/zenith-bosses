@@ -22,9 +22,12 @@ import org.joml.Vector3f;
  */
 public final class Rig {
     public static final int NOCOL = 1, CLIMB = 2, GALAXY = 4, GLOW = 8, HIDDEN = 16;
-    public static final Rig VESPER = load("vesper"), HELIARCH = load("heliarch"), OROGATH = load("orogath");
+    private static final Map<String, Rig> ALL = new java.util.concurrent.ConcurrentHashMap<>();
+    public static final Rig VESPER = of("vesper"), HELIARCH = of("heliarch"), OROGATH = of("orogath");
 
     public final String name;
+    /** Index of the living material of the GALAXY boxes. */
+    public final int material;
     public final Bone[] bones;
     public final Box[] boxes;
     public final Clip[] clips;
@@ -87,6 +90,7 @@ public final class Rig {
 
     private Rig(String name, JsonObject json) {
         this.name = name;
+        material = java.util.Arrays.asList("galaxy", "water", "lava", "ghost", "mirror", "storm", "petal", "time", "tide", "cosmos").indexOf(json.has("mat") ? json.get("mat").getAsString() : "galaxy");
         JsonArray jb = json.getAsJsonArray("bones");
         bones = new Bone[jb.size()];
         float[][] piv = new float[bones.length][];
@@ -130,8 +134,17 @@ public final class Rig {
         clips = cl.toArray(Clip[]::new);
     }
 
+    /** Rigs are read once, from the jar. */
+    public static Rig of(String name) {
+        return ALL.computeIfAbsent(name, Rig::load);
+    }
+
     public int bone(String n) {
         return boneIndex.get(n);
+    }
+
+    public boolean has(String bone) {
+        return boneIndex.containsKey(bone);
     }
 
     public int clip(String n) {

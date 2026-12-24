@@ -116,12 +116,6 @@ public class Heliarch extends ZBoss implements BossPart.Parted {
         return bag.isEmpty() ? null : bag.get(random.nextInt(bag.size()));
     }
 
-    private void add(List<String> bag, String a, int w) {
-        if (a.equals(last)) return;
-        if (a.equals(last2)) w = 1;
-        for (int i = 0; i < w; i++) bag.add(a);
-    }
-
     private void hover(Vec3 want, double speed) {
         Vec3 d = want.subtract(position());
         double y = Math.clamp(ground(getX(), getZ(), getY() + 8) - getY(), -.35, .35);
@@ -390,10 +384,6 @@ public class Heliarch extends ZBoss implements BossPart.Parted {
         fx(Fx.Kind.BURST, g.add(0, .4, 0), Vec3.ZERO, 18, .8, GOLD, 24);
         fx(Fx.Kind.CRACK, g.add(0, .05, 0), Vec3.ZERO, r * 1.2, 0, GOLD, 40);
         soundAt(g, ZenithSounds.PILLAR.get(), 2.6F, 1);
-    }
-
-    private List<LivingEntity> prey(double range) {
-        return level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(range, 60, range), e -> foe(e) && e instanceof Player || e == getTarget());
     }
 
     @Override

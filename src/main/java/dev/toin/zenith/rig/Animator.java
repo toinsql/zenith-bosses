@@ -9,6 +9,12 @@ public final class Animator {
     private int prev, cur;
     private float prevTime;
     private int start;
+    /** Optional last touch on the pose, for bodies that follow a path. */
+    public Shaper shaper;
+
+    public interface Shaper {
+        void shape(String clip, float time, Matrix4f[] pose);
+    }
 
     public Animator(Rig rig, String first) {
         this.rig = rig;
@@ -34,6 +40,8 @@ public final class Animator {
         float t = now - start, k = Math.clamp(t / BLEND, 0, 1);
         k = k * k * (3 - 2 * k);
         float len = rig.clips[prev].length;
-        return rig.pose(prev, rig.clips[prev].loop ? prevTime + t : Math.min(prevTime + t, len), cur, t, k, out);
+        out = rig.pose(prev, rig.clips[prev].loop ? prevTime + t : Math.min(prevTime + t, len), cur, t, k, out);
+        if (shaper != null) shaper.shape(rig.clips[cur].name, t, out);
+        return out;
     }
 }
