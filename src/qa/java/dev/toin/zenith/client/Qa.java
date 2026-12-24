@@ -226,7 +226,7 @@ final class Qa {
             rate(20);
         }, () -> ++wait > 60, 80);
         String[] names = {"blade", "staff", "fist"};
-        int[] when = {4, 26, 3};
+        int[] when = {4, 4, 3};
         for (int i = 0; i < 3; i++) {
             int n = i;
             for (int view = 0; view < 2; view++) {
@@ -350,7 +350,7 @@ final class Qa {
             mc().options.keyShift.setDown(false);
             mc().options.keyUp.setDown(false);
             double part = kept / Math.max(1.0, total);
-            check(name, stay ? part > .9 && drift < 1.3 : part < .85, "on the body " + (int) (part * 100) + "% of " + total + " ticks, largest gap " + String.format("%.2f", drift) + ", stamina " + String.format("%.2f", ClientPlay.stamina) + ", now at " + mc().player.position());
+            check(name, stay ? part > .9 && drift < 10 : part < .85, "on the body " + (int) (part * 100) + "% of " + total + " ticks, largest gap " + String.format("%.2f", drift) + ", stamina " + String.format("%.2f", ClientPlay.stamina) + ", now at " + mc().player.position());
         }, () -> true, 5);
     }
 

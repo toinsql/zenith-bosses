@@ -160,7 +160,7 @@ final class Effect {
             case ROCKS -> {
                 for (int i = 0; i < f.q(); i++) {
                     double q = r.nextDouble() * Math.TAU, s = f.p() * Math.sqrt(r.nextDouble());
-                    Sparks.P p = Sparks.add(Sparks.SHARD, a.add(Math.cos(q) * s, .2, Math.sin(q) * s), new Vec3(Math.cos(q) * .22, .35 + r.nextDouble() * .75, Math.sin(q) * .22).scale(.6 + f.p() * .05), .12 + r.nextDouble() * .16 + f.p() * .02, shade(col, .4 + r.nextDouble() * .5), f.life()).grav(.055).drag(.98).alpha(.99);
+                    Sparks.P p = Sparks.add(Sparks.ROCK, a.add(Math.cos(q) * s, .2, Math.sin(q) * s), new Vec3(Math.cos(q) * .22, .35 + r.nextDouble() * .75, Math.sin(q) * .22).scale(.6 + f.p() * .05), .12 + r.nextDouble() * .16 + f.p() * .02, shade(col, .4 + r.nextDouble() * .5), f.life()).grav(.055).drag(.98).alpha(.99);
                     p.end = p.size * .8F;
                 }
             }
@@ -306,6 +306,7 @@ final class Effect {
             }
             case NOVA -> {
                 double R = f.p() * out(k);
+                p.dim = .2;
                 p.begin(FxShaders.shell, 1, k, seed, R);
                 p.sphere(a, R, c, .9);
                 p.end();
@@ -314,6 +315,7 @@ final class Effect {
                     p.sphere(a, R * .72, 0xffffff, .35);
                     p.end();
                 }
+                p.dim = .46;
             }
             case DOME -> {
                 p.begin(FxShaders.shell, 0, k, seed, f.p());

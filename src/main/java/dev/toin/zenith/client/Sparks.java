@@ -7,7 +7,7 @@ import net.minecraft.world.phys.Vec3;
 
 /** Light particle system of the effects: one draw call, no per-particle entity. */
 final class Sparks {
-    static final int GLOW = 0, SHARD = 1, STREAK = 2, SMOKE = 3, STAR = 4, FLAME = 5;
+    static final int GLOW = 0, SHARD = 1, STREAK = 2, SMOKE = 3, STAR = 4, FLAME = 5, ROCK = 6;
     private static final int MAX = 5200;
     private static final List<P> LIST = new ArrayList<>();
     static final Random RND = new Random();
@@ -96,7 +96,7 @@ final class Sparks {
         if (LIST.isEmpty()) return;
         pen.begin(FxShaders.spark, 0, 0, 0, 0);
         for (P p : LIST) {
-            if (pen.mask && (p.kind == SMOKE || p.kind == SHARD && p.alpha < 1)) continue;
+            if (pen.mask && (p.kind == SMOKE || p.kind == ROCK)) continue;
             float t = pen.partial;
             double x = p.ox + (p.x - p.ox) * t, y = p.oy + (p.y - p.oy) * t, z = p.oz + (p.z - p.oz) * t;
             float k = (p.age + t) / p.life, s = p.size + (p.end - p.size) * k, a = p.alpha * Math.min(1, (1 - k) * 2.2F);

@@ -123,7 +123,7 @@ public final class ZenithClient {
                 Vec3 p = o.toWorld(o.pose()[o.animator.rig.bone("ring")].transformPosition(new Vector3f((float) Math.cos(q) * 16, (float) Math.sin(q) * 16, 0)));
                 Sparks.add(Sparks.STAR, p, Sparks.ball().scale(.05), .3, Orogath.TEAL, 34).drag(.99);
             }
-            if (r.nextInt(3) == 0) Sparks.add(Sparks.SHARD, o.center().add((r.nextDouble() - .5) * 26, r.nextDouble() * 8, (r.nextDouble() - .5) * 12), Vec3.ZERO, .14, 0x55595c, 60).grav(.03).drag(.99).alpha(.99);
+            if (r.nextInt(3) == 0) Sparks.add(Sparks.ROCK, o.center().add((r.nextDouble() - .5) * 26, r.nextDouble() * 8, (r.nextDouble() - .5) * 12), Vec3.ZERO, .14, 0x55595c, 60).grav(.03).drag(.99).alpha(.99);
         }
     }
 

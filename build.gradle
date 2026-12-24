@@ -20,7 +20,10 @@ neoForge {
     version = project.neo_version
     runs {
         client { client() }
-        server { server(); programArgument '--nogui' }
+        server {
+            server(); programArgument '--nogui'
+            if (project.hasProperty('qaserver')) systemProperty 'zenith.qa.server', 'true'
+        }
         shots {
             client()
             gameDirectory = project.file('run/shots')
