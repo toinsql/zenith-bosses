@@ -82,6 +82,7 @@ public final class ZenithClient {
         Minecraft mc = Minecraft.getInstance();
         if (mc.level != level) {
             level = mc.level;
+            Orogath.LOADED.removeIf(o -> o.level().isClientSide && o.level() != level);
             FxWorld.clear();
             ClientPlay.clear();
             BossHud.clear();

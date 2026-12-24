@@ -8,7 +8,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Set;
-import java.util.WeakHashMap;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.DamageTypeTags;
@@ -34,7 +33,8 @@ public class Orogath extends ZBoss implements BossPart.Parted {
     private static final String[] BONES = {"sig_ankle_r", "sig_ankle_l", "sig_pad_r", "sig_pad_l", "sig_crown"};
     private static final float[] SHARE = {.09F, .09F, .17F, .17F, .48F};
     /** Loaded colossi of both sides; collision lookups go through this instead of a world search. */
-    public static final Set<Orogath> LOADED = Collections.synchronizedSet(Collections.newSetFromMap(new WeakHashMap<>()));
+    /** By identity: in single player the server and the client hold two entities with the same id, which count as equal. */
+    public static final Set<Orogath> LOADED = Collections.synchronizedSet(Collections.newSetFromMap(new java.util.IdentityHashMap<>()));
 
     private final BossPart[] parts = new BossPart[5];
     private final float[] hp = new float[5];

@@ -284,30 +284,34 @@ final class Effect {
             }
             case MOON -> {
                 Vec3 m = fall(k);
+                p.dim = .16;
                 p.begin(FxShaders.astro, 1, k, Math.floor(seed), .6);
                 p.board(m, f.p() / .6 * (.35 + .65 * out(t / 30)), c, Math.clamp(t / 8, 0, 1));
                 p.end();
                 p.begin(FxShaders.shell, 1, .35, seed, f.p());
                 p.sphere(m.add(0, -f.p() * .08, 0), f.p() * 1.09, c, in(k) * .35);
                 p.end();
+                p.dim = .46;
             }
             case SUN -> {
                 double R = sunRadius(t);
+                p.dim = .22;
                 p.begin(FxShaders.astro, 0, k, Math.floor(seed), .42);
                 p.board(a, R / .42, c, 1);
                 p.end();
                 p.begin(FxShaders.spark, 0, 0, 0, 0);
-                star(p, a, R * 5.5, 0xffe9b8, .5);
+                star(p, a, R * 4.2, 0xffe9b8, .26);
                 p.end();
+                p.dim = .46;
             }
             case NOVA -> {
                 double R = f.p() * out(k);
                 p.begin(FxShaders.shell, 1, k, seed, R);
-                p.sphere(a, R, c, 1);
+                p.sphere(a, R, c, .9);
                 p.end();
                 if (f.p() > 10) {
                     p.begin(FxShaders.shell, 1, Math.min(1, k * 1.35), seed + 9, R);
-                    p.sphere(a, R * .72, 0xffffff, .55);
+                    p.sphere(a, R * .72, 0xffffff, .35);
                     p.end();
                 }
             }
@@ -375,7 +379,7 @@ final class Effect {
         Vec3 fw = Vec3.directionFromRotation((float) f.b().y, (float) f.b().x), side = new Vec3(-fw.z, 0, fw.x).normalize(), up = side.cross(fw).normalize();
         double ro = Math.toRadians(f.b().z);
         Vec3 s2 = side.scale(Math.cos(ro)).add(up.scale(Math.sin(ro)));
-        int n = Math.max(12, (int) (f.q() / 7));
+        int n = Math.max(24, (int) (f.q() / 3.5));
         for (int layer = 0; layer < 2; layer++) {
             p.begin(FxShaders.slash, fade, layer == 0 ? 1 : 0, seed + layer * 3, 1);
             double R = f.p() * (layer == 0 ? 1 : 1.12), in = R * (layer == 0 ? .42 : .66);
@@ -404,7 +408,7 @@ final class Effect {
         Vec3 s = side.scale(Math.cos(ro)).add(up.scale(Math.sin(ro)));
         for (int layer = 0; layer < 2; layer++) {
             p.begin(FxShaders.slash, 0, layer == 0 ? .9 : 0, seed + layer, 1);
-            int n = 18;
+            int n = 30;
             double th = layer == 0 ? .52 : .85;
             for (int i = 0; i < n; i++) for (int e = 0; e < 1; e++) {
                 double u0 = 2.0 * i / n - 1, u1 = 2.0 * (i + 1) / n - 1, a0 = u0 * 1.45, a1 = u1 * 1.45;

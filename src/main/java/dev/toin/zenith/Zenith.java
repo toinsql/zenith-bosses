@@ -43,6 +43,7 @@ public final class Zenith {
         NeoForge.EVENT_BUS.addListener(Zenith::incoming);
         NeoForge.EVENT_BUS.addListener(Zenith::fall);
         NeoForge.EVENT_BUS.addListener(ZenithCommands::register);
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> dev.toin.zenith.entity.Orogath.LOADED.removeIf(o -> !o.level().isClientSide));
     }
 
     public static ResourceLocation id(String path) {

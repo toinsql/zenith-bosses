@@ -46,10 +46,33 @@ final class Arenas {
                     if (Math.abs(d - 50) < 1.2 || Math.abs(d - 20) < .8) return r.nextInt(3) == 0 ? Blocks.MOSSY_STONE_BRICKS.defaultBlockState() : Blocks.STONE_BRICKS.defaultBlockState();
                     double ray = Math.abs(((a / Math.TAU * 8) % 1 + 1) % 1 - .5) * d * .78;
                     if (d > 20 && d < 50 && ray < 1.1) return r.nextInt(3) == 0 ? Blocks.CRACKED_STONE_BRICKS.defaultBlockState() : Blocks.MOSSY_COBBLESTONE.defaultBlockState();
-                    return r.nextInt(7) == 0 ? Blocks.MOSS_BLOCK.defaultBlockState() : Blocks.GRASS_BLOCK.defaultBlockState();
+                    double n = Math.sin(x * .21 + Math.sin(z * .13) * 2) + Math.sin(z * .19 + Math.sin(x * .11) * 2.3) + r.nextDouble() * .7;
+                    return (n > 1.25 ? Blocks.MOSS_BLOCK : n < -1.05 ? (r.nextBoolean() ? Blocks.COARSE_DIRT : Blocks.PODZOL) : Blocks.GRASS_BLOCK).defaultBlockState();
                 });
+                overgrow(w, c, r);
                 for (int i = 0; i < 20; i++) pillar(w, c, i * Math.TAU / 20 + .1, 54, 4 + r.nextInt(14), Blocks.STONE_BRICKS, Blocks.CHISELED_STONE_BRICKS, false);
             }
+        }
+    }
+
+    /** Grass, ferns and fallen stones, so that the size of the colossus can be felt. */
+    private static void overgrow(ServerLevel w, BlockPos c, RandomSource r) {
+        BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+        for (int x = -56; x <= 56; x++) for (int z = -56; z <= 56; z++) {
+            double d = Math.sqrt(x * x + z * z);
+            if (d > 56 || d < 13) continue;
+            BlockState on = w.getBlockState(m.set(c.getX() + x, c.getY(), c.getZ() + z));
+            if (!on.is(Blocks.GRASS_BLOCK) && !on.is(Blocks.MOSS_BLOCK)) continue;
+            m.setY(c.getY() + 1);
+            int k = r.nextInt(100);
+            Block b = k < 22 ? Blocks.SHORT_GRASS : k < 26 ? Blocks.FERN : k < 27 ? Blocks.AZURE_BLUET : k < 28 && on.is(Blocks.MOSS_BLOCK) ? Blocks.FLOWERING_AZALEA : k < 31 && on.is(Blocks.MOSS_BLOCK) ? Blocks.MOSS_CARPET : null;
+            if (b != null) w.setBlock(m, b.defaultBlockState(), Block.UPDATE_CLIENTS);
+        }
+        for (int i = 0; i < 16; i++) {
+            double a = r.nextDouble() * Math.TAU, d = 26 + r.nextDouble() * 24;
+            int bx = (int) (Math.cos(a) * d), bz = (int) (Math.sin(a) * d), s = 1 + r.nextInt(2);
+            for (int x = -s; x <= s; x++) for (int y = 0; y <= s; y++) for (int z = -s; z <= s; z++) if (x * x + y * y + z * z <= s * s + r.nextInt(2))
+                w.setBlock(m.set(c.getX() + bx + x, c.getY() + 1 + y, c.getZ() + bz + z), (r.nextInt(3) == 0 ? Blocks.MOSSY_COBBLESTONE : r.nextInt(2) == 0 ? Blocks.MOSSY_STONE_BRICKS : Blocks.STONE).defaultBlockState(), Block.UPDATE_CLIENTS);
         }
     }
 

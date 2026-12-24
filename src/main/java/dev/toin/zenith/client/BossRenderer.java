@@ -97,13 +97,15 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
         } else if (e instanceof Heliarch) {
             Matrix4f m = pose[rig.bone("sun")];
             Vec3 h = world(at, yaw, m.getTranslation(new Vector3f()));
+            p.dim = .25;
             p.begin(FxShaders.astro, 0, 0, 2, .42);
             p.board(h, 6.0 * (e.phase() >= 2 ? 1.2 : 1), Heliarch.GOLD, 1);
             p.end();
+            p.dim = .46;
             Vec3 c = world(at, yaw, pose[rig.bone("chest")].transformPosition(new Vector3f(0, 1.5F, 1.2F)));
             p.begin(FxShaders.spark, 0, 0, 0, 0);
-            Effect.star(p, c, 3.2 + .5 * Math.sin(t * .2), 0xffd58a, .8);
-            Effect.glow(p, h, 13, Heliarch.GOLD, .34);
+            Effect.star(p, c, 3.0 + .5 * Math.sin(t * .2), 0xffd58a, .55);
+            Effect.glow(p, h, 11, Heliarch.GOLD, .2);
             p.end();
         } else if (e instanceof Orogath o) {
             p.begin(FxShaders.spark, 0, 0, 0, 0);

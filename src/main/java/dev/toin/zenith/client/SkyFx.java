@@ -15,39 +15,54 @@ import net.neoforged.neoforge.client.event.ViewportEvent;
 /** The sky of the running fight, with fog and daylight to match. */
 public final class SkyFx {
     private static final Vec3 SUN = new Vec3(.28, .56, .78).normalize();
-    private static final float[] DAY = {.20F, .92F, .62F, .06F};
+    private static final float[] DAY = {.20F, .74F, .55F, .06F};
     private static final float[][] FOG = {{.10F, .05F, .19F}, {.80F, .40F, .14F}, {.20F, .30F, .32F}, {.03F, .012F, .006F}};
-    private static int mode;
-    private static float fade, old;
+    private static int mode, before;
+    private static float fade, old, turn = 1, oldTurn = 1;
 
     private SkyFx() {}
 
     static void tick(ZBoss boss) {
         old = fade;
+        oldTurn = turn;
         int want = boss instanceof Vesper ? 0 : boss instanceof Heliarch h ? (h.flags() & 2) != 0 ? 3 : 1 : 2;
         boolean on = boss != null && ZenithConfig.sky() && Minecraft.getInstance().level.dimensionType().hasSkyLight();
-        if (on && (want == mode || fade <= 0)) {
+        turn = Math.min(1, turn + .045F);
+        if (on && want != mode && turn >= 1) {
+            before = mode;
             mode = want;
-            fade = Math.min(1, fade + (mode == 3 ? .05F : .02F));
-        } else fade = Math.max(0, fade - (on ? .09F : .025F));
+            turn = oldTurn = fade <= 0 ? 1 : 0;
+        }
+        fade = on ? Math.min(1, fade + .02F) : Math.max(0, fade - .025F);
     }
 
     static void reset() {
         fade = old = 0;
+        turn = oldTurn = 1;
+    }
+
+    private static float partial() {
+        return Minecraft.getInstance().getTimer().getGameTimeDeltaPartialTick(false);
+    }
+
+    /** How far the sky has changed from the earlier mode to the current one. */
+    private static float turn() {
+        return Mth.lerp(partial(), oldTurn, turn);
     }
 
     public static float fade() {
-        return Mth.lerp(Minecraft.getInstance().getTimer().getGameTimeDeltaPartialTick(false), old, fade);
+        return Mth.lerp(partial(), old, fade);
     }
 
     public static float daylight() {
-        return Mth.lerp(fade(), 1, DAY[mode]);
+        return Mth.lerp(fade(), 1, Mth.lerp(turn(), DAY[before], DAY[mode]));
     }
 
     static void fog(ViewportEvent.ComputeFogColor e) {
         float f = fade();
         if (f <= 0) return;
-        float[] c = FOG[mode];
+        float k = turn();
+        float[] a = FOG[before], b = FOG[mode], c = {Mth.lerp(k, a[0], b[0]), Mth.lerp(k, a[1], b[1]), Mth.lerp(k, a[2], b[2])};
         e.setRed(Mth.lerp(f, e.getRed(), c[0]));
         e.setGreen(Mth.lerp(f, e.getGreen(), c[1]));
         e.setBlue(Mth.lerp(f, e.getBlue(), c[2]));
@@ -67,7 +82,20 @@ public final class SkyFx {
         RenderSystem.enableBlend();
         RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ZERO, GlStateManager.DestFactor.ONE);
         FxShaders.sky.safeGetUniform("Dir").set((float) SUN.x, (float) SUN.y, (float) SUN.z);
-        p.begin(FxShaders.sky, mode, f, 0, 0);
+        float k = turn();
+        if (k < 1) box(p, before, f);
+        box(p, mode, f * k);
+        stack.popMatrix();
+        RenderSystem.applyModelViewMatrix();
+        RenderSystem.enableDepthTest();
+        RenderSystem.depthMask(true);
+        RenderSystem.enableCull();
+        RenderSystem.defaultBlendFunc();
+        RenderSystem.disableBlend();
+    }
+
+    private static void box(Pen p, int mode, float fade) {
+        p.begin(FxShaders.sky, mode, fade, 0, 0);
         double s = 60;
         for (int face = 0; face < 6; face++) {
             Vec3 n = switch (face) {
@@ -82,12 +110,5 @@ public final class SkyFx {
             p.quad(p.cam.add(n), x, y, 0xffffff, 1);
         }
         p.end();
-        stack.popMatrix();
-        RenderSystem.applyModelViewMatrix();
-        RenderSystem.enableDepthTest();
-        RenderSystem.depthMask(true);
-        RenderSystem.enableCull();
-        RenderSystem.defaultBlendFunc();
-        RenderSystem.disableBlend();
     }
 }

@@ -51,10 +51,11 @@ final class Qa {
     private static final double Y = -60;
     private static final List<Step> STEPS = new ArrayList<>();
     private static int at = -1, age, wait, frames;
-    private static boolean opened;
+    private static boolean opened, spoken;
     private static long began;
     private static ArmorStand eye;
     private static String shot;
+    private static boolean taken;
     private static final Set<String> SEEN = new TreeSet<>();
 
     private Qa() {}
@@ -113,7 +114,7 @@ final class Qa {
     }
 
     private static boolean want(String group, String name) {
-        return WANT.contains("all") || WANT.contains(group) || WANT.contains(name);
+        return WANT.contains("all") || WANT.contains(group) || WANT.contains(group + "_" + name);
     }
 
     private static void rate(int r) {
@@ -180,20 +181,22 @@ final class Qa {
             }, () -> {
                 ZBoss b = boss();
                 if (b == null) return true;
+                if (taken) return shot == null;
                 if (!b.animator.clip().equals(clip) || b.animator.time(b.tickCount) < t || shot != null) return false;
                 if (b.animator.time(b.tickCount) > t + 4) log("late by " + (b.animator.time(b.tickCount) - t));
                 shot = boss + "_" + name + "_" + (t < 100 ? "0" : "") + t;
-                return true;
+                taken = true;
+                return false;
             }, 500);
         }
     }
 
     private static void script() {
         boolean all = WANT.contains("all");
-        if (all || WANT.stream().anyMatch(s -> s.startsWith("v")) || WANT.contains("combo")) vesper();
-        if (all || WANT.stream().anyMatch(s -> s.startsWith("h"))) heliarch();
-        if (all || WANT.stream().anyMatch(s -> s.startsWith("o"))) orogath();
-        if (all || WANT.contains("ride") || WANT.contains("oride")) ride();
+        if (all || WANT.stream().anyMatch(s -> s.startsWith("vesper"))) vesper();
+        if (all || WANT.stream().anyMatch(s -> s.startsWith("heliarch"))) heliarch();
+        if (all || WANT.stream().anyMatch(s -> s.startsWith("orogath"))) orogath();
+        if (all || WANT.contains("ride")) ride();
         if (all || WANT.contains("soak")) for (String b : new String[] {"vesper", "heliarch", "orogath"}) soak(b);
     }
 
@@ -223,7 +226,7 @@ final class Qa {
         clip(h, "cross", 15, new Vec3(18, 17, 30), new Vec3(0, 3, 2), false, 24, 60, 110);
         clip(h, "halo", 17, new Vec3(-12, 9, 30), new Vec3(0, 5, 4), false, 28, 56);
         clip(h, "feathers", 20, new Vec3(9, 4, 30), new Vec3(0, 8, 2), false, 40, 58);
-        clip(h, "dive", 18, new Vec3(-20, 7, 30), new Vec3(0, 5, 9), false, 26, 44, 52);
+        clip(h, "dive", 18, new Vec3(-19, 7, 31), new Vec3(0, 5, 9), false, 26, 44, 52);
         clip(h, "ascend", 16, new Vec3(7, 3, 26), new Vec3(0, 9, 0), true, 50, 72, 100);
         clip(h, "supernova", 24, new Vec3(12, 5, 44), new Vec3(0, 14, 0), false, 60, 140, 176, 182, 190);
         clip(h, "death", 14, new Vec3(-7, 4, 24), new Vec3(0, 9, 0), true, 80, 140);
@@ -232,20 +235,20 @@ final class Qa {
     private static void orogath() {
         String o = "orogath";
         bossIn(o, 34);
-        clip(o, "spawn", 34, new Vec3(16, 5, 58), new Vec3(0, 24, 0), true, 60, 130, 186);
-        clip(o, "idle", "portrait", 34, new Vec3(6, 3, 52), new Vec3(0, 25, 0), false, 60);
+        clip(o, "spawn", 34, new Vec3(3.8, 4, 64), new Vec3(0, 24, 0), true, 60, 130, 186);
+        clip(o, "idle", "portrait", 34, new Vec3(24, 5, 61), new Vec3(0, 25, 0), false, 60);
         clip(o, "stomp", 14, new Vec3(26, 8, 34), new Vec3(0, 12, 4), false, 34, 42);
-        clip(o, "slam", 29, new Vec3(34, 12, 48), new Vec3(0, 15, 12), false, 40, 50, 100);
-        clip(o, "sweep", 24, new Vec3(-30, 14, 48), new Vec3(0, 12, 10), false, 38, 50);
-        clip(o, "boulder", 42, new Vec3(14, 5, 58), new Vec3(0, 24, 6), false, 60, 88);
-        clip(o, "gaze", 34, new Vec3(-24, 8, 56), new Vec3(0, 20, 12), false, 38, 60, 108);
-        clip(o, "roar", 34, new Vec3(12, 6, 54), new Vec3(0, 28, 0), false, 40);
+        clip(o, "slam", 29, new Vec3(24, 9, 61), new Vec3(0, 15, 12), false, 40, 50, 100);
+        clip(o, "sweep", 24, new Vec3(-17, 10, 60), new Vec3(0, 12, 10), false, 38, 50);
+        clip(o, "boulder", 42, new Vec3(3.8, 5, 66), new Vec3(0, 24, 6), false, 60, 88);
+        clip(o, "gaze", 34, new Vec3(-17, 6, 64), new Vec3(0, 20, 12), false, 38, 60, 108);
+        clip(o, "roar", 34, new Vec3(3.8, 5, 62), new Vec3(0, 28, 0), false, 40);
         clip(o, "kneel", 30, new Vec3(26, 10, 46), new Vec3(0, 14, 0), true, 60);
         step("break pads", () -> {
             for (int i = 0; i < 4; i++) cmd("zenith break " + i, 0, Y, 0);
         }, () -> ++wait > 30, 40);
-        clip(o, "roar", "roar2", 34, new Vec3(-10, 5, 50), new Vec3(0, 28, 0), true, 44);
-        clip(o, "death", 40, new Vec3(34, 10, 60), new Vec3(0, 18, 6), true, 60, 140, 200, 240);
+        clip(o, "roar", "roar2", 34, new Vec3(-17, 5, 62), new Vec3(0, 28, 0), true, 44);
+        clip(o, "death", 40, new Vec3(24, 8, 62), new Vec3(0, 18, 6), true, 60, 140, 200, 240);
     }
 
     // ---- the colossus under the feet ----
@@ -406,6 +409,11 @@ final class Qa {
 
     // ---- engine ----
     @SubscribeEvent
+    static void hand(net.neoforged.neoforge.client.event.RenderHandEvent e) {
+        if (ON && mc().getCameraEntity() != mc().player) e.setCanceled(true);
+    }
+
+    @SubscribeEvent
     static void frame(RenderFrameEvent.Post e) {
         frames++;
         if (shot == null || mc().level == null) return;
@@ -420,6 +428,13 @@ final class Qa {
         Minecraft mc = mc();
         if (!opened) {
             if (mc.getOverlay() != null || mc.screen == null || mc.level != null) return;
+            if (!spoken) {
+                spoken = true;
+                mc.getLanguageManager().setSelected("pt_br");
+                mc.options.languageCode = "pt_br";
+                mc.reloadResourcePacks();
+                return;
+            }
             opened = true;
             began = System.currentTimeMillis();
             var o = mc.options;
@@ -431,12 +446,14 @@ final class Qa {
             o.enableVsync().set(false);
             o.cloudStatus().set(CloudStatus.OFF);
             o.guiScale().set(2);
-            o.languageCode = "pt_br";
+            mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE);
             script();
             GameRules r = new GameRules();
             r.getRule(GameRules.RULE_DAYLIGHT).set(false, null);
             r.getRule(GameRules.RULE_DOMOBSPAWNING).set(false, null);
             r.getRule(GameRules.RULE_WEATHER_CYCLE).set(false, null);
+            r.getRule(GameRules.RULE_SENDCOMMANDFEEDBACK).set(false, null);
+            r.getRule(GameRules.RULE_ANNOUNCE_ADVANCEMENTS).set(false, null);
             r.getRule(GameRules.RULE_KEEPINVENTORY).set(true, null);
             mc.createWorldOpenFlows().createFreshLevel("qa" + System.currentTimeMillis(), new LevelSettings("qa", GameType.SURVIVAL, false, Difficulty.NORMAL, true, r, WorldDataConfiguration.DEFAULT),
                     new WorldOptions(7, false, false), a -> a.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), mc.screen);
@@ -490,6 +507,7 @@ final class Qa {
     private static void next() {
         at++;
         age = wait = 0;
+        taken = false;
         if (at >= STEPS.size()) {
             log("DONE in " + (System.currentTimeMillis() - began) / 1000 + " s, " + frames + " frames");
             mc().stop();

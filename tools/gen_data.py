@@ -4,15 +4,15 @@ B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../src/main/resour
 def w(p, o):
     p = os.path.join(B, p); os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(o, open(p, 'w'), indent=2, ensure_ascii=False)
 EN = {
- 'entity.zenith.vesper': 'Vesper, the Last Eclipse', 'entity.zenith.heliarch': 'Heliarch, Crown of Noon', 'entity.zenith.orogath': 'Orogath, the Walking Mountain', 'entity.zenith.bolt': 'Zenith Projectile',
- 'title.zenith.vesper': 'She closed the sky with one stroke', 'title.zenith.heliarch': 'The sun looks back', 'title.zenith.orogath': 'Climb. The five seals are on its body', 'title.zenith.felled': 'GREAT ENEMY FELLED',
+ 'entity.zenith.vesper': 'Vesper, the Eclipse Blade', 'entity.zenith.heliarch': 'Heliarch, Seraph of the Broken Sun', 'entity.zenith.orogath': 'Orogath, Bearer of the Sky', 'entity.zenith.bolt': 'Zenith Projectile',
+ 'title.zenith.vesper': 'One stroke closed the sky', 'title.zenith.heliarch': 'The sun looks back', 'title.zenith.orogath': 'Climb. The five seals are on its body', 'title.zenith.felled': 'GREAT ENEMY FELLED',
  'item.zenith.vesper_sigil': 'Sigil of the Eclipse', 'item.zenith.vesper_sigil.desc': 'Use on open ground to call Vesper',
  'item.zenith.heliarch_sigil': 'Sigil of Noon', 'item.zenith.heliarch_sigil.desc': 'Use on open ground to call Heliarch',
  'item.zenith.orogath_sigil': 'Sigil of the Mountain', 'item.zenith.orogath_sigil.desc': 'Use on a wide plain to wake Orogath',
  'item.zenith.sigil.busy': 'Another great enemy is already here',
- 'item.zenith.eclipse_blade': 'Eclipse Blade', 'item.zenith.eclipse_blade.desc': 'Use: throws a crescent that cuts through everything',
+ 'item.zenith.eclipse_blade': 'Crescent of Vesper', 'item.zenith.eclipse_blade.desc': 'Use: throws a crescent that cuts through everything',
  'item.zenith.helio_staff': 'Heliarch\'s Lance', 'item.zenith.helio_staff.desc': 'Hold: a beam of sunlight',
- 'item.zenith.titan_fist': 'Titan\'s Fist', 'item.zenith.titan_fist.desc': 'Use: leap up. Landing breaks the ground',
+ 'item.zenith.titan_fist': 'Titan\'s Fist', 'item.zenith.titan_fist.desc': 'Use: shockwave. Sneak + use: a giant leap',
  'itemGroup.zenith': 'Zenith', 'key.categories.zenith': 'Zenith', 'key.zenith.dodge': 'Dodge (near a boss)',
  'commands.zenith.arena': 'Arena built', 'commands.zenith.unknown': 'Unknown boss. Use vesper, heliarch or orogath', 'commands.zenith.none': 'No boss nearby can do that',
  'death.attack.zenith.eclipse': '%1$s was swallowed by the eclipse', 'death.attack.zenith.eclipse.player': '%1$s was swallowed by the eclipse of %2$s',
@@ -20,15 +20,15 @@ EN = {
  'death.attack.zenith.titan': '%1$s was crushed by a mountain', 'death.attack.zenith.titan.player': '%1$s was crushed by %2$s',
 }
 PT = {
- 'entity.zenith.vesper': 'Vesper, o Último Eclipse', 'entity.zenith.heliarch': 'Heliarch, Coroa do Meio-Dia', 'entity.zenith.orogath': 'Orogath, a Montanha que Anda', 'entity.zenith.bolt': 'Projétil do Zênite',
+ 'entity.zenith.vesper': 'Vesper, Lâmina do Eclipse', 'entity.zenith.heliarch': 'Heliarch, Serafim do Sol Partido', 'entity.zenith.orogath': 'Orogath, Portador do Céu', 'entity.zenith.bolt': 'Projétil do Zênite',
  'title.zenith.vesper': 'Um só golpe fechou o céu', 'title.zenith.heliarch': 'O sol olha de volta', 'title.zenith.orogath': 'Escale. Os cinco selos estão no corpo', 'title.zenith.felled': 'GRANDE INIMIGO ABATIDO',
  'item.zenith.vesper_sigil': 'Selo do Eclipse', 'item.zenith.vesper_sigil.desc': 'Use em campo aberto pra chamar Vesper',
  'item.zenith.heliarch_sigil': 'Selo do Meio-Dia', 'item.zenith.heliarch_sigil.desc': 'Use em campo aberto pra chamar Heliarch',
  'item.zenith.orogath_sigil': 'Selo da Montanha', 'item.zenith.orogath_sigil.desc': 'Use numa planície bem larga pra acordar Orogath',
  'item.zenith.sigil.busy': 'Já tem um grande inimigo por aqui',
- 'item.zenith.eclipse_blade': 'Lâmina do Eclipse', 'item.zenith.eclipse_blade.desc': 'Usar: lança uma lua crescente que atravessa tudo',
+ 'item.zenith.eclipse_blade': 'Crescente de Vesper', 'item.zenith.eclipse_blade.desc': 'Usar: lança uma lua crescente que atravessa tudo',
  'item.zenith.helio_staff': 'Lança de Heliarch', 'item.zenith.helio_staff.desc': 'Segurar: um feixe de luz do sol',
- 'item.zenith.titan_fist': 'Punho do Titã', 'item.zenith.titan_fist.desc': 'Usar: salta alto. A queda racha o chão',
+ 'item.zenith.titan_fist': 'Punho do Titã', 'item.zenith.titan_fist.desc': 'Usar: onda de choque. Agachar + usar: salto gigante',
  'itemGroup.zenith': 'Zenith', 'key.categories.zenith': 'Zenith', 'key.zenith.dodge': 'Esquiva (perto de um boss)',
  'commands.zenith.arena': 'Arena construída', 'commands.zenith.unknown': 'Boss desconhecido. Use vesper, heliarch ou orogath', 'commands.zenith.none': 'Nenhum boss por perto faz isso',
  'death.attack.zenith.eclipse': '%1$s foi engolido pelo eclipse', 'death.attack.zenith.eclipse.player': '%1$s foi engolido pelo eclipse de %2$s',

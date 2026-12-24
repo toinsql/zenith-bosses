@@ -293,8 +293,8 @@ public final class FxWorld {
         ShaderInstance s = FxShaders.screen;
         float r = ripple + pen.partial * .075F, k = Math.max(0, 1 - r) * rippleStrength, fl = Math.max(0, flash - flashDecay * pen.partial);
         s.safeGetUniform("Time").set(pen.time);
-        s.safeGetUniform("P").set(k * 1.4F + fl * .8F, fl * .15F, r * .9F, k);
-        s.safeGetUniform("Tint").set((flashColor >> 16 & 255) / 255F, (flashColor >> 8 & 255) / 255F, (flashColor & 255) / 255F, Math.min(.92F, fl));
+        s.safeGetUniform("P").set(k * .75F + fl * .45F, fl * .15F, r * .9F, k);
+        s.safeGetUniform("Tint").set((flashColor >> 16 & 255) / 255F, (flashColor >> 8 & 255) / 255F, (flashColor & 255) / 255F, Math.min(.5F, fl * .62F));
         full(s, main);
     }
 }

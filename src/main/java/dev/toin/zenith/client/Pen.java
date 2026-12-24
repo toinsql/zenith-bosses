@@ -16,6 +16,8 @@ final class Pen {
     final float time, partial;
     /** True while drawing the glow mask. */
     boolean mask;
+    /** Share of the light that feeds the glow. */
+    double dim = .46;
     private ShaderInstance shader;
     private BufferBuilder buf;
 
@@ -46,7 +48,7 @@ final class Pen {
     }
 
     void v(double x, double y, double z, double u, double w, int rgb, double a) {
-        if (mask) a *= .62;
+        if (mask) a *= dim;
         buf.addVertex((float) (x - cam.x), (float) (y - cam.y), (float) (z - cam.z)).setUv((float) u, (float) w)
                 .setColor(rgb >> 16 & 255, rgb >> 8 & 255, rgb & 255, (int) (Math.clamp(a, 0, 1) * 255));
     }
