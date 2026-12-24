@@ -7,6 +7,8 @@ modId="zenith"
 version="${version}"
 displayName="Zenith"
 authors="Toin"
+logoFile="zenith_logo.png"
+logoBlur=false
 description='''Three colossal boss fights: Vesper, the Eclipse Blade; Heliarch, Seraph of the Broken Sun; and Orogath, Bearer of the Sky.'''
 
 [[mixins]]

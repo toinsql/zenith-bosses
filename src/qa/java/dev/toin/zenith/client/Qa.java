@@ -359,7 +359,7 @@ final class Qa {
         step("wake", () -> onBoss(b -> b.forceAttack("idle")), () -> ++wait > 10, 30);
         riding("shoulder_walk", "walk", "pad_r", 0, false, true, 4, 90, 40);
         riding("strut", "idle", "chest", 5, false, true, 4, 26, 20);
-        riding("shoulder_slam", "slam", "pad_l", 0, false, true, 4, 120, 60);
+        riding("shoulder_slam", "slam", "pad_l", 0, false, true, 4, 196, 190);
         riding("slam_grip", "slam", "pad_l", 0, true, true, 4, 120, 80);
         riding("back_grip", "shake", "pad_r", 0, true, true, 4, 88, 50);
         riding("back_loose", "shake", "pad_r", 0, false, false, 24, 110, 60);
