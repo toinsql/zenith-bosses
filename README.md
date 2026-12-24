@@ -1,31 +1,50 @@
 # Zenith
 
-Três lutas de boss para NeoForge 1.21.1 (Java 21), sem nenhuma outra dependência.
+Dez bosses e uma divindade de quatro fases para NeoForge 1.21.1 (Java 21), sem nenhuma outra dependência.
 
-| Boss | O que é | Item que ele deixa |
-| --- | --- | --- |
-| Vesper, Lâmina do Eclipse | Duelo rápido de espada, buracos negros, cortes no espaço e uma lua que cai | Crescente de Vesper |
-| Heliarch, Serafim do Sol Partido | Luta aérea de feixes, pilares, anéis de luz e uma supernova | Lança de Heliarch |
-| Orogath, Portador do Céu | Colosso de 48 blocos em que você anda e escala; quebre os cinco selos do corpo | Punho do Titã |
+## Os dez, onde ficam e como despertar
 
-## Testar
+A **Bússola do Zênite** (receita no livro) aponta para o lugar de cada um. Agachar + usar troca de boss.
 
-1. Coloque o `.jar` na pasta `mods` do NeoForge 1.21.1.
-2. Num mundo com cheats: `/zenith arena vesper` (ou `heliarch`, `orogath`) e depois `/zenith spawn vesper`.
-3. No survival, use os selos (aba Zenith do criativo, ou receita).
+| Boss | Como despertar | O que a luta tem de próprio | Deixa |
+| --- | --- | --- | --- |
+| Vesper, Lâmina do Eclipse | De noite, toque nela ajoelhada | Duelo de espada, buracos negros, uma lua que cai | Crescente de Vesper |
+| Heliarch, Serafim do Sol Partido | De dia, vire os 4 espelhos para o centro | Luta aérea, feixes, supernova | Lança de Heliarch |
+| Orogath, Portador do Céu | A montanha dorme: bata 5 vezes | Colosso em que você anda; quebre os 5 selos | Punho do Titã |
+| Maravel, Rainha dos Afogados (água) | Toque o sino afogado 3 vezes, esperando o eco | Prenda-a com os arpões quando ela emergir | Trompa de Maravel |
+| Ignaroth, a Forja Viva (fogo) | Acenda as 4 fogueiras e bata no ferro | A armadura só racha quando ele pisa na água fria | Martelo de Ignaroth |
+| Zephyra, Imperatriz da Tormenta (ar) | Ouça a melodia dos sinos e repita | Rebata os raios dela de volta para derrubá-la | Pluma de Zephyra |
+| Sylvaris, a Flor Faminta (terra) | 5 farinhas de osso no botão | Corte as raízes para ela abrir | Coração de Sylvaris |
+| Noctavar, o Duelista do Espelho | Encare o próprio olhar no espelho | Ache o verdadeiro entre os reflexos | Florete de Noctavar |
+| Kronvael, Guardião da Última Hora | Leve o relógio até o meio-dia | Ele rebobina a luta: quebre a ampulheta | A Última Hora |
+| Capitão Mordrake | Cave o X três vezes com uma pá | Rebata as balas de canhão contra o navio | Lanterna do Capitão |
 
-Os bosses ignoram quem está no criativo: use `/gamemode survival`.
+Os lugares nascem sozinhos em mundos normais. Em mundos cujo gerador não cria estruturas (como o dos piratas): `/zenith scatter 3000` espalha os dez em volta de você; `/zenith arena <boss>` põe um onde você está.
+
+## Ismaré, Mãe do Dilúvio
+
+Fases 1 e 2 onde ela despertar, fase 3 no Véu (céu do fim, com o dragão ao lado dela), fase 4 no espaço. Quem morrer volta pela fenda aberta onde a luta começou.
+
+- Ilha do Zenith: `/zenith arena ismare`.
+- Em qualquer outro lugar (por exemplo a ilha do mod do SMP): fique no centro e use `/zenith goddess here <raio>`; depois `/zenith goddess awaken`. O raio é o tamanho do chão livre.
+- Pelo código: `ZenithApi.awakenGoddess(level, pos, raio)` ou `setGoddessPlace` + `awakenGoddess(server)`.
+- `BossEvent` (evento do NeoForge) avisa `AWAKEN`, `PHASE`, `LEAVE` e `DEFEATED` de todos os bosses, para o mod do SMP encaixar as cenas dele. O Zenith não mexe na câmera.
+
+## Jogar
 
 - **Esquiva:** `Alt` esquerdo perto de um boss. Muda em Controles.
 - **Colosso:** ande por cima dele como se fosse chão. No pelo, segure para frente ou pulo para subir. Segure agachar quando ele se sacudir.
-- **Selos de Orogath:** tornozelos primeiro (ele ajoelha), depois os dois ombros, por último a coroa.
-- Depuração: `/zenith attack <clip>`, `/zenith break <0-4>`, `/zenith clear`.
-- Config: `config/zenith-client.toml` (tremor, brilho, flashes, céu, música) e `config/zenith-common.toml` (vida e dano).
+- Os bosses ignoram quem está no criativo ou espectador.
+- Vida cresce com o número de jogadores; cada um que lutou recebe a sua parte dos itens.
+- Config: `config/zenith-client.toml` (tremor, brilho, flashes, céu, barra, música) e `config/zenith-common.toml` (vida, dano, vida por jogador, espera entre lutas).
+
+Comandos de teste (precisa de OP): `/zenith awaken` acorda o boss mais perto, `/zenith spawn <boss>`, `/zenith goddess phase <3|4>`, `/zenith attack <golpe>`, `/zenith break <0-4>`, `/zenith clear`.
 
 ## Código
 
 - `tools/art`: modelos, texturas e animações, gerados em Python para `assets/zenith/rig` e `textures`.
 - `tools/shaders`: GLSL dos efeitos; `tools/gen_shaders.py` monta os arquivos do jogo.
-- `tools/audio/synth.py`: todos os sons e as três músicas.
-- `src/qa`: testes automáticos com fotos do jogo (`./gradlew runShots`). Não vai no `.jar`.
+- `tools/audio/synth.py`: todos os sons e as doze músicas.
+- `tools/gen_data.py`: textos, receitas, estruturas, dimensões, conquistas.
+- `src/qa`: testes automáticos com fotos do jogo (`./gradlew runShots -Pscenes=maravel`). Não vai no `.jar`.
 - `./gradlew build` gera o `.jar` em `build/libs`; `./gradlew runClient` abre o jogo.

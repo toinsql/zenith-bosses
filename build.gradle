@@ -23,6 +23,17 @@ neoForge {
         server {
             server(); programArgument '--nogui'
             if (project.hasProperty('qaserver')) systemProperty 'zenith.qa.server', 'true'
+            if (project.hasProperty('qaparty')) systemProperty 'zenith.qa.party', 'server'
+        }
+        // Two real players on a dedicated server.
+        ['Ana', 'Beto'].each { n ->
+            create("party$n") {
+                client()
+                gameDirectory = project.file("run/party$n")
+                systemProperty 'zenith.qa.party', n
+                programArguments.addAll('--username', n, '--width', '640', '--height', '360', '--quickPlayMultiplayer', '127.0.0.1:25565')
+                jvmArgument '-Xmx2G'
+            }
         }
         shots {
             client()

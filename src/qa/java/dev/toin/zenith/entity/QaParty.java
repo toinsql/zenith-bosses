@@ -1,0 +1,208 @@
+package dev.toin.zenith.entity;
+
+import dev.toin.zenith.Zenith;
+import dev.toin.zenith.ZenithRegistry;
+import dev.toin.zenith.shrine.ShrineEntity;
+import dev.toin.zenith.shrine.Sites;
+import dev.toin.zenith.trial.Trial;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.function.BooleanSupplier;
+import net.minecraft.core.BlockPos;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.GameRules;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
+
+/** Development only: a dedicated server where two real clients fight together, from the shrine to the way home. */
+@EventBusSubscriber(modid = Zenith.ID)
+final class QaParty {
+    private static final boolean ON = "server".equals(System.getProperty("zenith.qa.party"));
+    private static final List<Step> STEPS = new ArrayList<>();
+    private static int at = -1, age, turn;
+    private static MinecraftServer s;
+
+    private QaParty() {}
+
+    private record Step(String name, Runnable start, BooleanSupplier done, int limit) {}
+
+    private static void step(String n, Runnable r, BooleanSupplier d, int limit) {
+        STEPS.add(new Step(n, r, d, limit));
+    }
+
+    private static void check(String n, boolean ok, String more) {
+        Zenith.LOGGER.info("[QA] {} {}: {}", ok ? "PASS" : "FAIL", n, more);
+    }
+
+    private static List<ServerPlayer> all() {
+        return s.getPlayerList().getPlayers();
+    }
+
+    private static ZBoss boss() {
+        for (ServerLevel w : s.getAllLevels()) for (Entity e : w.getAllEntities()) if (e instanceof ZBoss b && !b.isCopy() && !b.dormant()) return b;
+        return null;
+    }
+
+    private static Vec3 spot(int k) {
+        return new Vec3(k * 300 + .5, -60, .5);
+    }
+
+    private static void gather(Vec3 m, double r) {
+        int i = 0;
+        for (ServerPlayer p : all()) p.teleportTo(s.overworld(), m.x + (i++ == 0 ? -3 : 3), m.y + .1, m.z + r, 180, 0);
+    }
+
+    /** Both strike in turns, so that each one counts as a fighter. */
+    private static void strike(float amount) {
+        ZBoss b = boss();
+        if (b == null || age % 8 != 0) return;
+        ServerPlayer p = all().get(turn++ % all().size());
+        b.invulnerableTime = 0;
+        if (b.getParts() == null) b.hurt(b.damageSources().playerAttack(p), amount);
+        else for (var x : b.getParts()) {
+            b.invulnerableTime = 0;
+            x.hurt(b.damageSources().playerAttack(p), amount);
+        }
+    }
+
+    private static int count(ServerPlayer p, String item) {
+        return p.getInventory().countItem(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(Zenith.id(item)));
+    }
+
+    private static void fight(int k, String name, String relic) {
+        int who = Sites.NAMES.indexOf(name);
+        Vec3 m = spot(k);
+        step(name + " place", () -> {
+            gather(m, 14);
+            dev.toin.zenith.ZenithCommands.place(s.overworld(), BlockPos.containing(m).below(), who);
+        }, () -> age > 60, 80);
+        step(name + " wake", () -> {
+            gather(m, 14);
+            ShrineEntity e = ShrineEntity.near(s.overworld(), BlockPos.containing(m), 60, who);
+            if (e == null) check(name, false, "no shrine");
+            else e.force(all().getFirst());
+        }, () -> boss() != null, 100);
+        step(name + " size", () -> {
+            float one = ZenithRegistry.boss(name).create(s.overworld()).getMaxHealth();
+            check(name + " grows with the party", boss().getMaxHealth() > one * 1.4F, "alone " + one + ", for two " + boss().getMaxHealth());
+        }, () -> true, 5);
+        step(name + " fight", () -> {}, () -> age > 500, 520);
+        step(name + " end", () -> {}, () -> {
+            strike(80);
+            ZBoss b = boss();
+            return b == null || b.dying;
+        }, 2400);
+        step(name + " spoils", () -> {}, () -> boss() == null && age > 80, 600);
+        step(name + " share", () -> {
+            for (ServerPlayer p : all()) check(name + " gives " + p.getScoreboardName() + " a share", count(p, relic) > 0, count(p, relic) + " of " + relic);
+        }, () -> true, 5);
+    }
+
+    private static void plan() {
+        step("ready", () -> {
+            s.getGameRules().getRule(GameRules.RULE_KEEPINVENTORY).set(true, s);
+            s.getGameRules().getRule(GameRules.RULE_DOMOBSPAWNING).set(false, s);
+            for (ServerPlayer p : all()) {
+                p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, -1, 2, false, false));
+                p.addEffect(new MobEffectInstance(MobEffects.REGENERATION, -1, 3, false, false));
+                p.setItemSlot(EquipmentSlot.CHEST, Items.NETHERITE_CHESTPLATE.getDefaultInstance());
+                p.setItemSlot(EquipmentSlot.LEGS, Items.NETHERITE_LEGGINGS.getDefaultInstance());
+                p.setItemSlot(EquipmentSlot.HEAD, (p == all().getFirst() ? Items.GOLDEN_HELMET : Items.DIAMOND_HELMET).getDefaultInstance());
+            }
+        }, () -> age > 100, 120);
+        fight(1, "mordrake", "captain_lantern");
+        fight(2, "noctavar", "mirror_rapier");
+        Vec3 m = spot(4);
+        step("island", () -> {
+            gather(m, 14);
+            dev.toin.zenith.ZenithCommands.place(s.overworld(), BlockPos.containing(m).below(), Sites.ISMARE);
+        }, () -> age > 80, 100);
+        step("she wakes", () -> {
+            gather(m, 14);
+            dev.toin.zenith.api.ZenithApi.setGoddessPlace(s.overworld(), m, 40);
+            check("she answers the call", dev.toin.zenith.api.ZenithApi.awakenGoddess(s) != null, "");
+        }, () -> boss() != null, 100);
+        for (int k = 1; k < 4; k++) {
+            int ph = k;
+            step("phase " + ph, () -> {}, () -> {
+                if (age > 450) strike(80);
+                ZBoss b = boss();
+                return b != null && b.phase() > ph;
+            }, 5000);
+            if (ph >= 2) step("crossing " + ph, () -> {}, () -> age > 100, 120);
+            if (ph >= 2) step("together " + ph, () -> {
+                var want = ph == 2 ? Trial.VEIL : Trial.COSMOS;
+                for (ServerPlayer p : all()) check(p.getScoreboardName() + " crossed to phase " + (ph + 1), p.level().dimension() == want, p.level().dimension().location() + " " + p.position());
+            }, () -> true, 5);
+            if (ph == 2) {
+                step("one falls", () -> all().get(1).kill(), () -> all().size() > 1 && all().get(1).isAlive() && all().get(1).level().dimension() == Level.OVERWORLD, 800);
+                step("the rift", () -> all().get(1).teleportTo(s.overworld(), m.x, m.y + .5, m.z, 0, 0), () -> all().get(1).level().dimension() == Trial.VEIL || age > 300, 320);
+                step("back in", () -> check("the rift takes the fallen back", all().get(1).level().dimension() == Trial.VEIL, all().get(1).level().dimension().location() + ""), () -> true, 5);
+            }
+        }
+        step("phase 4", () -> {}, () -> {
+            if (age > 700) strike(80);
+            ZBoss b = boss();
+            return b == null || b.dying;
+        }, 8000);
+        step("home", () -> {}, () -> all().stream().allMatch(p -> p.level().dimension() == Level.OVERWORLD), 2400);
+        step("spoils", () -> {
+            for (ServerPlayer p : all()) check("the goddess gives " + p.getScoreboardName() + " a share", count(p, "flood_scepter") > 0, count(p, "flood_scepter") + " at " + p.position());
+        }, () -> true, 5);
+    }
+
+    @SubscribeEvent
+    static void tick(ServerTickEvent.Post e) {
+        if (!ON) return;
+        s = e.getServer();
+        if (at < 0) {
+            if (all().size() < 2 || ++age < 60) return;
+            plan();
+            Zenith.LOGGER.info("[QA] both are here");
+            next();
+            return;
+        }
+        if (at >= STEPS.size()) return;
+        age++;
+        Step x = STEPS.get(at);
+        boolean done;
+        try {
+            if (all().size() < 2) return;
+            done = x.done.getAsBoolean();
+        } catch (RuntimeException q) {
+            Zenith.LOGGER.error("[QA] FAIL " + x.name, q);
+            done = true;
+        }
+        if (!done && age > x.limit) {
+            ZBoss b = boss();
+            check(x.name, false, "ran out of ticks, boss " + (b == null ? "none" : b + " phase " + b.phase() + " clip " + b.animator.clip()));
+            done = true;
+        }
+        if (done) next();
+    }
+
+    private static void next() {
+        age = 0;
+        if (++at >= STEPS.size()) {
+            Zenith.LOGGER.info("[QA] DONE party");
+            s.halt(false);
+            return;
+        }
+        Zenith.LOGGER.info("[QA] step {} at tick {}", STEPS.get(at).name, s.getTickCount());
+        try {
+            STEPS.get(at).start.run();
+        } catch (RuntimeException q) {
+            Zenith.LOGGER.error("[QA] FAIL " + STEPS.get(at).name, q);
+        }
+    }
+}
