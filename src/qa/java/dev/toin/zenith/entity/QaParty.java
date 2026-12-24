@@ -155,6 +155,13 @@ final class QaParty {
                 step("one falls", () -> all().get(1).kill(), () -> all().size() > 1 && all().get(1).isAlive() && all().get(1).level().dimension() == Level.OVERWORLD, 800);
                 step("the rift", () -> all().get(1).teleportTo(s.overworld(), m.x, m.y + .5, m.z, 0, 0), () -> all().get(1).level().dimension() == Trial.VEIL || age > 300, 320);
                 step("back in", () -> check("the rift takes the fallen back", all().get(1).level().dimension() == Trial.VEIL, all().get(1).level().dimension().location() + ""), () -> true, 5);
+                step("both fall", () -> all().forEach(ServerPlayer::kill), () -> age > 320 && all().size() > 1 && all().stream().allMatch(p -> p.isAlive() && p.level().dimension() == Level.OVERWORLD), 900);
+                step("both return", () -> all().forEach(p -> p.teleportTo(s.overworld(), m.x, m.y + .5, m.z, 0, 0)), () -> age > 160, 200);
+                step("one goddess", () -> {
+                    int n = 0;
+                    for (var e : s.getLevel(Trial.VEIL).getAllEntities()) if (e instanceof ZBoss) n++;
+                    check("after everyone fell there is still one goddess", n == 1 && all().stream().allMatch(p -> p.level().dimension() == Trial.VEIL), n + " of her");
+                }, () -> true, 5);
             }
         }
         step("phase 4", () -> {}, () -> {
