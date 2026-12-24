@@ -161,7 +161,7 @@ final class Qa {
                     p.connection.teleport(0, Y, dist, 180, 0);
                 });
                 onBoss(b -> {
-                    if (clip.equals("spawn") || clip.equals("sleep")) return;
+                    if (clip.equals("spawn") || clip.equals("wake") || clip.equals("sleep")) return;
                     b.setNoAi(false);
                     b.setYRot(0);
                     b.teleportTo(0, Y, 0);
@@ -794,7 +794,7 @@ final class Qa {
     private static void orogath() {
         String o = "orogath";
         bossIn(o, 34);
-        clip(o, "spawn", 34, new Vec3(3.8, 4, 64), new Vec3(0, 24, 0), true, 60, 130, 186);
+        clip(o, "wake", 34, new Vec3(3.8, 4, 64), new Vec3(0, 24, 0), true, 60, 130, 186);
         clip(o, "idle", "portrait", 34, new Vec3(24, 5, 61), new Vec3(0, 25, 0), false, 60);
         clip(o, "stomp", 14, new Vec3(26, 8, 34), new Vec3(0, 12, 4), false, 34, 42);
         clip(o, "slam", 29, new Vec3(24, 9, 61), new Vec3(0, 15, 12), false, 40, 50, 100);
