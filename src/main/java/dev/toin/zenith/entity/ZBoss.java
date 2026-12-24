@@ -821,10 +821,10 @@ public abstract class ZBoss extends Monster {
         return false;
     }
 
-    /** Sleepers belong to their shrine, which lays them down again. */
+    /** Sleepers belong to their shrine, which lays them down again; in the skies of the goddess the trial calls them back. */
     @Override
     public boolean shouldBeSaved() {
-        return !dormant() && super.shouldBeSaved();
+        return !dormant() && !dev.toin.zenith.trial.Trial.sky(level()) && super.shouldBeSaved();
     }
 
     @Override

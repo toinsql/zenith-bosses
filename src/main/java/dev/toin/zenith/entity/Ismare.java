@@ -127,6 +127,7 @@ public class Ismare extends ZBoss {
         awaken();
         clearFire();
         begin("ascend");
+        for (EnderDragon d : level().getEntitiesOfClass(EnderDragon.class, getBoundingBox().inflate(400))) if (d.getTags().contains(ALLY)) d.discard();
         raise();
         flag(SHIELD, true);
     }
@@ -221,6 +222,7 @@ public class Ismare extends ZBoss {
 
     private void companions() {
         if (phase() != 3 || leaving) return;
+        if (dragon != null && dragon.isRemoved() && dragon.getRemovalReason() != RemovalReason.KILLED) callDragon();
         if (dragon != null && (dragon.isRemoved() || dragon.isDeadOrDying())) {
             dragon = null;
             dragonBack = 1500;

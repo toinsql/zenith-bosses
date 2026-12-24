@@ -223,12 +223,12 @@ public final class Trial extends SavedData {
         boolean alive = false;
         for (ServerPlayer p : at.players()) if (p.isAlive() && !p.isSpectator()) alive = true;
         if (alive) {
-            // Nobody watched for a while (all fell, or the server restarted): give her time to load before calling another.
+            // Nobody watched for a while (all fell, or the server restarted): look for her first.
             if (t.empty > 0 || t.bossSeen == 0) t.bossSeen = now;
             t.empty = 0;
-            // She can be missing after a restart of the server: call her again.
+            // She does not outlive a wipe or a restart of the server: call her again.
             if (now % 40 == 0 && Zenith.bossNear(at, new Vec3(.5, FLOOR, .5), 300) != null) t.bossSeen = now;
-            if (now - t.bossSeen > 200) {
+            if (now - t.bossSeen > 100) {
                 t.bossSeen = now;
                 t.wake(at);
             }
