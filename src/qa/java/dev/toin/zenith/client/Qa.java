@@ -239,9 +239,14 @@ final class Qa {
             look(cam.add(0, Y, 0), to.add(0, Y, 0));
             mc().options.hideGui = !hud;
         }, () -> {
-            if (++wait == after) shot = group + "_" + name;
-            return wait > after + 2;
-        }, after + 20);
+            if (taken) return shot == null && ++wait > 3;
+            if (++wait >= after && (mc().levelRenderer.hasRenderedAllSections() || wait > after + 200)) {
+                shot = group + "_" + name;
+                taken = true;
+                wait = 0;
+            }
+            return false;
+        }, after + 260);
     }
 
     private static void seven(String n) {
@@ -595,14 +600,31 @@ final class Qa {
             }, () -> ++wait > 160, 200);
             double r = dev.toin.zenith.shrine.Sites.radius(i);
             step("look " + n, () -> {
-                look(spot.add(r * 1.05, r * .85, r * 1.25), spot.add(0, 1, 0));
+                look(spot.add(r * .8, r * .62, r * 1.0), spot.add(0, 1, 0));
                 mc().options.hideGui = true;
             }, () -> {
-                if (++wait == 60) shot = "wild_" + n + "_0";
-                if (wait == 64) look(spot.add(-r * .28, 3.4, r * .8), spot.add(0, 4, 0));
-                if (wait == 110) shot = "wild_" + n + "_1";
-                return wait > 112;
-            }, 140);
+                if (++wait < 60) return false;
+                if (shot != null || wait < 400 && !mc().levelRenderer.hasRenderedAllSections()) return false;
+                if (!taken) {
+                    shot = "wild_" + n + "_0";
+                    taken = true;
+                    return false;
+                }
+                if (mc().options.fov().get() == 71) {
+                    mc().options.fov().set(70);
+                    shot = "wild_" + n + "_1";
+                    return false;
+                }
+                if (spoken) {
+                    spoken = false;
+                    mc().options.fov().set(71);
+                    look(spot.add(-r * .28, 3.4, r * .8), spot.add(0, 4, 0));
+                    wait = 40;
+                    return false;
+                }
+                spoken = true;
+                return true;
+            }, 900);
             step("rite " + n, () -> {
                 me(p -> {
                     p.setGameMode(GameType.SURVIVAL);
@@ -628,7 +650,7 @@ final class Qa {
                 return wait > 780;
             }, 800);
             step("wake " + n, () -> {
-                look(spot.add(r * .42, 5, r * .8), spot.add(0, who == 2 ? 20 : 6, 0));
+                look(spot.add(r * .3, 5, r * (who == 2 ? 1.1 : .62)), spot.add(0, who == 2 ? 20 : 6, 0));
             }, () -> {
                 if (++wait == 70) shot = "wild_" + n + "_3";
                 if (wait == 130) shot = "wild_" + n + "_4";

@@ -65,6 +65,10 @@ public final class Sites {
             BlockPos c = core(boss);
             s.set(c.getX(), c.getY(), c.getZ(), state(boss));
         }
+        // Unseen lights: these floors must stay readable at midnight
+        int R = RADIUS[boss] - 3;
+        for (int x = -R; x <= R; x += 6) for (int z = -R; z <= R; z += 6)
+            if (x * x + z * z <= R * R && s.get(x, 4, z).isAir()) s.set(x, 4, z, Blocks.LIGHT.defaultBlockState().setValue(net.minecraft.world.level.block.LightBlock.LEVEL, boss == HELIARCH || boss == ISMARE ? 13 : 10));
         return s;
     }
 
@@ -202,7 +206,7 @@ public final class Sites {
             if (d < 5.4) return (r.nextInt(3) == 0 ? Blocks.MAGMA_BLOCK : Blocks.POLISHED_BLACKSTONE).defaultBlockState();
             double crack = Math.abs(Math.sin(x * .33 + Math.sin(z * .27) * 1.9) + Math.sin(z * .29 + Math.sin(x * .21) * 1.7));
             if (crack < .09 && d > 7) return Blocks.MAGMA_BLOCK.defaultBlockState();
-            return pick(r, Blocks.BLACKSTONE, Blocks.BASALT, Blocks.POLISHED_BLACKSTONE_BRICKS, Blocks.CRACKED_POLISHED_BLACKSTONE_BRICKS, Blocks.POLISHED_BLACKSTONE);
+            return pick(r, Blocks.POLISHED_DEEPSLATE, Blocks.SMOOTH_BASALT, Blocks.DEEPSLATE_TILES, Blocks.CRACKED_DEEPSLATE_TILES, Blocks.POLISHED_DEEPSLATE, Blocks.DEEPSLATE_BRICKS);
         });
         for (int i = 0; i < 4; i++) {
             Direction q = FOUR[i];
@@ -282,7 +286,7 @@ public final class Sites {
         for (int i = 0; i < 14; i++) {
             double a = i * Math.TAU / 14 + r.nextDouble() * .2, h = 7 + r.nextInt(9), x = Math.cos(a) * 28, z = Math.sin(a) * 28;
             for (double k = 0; k <= 1; k += .025) {
-                double in = k * k * 9;
+                double in = k * k * 3.5;
                 double px = x - Math.cos(a) * in + Math.sin(k * 7 + i) * 1.2, py = 1 + Math.sin(k * 2.1) * h, pz = z - Math.sin(a) * in + Math.cos(k * 6 + i) * 1.2;
                 s.ball(px, py, pz, 1.4 * (1 - k) + .25, (r.nextInt(5) == 0 ? Blocks.MOSS_BLOCK : Blocks.MANGROVE_ROOTS).defaultBlockState());
                 if (k > .5 && r.nextInt(5) == 0) s.ball(px, py + 1, pz, 1.2, Blocks.FLOWERING_AZALEA_LEAVES.defaultBlockState().setValue(LeavesBlock.PERSISTENT, true));

@@ -44,6 +44,12 @@ final class PropRenderer<T extends Entity> extends EntityRenderer<T> {
         return false;
     }
 
+    /** Never a black shape in the night: the fight has to be readable in any place. */
+    @Override
+    protected int getBlockLightLevel(T e, net.minecraft.core.BlockPos pos) {
+        return Math.max(10, super.getBlockLightLevel(e, pos));
+    }
+
     @Override
     public void render(T e, float yawIn, float partial, PoseStack stack, MultiBufferSource buffers, int light) {
         Animator an = animator(e);

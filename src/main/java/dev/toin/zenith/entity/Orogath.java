@@ -180,8 +180,7 @@ public class Orogath extends ZBoss implements BossPart.Parted {
 
     @Override
     public boolean hurt(DamageSource src, float amount) {
-        if (src.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return super.hurt(src, amount);
-        return false;
+        return (dormant() || src.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) && super.hurt(src, amount);
     }
 
     // ---- traits ----

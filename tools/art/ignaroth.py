@@ -2,7 +2,7 @@ from rig import *
 
 def build():
     m = Rig('ignaroth', 13); m.mat = 'lava'
-    iron = ramp('120f10', '211c1d', '342d2d', '4b4240', '675b56', '8a7b72', 'b3a496'); rust = ramp('2a120a', '4a2010', '72351a', '9b5328', 'c47e45'); brass = ramp('3c220a', '6e4413', 'a06c22', 'cc9a3d', 'efcb74', 'fff0bc')
+    iron = ramp('1f1a1b', '383031', '544948', '74665f', '978579', 'b9a698', 'dccdbd'); rust = ramp('3a1a0e', '652d16', '934822', 'bc6a34', 'de9a58'); brass = ramp('3c220a', '6e4413', 'a06c22', 'cc9a3d', 'efcb74', 'fff0bc')
     slag = ramp('0a0606', '180c0a', '2a1410', '431f16', '5f2f1f'); lava = hexc('ff7a1e'); hot = hexc('ffb347')
     I = metal(iron, None, rivets=True, groove=2, mid=.42); IT = metal(iron, brass, rivets=True, groove=2, mid=.4); IG = metal(iron, brass, groove=2, mid=.38, glow=lava); RU = metal(rust, None, rivets=True, groove=1); BR = metal(brass, None, groove=1, mid=.5); SL = stone(slag, None, 2.2, lava); ST = stone(iron, None, 1.2, hexc('c9450f'))
     MOLT = glowm('ff5a10', 'fff0a8', .55); EYE = glowm('ffd45a', 'ffffff', .1); CORE = glowm('ff8a20', 'ffffff', .3); CH = metal(iron, None, mid=.6)

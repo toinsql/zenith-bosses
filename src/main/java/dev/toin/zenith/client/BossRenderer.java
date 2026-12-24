@@ -62,6 +62,12 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
         return b == rig.bone(bone);
     }
 
+    /** Never a black shape in the night: the fight has to be readable in any place. */
+    @Override
+    protected int getBlockLightLevel(T e, net.minecraft.core.BlockPos pos) {
+        return Math.max(11, super.getBlockLightLevel(e, pos));
+    }
+
     @Override
     public void render(T e, float yawIn, float partial, PoseStack stack, MultiBufferSource buffers, int light) {
         Rig rig = e.animator.rig;
