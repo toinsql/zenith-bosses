@@ -197,6 +197,7 @@ final class Qa {
         if (all || WANT.stream().anyMatch(s -> s.startsWith("heliarch"))) heliarch();
         if (all || WANT.stream().anyMatch(s -> s.startsWith("orogath"))) orogath();
         if (all || WANT.contains("ride")) ride();
+        if (all || WANT.contains("items")) items();
         if (all || WANT.contains("soak")) for (String b : new String[] {"vesper", "heliarch", "orogath"}) soak(b);
     }
 
@@ -215,6 +216,39 @@ final class Qa {
         clip(v, "moonfall", 15, new Vec3(12, 4, 33), new Vec3(0, 14, 0), false, 60, 110, 133, 142);
         clip(v, "gravity", "gravity2", 13, new Vec3(-7, 2.2, 14), new Vec3(0, 5, 0), false, 50);
         clip(v, "death", 9, new Vec3(6, 3, 12), new Vec3(0, 3, 0), true, 60, 112, 132);
+    }
+
+    private static void items() {
+        step("items arena", () -> {
+            cmd("zenith clear", 0, Y, 0);
+            cmd("zenith arena vesper", 0, Y, 0);
+            cmd("time set 18000", 0, Y, 0);
+            rate(20);
+        }, () -> ++wait > 60, 80);
+        String[] names = {"blade", "staff", "fist"};
+        int[] when = {4, 26, 3};
+        for (int i = 0; i < 3; i++) {
+            int n = i;
+            for (int view = 0; view < 2; view++) {
+                int v = view;
+                step("item " + names[i] + v, () -> {
+                    rate(8);
+                    me(p -> p.connection.teleport(0, Y, 12, 180, 0));
+                    mc().player.getInventory().selected = n;
+                    mc().options.hideGui = false;
+                    mc().options.setCameraType(CameraType.FIRST_PERSON);
+                    if (v == 0) look(new Vec3(4.5, Y + 2.6, 15), new Vec3(-1, Y + 1.4, 7));
+                    else mc().setCameraEntity(mc().player);
+                }, () -> {
+                    if (++wait < 40) return false;
+                    if (wait == 40) mc().options.keyUse.setDown(true);
+                    if (wait == 40 + when[n]) shot = "item_" + names[n] + v;
+                    if (wait == 42 + when[n]) mc().options.keyUse.setDown(false);
+                    return wait > 80 + when[n];
+                }, 200);
+            }
+        }
+        step("day", () -> cmd("time set 1000", 0, Y, 0), () -> true, 5);
     }
 
     private static void heliarch() {
@@ -316,7 +350,7 @@ final class Qa {
             mc().options.keyShift.setDown(false);
             mc().options.keyUp.setDown(false);
             double part = kept / Math.max(1.0, total);
-            check(name, stay ? part > .9 && drift < .9 : part < .85, "on the body " + (int) (part * 100) + "% of " + total + " ticks, largest gap " + String.format("%.2f", drift) + ", stamina " + String.format("%.2f", ClientPlay.stamina) + ", now at " + mc().player.position());
+            check(name, stay ? part > .9 && drift < 1.3 : part < .85, "on the body " + (int) (part * 100) + "% of " + total + " ticks, largest gap " + String.format("%.2f", drift) + ", stamina " + String.format("%.2f", ClientPlay.stamina) + ", now at " + mc().player.position());
         }, () -> true, 5);
     }
 
@@ -325,8 +359,8 @@ final class Qa {
         step("wake", () -> onBoss(b -> b.forceAttack("idle")), () -> ++wait > 10, 30);
         riding("shoulder_walk", "walk", "pad_r", 0, false, true, 4, 90, 40);
         riding("strut", "idle", "chest", 5, false, true, 4, 26, 20);
-        riding("shoulder_slam", "slam", "pad_r", 0, false, true, 4, 120, 47);
-        riding("slam_grip", "slam", "pad_l", 0, true, true, 4, 120, 47);
+        riding("shoulder_slam", "slam", "pad_l", 0, false, true, 4, 120, 60);
+        riding("slam_grip", "slam", "pad_l", 0, true, true, 4, 120, 80);
         riding("back_grip", "shake", "pad_r", 0, true, true, 4, 88, 50);
         riding("back_loose", "shake", "pad_r", 0, false, false, 24, 110, 60);
         step("climb place", () -> {

@@ -117,7 +117,7 @@ public final class ClientPlay {
         bone = now;
         lost = 0;
         Vec3 pos = p.position(), to = a.carry(b, now, pos), d = to.subtract(pos);
-        if (d.lengthSqr() < 36) {
+        if (d.lengthSqr() < 300) {
             d = Entity.collideBoundingBox(p, d, box, p.level(), List.of());
             p.setPos(pos.add(d));
             float turn = Mth.clamp(a.turned(b, now), -12, 12);
@@ -140,6 +140,7 @@ public final class ClientPlay {
                 showStamina = 30;
             }
         }
+        overhang(p, b, fur);
         unstick(p, b, !pinned);
         if (pinned) p.setDeltaMovement(Vec3.ZERO);
         if (o.bucking()) {
@@ -161,6 +162,20 @@ public final class ClientPlay {
         return true;
     }
 
+    /** Steps out around a ledge that hangs over someone who climbs the fur. */
+    private static void overhang(LocalPlayer p, ColossusShape s, int fur) {
+        if (fur < 0 || !p.verticalCollision || p.verticalCollisionBelow || !p.input.jumping && !p.input.up) return;
+        Vec3 back = Vec3.directionFromRotation(0, p.getYRot()).scale(-1);
+        for (double k = .1; k <= 2.4; k += .1) {
+            AABB q = p.getBoundingBox().move(back.x * k, .3, back.z * k);
+            if (s.solid(q.deflate(.02)) >= 0) continue;
+            if (!p.level().noCollision(p, q) || s.fur(q.inflate(.3, 0, .3)) < 0) return;
+            p.setPos(p.getX() + back.x * k, p.getY() + .3, p.getZ() + back.z * k);
+            p.setDeltaMovement(0, .2, 0);
+            return;
+        }
+    }
+
     /** Lifts or pushes the player out of a limb that moved into them. */
     private static void unstick(LocalPlayer p, ColossusShape s, boolean push) {
         AABB in = p.getBoundingBox().deflate(.08, .02, .08);
@@ -172,8 +187,9 @@ public final class ClientPlay {
         }
         if (!push) return;
         Vec3 best = null;
+        double back = Math.toRadians(p.getYRot() - 90);
         for (int r = 1; r <= 6 && best == null; r++) for (int i = 0; i < 12; i++) {
-            double q = i * Math.TAU / 12;
+            double q = back + (i % 2 == 0 ? 1 : -1) * ((i + 1) / 2) * Math.TAU / 12;
             Vec3 d = new Vec3(Math.cos(q) * r * .3, 0, Math.sin(q) * r * .3);
             if (s.solid(in.move(d)) < 0 && p.level().noCollision(p, p.getBoundingBox().move(d))) {
                 best = d;

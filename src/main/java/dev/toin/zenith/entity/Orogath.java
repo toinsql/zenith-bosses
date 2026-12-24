@@ -470,6 +470,11 @@ public class Orogath extends ZBoss implements BossPart.Parted {
         soundAt(g, ZenithSounds.PILLAR.get(), 2, .7F);
     }
 
+    @Override
+    protected double blind() {
+        return 13;
+    }
+
     /** True while the clip throws off anyone who is not holding on. */
     public boolean bucking() {
         float t = animator.time(tickCount);

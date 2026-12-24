@@ -38,6 +38,11 @@ jobs:
           cp -r run/shots/screenshots out/ 2>/dev/null || true
           cp -r run/shots/crash-reports out/ 2>/dev/null || true
           cp run/shots/logs/latest.log out/ 2>/dev/null || true
+      - name: Dedicated server start
+        if: ${{ contains(github.event.head_commit.message, '[server]') }}
+        run: |
+          mkdir -p run && echo eula=true > run/eula.txt
+          (sleep 70; echo "zenith spawn vesper"; sleep 5; echo "zenith spawn orogath"; sleep 20; echo stop) | timeout 240 ./gradlew runServer --console=plain > out/server.log 2>&1 || echo "exit $?" >> out/server.log
       - name: Publish outputs to the ci-out branch
         if: ${{ !cancelled() }}
         run: |

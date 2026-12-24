@@ -446,7 +446,13 @@ public abstract class ZBoss extends Monster {
     }
 
     protected void face(Vec3 p, float max) {
+        if (horizontal(p) < blind() * blind()) return;
         setYRot(Mth.approachDegrees(getYRot(), yawTo(p), max));
+    }
+
+    /** Closer than this the boss does not turn, so the colossus never spins after someone on its back. */
+    protected double blind() {
+        return .2;
     }
 
     public Vec3 center() {
