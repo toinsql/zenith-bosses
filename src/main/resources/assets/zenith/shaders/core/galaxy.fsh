@@ -20,8 +20,10 @@ float ln(float d,float w){return exp(-d*d/(w*w));}
 float ss(float a,float b,float x){x=clamp((x-a)/(b-a),0.,1.);return x*x*(3.-2.*x);}
 float ang(float a,float k,float s,float y){return fbm3(vec3(cos(a)*k+s,sin(a)*k-s,y));}
 float angn(float a,float k,float y){return n3(vec3(cos(a)*k,sin(a)*k,y));}
+vec3 vorow(vec2 p,float N){vec2 n=floor(p),f=fract(p);float d1=8.,d2=8.,id=0.;for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 g=vec2(i,j),w=vec2(mod(n.x+g.x,N),n.y+g.y),o=h22(w);vec2 r=g+o-f;float d=dot(r,r);if(d<d1){d2=d1;d1=d;id=h21(w);}else if(d<d2)d2=d;}return vec3(sqrt(d1),sqrt(d2),id);}
+float n2w(vec2 p,float N){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=mod(i.x,N),b=mod(i.x+1.,N);return mix(mix(h21(vec2(a,i.y)),h21(vec2(b,i.y)),f.x),mix(h21(vec2(a,i.y+1.)),h21(vec2(b,i.y+1.)),f.x),f.y);}
 uniform float Time; uniform vec4 P; // P: brightness, material, -, -   0 galaxy 1 water 2 lava 3 ghost 4 mirror 5 storm 6 petal 7 sand of time 8 tide 9 cosmos
-void main(){ vec3 d=normalize(pos); vec3 c=col.rgb; vec2 s=vec2(atan(d.z,d.x)*3.2,d.y*4.2); int m=int(P.y+.5); vec3 e; float al=1.;
+void main(){ vec3 d=normalize(pos); vec3 c=col.rgb; vec2 s=vec2(abs(atan(d.z,d.x))*3.0,d.y*4.2+d.z*1.4); int m=int(P.y+.5); vec3 e; float al=1.;
  float ed=ss(0.,.12,uv.x)*ss(1.,.88,uv.x); float bo=pow(1.-min(uv.y,1.),4.);
  if(m==0||m==9){ float t=Time*.05; float w=fbm2(s*1.1+t); float n=fbm2(s*1.7+w*2.2+vec2(-t*1.4,t)); float k=fbm2(s*3.6-w*1.6+5.);
   if(m==0){ e=mix(vec3(.016,.007,.05),vec3(.20,.05,.42),ss(.25,.75,n)); e=mix(e,vec3(.10,.28,.75),ss(.45,.85,k)*.65); e+=vec3(.80,.30,.85)*pow(ss(.40,1.25,n*k*2.6),2.)*.55; }

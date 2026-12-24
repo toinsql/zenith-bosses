@@ -18,5 +18,7 @@ float ln(float d,float w){return exp(-d*d/(w*w));}
 float ss(float a,float b,float x){x=clamp((x-a)/(b-a),0.,1.);return x*x*(3.-2.*x);}
 float ang(float a,float k,float s,float y){return fbm3(vec3(cos(a)*k+s,sin(a)*k-s,y));}
 float angn(float a,float k,float y){return n3(vec3(cos(a)*k,sin(a)*k,y));}
+vec3 vorow(vec2 p,float N){vec2 n=floor(p),f=fract(p);float d1=8.,d2=8.,id=0.;for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 g=vec2(i,j),w=vec2(mod(n.x+g.x,N),n.y+g.y),o=h22(w);vec2 r=g+o-f;float d=dot(r,r);if(d<d1){d2=d1;d1=d;id=h21(w);}else if(d<d2)d2=d;}return vec3(sqrt(d1),sqrt(d2),id);}
+float n2w(vec2 p,float N){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=mod(i.x,N),b=mod(i.x+1.,N);return mix(mix(h21(vec2(a,i.y)),h21(vec2(b,i.y)),f.x),mix(h21(vec2(a,i.y+1.)),h21(vec2(b,i.y+1.)),f.x),f.y);}
 uniform sampler2D Sampler0; uniform vec4 P; uniform vec4 Tint; uniform float Time; // P: aberration, vignette, ripple x, ripple strength
 void main(){ vec2 d=uv-.5; float r=length(d); vec2 o=d*r*P.x*.06; float rp=P.w*ln(r-P.z,.07)*.05; vec2 u=uv+normalize(d+1e-4)*rp; vec3 c=vec3(texture(Sampler0,u+o).r,texture(Sampler0,u).g,texture(Sampler0,u-o).b); c+=Tint.rgb*Tint.a*(1.-c*.55)*1.05; c*=1.-P.y*ss(.35,.95,r); fragColor=vec4(c,1.); }

@@ -1,5 +1,5 @@
 uniform float Time; uniform vec4 P; // P: brightness, material, -, -   0 galaxy 1 water 2 lava 3 ghost 4 mirror 5 storm 6 petal 7 sand of time 8 tide 9 cosmos
-void main(){ vec3 d=normalize(pos); vec3 c=col.rgb; vec2 s=vec2(atan(d.z,d.x)*3.2,d.y*4.2); int m=int(P.y+.5); vec3 e; float al=1.;
+void main(){ vec3 d=normalize(pos); vec3 c=col.rgb; vec2 s=vec2(abs(atan(d.z,d.x))*3.0,d.y*4.2+d.z*1.4); int m=int(P.y+.5); vec3 e; float al=1.;
  float ed=ss(0.,.12,uv.x)*ss(1.,.88,uv.x); float bo=pow(1.-min(uv.y,1.),4.);
  if(m==0||m==9){ float t=Time*.05; float w=fbm2(s*1.1+t); float n=fbm2(s*1.7+w*2.2+vec2(-t*1.4,t)); float k=fbm2(s*3.6-w*1.6+5.);
   if(m==0){ e=mix(vec3(.016,.007,.05),vec3(.20,.05,.42),ss(.25,.75,n)); e=mix(e,vec3(.10,.28,.75),ss(.45,.85,k)*.65); e+=vec3(.80,.30,.85)*pow(ss(.40,1.25,n*k*2.6),2.)*.55; }

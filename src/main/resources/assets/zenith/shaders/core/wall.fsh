@@ -20,6 +20,8 @@ float ln(float d,float w){return exp(-d*d/(w*w));}
 float ss(float a,float b,float x){x=clamp((x-a)/(b-a),0.,1.);return x*x*(3.-2.*x);}
 float ang(float a,float k,float s,float y){return fbm3(vec3(cos(a)*k+s,sin(a)*k-s,y));}
 float angn(float a,float k,float y){return n3(vec3(cos(a)*k,sin(a)*k,y));}
+vec3 vorow(vec2 p,float N){vec2 n=floor(p),f=fract(p);float d1=8.,d2=8.,id=0.;for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 g=vec2(i,j),w=vec2(mod(n.x+g.x,N),n.y+g.y),o=h22(w);vec2 r=g+o-f;float d=dot(r,r);if(d<d1){d2=d1;d1=d;id=h21(w);}else if(d<d2)d2=d;}return vec3(sqrt(d1),sqrt(d2),id);}
+float n2w(vec2 p,float N){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=mod(i.x,N),b=mod(i.x+1.,N);return mix(mix(h21(vec2(a,i.y)),h21(vec2(b,i.y)),f.x),mix(h21(vec2(a,i.y+1.)),h21(vec2(b,i.y+1.)),f.x),f.y);}
 uniform float Time; uniform vec4 P; // P: mode, progress, seed, width in blocks per height   uv.x along, uv.y from foot to crest
 void main(){ float x=uv.x*P.w, y=uv.y; vec3 c=col.rgb; int m=int(P.x+.5); vec3 e=vec3(0.); float o=0.;
  if(m==0){ float n=fbm2(vec2(x*2.2+P.z,y*2.-Time*1.4)); float n1=fbm2(vec2(x*5.,y*7.-Time*3.2)+n*1.6); float top=.86+.13*n2(vec2(x*2.6+P.z,Time*1.2))-.05; if(y>top)discard; float k=y/top; vec3 v=voro(vec2(x*3.,y*3.-Time*1.5)+n); e=mix(vec3(.008,.07,.13),vec3(.06,.42,.58),k*k*(.7+.6*n)); e+=mix(c,vec3(1.),.4)*pow(ln(v.y-v.x,.10),1.6)*.10; float st=fbm2(vec2(x*5.5+n*1.2,y*1.1+Time*1.1)); e+=vec3(.55,.92,1.)*ss(.50,.86,st)*.34*(.35+k); float fo=ss(.74,1.,k+(n1-.5)*.42); e=mix(e,vec3(.93,.99,1.),fo*.92); e+=vec3(1.)*ss(.05,.0,y)*.35; e+=vec3(.8,1.,1.)*pow(max(sin(x*7.+n*8.),0.),9.)*.16*k; o=.80+.18*fo; }

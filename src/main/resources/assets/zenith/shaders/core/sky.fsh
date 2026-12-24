@@ -20,6 +20,8 @@ float ln(float d,float w){return exp(-d*d/(w*w));}
 float ss(float a,float b,float x){x=clamp((x-a)/(b-a),0.,1.);return x*x*(3.-2.*x);}
 float ang(float a,float k,float s,float y){return fbm3(vec3(cos(a)*k+s,sin(a)*k-s,y));}
 float angn(float a,float k,float y){return n3(vec3(cos(a)*k,sin(a)*k,y));}
+vec3 vorow(vec2 p,float N){vec2 n=floor(p),f=fract(p);float d1=8.,d2=8.,id=0.;for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 g=vec2(i,j),w=vec2(mod(n.x+g.x,N),n.y+g.y),o=h22(w);vec2 r=g+o-f;float d=dot(r,r);if(d<d1){d2=d1;d1=d;id=h21(w);}else if(d<d2)d2=d;}return vec3(sqrt(d1),sqrt(d2),id);}
+float n2w(vec2 p,float N){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=mod(i.x,N),b=mod(i.x+1.,N);return mix(mix(h21(vec2(a,i.y)),h21(vec2(b,i.y)),f.x),mix(h21(vec2(a,i.y+1.)),h21(vec2(b,i.y+1.)),f.x),f.y);}
 uniform float Time; uniform vec4 P; uniform vec3 Dir; // P: mode, fade, flash, -
 void main(){ vec3 d=normalize(pos); int m=int(P.x+.5); vec3 e=vec3(0.); float hz=pow(1.-clamp(abs(d.y),0.,1.),4.); float t=Time*.02; vec2 s=d.xz/(abs(d.y)+.34); vec3 rgt=normalize(cross(vec3(0.,1.,0.),Dir)); vec3 up=cross(Dir,rgt); vec2 q=vec2(dot(d,rgt),dot(d,up))/max(dot(d,Dir),.0001); bool fr=dot(d,Dir)>0.; float r=length(q), a=atan(q.y,q.x);
  float stars=0.; for(int i=0;i<2;i++){ vec3 g=d*(70.+45.*float(i)); vec3 id=floor(g); float h=h31(id); vec3 f=fract(g)-.5; stars+=step(.975,h)*ln(length(f),.17)*(.5+.5*sin(Time*(1.+h*4.)+h*90.)); }
