@@ -63,6 +63,8 @@ jobs:
           mkdir -p out
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
           export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null
+          # A game that does not close within a minute after its last picture tells where it is stuck.
+          ( until grep -q "QA. DONE" out/shots.log 2>/dev/null; do sleep 10; done; sleep 60; for p in $(pgrep java); do echo "== $p"; jstack $p; done > out/stuck.txt 2>&1; sleep 5; for p in $(pgrep java); do echo "== $p"; jstack $p; done >> out/stuck.txt 2>&1; for p in $(pgrep -f runShots) $(pgrep java); do kill $p; done ) &
           timeout 2100 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runShots -Pscenes="$SCENES" > out/shots.log 2>&1 || echo "exit $?" >> out/shots.log
           mkdir -p out/screenshots
           for f in run/shots/screenshots/*.png; do convert "$f" -quality 93 "out/screenshots/$(basename "$f" .png).jpg"; done || true
