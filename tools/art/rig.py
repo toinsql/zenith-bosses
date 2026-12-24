@@ -160,7 +160,7 @@ def glowm(col, core=None, noise=.35):
         return c, c*(.72+.28*k[..., None])
     return f
 
-def feather(r, tip=None):
+def feather(r, tip=None, g=.55):
     tipc = hexc(tip) if tip else None
     def f(rng, h, w, face, box):
         t = base(rng, h, w, r, .15, 4, .62, -.25, .1)
@@ -173,7 +173,7 @@ def feather(r, tip=None):
             L = max(h, w)
             k = np.clip((a/L-.62)/.38, 0, 1) if long_v else np.clip((np.abs(a/L-.5)*2-.6)/.4, 0, 1)
             k = np.round(k*5)/5; k = k[..., None]
-            c = c*(1-k)+tipc*k; e = tipc*k*.55
+            c = c*(1-k)+tipc*k; e = tipc*k*g
         return c, e
     return f
 
@@ -248,7 +248,7 @@ class Rig:
             if q['r']: d['r'] = R(q['r'])
             if q['f']: d['f'] = q['f']
             boxes.append(d)
-        data = dict(name=s.name, bones=[dict(n=b['n'], p=b['p'], piv=R(b['piv']), **({'r': R(b['r'])} if any(b['r']) else {})) for b in s.bones],
+        data = dict(name=s.name, **({'mat': s.mat} if getattr(s, 'mat', None) else {}), bones=[dict(n=b['n'], p=b['p'], piv=R(b['piv']), **({'r': R(b['r'])} if any(b['r']) else {})) for b in s.bones],
                     boxes=boxes, anims=s.anims)
         json.dump(data, open(f'{out_res}/{s.name}.json', 'w'), separators=(',', ':'))
         print(s.name, 'bones', len(s.bones), 'boxes', len(boxes), 'atlas', width, H, 'anims', len(s.anims))
@@ -302,3 +302,83 @@ def pose(data, anim, t):
         m = np.eye(4); m[:3, :3] = rot(r)*sc; m[:3, 3] = piv-par+p
         M.append(M[b['p']]@m if b['p'] >= 0 else m)
     return M
+
+
+# ---------- clip helpers shared by the later bosses ----------
+class Clips:
+    """Stance plus overrides. Bones missing from a frame keep the stance."""
+    def __init__(s, m, stance, hip='hips'):
+        s.m, s.st, s.hip = m, stance, hip
+
+    def P(s, *base, **o):
+        d = dict(s.st)
+        for b in base: d.update(b)
+        d.update(o); return d
+
+    def seq(s, name, L, frames, loop=False, pos=None, extra=None):
+        bones = {b for _, p, *_ in frames for b in p} | set(s.st); tr = {}
+        for b in sorted(bones): tr[b] = [(f[0], f[1].get(b, s.st.get(b, (0, 0, 0))), f[2] if len(f) > 2 else 1) for f in frames]
+        if pos: tr[s.hip+'__p'] = pos
+        tr.update(extra or {}); s.m.anim(name, L, loop, **tr)
+
+def wave(L, n, amp, phase=0., base=(0, 0, 0), steps=8):
+    """Sine track with n whole cycles over L ticks. amp and base are (x, y, z)."""
+    N = max(steps, 8*n)
+    return [(L*i/N, tuple(base[k]+amp[k]*math.sin(2*math.pi*n*i/N-phase) for k in range(3)), 0) for i in range(N+1)]
+
+def chain_wave(names, L, n, amp, lag=.6, base=(0, 0, 0), grow=.25, phase=0.):
+    return {b: wave(L, n, tuple(a*(1+grow*k) for a in amp), phase+lag*k, base if k == 0 else tuple(v*.45 for v in base)) for k, b in enumerate(names)}
+
+def scales(r, size=5, tip=None, glow=None, glowp=.0):
+    """Overlapping fish scales with a light rim."""
+    tipc = hexc(tip) if tip else None
+    def f(rng, h, w, face, box):
+        y, x = np.mgrid[0:h, 0:w]; row = y//size; xx = (x+(row % 2)*(size//2)) % size; yy = y % size
+        d = np.hypot((xx-size/2+.5)/(size/2), (yy)/(size))
+        t = .62-.38*(yy/size)+(fbm(rng, h, w, 9)-.5)*.5+(rng.random((h, w))-.5)*.08; t[d > 1] -= .25; t[(yy == size-1)] += .22
+        c = pick(r, t); e = np.zeros_like(c)
+        if tipc is not None: m = (yy == size-1) & (rng.random((h, w)) > .35); c[m] = tipc
+        if glow is not None:
+            cell = rng.random((h//size+2, w//size+3))[row, (x+(row % 2)*(size//2))//size] < glowp; q = cell & (d < .62); e[q] = glow; c[q] = glow
+        return c, e
+    return f
+
+def bark(r, moss=None, glow=None):
+    def f(rng, h, w, face, box):
+        x = np.arange(w)[None]; n = fbm(rng, h, w, 7)
+        t = .45+(n-.5)*.6+np.sin(x*1.35+n*7)*.2+(rng.random((h, w))-.5)*.12; c = pick(r, t); e = np.zeros_like(c)
+        if glow is not None: m = np.abs(np.sin(x*.55+n*8)) < .07; e[m] = glow; c[m] = glow
+        if moss is not None: m = fbm(rng, h, w, 6) > .62; c[m] = pick(moss, n)[m]; e[m] = 0
+        return c, e
+    return f
+
+def bone_tex(r):
+    def f(rng, h, w, face, box):
+        t = base(rng, h, w, r, .28, 6, .6, .12, .16)
+        for _ in range(int(h*w/300)+1):
+            y, x = rng.integers(h), rng.integers(w)
+            for k in range(rng.integers(2, 7)):
+                if y+k < h and 0 <= x < w: t[y+k, x] -= .3; x += rng.integers(-1, 2)
+        c = pick(r, t); return c, np.zeros_like(c)
+    return f
+
+def wood(r, plank=6, trim=None):
+    def f(rng, h, w, face, box):
+        y, x = np.mgrid[0:h, 0:w]; lv = w >= h; a, b = (y, x) if lv else (x, y)
+        t = .48+(fbm(rng, h, w, 5)-.5)*.4+np.sin(a*2.1+np.sin(b*.22)*1.6)*.1+(rng.random((h, w))-.5)*.1
+        t += (rng.random(200)[a//plank]-.5)*.22; t[a % plank == 0] -= .34; seam = (b+(a//plank)*17) % 41 == 0; t[seam] -= .3
+        c = pick(r, t); e = np.zeros_like(c)
+        if trim is not None: tb, bt, le, ri = edges(h, w); m = np.minimum(np.minimum(tb, bt), np.minimum(le, ri)) < 1; c[m] = pick(trim, t+.1)[m]
+        return c, e
+    return f
+
+def petal(r, vein=None, tip=None, glow=0.):
+    """v runs from the tip (top) to the base."""
+    vc = hexc(vein) if vein else None; tp = hexc(tip) if tip else None
+    def f(rng, h, w, face, box):
+        y, x = np.mgrid[0:h, 0:w]; k = y/max(h-1, 1); q = np.abs(x-(w-1)/2)/max(w/2, 1)
+        t = .72-.45*k+(fbm(rng, h, w, 6)-.5)*.35-(q > .86)*.14; c = pick(r, t); e = np.zeros_like(c)
+        if tp is not None: a = np.round(np.clip((.42-k)/.42, 0, 1)*5)/5; c = c*(1-a[..., None])+tp*a[..., None]; e = tp*a[..., None]*glow
+        if vc is not None: m = (np.abs(x-(w-1)/2) < .8) | (np.abs(((x-(w-1)/2)*np.sign(x-(w-1)/2)*.9+y) % 9-4) < .5) & (rng.random((h, w)) > .25); c[m] = c[m]*.45+vc*.55; e[m] = vc*glow*1.2
+        return c, e
+    return f
