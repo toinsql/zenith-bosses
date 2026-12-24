@@ -40,6 +40,8 @@ final class BossHud {
     private BossHud() {}
 
     static void title(Fx f) {
+        // The last page is the victory.
+        if (f.kind() == Fx.Kind.FELLED && chapter != null && chapter.kind() == Caption.Kind.ERA) return;
         title = f;
         titleAge = 0;
     }
@@ -94,7 +96,7 @@ final class BossHud {
                 shown = trail = b.barProgress();
             }
         }
-        boolean on = b != null && !b.rising();
+        boolean on = b != null && !b.rising() && !(b instanceof dev.toin.zenith.entity.Titan t && t.dawn());
         seen = Math.clamp(seen + (on ? .06F : -.05F), 0, 1);
         if (last != null) {
             float now = last.animator.clip().equals("death") || last.isRemoved() ? 0 : last.barProgress();

@@ -700,7 +700,7 @@ public class Titan extends PartedBoss {
                 heart = null;
             }
         }
-        if (t == 246) flag(DAWN, true);
+        if (t == 252) flag(DAWN, true);
         if (t == 268) era();
     }
 

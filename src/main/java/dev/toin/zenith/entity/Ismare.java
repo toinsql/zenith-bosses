@@ -140,9 +140,17 @@ public class Ismare extends ZBoss {
         return switch (a) {
             case "wings", "chains", "seals" -> 1000000;
             case "vanish" -> 28;
+            // The pose after the blow gets shorter as she loses patience.
+            case "charge", "fan" -> tail(a, 4, 9);
+            case "scream", "eruption" -> tail(a, 5, 13);
+            case "whirl", "geyser" -> tail(a, 6, 12);
             case "stagger" -> brief > 0 ? brief : super.lengthOf(a);
             default -> super.lengthOf(a);
         };
+    }
+
+    private int tail(String a, int second, int fury) {
+        return super.lengthOf(a) - (fury() ? fury : phase() > 1 ? second : 0);
     }
 
     @Override

@@ -202,6 +202,7 @@ public final class ZenithClient {
                 for (int i = 0; i < 4; i++) Sparks.add(i % 2 == 0 ? Sparks.STAR : Sparks.GLOW, around(b, r, b.phase() > 1 ? 12 : 6, 9), new Vec3(0, i == 0 ? -.05 : .05, 0), .15, i == 0 ? 0xffffff : c, 40).drag(1);
             }
             case "titan" -> {
+                if (((dev.toin.zenith.entity.Titan) b).dawn()) return;
                 for (int i = 0; i < 5; i++) {
                     Vec3 p = b.position().add((r.nextDouble() - .5) * 130, r.nextDouble() * 70 - 14, -30 - r.nextDouble() * 60);
                     Sparks.add(Sparks.STAR, p, new Vec3(0, .06, 0), .5 + r.nextDouble() * .6, i == 0 ? 0xffdf9a : i == 1 ? 0xffffff : c, 60).drag(1);

@@ -72,6 +72,8 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
     public void render(T e, float yawIn, float partial, PoseStack stack, MultiBufferSource buffers, int light) {
         Rig rig = e.animator.rig;
         if (e instanceof dev.toin.zenith.entity.Ismare i && i.veiled()) return;
+        // She went out with the light: only the morning is left.
+        if (e instanceof Titan o && o.dawn()) return;
         // Clips are sampled so that the frame at the end of a tick matches the pose used for collision in that tick.
         Matrix4f[] pose = e.animator.pose(e.tickCount - 1 + partial, null);
         float yaw = Mth.rotLerp(partial, e.yRotO, e.getYRot());
