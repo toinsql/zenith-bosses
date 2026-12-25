@@ -1,8 +1,8 @@
 Mem:            7931        7230         228          34         788         701
 Swap:           3071        1035        2036
- 15:18:55 up 12 min,  0 users,  load average: 5.66, 5.69, 2.90
-java MB 6537
-[15:18:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 400
-[15:18:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 8.55 por segundo
+ 15:19:09 up 12 min,  0 users,  load average: 5.12, 5.58, 2.90
+java MB 6538
 [15:18:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
 [15:18:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[15:18:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros mundo6depois 9.38 por segundo
+[15:18:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros mundo6depois
