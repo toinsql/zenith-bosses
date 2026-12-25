@@ -1,7 +1,7 @@
-Mem:            7931        7603         178          34         457         327
-Swap:           3071         388        2683
- 09:16:47 up 9 min,  0 users,  load average: 6.84, 5.76, 2.94
-[09:16:41] [Worker-Main-4/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 384, 33, -216)
-[09:16:41] [Worker-Main-4/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
-[09:16:41] [Worker-Main-4/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
-[09:16:41] [Worker-Main-4/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
+Mem:            7931        7589         187          32         461         341
+Swap:           3071         423        2648
+ 09:17:11 up 10 min,  0 users,  load average: 7.17, 5.91, 3.07
+[09:16:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
+[09:16:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
+[09:16:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[09:17:06] [Render thread/WARN] [Punchy/]: Punchy API: the hideArms callback of punchy/invisibility is slow: 294 microseconds a call on average, over four times its budget of 50
