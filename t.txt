@@ -70,3 +70,4 @@ foto d2
 peso
 espera 250
 foto d3
+sai
