@@ -1,8 +1,8 @@
-Mem:            7931        7573         197          35         470         358
-Swap:           3071         812        2259
- 16:12:47 up 11 min,  0 users,  load average: 8.37, 6.43, 3.30
-java MB 6908
-[16:12:43] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
-[16:12:43] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
-[16:12:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
-[16:12:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
+Mem:            7931        7565         206          35         468         365
+Swap:           3071         858        2213
+ 16:13:04 up 11 min,  0 users,  load average: 7.56, 6.34, 3.32
+java MB 6901
+[16:12:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 1.83 por segundo
+[16:12:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[16:12:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[16:13:00] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118584 contas soltas
