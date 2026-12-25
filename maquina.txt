@@ -1,8 +1,8 @@
-Mem:            7931        7255         216          32         776         676
+Mem:            7931        7318         242          33         687         612
 Swap:           3071         484        2587
- 15:32:55 up 19 min,  0 users,  load average: 7.22, 3.49, 1.49
-java MB 6525
-[15:32:51] [Thread-42/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
-[15:32:51] [Thread-42/INFO] [extra_mod_integrations_core/]: Creating new exmi/enable_config.json config.
-[15:32:51] [Thread-42/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
-[15:32:54] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
+ 15:33:11 up 19 min,  0 users,  load average: 7.22, 3.68, 1.59
+java MB 6589
+[15:33:05] [Thread-42/INFO] [EMI/]: [EMI] Registering late recipes
+[15:33:05] [Thread-42/INFO] [EMI/]: [EMI] Baking recipes
+[15:33:08] [Thread-42/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2835ms
+[15:33:08] [Thread-42/INFO] [EMI/]: [EMI] Baking search
