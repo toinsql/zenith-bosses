@@ -1,6 +1,6 @@
-Mem:            7931        7606         194          34         438         325
+Mem:            7931        7614         185          34         438         316
 Swap:           3071        1003        2068
- 09:24:08 up 17 min,  0 users,  load average: 5.03, 6.09, 4.28
+ 09:24:23 up 17 min,  0 users,  load average: 4.43, 5.90, 4.25
 [09:23:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
 [09:23:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1400
 [09:23:55] [Server thread/INFO] [minecraft/MinecraftServer]: Dev morreu
