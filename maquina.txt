@@ -1,8 +1,8 @@
-Mem:            7931        4018         171          83        4138        3913
+Mem:            7931        5099         191          83        3026        2832
 Swap:              0           0           0
- 15:07:53 up 3 min,  0 users,  load average: 2.81, 1.53, 0.62
-java MB 2858
-[15:07:53] [Render thread/INFO] [Sodium/]: Block minecraft:vine had its color provider replaced with org.violetmoon.quark.content.client.module.GreenerGrassModule$Client$$Lambda/0x00007f0e5353c000@33521792 and will not use per-vertex coloring
-[15:07:53] [Worker-ResourceReload-0/INFO] [Moonlight/]: Generated runtime CLIENT_RESOURCES for pack amendments:generated_pack in 685.1 ms
-[15:07:53] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/amendments-generated_pack in 47.01 ms
-[15:07:53] [Worker-ResourceReload-0/INFO] [Moonlight/]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [suppsquared:dynamic_assets], requested by strategy CACHED_FOLDER
+ 15:08:08 up 3 min,  0 users,  load average: 3.44, 1.73, 0.70
+java MB 3948
+[15:08:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:08:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:08:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:08:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
