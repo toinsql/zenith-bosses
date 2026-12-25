@@ -1,8 +1,8 @@
-Mem:            7775        7349         225          29         493         425
+Mem:            7775        7402         145          29         520         372
 Swap:           3071         179        2892
- 15:48:06 up 36 min,  0 users,  load average: 5.09, 4.85, 2.77
-java MB 6756
-[15:48:04] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from accessories
-[15:48:04] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 2ms
-[15:48:04] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from emiffect
-[15:48:04] [Render thread/INFO] [Punchy/]: Punchy: built-in mod support on for punchy/playeranimator, punchy/mowziesmobs, punchy/carryon, punchy/camera, punchy/invisibility, punchy/accessories, punchy/create_backtank, punchy/create_extendo_grip, punchy/brush, punchy/charged_throw
+ 15:48:20 up 36 min,  0 users,  load average: 5.42, 4.93, 2.83
+java MB 6818
+[15:48:19] [Thread-41/INFO] [EMI/]: [EMI] Baked 67637 recipes in 3599ms
+[15:48:19] [Thread-41/INFO] [EMI/]: [EMI] Baking search
+[15:48:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:48:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
