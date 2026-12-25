@@ -1,7 +1,7 @@
-Mem:            7930        6298         693          29        1253        1632
-Swap:           3071         422        2649
- 13:49:43 up 8 min,  0 users,  load average: 4.94, 2.54, 1.06
-[13:49:42] [Render thread/INFO] [co.co.to.tp.tp.FbUnused/]: Pecas desativadas: 6 itens, 6 receitas
-[13:49:42] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:block] are present in data pack: cataclysm:needs_black_steel_tool, cataclysm:needs_monstrosity_tool
-[13:49:42] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: alexscaves:cave_paintings
-[13:49:42] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: twilightforest:in_twilight_forest
+Mem:            7930        6724         258          29        1262        1205
+Swap:           3071         421        2650
+ 13:49:58 up 8 min,  0 users,  load average: 5.70, 2.82, 1.18
+[13:49:53] [Server thread/WARN] [biolith/]: More than one End dimension world created; cowardly ignoring 'minecraft:the_end' in favor of 'fightingarts:matter_domain'
+[13:49:54] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[13:49:54] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
+[13:49:55] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
