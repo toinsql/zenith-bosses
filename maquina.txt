@@ -1,7 +1,7 @@
-Mem:            7931        7290         194          33         754         640
-Swap:           3071         178        2893
- 10:17:08 up 20 min,  0 users,  load average: 7.71, 5.61, 3.71
-[10:17:05] [Thread-42/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_rechiseled in 0ms
-[10:17:05] [Thread-42/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
-[10:17:05] [Thread-42/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
-[10:17:08] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 30213ms or 604 ticks behind
+Mem:            7931        7348         198          33         691         583
+Swap:           3071         179        2892
+ 10:17:23 up 21 min,  0 users,  load average: 8.22, 5.82, 3.81
+[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 11ms
+[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Baking index
+[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Registering late recipes
+[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Baking recipes
