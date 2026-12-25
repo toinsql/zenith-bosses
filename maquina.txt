@@ -1,8 +1,8 @@
-Mem:            7931        4440         202          51        3650        3491
+Mem:            7931        5702         206          51        2371        2229
 Swap:           3071           0        3071
- 15:37:34 up 2 min,  0 users,  load average: 3.03, 1.11, 0.41
-java MB 3308
-[15:37:34] [Render thread/INFO] [Sodium/]: Block minecraft:water_cauldron had its color provider replaced with net.mehvahdjukaar.amendments.AmendmentsClient$$Lambda/0x00007f1c5c03fc48@4fd77259 and will not use per-vertex coloring
-[15:37:34] [Render thread/INFO] [co.gi.al.al.AlexsCaves/]: loaded in block colorizer
-[15:37:34] [Render thread/INFO] [co.gi.al.al.AlexsMobs/]: loaded in item colorizer
-[15:37:34] [Render thread/INFO] [co.gi.al.al.AlexsCaves/]: loaded in item colorizer
+ 15:37:48 up 2 min,  0 users,  load average: 3.26, 1.26, 0.47
+java MB 4567
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?] {}
+[15:37:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:37:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
