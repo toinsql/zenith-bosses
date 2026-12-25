@@ -1,7 +1,7 @@
-Mem:            7931        7618         182          35         439         312
+Mem:            7931        7614         186          35         439         317
 Swap:           3071        1149        1922
- 16:15:24 up 13 min,  0 users,  load average: 4.55, 5.67, 3.50
-java MB 6910
+ 16:15:39 up 14 min,  0 users,  load average: 4.49, 5.60, 3.52
+java MB 6916
 [16:14:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
 [16:15:20] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena proa a 7.529523 quadros por segundo
 [16:15:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n2
