@@ -73,12 +73,15 @@ public class Titan extends PartedBoss {
     @Override
     public void setHealth(float h) {
         if (guests != null && !level().isClientSide && !beyond && !dying && gate() > 0) h = Math.max(h, getMaxHealth() * gate());
+        // Whatever still reaches her at the end must not stop her heart: only the touch does.
+        if (!beyond && !dying && "silence".equals(attack)) h = Math.max(h, 1);
         super.setHealth(h);
     }
 
     @Override
     public boolean hurt(DamageSource s, float amount) {
         beyond = s.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY);
+        if (!beyond && untouchable()) return false;
         boolean r = super.hurt(s, amount);
         beyond = false;
         return r;

@@ -199,7 +199,12 @@ final class QaRules {
         }, () -> saw("chains", "leave") && boss.phase() == 3, 5200));
         LEFT.add(new Rule("titan", "three stars, the open heart, and she comes back when nobody touches it", i -> {
             play(i, true);
-            if ("silence".equals(boss.attack)) fromTurn = i;
+            if ("silence".equals(boss.attack)) {
+                fromTurn = i;
+                // Magic, a splash, anything that finds her and not her hands: the scene must go on.
+                boss.invulnerableTime = 0;
+                boss.hurt(boss.damageSources().magic(), 900);
+            }
         }, () -> saw("ember", "bare", "silence") && fromTurn > 0 && !"silence".equals(boss.attack) && boss.getHealth() > 1, 9000));
         LEFT.add(new Rule("maravel", "a harpoon in the bright throat brings her down", i -> {
             force("beam", 170);
