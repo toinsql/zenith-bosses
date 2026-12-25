@@ -39,3 +39,55 @@ zolha
 espera 4
 foto b02_luta
 z
+tela
+fecha
+fecha
+janela 960 540
+opcao dist 5
+opcao part 1
+op gamerule announceAdvancements false
+espera 20
+teste ato parar
+espera 20
+eu
+teste divindade
+cena despertar
+quadro 24
+foto c01_grupo
+quadro 120
+foto c02_esfera
+quadro 196
+foto c03_nasce
+quadro 250
+foto c04_nasce
+quadro 318
+foto c05_nome
+quadro 370
+foto c06_fala
+semcena
+z
+eu
+espera 10
+zolha
+espera 4
+foto d01_luta
+zgesto trident
+espera 24
+zolha
+espera 2
+foto d02_tridente
+zgesto wave
+espera 30
+zolha
+espera 2
+foto d03_onda
+z
+zvida 0.55
+espera 60
+zolha
+espera 4
+foto d04_asas
+z
+zquebra
+espera 60
+z
