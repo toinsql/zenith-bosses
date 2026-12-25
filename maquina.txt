@@ -1,7 +1,7 @@
-Mem:            7931        7182         225          34         839         748
+Mem:            7931        7181         222          34         842         749
 Swap:           3071        1276        1795
- 14:10:38 up 7 min,  0 users,  load average: 8.41, 5.66, 2.56
-[14:10:03] [Worker-Main-2/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+ 14:10:52 up 7 min,  0 users,  load average: 7.87, 5.68, 2.61
 [14:10:03] [Worker-Main-2/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
 [14:10:03] [Worker-Main-2/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
 [14:10:03] [Worker-Main-2/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+[14:10:44] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118584 contas soltas
