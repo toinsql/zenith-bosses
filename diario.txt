@@ -234,3 +234,14 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [16:08:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
 [16:08:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
 [16:08:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[16:10:59] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 90.4 s | 100% FbPatio.arena | 100% EventHooks.fireServerTickPost | 100% EventBus.post | 100% FbPatio.tick | 100% IntegratedServer.tickServer | 99% Level.setBlock | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChunkCache.getChunk | 99% ServerChunkCache$MainThreadExecutor.managedBlock | 51% Level.getChunkAt | 48% LevelChunk.setBlockState | 48% LevelChunk.wrapOperation$ibm000$sable$setBlockState | 48% SubLevelPhysicsSystem.handleBlockChange | 48% SableCommonEvents.handleBlockChange | 48% LevelAccelerator.getChunk | 48% VoxelNeighborhoodState.getState | 48% LevelAccelerator.getBlockState | 48% RapierPhysicsPipeline.handleBlockChange | 48% LevelAccelerator.grabChunkFast | 2% ServerChunkCache$MainThreadExecutor.pollTask | 2% ServerChunkCache$MainThreadExecutor.doRunTask | 1% LevelChunk.postProcessGeneration | 1% ChunkResult$Success.ifSuccess | 0% LevelChunk.tpirateswg$closed | 0% LevelChunk.wrapOperation$hjb000$tpirateswg$still
+[16:11:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2400 ticks
+[16:11:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[16:11:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[16:11:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[16:11:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[16:11:03] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 3.46 por segundo
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a0
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100

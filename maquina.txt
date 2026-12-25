@@ -1,8 +1,8 @@
-Mem:            7931        7557         187          34         495         374
-Swap:           3071         519        2552
- 16:10:54 up 9 min,  0 users,  load average: 5.72, 5.18, 2.54
-java MB 6891
-	at java.base@21.0.13.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-
-
-
+Mem:            7931        7531         229          34         479         400
+Swap:           3071         554        2517
+ 16:11:11 up 9 min,  0 users,  load average: 5.95, 5.25, 2.61
+java MB 6884
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 3.46 por segundo
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a0
+[16:11:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
