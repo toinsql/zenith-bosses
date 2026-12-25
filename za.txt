@@ -1,0 +1,43 @@
+vivo
+cria 20261224
+dentro
+espera 60
+fecha
+espera 10
+fecha
+espera 40
+fecha
+op gamerule doDaylightCycle false
+op gamerule doMobSpawning false
+op gamerule doWeatherCycle false
+op gamerule announceAdvancements false
+op gamerule mobGriefing false
+op gamemode spectator Toin
+opcao part 0
+nuvens 1
+hud 0
+comoeu pirates clima limpo 120
+fecha
+opcao dist 12
+op time set 12400
+vai 92961 175 -7504
+espera 20
+pronto 10 300
+chao 92961 -7504 14 9
+pose k=92961,190,-7390,180,20,65
+espera 40
+foto pri1
+pose k=93060,175,-7504,90,10,65
+espera 40
+foto pri2
+pose k=92961,260,-7500,0,89,65
+espera 40
+foto pri3
+vai 1300 100 1300
+espera 20
+pronto 8 200
+op fill 1284 98 1284 1315 98 1315 minecraft:deepslate_tiles
+comoeu zenith arena vesper
+espera 60
+bichos
+foto ves0
