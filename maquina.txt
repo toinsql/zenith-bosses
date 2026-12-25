@@ -1,8 +1,8 @@
-Mem:            7931        7531         229          34         479         399
+Mem:            7931        7557         202          34         480         374
 Swap:           3071         762        2309
- 15:41:53 up 6 min,  0 users,  load average: 6.24, 4.20, 1.87
-java MB 6875
-[15:41:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+ 15:42:07 up 7 min,  0 users,  load average: 5.96, 4.24, 1.92
+java MB 6889
 [15:41:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
 [15:41:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c0
 [15:41:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
+[15:41:56] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 5 de 5 cenas, espera 0
