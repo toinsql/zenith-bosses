@@ -1,7 +1,7 @@
-Mem:            7930        6740         282          32        1232        1189
+Mem:            7930        6882         526          32         833        1048
 Swap:           3071          80        2991
- 10:44:03 up 5 min,  0 users,  load average: 5.39, 2.63, 1.11
-[10:43:50] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading FFmpeg (1/2) to ./.analoglib/bin/ffmpeg from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
-[10:43:50] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz ...
-[10:43:51] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65120864 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
-[10:43:55] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
+ 10:44:17 up 5 min,  0 users,  load average: 4.71, 2.62, 1.13
+[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:muddy_river biome! Mobs should be added to biomes under the same mob category that the mob was 
+[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:muddy_river biome! Mobs should be added to biomes under the same mob category that the mob was 
+[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for minecraft:mushroom_fields biome! Mobs should be added to biomes under the same mob category that the mob was regis
+[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for minecraft:mushroom_fields biome! Mobs should be added to biomes under the same mob category that the mob was regis
