@@ -1,7 +1,7 @@
-Mem:            7930        7662         166          35         411         268
-Swap:           3071         563        2508
- 13:55:34 up 13 min,  0 users,  load average: 6.81, 6.06, 3.19
-[13:55:33] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 11.5 s | 99% IntegratedServer.tickServer | 99% ServerPlayer.doTick | 99% Player.tick | 99% ServerConnectionListener.tick | 99% ServerGamePacketListenerImpl.tick | 99% Connection.tick | 98% LevelReader.getChunk | 98% Level.getC
-[13:55:33] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7330 advancements
-[13:55:33] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
-[13:55:33] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
+Mem:            7930        7644         195          35         399         285
+Swap:           3071         581        2490
+ 13:55:50 up 14 min,  0 users,  load average: 8.38, 6.44, 3.36
+[13:55:46] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
+[13:55:46] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
+[13:55:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n1
+[13:55:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 130
