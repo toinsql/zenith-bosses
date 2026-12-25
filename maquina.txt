@@ -1,6 +1,6 @@
-Mem:            7931        7632         158          32         447         299
-Swap:           3071         486        2585
- 10:37:17 up 23 min,  0 users,  load average: 7.29, 5.25, 2.44
+Mem:            7931        7575         221          36         445         356
+Swap:           3071         556        2515
+ 10:37:32 up 24 min,  0 users,  load average: 7.24, 5.34, 2.51
 [10:36:26] [Render thread/WARN] [Punchy/]: Punchy API: the useMinecraftHands callback of punchy/artifacts is slow: 290 microseconds a call on average, over four times its budget of 50
 [10:36:27] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto charge vida 563/620 em minecraft:overworld 92963, 139, -7511 | eu minecraft:overworld 92960, 140, -7540 vida 20 estado 
 [10:36:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
