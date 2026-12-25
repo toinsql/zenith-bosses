@@ -1,7 +1,7 @@
-Mem:            7930        4702         210          51        3376        3228
+Mem:            7930        5619         167          51        2493        2311
 Swap:           3071           0        3071
- 14:28:55 up 8 min,  0 users,  load average: 2.95, 1.46, 0.60
-[14:28:55] [Render thread/INFO] [Sodium/]: Block minecraft:jungle_leaves had its color provider replaced with org.violetmoon.quark.content.client.module.GreenerGrassModule$Client$$Lambda/0x00007f54eb649e20@56726d72 and will not use per-vertex coloring
-[14:28:55] [Render thread/INFO] [Sodium/]: Block minecraft:acacia_leaves had its color provider replaced with org.violetmoon.quark.content.client.module.GreenerGrassModule$Client$$Lambda/0x00007f54eb649e20@63a81935 and will not use per-vertex coloring
-[14:28:55] [Render thread/INFO] [Sodium/]: Block minecraft:dark_oak_leaves had its color provider replaced with org.violetmoon.quark.content.client.module.GreenerGrassModule$Client$$Lambda/0x00007f54eb649e20@40f56e17 and will not use per-vertex coloring
-[14:28:55] [Render thread/INFO] [Sodium/]: Block minecraft:vine had its color provider replaced with org.violetmoon.quark.content.client.module.GreenerGrassModule$Client$$Lambda/0x00007f54eb649e20@2754703d and will not use per-vertex coloring
+ 14:29:09 up 8 min,  0 users,  load average: 3.04, 1.53, 0.63
+[14:29:08] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[14:29:08] [Render thread/INFO] [Moonlight/]: Initialized color sets in 257ms
+[14:29:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[14:29:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
