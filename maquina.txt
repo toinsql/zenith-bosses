@@ -1,6 +1,6 @@
-Mem:            7931        7629         157          31         445         302
+Mem:            7931        7627         156          31         448         304
 Swap:           3071         211        2860
- 09:47:36 up 28 min,  0 users,  load average: 8.08, 7.39, 4.66
+ 09:47:51 up 28 min,  0 users,  load average: 8.34, 7.49, 4.73
 [09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
 [09:46:45] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6117, 34, -15075 vida 20 estado 
 [09:47:27] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2998ms or 59 ticks behind
