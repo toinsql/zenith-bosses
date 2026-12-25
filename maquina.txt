@@ -1,7 +1,7 @@
-Mem:            7931        5822         139          51        2317        2109
+Mem:            7931        6232         176          51        1866        1698
 Swap:           3071           0        3071
- 15:07:01 up 7 min,  0 users,  load average: 3.09, 1.32, 0.50
-[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/runefused_carver' referenced from: simplymore:item/runefused_carver: java.io.FileNotFoundException: simplymore:models/item/runefused_carver.json
-[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/soul_foreseer' referenced from: simplymore:item/soul_foreseer: java.io.FileNotFoundException: simplymore:models/item/soul_foreseer.json
-[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_boots' referenced from: aces_spell_utils:item/example_armor_boots: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_boots.json
-[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'treasures_of_the_dead:item/bicorn_test' referenced from: treasures_of_the_dead:item/bicorn_test: java.io.FileNotFoundException: treasures_of_the_dead:models/item/bicorn_test.json
+ 15:07:15 up 7 min,  0 users,  load average: 3.23, 1.40, 0.54
+[15:07:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:mining_fatigue
+[15:07:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:water_breathing
+[15:07:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:wither
+[15:07:15] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite corgilib:alert frame 2: 2
