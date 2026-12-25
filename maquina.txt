@@ -1,8 +1,8 @@
-Mem:            7775        5659         924          28        1571        2116
-Swap:           3071        1876        1195
- 15:32:12 up 6 min,  0 users,  load average: 3.20, 1.93, 0.84
-java MB 4172
-[15:31:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto p1
-[15:31:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ordem desconhecida peso
-[15:31:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[15:31:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 600
+Mem:            7775        5686         895          32        1577        2089
+Swap:           3071        1869        1202
+ 15:32:28 up 6 min,  0 users,  load average: 3.33, 2.02, 0.89
+java MB 4179
+[15:32:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto p2
+[15:32:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ordem desconhecida peso
+[15:32:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[15:32:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 600
