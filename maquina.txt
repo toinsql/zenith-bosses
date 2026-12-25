@@ -1,8 +1,8 @@
-Mem:            7931        7221         141          82         927         710
+Mem:            7931        7283         150          82         856         648
 Swap:              0           0           0
- 15:14:41 up 5 min,  0 users,  load average: 5.19, 2.59, 1.08
-java MB 6401
-[15:14:39] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:14:41] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:14:41] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:14:41] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 15:14:56 up 5 min,  0 users,  load average: 5.75, 2.84, 1.19
+java MB 6465
+[15:14:55] [Server thread/INFO] [biolith/]: Ignoring world 'minecraft:server_faucet_test_level'; unknown dimension type: tpirateswg:natural_overworld
+[15:14:56] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:server_projectile_test_level] using RapierPhysicsPipelineProvider
+[2026-12-25T15:14:56.239219570Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
+[15:14:56] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
