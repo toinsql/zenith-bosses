@@ -328,3 +328,12 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [14:01:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
 [14:01:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g7
 [14:01:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 330
+[14:01:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op floodborn telas jogo
+[14:01:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 20
+[14:01:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok sai 
+[14:01:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 20
+[14:01:33] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+java.lang.NullPointerException: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+[14:01:33] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+java.lang.NullPointerException: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+java.lang.NullPointerException: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
