@@ -1,8 +1,8 @@
-Mem:            7931        7515         283          33         441         416
+Mem:            7931        7516         280          33         443         415
 Swap:           3071         386        2685
- 15:23:17 up 7 min,  0 users,  load average: 9.11, 4.71, 2.03
-java MB 6826
-[15:23:06] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
-[15:23:06] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
-[15:23:06] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[15:23:06] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
+ 15:23:32 up 7 min,  0 users,  load average: 9.63, 5.04, 2.18
+java MB 6834
+[15:23:28] [Thread-39/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+[15:23:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 3.80 por segundo
+[15:23:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[15:23:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
