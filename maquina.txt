@@ -1,7 +1,7 @@
-Mem:            7930        7219         273          52         765         711
+Mem:            7930        7266         215          52         777         664
 Swap:           3071          20        3051
- 14:31:32 up 10 min,  0 users,  load average: 5.84, 3.05, 1.32
-[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: end_protocol/progression.toml
-[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/stage.toml
-[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/rules.toml
-[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
+ 14:31:47 up 11 min,  0 users,  load average: 5.79, 3.17, 1.39
+[14:31:37] [Worker-Main-3/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+[14:31:42] [Worker-Main-3/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
+[14:31:44] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named ColorModulator in the specified shader program.
+[14:31:44] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named color in the specified shader program.
