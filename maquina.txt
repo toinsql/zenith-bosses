@@ -1,7 +1,7 @@
-Mem:            7931        6985         199          31        1061         945
-Swap:           3071         865        2206
- 14:07:08 up 4 min,  0 users,  load average: 5.03, 2.24, 0.88
-[14:07:07] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
-[14:07:08] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named ColorModulator in the specified shader program.
-[14:07:08] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named color in the specified shader program.
-[14:07:08] [Server thread/INFO] [co.en.pr.co.ta.StageTagRegistry/]: [ProgressiveStages] Built dynamic stage tags: 50 stages, 0 total items
+Mem:            7931        7156         238          31         850         775
+Swap:           3071         949        2122
+ 14:07:22 up 4 min,  0 users,  load average: 5.50, 2.48, 0.99
+[14:07:22] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
+[14:07:22] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 10 string chunks
+[14:07:22] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
+[14:07:22] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
