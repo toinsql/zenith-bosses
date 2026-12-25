@@ -1,7 +1,7 @@
-Mem:            7930        7636         191          35         411         293
+Mem:            7930        7639         185          35         414         291
 Swap:           3071         712        2359
- 13:57:46 up 16 min,  0 users,  load average: 9.25, 7.45, 4.09
-[13:57:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[13:57:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 15
-[13:57:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1515
-[13:57:28] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em BlockPos{x=-39931, y=61, z=150}, custo 13.7
+ 13:58:01 up 16 min,  0 users,  load average: 9.14, 7.51, 4.17
+[13:57:56] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
+[13:57:56] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
+[13:57:56] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
+[13:57:56] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
