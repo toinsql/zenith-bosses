@@ -1,8 +1,8 @@
-Mem:            7931        7273         230          37         744         658
-Swap:           3071        1548        1523
- 15:56:01 up 15 min,  0 users,  load average: 4.00, 5.00, 3.23
-java MB 6544
-[15:52:46] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40272, 21, 429)
-[15:52:46] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40289, 21, 422)
-[15:52:46] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
-[15:52:46] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
+Mem:            7931        7274         226          37         747         657
+Swap:           3071        1547        1524
+ 15:56:15 up 15 min,  0 users,  load average: 3.55, 4.85, 3.20
+java MB 6545
+[15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:cosmos
+[15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
+[15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
+[15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:empireo
