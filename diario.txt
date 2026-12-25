@@ -237,3 +237,9 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:23:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 3.80 por segundo
 [15:23:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
 [15:23:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[15:23:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros mundo6 1.44 por segundo
+[15:23:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros mundo6
+[15:23:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 4
+[15:23:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 256
+[15:23:46] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em null, custo 1500.0
+[15:23:46] [Render thread/WARN] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final dentro do jogo: sem mar livre carregado
