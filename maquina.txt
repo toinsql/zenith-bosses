@@ -1,7 +1,7 @@
-Mem:            7930        7559         256          33         422         371
+Mem:            7930        7572         240          33         425         357
 Swap:           3071         424        2647
- 13:51:41 up 9 min,  0 users,  load average: 7.78, 4.23, 1.85
-[13:51:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
-[13:51:40] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
-[13:51:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[filme]'/minecraft:the_end
-[13:51:40] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
+ 13:51:55 up 10 min,  0 users,  load average: 8.87, 4.65, 2.02
+[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 1 memoria usada 3504 MB, cena cpu 0 ms, tela 1280x720
+[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
+[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
