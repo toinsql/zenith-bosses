@@ -1,0 +1,235 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+
+> Task :createMinecraftArtifacts
+Loaded 131 artifacts from /home/runner/work/zenith-bosses/zenith-bosses/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.02s
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+[1m*** Started working on [4mdownloadClientMappings[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadClientMappings[23;0m in 0.03s
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.03s
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.00s
+[1m*** Started working on [4mstripClient[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mstripClient[23;0m in 0.00s
+[1m*** Started working on [4mmergeMappings[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mmergeMappings[23;0m in 0.00s
+[1m*** Started working on [4mextractServer[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mextractServer[23;0m in 0.00s
+[1m*** Started working on [4mstripServer[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mstripServer[23;0m in 0.00s
+[1m*** Started working on [4mmerge[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mmerge[23;0m in 0.00s
+[1m*** Started working on [4mrename[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mrename[23;0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryPatch[23;0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
+[1m*** Started working on [4mbinaryWithNeoForge[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryWithNeoForge[23;0m in 0.00s
+Total runtime: 1.13s
+
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :compileQaJava
+
+> Task :downloadAssets
+Loaded 131 artifacts from /home/runner/work/zenith-bosses/zenith-bosses/build/tmp/downloadAssets/nfrt_artifact_manifest.properties
+Downloading asset index 17
+Using Minecraft asset root: /home/runner/.gradle/caches/neoformruntime/assets
+  ↓ https://piston-meta.mojang.com/v1/packages/c1feca4b523888876f22164a64feb377e463085f/17.json
+
+> Task :writeServerLegacyClasspath
+> Task :prepareServerRun
+> Task :processQaResources NO-SOURCE
+> Task :qaClasses
+
+> Task :runServer
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[01:36:21] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.265, --fml.neoFormVersion, 20240808.144430, --nogui]
+[01:36:21] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[01:36:21] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1024-azure
+[01:36:21] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
+[01:36:21] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2394!/ Service=ModLauncher Env=SERVER
+[01:36:22] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[01:36:22] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.265 (neoforge)
+		Zenith 2.1.0 (zenith)
+[01:36:22] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[01:36:22] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, ., --nogui]
+[01:36:24] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[01:36:31] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[01:36:31] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[01:36:31] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[01:36:31] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[01:36:31] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[01:36:31] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[01:36:31] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+java.nio.file.NoSuchFileException: server.properties
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92) ~[?:?] {}
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106) ~[?:?] {}
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111) ~[?:?] {}
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:261) ~[?:?] {}
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380) ~[?:?] {}
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432) ~[?:?] {}
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420) ~[?:?] {}
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160) ~[?:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.Settings.loadFromFile(Settings.java:38) ~[neoforge-21.1.265.jar%23125!/:?] {re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.DedicatedServerProperties.fromFile(DedicatedServerProperties.java:132) ~[neoforge-21.1.265.jar%23125!/:?] {re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.DedicatedServerSettings.<init>(DedicatedServerSettings.java:12) ~[neoforge-21.1.265.jar%23125!/:?] {re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.Main.main(Main.java:125) ~[neoforge-21.1.265.jar%23125!/:?] {re:classloading}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23102!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:128) ~[loader-4.0.45.jar%23102!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.NeoForgeServerDevLaunchHandler.runService(NeoForgeServerDevLaunchHandler.java:23) ~[loader-4.0.45.jar%23102!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23102!/:4.0] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%2382!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%2382!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%2382!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%2382!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%2382!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%2382!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%2382!/:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[01:36:31] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[01:36:31] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[01:36:31] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[01:36:32] [main/INFO] [minecraft/Main]: No existing world data, creating new world
+[01:36:33] [main/INFO] [minecraft/RecipeManager]: Loaded 1291 recipes
+[01:36:33] [main/INFO] [minecraft/AdvancementTree]: Loaded 1412 advancements
+[01:36:34] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.1
+[01:36:34] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[01:36:34] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[01:36:34] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[01:36:34] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[01:36:34] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[01:36:34] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[01:36:34] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[01:36:34] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[01:36:34] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[01:36:34] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[01:36:43] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[01:36:43] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:36:44] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:36:44] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:36:45] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:36:45] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:36:46] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:36:46] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:36:47] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:36:47] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:36:48] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:36:48] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:36:49] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:36:49] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:36:50] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 24%
+[01:36:50] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 6860 ms
+[01:36:50] [Server thread/INFO] [minecraft/DedicatedServer]: Done (16.144s)! For help, type "help"
+[01:36:50] [Server thread/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: []
+[01:36:50] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[01:36:53] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] vesper on the dedicated server
+[01:37:13] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] heliarch on the dedicated server
+[01:37:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] orogath on the dedicated server
+[01:37:50] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] maravel on the dedicated server
+[01:38:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] ignaroth on the dedicated server
+[01:38:29] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] zephyra on the dedicated server
+[01:38:46] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] sylvaris on the dedicated server
+[01:39:03] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] noctavar on the dedicated server
+[01:39:20] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] kronvael on the dedicated server
+[01:39:38] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] mordrake on the dedicated server
+[01:39:55] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] ismare on the dedicated server
+[01:41:03] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] titan on the dedicated server
+[01:41:31] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] tide: 14.52002 lost standing still, 0.0 lost moving; last tick 47, dummy true 176 at (0.0, 0.0, 12.0), she at (-0.619588870962346, 0.0, 0.671843985057933), target true
+[01:41:31] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: tide hits who stands still and misses who answers it (tick 219, clip null, health 620.0 of 620.0, saw [spawn, tide])
+[01:41:33] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] scream: 40.656006 lost standing still, 0.0 lost moving; last tick 78, dummy true 216 at (0.0, 0.0, 12.0), she at (0.0, 0.0, 0.0), target true
+[01:41:33] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: scream hits who stands still and misses who answers it (tick 259, clip null, health 620.0 of 620.0, saw [spawn, scream])
+[01:41:33] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] hand: 16.455994 lost standing still, 0.0 lost moving; last tick 78, dummy true 108 at (-4.759999999999991, 0.0, 9.0), she at (0.0, 0.0, 4.060688157082652), target true
+[01:41:33] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: hand hits who stands still and misses who answers it (tick 151, clip null, health 620.0 of 620.0, saw [spawn, hand])
+[01:41:35] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] geyser: 25.167969 lost standing still, 0.0 lost moving; last tick 59, dummy true 200 at (-2.0, 0.0, 12.0), she at (-0.6597790546284941, 0.0, 0.6298854345242404), target true
+[01:41:35] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: geyser hits who stands still and misses who answers it (tick 243, clip null, health 620.0 of 620.0, saw [spawn, geyser])
+[01:41:36] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] charge: 17.424011 lost standing still, 0.0 lost moving; last tick 59, dummy true 156 at (8.0, 0.0, 12.0), she at (0.0, 0.0, 23.0), target true
+[01:41:36] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: charge hits who stands still and misses who answers it (tick 199, clip null, health 620.0 of 620.0, saw [spawn, charge])
+[01:41:37] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] plunge: 19.359985 lost standing still, 0.0 lost moving; last tick 60, dummy true 180 at (11.480000000000047, 0.0, 12.0), she at (0.0, 0.0, 12.0), target true
+[01:41:37] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: plunge hits who stands still and misses who answers it (tick 223, clip null, health 620.0 of 620.0, saw [spawn, plunge])
+[01:41:38] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] eruption: 13.552002 lost standing still, 0.0 lost moving; last tick 90, dummy true 240 at (0.0, 0.0, 11.299999999999997), she at (0.0, 0.0, 0.0), target true
+[01:41:38] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: eruption hits who stands still and misses who answers it (tick 283, clip null, health 620.0 of 620.0, saw [spawn, eruption])
+[01:41:41] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] stare: 32.911987 lost standing still, 0.0 lost moving; last tick 205, dummy true 470 at (-1.060039926155099, 0.0, 15.162991283510323), she at (0.0, 0.0, 0.0), target true
+[01:41:41] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: stare hits who stands still and misses who answers it (tick 513, clip null, health 620.0 of 620.0, saw [spawn, stare])
+[01:41:42] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] tide: 14.52002 lost standing still, 0.0 lost moving; last tick 205, dummy true 176 at (0.0, 0.0, 12.0), she at (-0.619588870962346, 0.0, 0.671843985057933), target true
+[01:41:42] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: tide hits who stands still and misses who answers it (tick 219, clip null, health 620.0 of 620.0, saw [spawn, tide])
+[01:41:43] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] scream: 40.656006 lost standing still, 0.0 lost moving; last tick 78, dummy true 216 at (0.0, 0.0, 12.0), she at (0.0, 0.0, 0.0), target true
+[01:41:43] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: scream hits who stands still and misses who answers it (tick 259, clip null, health 620.0 of 620.0, saw [spawn, scream])
+[01:41:44] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] hand: 16.455994 lost standing still, 0.0 lost moving; last tick 78, dummy true 108 at (-4.759999999999991, 0.0, 9.0), she at (0.0, 0.0, 4.060688157082652), target true
+[01:41:44] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: hand hits who stands still and misses who answers it (tick 151, clip null, health 620.0 of 620.0, saw [spawn, hand])
+[01:41:45] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] geyser: 25.167969 lost standing still, 0.0 lost moving; last tick 59, dummy true 200 at (-2.0, 0.0, 12.0), she at (-0.6597790546284941, 0.0, 0.6298854345242404), target true
+[01:41:45] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: geyser hits who stands still and misses who answers it (tick 243, clip null, health 620.0 of 620.0, saw [spawn, geyser])
+[01:41:46] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] charge: 17.424011 lost standing still, 0.0 lost moving; last tick 59, dummy true 156 at (8.0, 0.0, 12.0), she at (0.0, 0.0, 23.0), target true
+[01:41:46] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: charge hits who stands still and misses who answers it (tick 199, clip null, health 620.0 of 620.0, saw [spawn, charge])
+[01:41:47] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] plunge: 19.359985 lost standing still, 0.0 lost moving; last tick 60, dummy true 180 at (11.480000000000047, 0.0, 12.0), she at (0.0, 0.0, 12.0), target true
+[01:41:47] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: plunge hits who stands still and misses who answers it (tick 223, clip null, health 620.0 of 620.0, saw [spawn, plunge])
+[01:41:49] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] eruption: 13.552002 lost standing still, 0.0 lost moving; last tick 90, dummy true 240 at (0.0, 0.0, 11.299999999999997), she at (0.0, 0.0, 0.0), target true
+[01:41:49] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: eruption hits who stands still and misses who answers it (tick 283, clip null, health 620.0 of 620.0, saw [spawn, eruption])
+[01:41:51] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] stare: 32.911987 lost standing still, 0.0 lost moving; last tick 205, dummy true 470 at (-1.060039926155099, 0.0, 15.162991283510323), she at (0.0, 0.0, 0.0), target true
+[01:41:51] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: stare hits who stands still and misses who answers it (tick 513, clip null, health 620.0 of 620.0, saw [spawn, stare])
+[01:41:52] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: no single blow skips the wings (tick 235, clip wings, health 341.0 of 620.0, saw [spawn, bubble, wings])
+[01:41:59] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 1694ms or 338 ticks behind
+[01:41:59] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: two forms with the wings, the seals and the fury, up to the way out (tick 969, clip leave, health 1.0 of 620.0, saw [spawn, charge, stagger, wings, enough, hand, ascend, seals, fury, dive, leave])
+[01:42:03] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: seals left alone give her health back (tick 852, clip tide, health 496.0 of 620.0, saw [spawn, seals, tide])
+[01:42:04] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ismare: beyond the veil: the chains, the freed dragon and the way out (tick 165, clip leave, health 1.0 of 620.0, saw [spawn, ascend, stagger, chains, leave])
+[01:42:10] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS titan: three stars, the open heart, and she comes back when nobody touches it (tick 1319, clip null, health 72.0 of 900.0, saw [spawn, hurt_l, ember, bare, silence])
+[01:42:11] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS maravel: a harpoon in the bright throat brings her down (tick 195, clip stagger, health 398.9048 of 420.0, saw [spawn, beam])
+[01:42:14] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS ignaroth: cold water cracks the iron (tick 531, clip stagger, health 480.0 of 480.0, saw [spawn, triple, breath, stomp, stagger])
+[01:42:17] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS zephyra: her own orb, struck back, brings her down (tick 504, clip stagger, health 360.0 of 400.0, saw [spawn, gust, orb, cyclone, stagger])
+[01:42:18] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS sylvaris: four cut roots open the flower (tick 176, clip stagger, health 459.17517 of 460.0, saw [spawn])
+[01:42:18] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS noctavar: the true one, found among the reflections, breaks them all (tick 192, clip split, health 356.2688 of 360.0, saw [spawn, split])
+[01:42:19] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS kronvael: broken hourglasses stop the rewind (tick 198, clip stagger, health 364.0 of 520.0, saw [spawn, rewind])
+[01:42:21] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS kronvael: left alone, the rewind heals him (tick 357, clip rewind, health 504.40002 of 520.0, saw [spawn, rewind])
+[01:42:22] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS mordrake: the lantern of a fallen sailor gives him flesh (tick 211, clip crew, health 420.0 of 420.0, saw [spawn, crew])
+[01:42:26] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS titan: both broken hands make her bow (tick 744, clip stagger, health 720.0 of 900.0, saw [spawn, judge, hurt_l, ember, stagger])
+[01:42:26] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS dedicated server
+[01:42:26] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[01:42:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[01:42:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[01:42:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/zenith:cosmos
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/zenith:veil
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (cosmos): All chunks are saved
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (veil): All chunks are saved
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798162560868.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/zenith-bosses/zenith-bosses/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 6m 31s
+8 actionable tasks: 8 executed
