@@ -1,7 +1,7 @@
-Mem:            7930        7037         473          52         748         893
+Mem:            7930        7118         384          52         755         812
 Swap:           3071          20        3051
- 14:30:48 up 10 min,  0 users,  load average: 4.50, 2.43, 1.04
-[14:30:48] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
-[14:30:48] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / spmovesets:empireo] using RapierPhysicsPipelineProvider
-[2026-12-25T14:30:48.643460630Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
-[14:30:48] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+ 14:31:03 up 10 min,  0 users,  load average: 4.84, 2.61, 1.12
+[14:31:02] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[14:31:02] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[14:31:02] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[14:31:02] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
