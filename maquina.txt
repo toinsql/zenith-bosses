@@ -1,8 +1,8 @@
-Mem:            7931        3793         224          48        4275        4137
+Mem:            7931        4062         157          52        4077        3868
 Swap:           3071           0        3071
- 15:29:06 up 9 min,  0 users,  load average: 2.59, 1.08, 0.44
-java MB 2621
-[15:29:04] [Render thread/INFO] [mixin/]:     BeforeConstant found a matching constant TYPE at ordinal 5
-[15:29:04] [Render thread/INFO] [mixin/]:       BeforeConstant found LdcInsn [CHAT] {}
-[15:29:04] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
-[15:29:05] [Thread-3/WARN] [Iris/]: [Iris Update Check] This version doesn't have an update index, skipping.
+ 15:29:20 up 10 min,  0 users,  load average: 2.91, 1.22, 0.50
+java MB 2902
+[15:29:18] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for puzzleslib:client
+[15:29:18] [modloading-worker-0/INFO] [Hybrid Aquatic/]: Hybrid Aquatic loaded.
+[15:29:19] [modloading-worker-0/INFO] [de.co.wi.Wildex/]: Wildex initialized
+[15:29:20] [modloading-worker-0/INFO] [co.co.to.tp.tp.StudioHttpServer/]: [PiratesWG] Studio Web Server running at http://localhost:25599
