@@ -1,7 +1,7 @@
-Mem:            7930        7544         201          38         499         386
-Swap:           3071          82        2989
- 14:32:30 up 11 min,  0 users,  load average: 7.21, 3.85, 1.70
-[14:32:25] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/mowziesmobs is slow: 2424 microseconds a call on average, over four times its budget of 50
-[14:32:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[14:32:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
-[14:32:28] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
+Mem:            7930        7531         205          33         502         399
+Swap:           3071         123        2948
+ 14:32:45 up 12 min,  0 users,  load average: 8.30, 4.25, 1.86
+[14:32:39] [Thread-42/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 1ms
+[14:32:39] [Thread-42/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
+[14:32:39] [Thread-42/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+[14:32:40] [Thread-42/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
