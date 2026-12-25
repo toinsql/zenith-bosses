@@ -1,0 +1,8 @@
+Mem:            7931        2342         297          48        5652        5589
+Swap:           3071           0        3071
+ 15:44:23 up 4 min,  0 users,  load average: 1.84, 0.80, 0.32
+java MB 1031
+		YUNG's Better Ocean Monuments 1.21.1-NeoForge-4.1.2 (betteroceanmonuments)
+		Zenith 2.1.0 (zenith)
+		Zeta 1.1-41 (zeta) 
+[m
