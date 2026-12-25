@@ -1,7 +1,7 @@
-Mem:            7931        7588         185          33         464         343
+Mem:            7931        7594         178          33         466         337
 Swap:           3071         423        2648
- 09:17:40 up 10 min,  0 users,  load average: 6.45, 5.87, 3.15
-[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
-[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+ 09:17:55 up 10 min,  0 users,  load average: 6.21, 5.84, 3.18
+[09:17:53] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[09:17:53] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 157.6 s | 99% FbPatio.arena | 99% EventHooks.fireServerTickPost | 99% FbPatio.tick | 99% IntegratedServer.tickServer | 99% EventBus.post | 99% Level.setBlock | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChunkCac
+[09:17:53] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[09:17:53] [Server thread/INFO] [minecraft/MinecraftServer]: Regra do jogo announceAdvancements alterada para false
