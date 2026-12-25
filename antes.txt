@@ -1,0 +1,54 @@
+[15:40:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:25] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:41:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[15:41:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto menu
+[15:41:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+[15:42:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[15:42:28] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 7.6 s | 50% TickTask.run | 45% ServerConfigurationPacketListenerImpl.handleConfigurationFinished | 45% ServerboundFinishConfigurationPacket.handle | 40% PlayerList.placeNewPlayer | 36% EventBus.post | 23% EventHooks.firePlayerLoggedIn | 14% ModuleClassLoader.loadFromModule | 14% ModuleClassLoader.loadClass | 14% ModuleClassLoader.readerToClass | 14% ModuleClassLoader.findClass | 12% ServerChunkCache.pollTask | 12% ServerChunkCache$MainThreadExecutor.pollTask | 11% ChunkSerializer.read | 11% ServerChunkCache$MainThreadExecutor.doRunTask | 9% ServerLevel.addNewPlayer | 9% ServerLevel.addPlayer | 9% ConsumerEventHandler.invoke | 8% SubscribeEventListener.invoke | 7% ServerEventHandler.onPlayerJoin | 6% FbJets.spot | 6% FbJets.login | 6% FbJets.tell | 5% ClassTransformer.transform | 5% TransformingClassLoader.maybeTran
+[15:42:30] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 1.8 s | 92% IntegratedServer.tickServer | 55% ServerLevel.tick | 51% ServerLevel.tickNonPassenger | 51% EntityTickList.forEach | 51% Level.guardEntityTick | 40% ServerCommonPacketListenerImpl.send | 40% ServerCommonPacketListenerImpl.localvar$gel000$progressivestages$filterAdvancements | 40% AdvancementHider.filterUpdate | 40% PlayerAdvancements.flushDirty | 40% ServerPlayer.tick | 37% ConditionalLockEngine.resolveCompiled | 37% LockRegistry.isAdvancementHiddenFor | 37% LockRegistry.compiledRestrictions | 37% CompiledRuleEngine.resolve | 33% EventBus.post | 33% MinecraftConditionContextFactory.create | 25% ServerPlayer.doTick | 25% ModuleClassLoader.loadFromModule | 25% Player.tick | 25% ModuleClassLoader.loadClass | 25% ModuleClassLoader.readerToClass | 25% ModuleClassLoader.findClass | 25% ServerConnectionListene
+[15:43:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | tela null
+[15:43:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tela 
+[15:43:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | FALHA botao (Prosseguir|Continuar|Sei o que estou fazendo.*|Proceed|I Know What I'm Doing.*|Entendido.*) java.lang.NullPointerException: Cannot invoke "net.minecraft.client.gui.screens.Screen.children()" because "mc.screen" is null
+[15:43:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[15:43:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:43:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[15:43:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:43:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:43:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode creative Dev
+[15:43:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao dist 6
+[15:43:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 600
+[15:43:16] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 11.7 s | 6% IntegratedServer.saveEverything | 6% IntegratedServer.tickServer | 2% ServerLevel.save | 1% ModuleClassLoader.loadFromModule | 1% ServerChunkCache.pollTask | 1% PlayerList.save | 1% ModuleClassLoader.loadClass | 1% ModuleClassLoader.readerToClass | 1% ServerChunkCache$MainThreadExecutor.pollTask | 1% PlayerList.saveAll | 1% IntegratedPlayerList.save | 1% PlayerAdvancements.save | 1% ModuleClassLoader.findClass | 1% LevelStorageSource$LevelStorageAccess.saveDataTag | 1% ServerChunkCache$MainThreadExecutor.doRunTask | 1% Encoder.encodeStart | 1% UnboundedMapCodec.encode | 1% MapCodec$MapCodecCodec.encode | 1% DelegateDataOutput.writeUTF | 1% BaseMapCodec.encode | 1% NbtIo.writeCompressed | 1% Encoder$1.encode | 1% ListTag.write | 1% NbtIo.writeUnnamedTag | 1% LevelStorageSource$LevelStorageAccess.saveLeve
+[15:43:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto mundo
+[15:43:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1200
+[15:44:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto mundo2
+[15:44:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok sai 
