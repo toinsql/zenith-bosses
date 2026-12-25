@@ -1,8 +1,8 @@
-Mem:            7931        7554         209          33         475         376
+Mem:            7931        7578         184          34         477         353
 Swap:           3071         678        2393
- 15:41:24 up 6 min,  0 users,  load average: 7.22, 4.14, 1.77
-java MB 6895
-[15:41:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
-[15:41:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
-[15:41:14] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.EntityMeshBoundsCache$BoundsCollector does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[15:41:14] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
+ 15:41:38 up 6 min,  0 users,  load average: 6.79, 4.20, 1.83
+java MB 6910
+[15:41:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:41:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+[15:41:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:41:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
