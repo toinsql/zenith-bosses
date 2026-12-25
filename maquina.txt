@@ -1,7 +1,7 @@
-Mem:            7931        1593        5671          31         974        6338
+Mem:            7931        2343        4830          31        1065        5587
 Swap:           3071         104        2967
- 10:12:52 up 16 min,  0 users,  load average: 5.58, 5.39, 3.15
-		Zeta 1.1-41 (zeta) 
-[m[32m[10:12:52.158] [main/INFO] [Configured Defaults/]: Applying default files... 
-[m[32m[10:12:52.165] [main/INFO] [loading.LanguageProviderLoader/]: PreloadingTricks calling PreloadingTricksCallbacks#SETUP_LANGUAGE_ADAPTER in `LanguageLoadingProvider#<init>` 
+ 10:13:06 up 16 min,  0 users,  load average: 5.26, 5.33, 3.15
+[m[32m[10:13:06.614] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/resources/SkinManager with [customskinloader:skin-manager-patch/skin-manager.cache-key-inner-class, customskinloader:skin-manager-patch/skin-manager.constructor.v2, customskinloader:
+[m[33m[10:13:06.687] [main/WARN] [mixin/]: Error loading class: noobanidus/mods/lootr/common/api/data/DefaultLootFiller (java.lang.ClassNotFoundException: noobanidus.mods.lootr.common.api.data.DefaultLootFiller) 
+[m[33m[10:13:06.699] [main/WARN] [mixin/]: Error loading class: net/spell_engine/client/input/SpellHotbar (java.lang.ClassNotFoundException: net.spell_engine.client.input.SpellHotbar) 
 [m
