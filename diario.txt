@@ -206,3 +206,15 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:15:27] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.9 s | 97% IntegratedServer.tickServer | 80% ServerCommonPacketListenerImpl.localvar$gga000$progressivestages$filterAdvancements | 80% ServerLevel.tickNonPassenger | 80% ServerCommonPacketListenerImpl.send | 80% EntityTickList.forEach | 80% Level.guardEntityTick | 80% AdvancementHider.filterUpdate | 80% PlayerAdvancements.flushDirty | 80% ServerPlayer.tick | 80% ServerLevel.tick | 78% ConditionalLockEngine.resolveCompiled | 78% LockRegistry.isAdvancementHiddenFor | 78% LockRegistry.compiledRestrictions | 78% CompiledRuleEngine.resolve | 76% MinecraftConditionContextFactory.create | 21% RehaulRuntime.metricValues | 14% EventBus.post | 11% RehaulRuntime.id | 11% RehaulRuntime.key | 11% ResourceLocation.fromNamespaceAndPath | 11% ResourceLocation.createUntrusted | 9% ServerPlayer.doTick | 9% BiomeManager.getBiome | 9
 [15:15:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [15:15:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[15:16:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:16:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[15:16:14] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 4.3 s | 32% IntegratedServer.saveEverything | 32% IntegratedServer.tickServer | 13% NbtIo.writeCompressed | 13% LevelStorageSource$LevelStorageAccess.saveDataTag | 12% PlayerList.save | 12% LevelStorageSource$LevelStorageAccess.saveLevelData | 12% PlayerList.saveAll | 12% IntegratedPlayerList.save | 9% DelegateDataOutput.writeUTF | 9% ListTag.write | 9% NbtIo.writeUnnamedTag | 9% StringTag.write | 9% PlayerAdvancements.save | 9% NbtIo$StringFallbackDataOutput.writeUTF | 9% NbtIo.write | 9% NbtIo.writeUnnamedTagWithFallback | 9% CompoundTag.write | 9% CompoundTag.writeNamedTag | 8% Encoder.encodeStart | 6% BaseMapCodec.encode | 6% ServerLevel.save | 6% DataFixTypes$1.encode | 5% UnboundedMapCodec.encode | 5% Encoder$1.encode | 5% Codec$2.encode | 4% ModuleClassLoader.loadFromModule
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[15:16:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
