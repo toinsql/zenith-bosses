@@ -1,8 +1,8 @@
-Mem:            7931        7785         151          83         346         145
+Mem:            7931        7792         151          83         339         138
 Swap:              0           0           0
- 15:16:57 up 7 min,  0 users,  load average: 9.68, 5.15, 2.23
-java MB 6970
-[15:16:49] [Thread-38/INFO] [EMI/]: [EMI] Baking recipes
-[15:16:52] [Thread-38/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2550ms
-[15:16:52] [Thread-38/INFO] [EMI/]: [EMI] Baking search
-[15:16:54] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2399ms
+ 15:17:12 up 7 min,  0 users,  load average: 9.60, 5.35, 2.35
+java MB 6975
+[15:17:12] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 394, 33, 32)
+[15:17:12] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 400, 33, 39)
+[15:17:12] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 386, 33, 39)
+[15:17:12] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, 46)
