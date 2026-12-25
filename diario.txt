@@ -145,3 +145,9 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [10:43:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 [10:43:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 [10:43:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[10:43:30] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: sablefunnyimpact:lang/en_us.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Expected name at line 5 column 2 path $.sabledramaticimpact.configuration.section.sabledramaticimpact.common.toml.title)
+[10:43:30] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: better_lib:lang/en_us.json (java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonObject.entrySet()" because "jsonobject" is null)
+[10:43:30] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: mowziesmobs:lang/pt_br.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 239 column 5 path $.config.mowziesmobs.allowed_block_tags)
+java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
+java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, zenith:galaxy) : 0:181(12): error: operands of `==' must have the same type
+[10:43:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
