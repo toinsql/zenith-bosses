@@ -1,7 +1,7 @@
-Mem:            7930        7418         136          32         687         512
+Mem:            7930        7459         128          33         653         471
 Swap:           3071         704        2367
- 11:59:03 up 9 min,  0 users,  load average: 7.25, 3.83, 1.68
-[11:59:03] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=22, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:73(6): warning: `flw_material' used uninitialized'
-[11:59:03] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=23, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:75(13): warning: `flw_material' used uninitialized'
-[11:59:03] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=24, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:115(6): warning: `flw_material' used uninitialized'
-[11:59:03] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=25, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:121(6): warning: `flw_material' used uninitialized'
+ 11:59:18 up 10 min,  0 users,  load average: 7.89, 4.13, 1.82
+[11:59:12] [Thread-37/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
+[11:59:12] [Thread-37/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+[11:59:12] [Thread-37/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
+[11:59:16] [Render thread/WARN] [minecraft/SoundEngine]: Unable to play empty soundEvent: minecraft:entity.tropical_fish.ambient
