@@ -1,7 +1,7 @@
-Mem:            7930        7587         194          32         454         343
+Mem:            7930        7594         179          32         463         336
 Swap:           3071         237        2834
- 10:46:27 up 7 min,  0 users,  load average: 8.20, 4.57, 2.04
-[10:46:14] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 5, from 8
-[10:46:14] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 636 microseconds a call on average, over four times its budget of 50
-[10:46:15] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
-[10:46:18] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 328 microseconds a call on average, over four times its budget of 50
+ 10:46:41 up 7 min,  0 users,  load average: 8.76, 4.87, 2.18
+[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
+[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from accessories
+[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
+[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from emiffect
