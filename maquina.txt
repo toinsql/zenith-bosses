@@ -1,7 +1,7 @@
-Mem:            7931        7618         171          33         448         312
+Mem:            7931        7623         163          33         451         307
 Swap:           3071         969        2102
- 09:22:07 up 15 min,  0 users,  load average: 6.46, 6.55, 4.15
-[09:21:44] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 101 ceu false fase 1 gesto spawn vida 620/620 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -40000, 64, 170 vida 5 estado 
-[09:21:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
-[09:21:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto k01_caido
-[09:21:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1300
+ 09:22:22 up 15 min,  0 users,  load average: 6.13, 6.48, 4.16
+[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:abismo
+[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
+[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
+[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
