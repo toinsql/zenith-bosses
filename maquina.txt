@@ -1,8 +1,8 @@
-Mem:            7931        7396         259          33         591         535
+Mem:            7931        7421         230          33         596         510
 Swap:           3071         484        2587
- 15:33:27 up 20 min,  0 users,  load average: 7.13, 3.89, 1.70
-java MB 6657
-[15:33:17] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
-[15:33:19] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 133.50133 seconds
-[15:33:19] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 262.68634 seconds
-[15:33:19] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 650561
+ 15:33:43 up 20 min,  0 users,  load average: 6.74, 3.96, 1.76
+java MB 6679
+[15:33:43] [Server thread/INFO] [minecraft/MinecraftServer]: Você definiu o tempo para limpo
+[15:33:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Você definiu o tempo para 5000 tiques]
+[15:33:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Você definiu o tempo para limpo]
+[15:33:43] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 26.9 s | 3% IntegratedServer.tickServer | 2% IntegratedServer.saveEverything | 1% Encoder.encodeStart | 1% BaseMapCodec.encode | 1% PlayerList.save | 1% PlayerList.saveAll | 1% IntegratedPlayerList.save | 1% PlayerAdvancements
