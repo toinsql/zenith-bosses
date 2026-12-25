@@ -1,8 +1,8 @@
-Mem:            7931        3688         140          47        4479        4243
+Mem:            7931        4092         242          48        3957        3839
 Swap:           3071           0        3071
- 15:44:37 up 4 min,  0 users,  load average: 2.69, 1.04, 0.40
-java MB 2413
-[mWARN StatusConsoleListener Advanced terminal features are not available in this environment
-[15:44:36] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[15:44:37] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[15:44:37] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+ 15:44:51 up 4 min,  0 users,  load average: 2.97, 1.15, 0.45
+java MB 2954
+[15:44:50] [Render thread/INFO] [mixin/]:     BeforeConstant found a matching constant TYPE at ordinal 5
+[15:44:50] [Render thread/INFO] [mixin/]:       BeforeConstant found LdcInsn [CHAT] {}
+[15:44:51] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[15:44:51] [Thread-3/WARN] [Iris/]: [Iris Update Check] This version doesn't have an update index, skipping.
