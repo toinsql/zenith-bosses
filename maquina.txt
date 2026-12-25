@@ -1,7 +1,7 @@
-Mem:            7931        7643         165          23         414         288
-Swap:           3071         222        2849
- 09:51:49 up 32 min,  0 users,  load average: 6.20, 6.41, 4.89
-[09:51:45] [Thread-94/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
-[09:51:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
-[09:51:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 400
-[09:51:47] [SMP LOD/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 15 private templates from smp-structures/sky_hell_ilha_03.nbt
+Mem:            7931        7636         242          23         343         294
+Swap:           3071         273        2798
+ 09:52:04 up 32 min,  0 users,  load average: 6.94, 6.57, 4.97
+[09:51:55] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 234 microseconds a call on average, over four times its budget of 50
+[09:52:02] [Thread-94/INFO] [EMI/]: [EMI] Finishing up
+[09:52:02] [Thread-94/INFO] [EMI/]: [EMI] Reloaded EMI in 29598ms
+[09:52:03] [Worker-Main-4/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 43 private templates from smp-structures/sky_hell.nbt
