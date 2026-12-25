@@ -1,8 +1,8 @@
-Mem:            7931        7583         173          35         483         348
+Mem:            7931        7569         184          35         487         362
 Swap:           3071         887        2184
- 15:45:30 up 10 min,  0 users,  load average: 3.23, 3.75, 2.19
-java MB 6882
-[15:44:29] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena proa a 11.766673 quadros por segundo
-[15:45:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c4
-[15:45:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
-[15:45:21] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena leme a 14.455035 quadros por segundo
+ 15:45:44 up 10 min,  0 users,  load average: 3.04, 3.70, 2.19
+java MB 6873
+[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:cosmos
+[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_nether
+[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
+[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
