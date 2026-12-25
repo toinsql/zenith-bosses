@@ -1,8 +1,8 @@
-Mem:            7931        7230         266          37         751         700
-Swap:           3071        1542        1529
- 15:51:59 up 11 min,  0 users,  load average: 7.21, 5.65, 2.80
-java MB 6553
-[15:51:52] [Server thread/INFO] [minecraft/MinecraftServer]: Você definiu a taxa de tiques para 2.0 por segundo
-[15:51:52] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 116.4 s | 100% EventHooks.fireServerTickPost | 100% FbPatio.tick | 100% IntegratedServer.tickServer | 100% EventBus.post | 99% FbPatio.arena | 99% Level.setBlock | 99% ServerChunkCache.getChunk | 99% LevelReader.getChunk | 99%
-[15:51:54] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7238 advancements
-[15:51:58] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
+Mem:            7931        7271         211          37         764         659
+Swap:           3071        1541        1530
+ 15:52:14 up 11 min,  0 users,  load average: 7.06, 5.68, 2.86
+java MB 6562
+[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -39735, 33, 338)
+[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -39738, 33, 352)
+[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -39730, 33, 345)
+[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: -39732, 42, 325)
