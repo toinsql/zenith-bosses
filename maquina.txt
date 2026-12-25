@@ -1,7 +1,7 @@
-Mem:            7931        4617         207          51        3467        3314
+Mem:            7931        5789         181          51        2307        2142
 Swap:           3071           0        3071
- 12:02:01 up 4 min,  0 users,  load average: 2.54, 1.03, 0.39
-[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/suppsquared-dynamic_assets in 8.581 ms
-[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [moonlight:dynamic_resources], requested by strategy REGEN_ON_EVERY_RELOAD
-[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Generated runtime CLIENT_RESOURCES for pack moonlight:dynamic_resources in 2.949 ms
-[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Finished runtime resources generation for 4 packs in a total of 758.7 ms 
+ 12:02:16 up 4 min,  0 users,  load average: 3.22, 1.26, 0.48
+[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_chestplate' referenced from: aces_spell_utils:item/example_armor_chestplate: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_chestplate.json
+[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_leggings' referenced from: aces_spell_utils:item/example_armor_leggings: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_leggings.json
+[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/mimicry' referenced from: simplymore:item/mimicry: java.io.FileNotFoundException: simplymore:models/item/mimicry.json
+[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/exedrill' referenced from: simplymore:item/exedrill: java.io.FileNotFoundException: simplymore:models/item/exedrill.json
