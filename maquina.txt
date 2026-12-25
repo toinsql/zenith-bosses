@@ -1,7 +1,7 @@
-Mem:            7931        7273         211          32         759         658
-Swap:           3071        1164        1907
- 15:09:13 up 9 min,  0 users,  load average: 5.70, 2.87, 1.18
-[15:09:11] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 553 microseconds a call on average, over four times its budget of 50
-[15:09:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:09:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
-[15:09:13] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
+Mem:            7931        7348         198          34         698         583
+Swap:           3071        1163        1908
+ 15:09:28 up 9 min,  0 users,  load average: 6.94, 3.29, 1.34
+[15:09:25] [Thread-41/INFO] [EMI/]: [EMI] Baking recipes
+[15:09:27] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+[15:09:28] [Thread-41/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2652ms
+[15:09:28] [Thread-41/INFO] [EMI/]: [EMI] Baking search
