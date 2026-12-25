@@ -1,7 +1,7 @@
-Mem:            7930        7459         128          33         653         471
+Mem:            7930        7532         136          33         569         398
 Swap:           3071         704        2367
- 11:59:18 up 10 min,  0 users,  load average: 7.89, 4.13, 1.82
-[11:59:12] [Thread-37/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[11:59:12] [Thread-37/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
-[11:59:12] [Thread-37/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
-[11:59:16] [Render thread/WARN] [minecraft/SoundEngine]: Unable to play empty soundEvent: minecraft:entity.tropical_fish.ambient
+ 11:59:32 up 10 min,  0 users,  load average: 8.72, 4.50, 1.97
+[11:59:25] [Thread-37/INFO] [EMI/]: [EMI] Baked 67637 recipes in 4834ms
+[11:59:25] [Thread-37/INFO] [EMI/]: [EMI] Baking search
+[11:59:29] [Thread-42/INFO] [EMI/]: [EMI] Baked recipes after reload in 3866ms
+[11:59:32] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
