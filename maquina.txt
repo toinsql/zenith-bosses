@@ -1,7 +1,7 @@
-Mem:            7931        7379         277          33         581         551
+Mem:            7931        7373         282          33         582         557
 Swap:           3071         180        2891
- 10:17:37 up 21 min,  0 users,  load average: 8.52, 6.01, 3.91
-[10:17:26] [Thread-42/INFO] [EMI/]: [EMI] Baking search
-[10:17:30] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 92.51981 seconds
-[10:17:30] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 268.85382 seconds
-[10:17:30] [Thread-47/INFO] [EMI/]: [EMI] Baked recipes after reload in 3900ms
+ 10:17:52 up 21 min,  0 users,  load average: 8.75, 6.14, 3.97
+[10:17:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok junto 
+[10:17:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[10:17:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
+[10:17:47] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:screen could not find uniform named Time in the specified shader program.
