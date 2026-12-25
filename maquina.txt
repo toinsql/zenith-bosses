@@ -1,7 +1,7 @@
-Mem:            7930        4013         237          51        4044        3917
+Mem:            7930        4192         166          51        3936        3737
 Swap:           3071           0        3071
- 13:47:46 up 6 min,  0 users,  load average: 2.85, 1.25, 0.50
-[13:47:46] [modloading-worker-0/INFO] [Collective/]: Loading Collective version 8.99.
-[13:47:46] [modloading-worker-0/INFO] [me.ju.sp.cl.SpyglassImprovementsClient/]: Spyglass Improvements Client Initialized
-[13:47:46] [modloading-worker-0/INFO] [SimpleHats/]: SimpleHats simplehats.json not found, generating default file.
-[13:47:46] [modloading-worker-0/INFO] [SimpleHats/]: Loaded 293 hat entries from default file.
+ 13:48:00 up 6 min,  0 users,  load average: 3.10, 1.38, 0.56
+[13:47:52] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableClientModule/]: [Grapple <-> Sable] Client sub-level tracking registered on ClientTickEvents.END_WORLD_TICK.
+[13:47:52] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableCompatNeoForgeEntrypoint/]: [Grapple <-> Sable] Client integration module loaded SUCCESSFULLY.
+[13:47:52] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
+[13:47:52] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
