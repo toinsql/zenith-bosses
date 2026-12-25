@@ -1,7 +1,7 @@
-Mem:            7931        4632        2315          33        1293        3298
+Mem:            7931        5265        1636          33        1340        2666
 Swap:           3071         113        2958
- 09:40:34 up 21 min,  0 users,  load average: 4.29, 4.58, 2.59
-[09:40:33] [Render thread/INFO] [zeta/]: 'zeta' is enabling Zeta's piston structure resolver.
-[09:40:33] [Render thread/INFO] [zeta/]: zeta's config is now ready to accept filewatcher changes
-[09:40:33] [Render thread/INFO] [quark-zeta/]: Common setup: Performing initial refresh of quark's config on thread 'Render thread'
-[09:40:34] [Render thread/INFO] [quark-zeta/]: quark's config is now ready to accept filewatcher changes
+ 09:40:48 up 21 min,  0 users,  load average: 4.35, 4.58, 2.62
+[09:40:47] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/glimmerstep/shimmer frame 57: 18
+[09:40:48] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/stasis frame 236: 31
+[09:40:48] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Unused frames in sprite relics:item/springy_boot_flawless: [21, 22, 23, 24, 25]
+[09:40:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
