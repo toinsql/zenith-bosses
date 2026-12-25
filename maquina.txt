@@ -1,7 +1,7 @@
-Mem:            7930        6102         170          51        2001        1828
+Mem:            7930        6972         139          51        1153         958
 Swap:           3071           0        3071
- 14:18:04 up 3 min,  0 users,  load average: 3.45, 1.52, 0.59
-[14:18:04] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:walnut_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f474f030cb0@53f2ea8c and will not use per-vertex coloring
-[14:18:04] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:cinnamon_leaves had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f474f030cb0@53f2ea8c and will not use per-vertex coloring
-[14:18:04] [Worker-ResourceReload-0/INFO] [co.en.pr.Progressivestages/]: ProgressiveStages client setup
-[14:18:04] [Worker-ResourceReload-0/INFO] [obese_crops/]: Initializing obese_crops Client
+ 14:18:18 up 3 min,  0 users,  load average: 3.46, 1.61, 0.63
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23154!/:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+[14:18:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
