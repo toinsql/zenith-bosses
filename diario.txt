@@ -121,3 +121,9 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [15:31:00] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: mowziesmobs:lang/pt_br.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 239 column 5 path $.config.mowziesmobs.allowed_block_tags)
 java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
 java.io.IOException: Couldn't compile dynamic fragment program (relics:astral_nebula, relics:astral_nebula) : 0:78(18): error: operands to arithmetic operators must be numeric
+[15:31:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:31:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ordem desconhecida peso
+[15:31:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[15:31:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto p0
+[15:31:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | FALHA teste divindade java.lang.NullPointerException: Cannot invoke "net.minecraft.client.server.IntegratedServer.execute(java.lang.Runnable)" because "s" is null
+[15:31:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
