@@ -1,8 +1,8 @@
-Mem:            7931        7232         242          32         770         699
+Mem:            7931        7258         216          32         771         673
 Swap:           3071         735        2336
- 15:15:21 up 8 min,  0 users,  load average: 8.49, 4.12, 1.71
-java MB 6603
-[15:15:19] [Thread-39/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
-[15:15:19] [Thread-39/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 0ms
-[15:15:19] [Thread-39/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[15:15:19] [Thread-39/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+ 15:15:36 up 9 min,  0 users,  load average: 9.41, 4.54, 1.88
+java MB 6620
+[15:15:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[15:15:28] [Thread-47/INFO] [EMI/]: [EMI] Baked recipes after reload in 2052ms
+[15:15:33] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 215 microseconds a call on average, over four times its budget of 50
+[15:15:33] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/create_extendo_grip is slow: 284 microseconds a call on average, over four times its budget of 50
