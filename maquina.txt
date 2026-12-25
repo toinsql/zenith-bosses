@@ -1,6 +1,6 @@
-Mem:            7931        7193         267          34         786         737
+Mem:            7931        7194         267          34         786         737
 Swap:           3071        1070        2001
- 15:24:11 up 17 min,  0 users,  load average: 3.88, 4.52, 3.20
+ 15:24:26 up 18 min,  0 users,  load average: 3.90, 4.50, 3.21
 java MB 6521
 [15:19:49] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
 [15:19:49] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
