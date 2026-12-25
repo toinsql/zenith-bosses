@@ -1,8 +1,8 @@
-Mem:            7931        3330         217          79        4775        4600
+Mem:            7931        3488         165          83        4673        4442
 Swap:              0           0           0
- 15:06:56 up 2 min,  0 users,  load average: 2.78, 1.23, 0.47
-java MB 2075
-[15:06:52] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:06:52] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:06:52] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:06:53] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (35.25 s after launch)
+ 15:07:11 up 2 min,  0 users,  load average: 2.99, 1.35, 0.53
+java MB 2302
+[15:07:10] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Zombie Villagers On Normal...
+[15:07:10] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module More Stone Variants...
+[15:07:10] [modloading-worker-0/INFO] [quark-zeta/]: Constructed 163 modules.
+[15:07:10] [modloading-worker-0/INFO] [quark-zeta/]: Doing super early config setup for quark
