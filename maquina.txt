@@ -1,8 +1,8 @@
-Mem:            7931        7215         237          52         810         715
-Swap:           3071          14        3057
- 15:31:53 up 12 min,  0 users,  load average: 6.29, 3.05, 1.28
-java MB 6451
-[15:31:49] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: UnregisteredShipsManager loaded, ships: 0
-[15:31:49] [Server thread/INFO] [co.ma.ae.cl.ClaimManager/]: [AeroClaims] Using Open Parties and Claims for party permission checks.
-[15:31:49] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
-[15:31:50] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+Mem:            7931        7525         176          52         558         405
+Swap:           3071          15        3056
+ 15:32:09 up 12 min,  0 users,  load average: 6.49, 3.26, 1.38
+java MB 6744
+[15:32:09] [Render thread/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading recipe reverse lookup...
+[15:32:09] [Render thread/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Recipe reverse lookup loaded.
+[15:32:09] [Render thread/INFO] [EMI/]: [EMI] Tags synchronized, reloading EMI
+[15:32:09] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
