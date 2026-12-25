@@ -1,7 +1,7 @@
-Mem:            7931        2801        4331          29        1106        5130
+Mem:            7931        3151        3909          33        1181        4780
 Swap:           3071         113        2958
- 09:39:37 up 20 min,  0 users,  load average: 5.96, 4.85, 2.55
-[09:39:32] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[09:39:32] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[09:39:34] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
-[09:39:37] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 611 milliseconds
+ 09:39:51 up 20 min,  0 users,  load average: 5.44, 4.79, 2.57
+[09:39:50] [modloading-worker-0/INFO] [LetMeDespawn/]: LetMeDespawn initializing on NeoForge (production)
+[09:39:51] [modloading-worker-0/INFO] [wi.de.vi.VisualHealth/]: Visual Health (NEOFORGE) starting!
+[09:39:51] [modloading-worker-0/INFO] [wi.de.vi.VisualHealth/]: Visual Health (NEOFORGE) initialization complete!
+[09:39:51] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
