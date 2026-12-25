@@ -1,7 +1,7 @@
-Mem:            7931        5611        1282          33        1348        2320
+Mem:            7931        6575         216          33        1451        1356
 Swap:           3071         113        2958
- 09:41:02 up 21 min,  0 users,  load average: 4.27, 4.56, 2.65
-[09:41:02] [Worker-ResourceReload-0/INFO] [wi.de.vi.cl.VisualHealthClient/]: Visual Health client initialization complete!
-[09:41:02] [Worker-ResourceReload-0/INFO] [wi.de.vi.cl.VisualHealthClient/]: Registering Visual Health emissive damage overlay layers to entity renderers
-[09:41:02] [Worker-ResourceReload-0/WARN] [wi.de.vi.cl.VisualHealthClient/]: Entity renderers map is empty, will retry later
-[09:41:02] [Worker-ResourceReload-0/INFO] [wi.de.vi.VisualHealth/]: NeoForge client initialization complete
+ 09:41:17 up 22 min,  0 users,  load average: 4.69, 4.63, 2.70
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23154!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23154!/:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}

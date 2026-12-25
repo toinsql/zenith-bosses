@@ -133,3 +133,13 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [09:40:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
 [09:41:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
 [09:41:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+[09:41:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+[09:41:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+[09:41:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+[09:41:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+[09:41:06] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: sablefunnyimpact:lang/en_us.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Expected name at line 5 column 2 path $.sabledramaticimpact.configuration.section.sabledramaticimpact.common.toml.title)
+[09:41:06] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: better_lib:lang/en_us.json (java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonObject.entrySet()" because "jsonobject" is null)
+[09:41:06] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: mowziesmobs:lang/pt_br.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 239 column 5 path $.config.mowziesmobs.allowed_block_tags)
+java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
+[09:41:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, zenith:galaxy) : 0:181(12): error: operands of `==' must have the same type
