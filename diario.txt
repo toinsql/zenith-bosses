@@ -233,3 +233,13 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [14:09:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
 [14:09:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c6
 [14:09:10] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld 650, 67, 0 vida 20 estado 
+[14:12:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok pausa 
+[14:12:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 20
+[14:12:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok clique .22 .695
+[14:12:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 20
+[14:12:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto p2
+[14:12:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[14:12:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 20
+[14:12:12] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.2 s | 8% IntegratedServer.saveEverything | 8% IntegratedServer.tickServer | 5% ListTag.write | 5% NbtIo.writeUnnamedTag | 5% StringTag.write | 5% LevelStorageSource$LevelStorageAccess.saveLevelData | 5% DelegateDataOutput.writeUTF | 5% NbtIo$StringFallbackDataOutput.writeUTF | 5% LevelStorageSource$LevelStorageAccess.saveDataTag | 5% NbtIo.writeCompressed | 5% NbtIo.write | 5% NbtIo.writeUnnamedTagWithFallback | 5% CompoundTag.write | 5% CompoundTag.writeNamedTag | 2% OceanEnvironment.scan | 2% Entity.saveAsPassenger | 2% EntityStorage.storeEntities | 2% OceanEnvironment.getWaveFactor | 2% OceanEnvironment.getChunkFactors | 2% Zombie.addAdditionalSaveData | 2% LongOpenHashSet.forEach | 2% PersistentEntitySectionManager.storeChunkSections | 2% Entity.saveWithoutId | 2% PersistentEntitySectionManager.autoSave | 2% 
+[14:12:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 1
+[14:12:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 215
