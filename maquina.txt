@@ -1,7 +1,7 @@
-Mem:            7931        5031         228          51        3026        2899
+Mem:            7931        5501         256          51        2523        2429
 Swap:           3071           0        3071
- 09:10:44 up 3 min,  0 users,  load average: 3.31, 2.19, 0.94
-[09:10:44] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple linked cleanly with Aquaculture 2.
-[09:10:44] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple initialized! Tide2=true, Auto-Reel + 8 Challenges + 1:1 Physical Fish active.
-[09:10:44] [Render thread/INFO] [Moonlight/]: Initialized color sets in 358ms
-[09:10:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 09:10:58 up 4 min,  0 users,  load average: 3.34, 2.23, 0.97
+[09:10:57] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_26' referenced from: minecraft:compass_26: java.io.FileNotFoundException: minecraft:models/compass_26.json
+[09:10:57] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_29' referenced from: minecraft:compass_29: java.io.FileNotFoundException: minecraft:models/compass_29.json
+[09:10:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[09:10:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
