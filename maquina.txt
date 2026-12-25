@@ -1,7 +1,7 @@
-Mem:            7931        7260         181          34         805         670
-Swap:           3071         935        2136
- 12:05:01 up 7 min,  0 users,  load average: 8.39, 3.87, 1.57
-[12:04:55] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[12:04:55] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
-[12:04:56] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 650561
-[12:05:00] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/brush is slow: 288 microseconds a call on average, over four times its budget of 50
+Mem:            7931        7254         188          35         804         677
+Swap:           3071        1046        2025
+ 12:05:15 up 7 min,  0 users,  load average: 9.07, 4.24, 1.72
+[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
+[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Loading plugin from accessories
+[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
+[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Loading plugin from emiffect
