@@ -1,7 +1,7 @@
-Mem:            7931        7582         187          33         468         349
-Swap:           3071         769        2302
- 09:20:10 up 13 min,  0 users,  load average: 8.05, 6.71, 3.87
-[09:20:08] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 138 ceu true fase 3 gesto leave vida 440/760 em zenith:veil 0, 81, -12 | eu zenith:veil 2, 81, 11 vida 20 estado 
-[09:20:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 38 ticks
-[09:20:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g01_subida
-[09:20:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 95
+Mem:            7931        7589         189          33         459         342
+Swap:           3071         857        2214
+ 09:20:32 up 13 min,  0 users,  load average: 7.62, 6.70, 3.93
+[09:20:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto h02_mao
+[09:20:31] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 1 cena 0 ceu true fase 4 gesto slam_r vida 720/900 em zenith:cosmos 0, 81, 0 | eu zenith:cosmos 13, 81, 1 vida 20 estado 
+[09:20:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zvida 0.79
+[09:20:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
