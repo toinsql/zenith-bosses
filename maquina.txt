@@ -1,8 +1,8 @@
-Mem:            7931        7027         218          29         999         903
+Mem:            7931        7168         267          29         807         762
 Swap:           3071         486        2585
- 15:14:07 up 7 min,  0 users,  load average: 5.68, 2.57, 1.05
-java MB 6396
-	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23154!/:?] {}
-	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
-	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
-[15:14:06] [Render thread/WARN] [minecraft/ShaderInstance]: Shader moonlight:text_alpha_color could not find uniform named FogShape in the specified shader program.
+ 15:14:21 up 7 min,  0 users,  load average: 5.55, 2.69, 1.11
+java MB 6541
+[15:14:19] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 1.8 s | 100% IntegratedServer.tickServer | 60% EntityTickList.forEach | 60% Level.guardEntityTick | 60% ServerLevel.tickNonPassenger | 60% ServerLevel.tick | 56% AdvancementHider.filterUpdate | 56% PlayerAdvancements.flushDirt
+[15:14:21] [Server thread/INFO] [co.en.pr.se.in.FTBTeamsIntegration/]: Player Dev joined team 380df991-f603-344c-a090-369bad2a924a
+[15:14:21] [Server thread/INFO] [co.en.pr.co.te.TeamStageSync/]: Team 380df991-f603-344c-a090-369bad2a924a is now aligned - stages will sync
+[15:14:21] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: New unregistered ship detected: id=3d824a56-a877-4756-8fe2-3b743cf1e91d name=ship
