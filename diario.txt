@@ -217,3 +217,12 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
 [10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 500
 [10:35:15] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.0 s | 42% IntegratedServer.tickServer | 40% IntegratedServer.saveEverything | 20% PlayerList.saveAll | 20% IntegratedPlayerList.save | 20% PlayerAdvancements.save | 20% PlayerList.save | 18% Encoder.encodeStart | 16% BaseMapCodec.encode | 16% DataFixTypes$1.encode | 14% UnboundedMapCodec.encode | 14% Codec$2.encode | 14% Encoder$1.encode | 12% MapCodec$MapCodecCodec.encode | 12% LevelStorageSource$LevelStorageAccess.saveDataTag | 12% RecordCodecBuilder$2.encode | 10% ListTag.write | 10% NbtIo.writeUnnamedTag | 10% LevelStorageSource$LevelStorageAccess.saveLevelData | 10% NbtIo.writeCompressed | 10% NbtIo.write | 10% NbtIo.writeUnnamedTagWithFallback | 10% CompoundTag.write | 10% CompoundTag.writeNamedTag | 8% StringTag.write | 8% DelegateDataOutput.writeUTF | 8% MapCodec$2.encode
+[10:35:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:35:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[10:35:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[10:35:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[10:35:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok acorda 
+[10:35:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[10:35:42] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 null
+[10:35:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 4 ticks
+[10:35:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
