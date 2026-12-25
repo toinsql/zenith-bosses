@@ -234,3 +234,12 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [12:05:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
 [12:05:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
 [12:05:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[12:07:07] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 88.2 s | 99% FbPatio.arena | 99% EventHooks.fireServerTickPost | 99% FbPatio.tick | 99% IntegratedServer.tickServer | 99% Level.setBlock | 99% EventBus.post | 99% ServerChunkCache.getChunk | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChunkCache$MainThreadExecutor.managedBlock | 57% Level.getChunkAt | 42% LevelChunk.setBlockState | 42% LevelChunk.wrapOperation$ibm000$sable$setBlockState | 42% SableCommonEvents.handleBlockChange | 42% VoxelNeighborhoodState.getState | 42% SubLevelPhysicsSystem.handleBlockChange | 42% LevelAccelerator.getBlockState | 42% LevelAccelerator.getChunk | 42% RapierPhysicsPipeline.handleBlockChange | 42% LevelAccelerator.grabChunkFast | 1% ServerChunkCache$MainThreadExecutor.pollTask | 1% ServerChunkCache$MainThreadExecutor.doRunTask | 1% ChunkResult$Success.ifSuccess | 1% Lev
+[12:07:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2395 ticks
+[12:07:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[12:07:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[12:07:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[12:07:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[12:07:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[12:07:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[12:07:12] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
