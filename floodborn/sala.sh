@@ -22,7 +22,7 @@ cp pacote/mods/Toin-Pirate-Sable-Seas-0.5.0.jar fb_velho.jar
 sed -i '/earlyWindowControl/d' $P/config/fml.toml; sed -i '1i earlyWindowControl = false' $P/config/fml.toml
 sed -i '/^renderDistance/d' $P/options.txt; printf 'renderDistance:6\nsimulationDistance:5\nmaxFps:20\nenableVsync:false\npauseOnLostFocus:false\nsoundCategory_master:0.0\n' >> $P/options.txt
 sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
-export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null MESA_GL_VERSION_OVERRIDE=4.6 MESA_GLSL_VERSION_OVERRIDE=460
+export MALLOC_ARENA_MAX=2 LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null MESA_GL_VERSION_OVERRIDE=4.6 MESA_GLSL_VERSION_OVERRIDE=460
 [ "${COMO_JOGADOR:-}" = 1 ] || export PIRATES_QA=zenith
 if [ "${VELHO:-}" = 1 ]; then
   # Mundo nascido e jogado no pacote publicado, para depois abrir com o novo.
@@ -34,13 +34,15 @@ if [ "${VELHO:-}" = 1 ]; then
 fi
 if [ "${APERTADO:-}" = 1 ]; then
   # Como um notebook de 8 GB: sem troca em disco e com o resto da memoria ocupado.
-  sudo swapoff -a; M=$(( $(free -m | awk '/^Mem/{print $2}') - 7900 )); sudo mkdir -p /peso; sudo mount -t tmpfs -o size=${M}m x /peso; sudo dd if=/dev/zero of=/peso/a bs=1M count=$M status=none; diz "memoria livre $(free -m | awk '/^Mem/{print $7}') MB"
+  M=$(( $(free -m | awk '/^Mem/{print $2}') - 7900 )); sudo mkdir -p /peso; sudo mount -t tmpfs -o size=${M}m x /peso; sudo dd if=/dev/zero of=/peso/a bs=1M count=$M status=none; diz "memoria livre $(free -m | awk '/^Mem/{print $7}') MB"
 fi
 touch ordens.txt; diz abrindo; manda
 timeout ${LIMITE:-4200} xvfb-run -a -s "-screen 0 1280x720x24" python3 floodborn/abrir.py joga $LAR $P ${HEAP:-4g} -Dtpirateswg.roteiro=$RAIZ/ordens.txt > jogo.log 2>&1 &
 JOGO=$!
 git init -q -b x controle; declare -A FEITO; n=0
 troca() {
+  J=$(pgrep -f tpirateswg.roteiro | xargs -r ps -o pid=,comm= -p | awk '$2=="java"{print $1;exit}')
+  [ -n "$J" ] && echo "$(date +%T) $(awk '/VmRSS|RssAnon|VmSwap/{printf "%s %d ",$1,$2/1024}' /proc/$J/status) $(jstat -gc $J 2>/dev/null | awk 'NR==1{for(i=1;i<=NF;i++)h[i]=$i} NR==2{for(i=1;i<=NF;i++)v[h[i]]=$i; printf "heap %d/%d meta %d gcs %s pausa %s", (v["EU"]+v["OU"]+v["S0U"]+v["S1U"])/1024,(v["EC"]+v["OC"]+v["S0C"]+v["S1C"])/1024,v["MU"]/1024,v["YGC"]+v["FGC"],v["GCT"]}')" >> $SAIDA/mem.txt
   if git -C controle fetch -q --depth 1 "$REPO" telas-ordens 2>/dev/null; then
     git -C controle show FETCH_HEAD:$SALA.txt > novas.txt 2>/dev/null && [ $(wc -l < novas.txt) -gt $(wc -l < ordens.txt) ] && tail -n +$(($(wc -l < ordens.txt)+1)) novas.txt >> ordens.txt
   fi
