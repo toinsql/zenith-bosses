@@ -1,7 +1,7 @@
-Mem:            7930        7645         138          35         455         285
-Swap:           3071        1223        1848
- 12:05:11 up 15 min,  0 users,  load average: 8.14, 6.68, 3.72
-[12:05:09] [Worker-Main-1/ERROR] [minecraft/SignBlockEntity]: Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: Not a json array: null; Second: Not a JSON object: null; Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: N
-[12:05:09] [Worker-Main-1/ERROR] [minecraft/SignBlockEntity]: Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: Not a json array: null; Second: Not a JSON object: null; Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: N
-[12:05:09] [Worker-Main-1/ERROR] [minecraft/SignBlockEntity]: Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: Not a json array: null; Second: Not a JSON object: null; Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: N
-[12:05:09] [Worker-Main-1/ERROR] [minecraft/SignBlockEntity]: Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: Not a json array: null; Second: Not a JSON object: null; Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: N
+Mem:            7930        7627         153          35         457         303
+Swap:           3071        1274        1797
+ 12:05:27 up 16 min,  0 users,  load average: 8.83, 6.91, 3.84
+[12:05:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 3309 MB, cena cpu 0 ms, tela 1280x720
+[12:05:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[12:05:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 4
+[12:05:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 240
