@@ -229,3 +229,10 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
 [12:01:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2400 ticks
 [12:01:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[12:02:17] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 114.7 s | 99% FbPatio.arena | 99% EventHooks.fireServerTickPost | 99% EventBus.post | 99% FbPatio.tick | 99% IntegratedServer.tickServer | 99% Level.setBlock | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChunkCache.getChunk | 99% ServerChunkCache$MainThreadExecutor.managedBlock | 50% Level.getChunkAt | 49% LevelChunk.setBlockState | 49% LevelChunk.wrapOperation$ibm000$sable$setBlockState | 49% SubLevelPhysicsSystem.handleBlockChange | 49% SableCommonEvents.handleBlockChange | 49% LevelAccelerator.getChunk | 49% VoxelNeighborhoodState.getState | 49% LevelAccelerator.getBlockState | 49% RapierPhysicsPipeline.handleBlockChange | 49% LevelAccelerator.grabChunkFast | 2% ServerChunkCache$MainThreadExecutor.pollTask | 2% ServerChunkCache$MainThreadExecutor.doRunTask | 1% ChunkResult$Success.ifSuccess | 1% Le
+[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 517 ticks
+[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[12:02:23] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 34, 170 vida 20 estado 
