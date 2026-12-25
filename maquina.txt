@@ -1,6 +1,6 @@
-Mem:            7931        7584         214          34         440         347
-Swap:           3071        1041        2030
- 09:27:21 up 20 min,  0 users,  load average: 4.75, 5.27, 4.29
+Mem:            7931        7564         231          38         445         366
+Swap:           3071        1075        1996
+ 09:27:35 up 20 min,  0 users,  load average: 5.00, 5.31, 4.32
 [09:27:18] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:abismo
 [09:27:18] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
 [09:27:18] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
