@@ -1,7 +1,7 @@
-Mem:            7930        7564         170          33         503         366
+Mem:            7930        7596         136          33         505         334
 Swap:           3071         704        2367
- 11:59:47 up 10 min,  0 users,  load average: 8.95, 4.76, 2.10
-[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
-[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
-[11:59:46] [Render thread/WARN] [Punchy/]: Punchy API: the hideArms callback of punchy/invisibility is slow: 344 microseconds a call on average, over four times its budget of 50
+ 12:00:01 up 10 min,  0 users,  load average: 9.03, 4.98, 2.22
+[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Constructing index
+[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
+[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 208ms
+[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Loading plugin from emi
