@@ -1,7 +1,7 @@
-Mem:            7930        7132         190          31         920         798
+Mem:            7930        7229         178          31         834         701
 Swap:           3071         706        2365
- 11:58:20 up 9 min,  0 users,  load average: 5.91, 3.17, 1.38
-[11:58:18] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[11:58:19] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[11:58:19] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[11:58:20] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 11:58:34 up 9 min,  0 users,  load average: 6.08, 3.30, 1.44
+[11:58:33] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[11:58:33] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
+[11:58:33] [VoiceChatServerThread/INFO] [voicechat/]: [voicechat] Voice chat server started at port 53288
+[11:58:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] DinoBriks Rum now loaded!
