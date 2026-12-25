@@ -1,7 +1,7 @@
-Mem:            7930        2106         593          48        5591        5823
+Mem:            7930        3277         153          48        4860        4652
 Swap:           3071           0        3071
- 13:46:49 up 5 min,  0 users,  load average: 1.61, 0.72, 0.29
-[m[32m[13:46:47.228] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Zeta-1.1-41.jar" [locator: {mods folder locator at /home/runner/work/zenith-bosses/zenith-bosses/jogo/mods}, reader: mod manifest] 
-[m[32m[13:46:47.246] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: PreloadingTricks adding 0 additional dependency sources 
-[m[32m[13:46:47.262] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "config_manager-neoforge.jar" [parent: , locator: jarinjar, reader: mod manifest] 
+ 13:47:03 up 5 min,  0 users,  load average: 2.60, 0.98, 0.39
+[m[33m[13:47:02.733] [main/WARN] [mixin/]: Error loading class: com/javic/slimpatch/events/VanillaReplacementHandler (java.lang.ClassNotFoundException: com.javic.slimpatch.events.VanillaReplacementHandler) 
+[m[32m[13:47:03.805] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/client/resources/SkinManager with [customskinloader:skin-manager-patch/skin-manager.cache-key-inner-class, customskinloader:skin-manager-patch/skin-manager.constructor.v2, customskinloader:skin-manager-patch/
+[m[32m[13:47:03.805] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/resources/SkinManager with [customskinloader:skin-manager-patch/skin-manager.cache-key-inner-class, customskinloader:skin-manager-patch/skin-manager.constructor.v2, customskinloader:
 [m
