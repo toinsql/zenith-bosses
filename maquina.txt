@@ -1,7 +1,7 @@
-Mem:            7931        7582         178          34         478         349
+Mem:            7931        7582         178          34         479         349
 Swap:           3071         293        2778
- 09:15:06 up 8 min,  0 users,  load average: 9.70, 5.47, 2.53
-[09:15:06] [Thread-40/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
-[09:15:06] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 35ms
-[09:15:06] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[09:15:06] [Thread-40/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+ 09:15:21 up 8 min,  0 users,  load average: 9.50, 5.64, 2.64
+[09:15:15] [Thread-40/INFO] [EMI/]: [EMI] Baking recipes
+[09:15:18] [Thread-40/INFO] [EMI/]: [EMI] Baked 67637 recipes in 3062ms
+[09:15:18] [Thread-40/INFO] [EMI/]: [EMI] Baking search
+[09:15:20] [Thread-49/INFO] [EMI/]: [EMI] Baked recipes after reload in 2167ms
