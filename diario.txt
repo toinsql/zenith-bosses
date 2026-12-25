@@ -424,3 +424,13 @@ com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at posit
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 103: ...on_round"}<--[HERE]
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]
+[09:51:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[09:51:30] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 10.0 s | 63% TickTask.run | 49% ServerConfigurationPacketListenerImpl.handleConfigurationFinished | 49% ServerboundFinishConfigurationPacket.handle | 40% PlayerList.getPlayerForLogin | 40% PlayerAdvancements.load | 40% ServerPlayer.<init> | 40% PlayerList.getPlayerAdvancements | 40% PlayerAdvancements.<init> | 37% Decoder$2.decode | 37% DataFixTypes$1.decode | 37% DataResult$Success.flatMap | 37% Codec$2.decode | 37% UnboundedMapCodec.decode | 37% Decoder.parse | 37% BaseMapCodec.decode | 37% Decoder.decode | 35% Object2ObjectMap.putIfAbsent | 25% Object2ObjectArrayMap.findKey | 13% Object2ObjectArrayMap.put | 12% Object2ObjectArrayMap.containsKey | 10% SyncedConfigRegistry.onConfigure$fzzy_config | 10% ServerConfigurationPacketListenerImpl.startNextTask | 10% ServerConfigurationPacketListenerImpl.finishCurrentTask
+java.util.concurrent.CompletionException: java.lang.UnsupportedOperationException
+Caused by: java.lang.UnsupportedOperationException
+java.util.concurrent.CompletionException: java.lang.UnsupportedOperationException
+Caused by: java.lang.UnsupportedOperationException
+[09:51:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | tela net.minecraft.client.gui.screens.ReceivingLevelScreen@624668b9 
+[09:51:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tela 
+[09:51:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok botao (Prosseguir|Continuar|Sei o que estou fazendo.*|Proceed|I Know What I'm Doing.*|Entendido.*)
+[09:51:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
