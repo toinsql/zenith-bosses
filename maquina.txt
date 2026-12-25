@@ -1,8 +1,8 @@
-Mem:            7931        7221         248          36         777         710
-Swap:           3071        1540        1531
- 15:49:13 up 8 min,  0 users,  load average: 7.77, 4.24, 1.85
-java MB 6527
-[15:49:12] [Server thread/INFO] [minecraft/MinecraftServer]: op Dev← [AQUI]
-[15:49:12] [Server thread/INFO] [minecraft/MinecraftServer]: Você definiu o tempo para limpo
-[15:49:12] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
-[15:49:12] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+Mem:            7931        7248         240          36         757         682
+Swap:           3071        1538        1533
+ 15:49:27 up 9 min,  0 users,  load average: 7.93, 4.44, 1.95
+java MB 6544
+[15:49:27] [Thread-42/INFO] [EMI/]: [EMI] Processing tags
+[15:49:27] [Thread-42/INFO] [EMI/]: [EMI] Constructing index
+[15:49:27] [Thread-42/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
+[15:49:27] [Thread-42/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 333ms
