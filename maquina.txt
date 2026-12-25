@@ -1,7 +1,7 @@
-Mem:            7930        7542         250          33         444         388
-Swap:           3071         371        2700
- 10:47:39 up 8 min,  0 users,  load average: 8.96, 5.57, 2.57
-[10:47:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 387 ticks
-[10:47:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
-[10:47:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
-[10:47:34] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto walk vida 620/620 em minecraft:overworld 92970, 139, -7533 | eu minecraft:overworld 92971, 139, -7535 vida 20 estado 
+Mem:            7930        7551         246          33         440         379
+Swap:           3071         417        2654
+ 10:47:53 up 8 min,  0 users,  load average: 9.09, 5.77, 2.69
+[10:47:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[10:47:49] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto wave vida 620/620 em minecraft:overworld 92969, 139, -7532 | eu minecraft:overworld 92968, 139, -7536 vida 20 estado 
+[10:47:50] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto wave vida 563/620 em minecraft:overworld 92969, 139, -7532 | eu minecraft:overworld 92968, 139, -7536 vida 20 estado 
+[10:47:50] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto wave vida 563/620 em minecraft:overworld 92969, 139, -7532 | eu minecraft:overworld 92968, 139, -7536 vida 20 estado 
