@@ -1,8 +1,8 @@
-Mem:            7931        7528         274          35         437         403
+Mem:            7931        7551         250          36         438         379
 Swap:           3071        1206        1865
- 16:17:23 up 15 min,  0 users,  load average: 3.40, 4.93, 3.50
-java MB 6848
-[16:15:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n3
-[16:15:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
-[16:16:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n4
-[16:16:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+ 16:17:39 up 16 min,  0 users,  load average: 3.82, 4.92, 3.53
+java MB 6874
+[16:17:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n5
+[16:17:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op tick rate 20
+[16:17:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 600
+[16:17:32] [Server thread/INFO] [minecraft/MinecraftServer]: Você definiu a taxa de tiques para 20.0 por segundo
