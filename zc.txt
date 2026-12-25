@@ -94,3 +94,11 @@ foto dl1
 espera 100
 foto dl2
 bichos
+teste ato parar
+espera 60
+op time set 12300
+espera 100
+teste divindade
+espera 175
+grava nome=divindade_ismare_nome q=192 borrao=2 aquece=6 orb=165,24,3,56;195,15,1,52 alvo=ismare mais=0,4,0 quadro=.5,.62 curva=leve mao=.4
+bichos
