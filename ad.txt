@@ -1,0 +1,57 @@
+vivo
+cria 20261224
+dentro
+espera 100
+fecha
+espera 10
+fecha
+op gamerule sendCommandFeedback false
+op gamerule doMobSpawning false
+op gamemode survival Dev
+op effect give Dev resistance infinite 10 true
+op effect give Dev saturation infinite 1 true
+op time set 5000
+op weather clear 100000
+espera 100
+fecha
+op op Dev
+op gamemode creative Dev
+paciencia 1200
+opcao dist 6
+espera 300
+quadros x
+espera 200
+quadros mundo6
+opcao dist 10
+espera 300
+quadros x
+espera 200
+quadros mundo10
+reis 4
+espera 256
+foto c1
+espera 104
+foto c2
+espera 104
+foto c3
+espera 104
+foto c4
+quadros x
+espera 100
+quadros grupo
+foto c5
+peso
+espera 400
+foto c6
+opcao dist 6
+espera 200
+reis 15
+espera 1400
+quadros x
+espera 100
+quadros grupo15
+foto c7
+espera 400
+quadros x
+espera 200
+quadros mundo6depois
