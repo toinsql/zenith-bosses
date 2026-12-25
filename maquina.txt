@@ -1,7 +1,7 @@
-Mem:            7931        5784         145          51        2349        2146
+Mem:            7931        6226         167          51        1881        1704
 Swap:           3071           0        3071
- 10:32:23 up 19 min,  0 users,  load average: 2.98, 1.36, 0.57
-[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: knavesneeds:textures/item/soulsweapons/translucent/translucent_sword TEST.png, ignoring
-[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: knavesneeds:textures/item/soulsweapons/translucent/translucent_sword BASE.png, ignoring
-[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword TEST.png, ignoring
-[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword BASE.png, ignoring
+ 10:32:37 up 19 min,  0 users,  load average: 3.20, 1.49, 0.63
+    minecraft:textures/atlas/blocks.png:create_shimmer:fluid/shimmer_flow
+[10:32:36] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model arsenal:iron_pitchfork#inventory:
+    minecraft:textures/atlas/blocks.png:arsenal:model/pitchfork/diamond_pitchfork
+[10:32:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
