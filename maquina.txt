@@ -1,9 +1,8 @@
-Mem:            7931        7561         159          83         566         370
+Mem:            7931        7646         154          83         485         285
 Swap:              0           0           0
- 15:15:25 up 5 min,  0 users,  load average: 5.91, 3.17, 1.35
-java MB 6755
-[15:15:24] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 380df991-f603-344c-a090-369bad2a924a
-[15:15:24] [VoiceChatConnectionThread/INFO] [voicechat/]: [voicechat] Server acknowledged authentication
-[15:15:25] [VoiceChatAuthenticationThread/INFO] [voicechat/]: [voicechat] Trying to validate voice chat connection
-[15:15:25] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 380df991-f603-344c-a090-369bad2a924a
-[15:15:25] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Dev (380df991-f603-344c-a090-369bad2a924a) successfully connected to voice chat
+ 15:15:40 up 6 min,  0 users,  load average: 6.82, 3.50, 1.49
+java MB 6833
+[15:15:34] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 702 microseconds a call on average, over four times its budget of 50
+[15:15:36] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
+[15:15:38] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
+[15:15:39] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class punchy.client.render.NoVertices does not support optimized vertex writing code paths, which may cause reduced rendering performance
