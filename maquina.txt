@@ -1,8 +1,9 @@
-Mem:            7931        7498         147          83         643         433
+Mem:            7931        7561         159          83         566         370
 Swap:              0           0           0
- 15:15:11 up 5 min,  0 users,  load average: 6.17, 3.07, 1.29
-java MB 6670
-[15:15:10] [Render thread/WARN] [io.ne.bo.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0x26afd531]'
-[15:15:11] [Netty Server IO #1/INFO] [de.ry.sa.Sable/]: Server UDP channel active
-[15:15:11] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
-[15:15:11] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
+ 15:15:25 up 5 min,  0 users,  load average: 5.91, 3.17, 1.35
+java MB 6755
+[15:15:24] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 380df991-f603-344c-a090-369bad2a924a
+[15:15:24] [VoiceChatConnectionThread/INFO] [voicechat/]: [voicechat] Server acknowledged authentication
+[15:15:25] [VoiceChatAuthenticationThread/INFO] [voicechat/]: [voicechat] Trying to validate voice chat connection
+[15:15:25] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 380df991-f603-344c-a090-369bad2a924a
+[15:15:25] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Dev (380df991-f603-344c-a090-369bad2a924a) successfully connected to voice chat
