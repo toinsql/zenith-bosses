@@ -1,7 +1,7 @@
-Mem:            7930        7590         146          35         502         340
-Swap:           3071         841        2230
- 12:02:52 up 13 min,  0 users,  load average: 7.66, 5.83, 3.00
-[12:02:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -39735, 33, 338)
-[12:02:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -39738, 33, 352)
-[12:02:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -39730, 33, 345)
-[12:02:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: -39732, 42, 325)
+Mem:            7930        7585         173          35         480         345
+Swap:           3071         901        2170
+ 12:03:06 up 13 min,  0 users,  load average: 8.20, 6.03, 3.11
+[12:03:04] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[12:03:04] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
+[12:03:04] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
+[12:03:05] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
