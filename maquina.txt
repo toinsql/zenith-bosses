@@ -1,7 +1,7 @@
-Mem:            7931        6984         183          36        1077         947
-Swap:           3071         104        2967
- 10:16:25 up 20 min,  0 users,  load average: 4.39, 4.85, 3.39
-[10:16:23] [Render thread/WARN] [io.ne.bo.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0xc2bbf7b9]'
-[10:16:23] [Netty Server IO #1/INFO] [de.ry.sa.Sable/]: Server UDP channel active
-[10:16:23] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
-[10:16:23] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
+Mem:            7931        7246         171          36         825         685
+Swap:           3071         116        2955
+ 10:16:39 up 20 min,  0 users,  load average: 5.04, 4.98, 3.45
+[10:16:38] [Render thread/INFO] [Moonlight/]: Overriding configs supplementaries-common.toml with synced configs (editable)
+[10:16:38] [Render thread/INFO] [Moonlight/]: Synced supplementaries-common.toml configs
+[10:16:38] [Render thread/INFO] [Moonlight/]: Overriding configs suppsquared-common.toml with synced configs (editable)
+[10:16:38] [Render thread/INFO] [Moonlight/]: Synced suppsquared-common.toml configs
