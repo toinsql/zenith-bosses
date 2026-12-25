@@ -1,8 +1,8 @@
-Mem:            7931        6543         720          52        1002        1388
+Mem:            7931        6590         647          52        1028        1341
 Swap:           3071           9        3062
- 15:20:38 up 4 min,  0 users,  load average: 3.44, 1.92, 0.80
-java MB 5802
-[15:20:38] [Render thread/WARN] [EMI/]: [EMI] The following EMI classes have mixins applied to them, which could fundamentally alter behavior and cause issues.
-[15:20:38] [Render thread/WARN] [EMI/]: [EMI] dev.emi.emi.screen.RecipeScreen is tainted by
-	 * moe.prwk.emiffect.mixin.RecipeScreenAccessor
-[15:20:38] [Render thread/INFO] [EMI/]: [EMI] Recipes synchronized, waiting for tags to reload EMI...
+ 15:20:52 up 5 min,  0 users,  load average: 4.26, 2.17, 0.90
+java MB 5849
+[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
