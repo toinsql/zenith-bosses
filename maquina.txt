@@ -1,8 +1,8 @@
-Mem:            7775        2057        5036          27         975        5718
-Swap:           3071         122        2949
- 15:45:18 up 33 min,  0 users,  load average: 7.39, 5.19, 2.46
-java MB 1318
-[m[33m[15:45:18.753] [main/WARN] [mixin/]: Reference map 'parcool_compat_addon.refmap.json' for parcool_compat_addon.mixins.json could not be read. If this is a development environment you can ignore this message 
-[m[33m[15:45:18.756] [main/WARN] [mixin/]: Reference map 'openpartiesandclaims.refmap.json' for openpartiesandclaims.mixins.json could not be read. If this is a development environment you can ignore this message 
-[m[33m[15:45:18.760] [main/WARN] [mixin/]: Reference map 'openpartiesandclaims.refmap.json' for openpartiesandclaims.create.mixins.json could not be read. If this is a development environment you can ignore this message 
-[m
+Mem:            7775        3038        3924          28        1107        4736
+Swap:           3071         121        2950
+ 15:45:32 up 33 min,  0 users,  load average: 6.94, 5.17, 2.49
+java MB 2289
+[15:45:27] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+[15:45:27] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+[15:45:29] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[15:45:31] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 497 milliseconds
