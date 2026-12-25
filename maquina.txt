@@ -1,7 +1,7 @@
-Mem:            7931        7205         185          36         858         726
+Mem:            7931        7245         143          36         859         686
 Swap:           3071        1535        1536
- 12:11:35 up 13 min,  0 users,  load average: 6.44, 6.36, 3.63
-[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
-[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_nether
-[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/sableseas:belly
-[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:empireo
+ 12:11:51 up 14 min,  0 users,  load average: 5.84, 6.23, 3.63
+[12:11:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n6
+[12:11:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 5 memoria usada 2870 MB, cena cpu 1419 ms, tela 1280x720
+[12:11:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[12:11:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 330
