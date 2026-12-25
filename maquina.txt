@@ -1,8 +1,8 @@
-Mem:            7931        7589         182          34         468         342
-Swap:           3071         563        2508
- 16:11:58 up 10 min,  0 users,  load average: 8.61, 6.02, 2.99
-java MB 6926
-[16:11:48] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
-[16:11:48] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
-[16:11:49] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.EntityMeshBoundsCache$BoundsCollector does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[16:11:49] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
+Mem:            7931        7601         173          35         465         330
+Swap:           3071         590        2481
+ 16:12:14 up 10 min,  0 users,  load average: 9.56, 6.41, 3.18
+java MB 6941
+[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40272, 21, 429)
+[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40289, 21, 422)
+[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
+[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
