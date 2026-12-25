@@ -1,8 +1,8 @@
-Mem:            7931        7300         192          36         753         630
-Swap:           3071        1542        1529
- 15:50:16 up 9 min,  0 users,  load average: 9.11, 5.33, 2.37
-java MB 6588
-[15:50:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 4 memoria usada 3604 MB, cena cpu 0 ms, tela 1280x720
-[15:50:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[15:50:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato juntos
-[15:50:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
+Mem:            7931        7265         228          36         752         665
+Swap:           3071        1544        1527
+ 15:50:32 up 10 min,  0 users,  load average: 8.54, 5.44, 2.47
+java MB 6577
+[15:50:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato vence
+[15:50:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op tick rate 2
+[15:50:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok paciencia 1
+[15:50:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
