@@ -1,7 +1,7 @@
-Mem:            7931        4024         191          51        4080        3907
+Mem:            7931        4502         237          51        3552        3429
 Swap:           3071           0        3071
- 10:31:27 up 18 min,  0 users,  load average: 2.47, 0.97, 0.41
-[10:31:26] [Render thread/INFO] [Iris/]: Shaders are disabled because no valid shaderpack is selected
-[10:31:27] [modloading-worker-0/INFO] [co.al.pa.co.ParCoolCompatAddon/]: ParCool 4.x detected; compatibility handlers are placeholders until the stable 4.x API is supported
-[10:31:27] [modloading-worker-0/INFO] [Almanac/]: Almanac initialized
-[10:31:27] [modloading-worker-0/INFO] [LetMeDespawn/]: LetMeDespawn initializing on NeoForge (production)
+ 10:31:41 up 18 min,  0 users,  load average: 2.73, 1.10, 0.46
+[10:31:40] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:common
+[10:31:40] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:client
+[10:31:40] [modloading-worker-0/INFO] [analoglib/]: AnalogLib initialized.
+[10:31:40] [modloading-worker-0/INFO] [STDOUT/]: [com.vayns_skywhaleship.neoforge.NeoForgeEntrypoint:<init>:9]: Sky Whale Ship load
