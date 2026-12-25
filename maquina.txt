@@ -1,7 +1,7 @@
-Mem:            7931        7291         233          31         716         639
-Swap:           3071         354        2717
- 10:34:23 up 21 min,  0 users,  load average: 5.85, 2.77, 1.17
-[10:34:21] [Server thread/INFO] [co.pa.an.AnalogAudio/]: Bound Voicechat Server API.
-[10:34:21] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
-[10:34:21] [VoiceChatServerThread/INFO] [voicechat/]: [voicechat] Voice chat server started at port 36050
-[10:34:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] DinoBriks Rum now loaded!
+Mem:            7931        7412         197          33         632         519
+Swap:           3071         352        2719
+ 10:34:37 up 21 min,  0 users,  load average: 6.18, 2.99, 1.27
+[10:34:36] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: New unregistered ship detected: id=b07d6718-27c9-4aca-bde6-d9d1aa7c600b name=ship
+[10:34:36] [Server thread/INFO] [minecraft/MinecraftServer]: Dev alcançou o progresso [To the Heights of Glory]
+[10:34:36] [Server thread/INFO] [minecraft/MinecraftServer]: Dev alcançou o progresso [Icy Crown]
+[10:34:36] [Server thread/INFO] [co.we.gr.co.sa.SableSubLevelIntegration/]: [Grapple <-> Sable] NEW sub-level tracked: uuid=b07d6718-27c9-4aca-bde6-d9d1aa7c600b level.isClient=false pose.pos=( 6.395E+2  6.662E+1  5.000E-1)
