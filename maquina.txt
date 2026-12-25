@@ -1,8 +1,8 @@
-Mem:            7931        5702         206          51        2371        2229
+Mem:            7931        6181         210          51        1883        1749
 Swap:           3071           0        3071
- 15:37:48 up 2 min,  0 users,  load average: 3.26, 1.26, 0.47
-java MB 4567
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?] {re:computing_frames}
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?] {}
-[15:37:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:37:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 15:38:02 up 3 min,  0 users,  load average: 3.29, 1.36, 0.52
+java MB 5070
+[15:38:02] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model create_connected:fan_transmutation_catalyst#inventory:
+    minecraft:textures/atlas/blocks.png:create_shimmer:fluid/shimmer_flow
+[15:38:02] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model arsenal:iron_pitchfork#inventory:
+    minecraft:textures/atlas/blocks.png:arsenal:model/pitchfork/diamond_pitchfork
