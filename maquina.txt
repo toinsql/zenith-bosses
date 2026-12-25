@@ -1,8 +1,8 @@
-Mem:            7775        3038        3924          28        1107        4736
-Swap:           3071         121        2950
- 15:45:32 up 33 min,  0 users,  load average: 6.94, 5.17, 2.49
-java MB 2289
-[15:45:27] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[15:45:27] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[15:45:29] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
-[15:45:31] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 497 milliseconds
+Mem:            7775        3386        3535          32        1152        4388
+Swap:           3071         118        2953
+ 15:45:46 up 33 min,  0 users,  load average: 6.12, 5.08, 2.50
+java MB 2701
+[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Zombie Villagers On Normal...
+[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module More Stone Variants...
+[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Constructed 163 modules.
+[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Doing super early config setup for quark
