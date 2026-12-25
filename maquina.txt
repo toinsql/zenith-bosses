@@ -1,8 +1,8 @@
-Mem:            7931        7211         248          34         786         720
+Mem:            7931        7211         248          34         786         719
 Swap:           3071        1035        2036
- 15:17:56 up 11 min,  0 users,  load average: 8.93, 6.13, 2.84
-java MB 6524
-[15:17:43] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena leme a 3.3348823 quadros por segundo
-[15:17:46] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 4.9923186 quadros por segundo
-[15:17:50] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena proa a 6.3422546 quadros por segundo
-[15:17:53] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena leme a 8.329328 quadros por segundo
+ 15:18:10 up 11 min,  0 users,  load average: 7.69, 5.99, 2.85
+java MB 6525
+[15:17:57] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena mastro a 7.616859 quadros por segundo
+[15:18:01] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 7.3123713 quadros por segundo
+[15:18:04] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena mastro a 9.016544 quadros por segundo
+[15:18:08] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena proa a 8.806348 quadros por segundo
