@@ -1,8 +1,8 @@
-Mem:            7931        4598         228          51        3464        3332
+Mem:            7931        4952         255          51        3079        2978
 Swap:           3071           0        3071
- 15:45:20 up 4 min,  0 users,  load average: 2.71, 1.27, 0.51
-java MB 3467
-[15:45:14] [modloading-worker-0/INFO] [Better lib/]: Hello NeoForge world!
-[15:45:14] [modloading-worker-0/INFO] [be.fl.ex.ExpandAbility/]: ExpandAbility here, who dis?
-[15:45:14] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[15:45:14] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 15:45:34 up 5 min,  0 users,  load average: 2.76, 1.35, 0.55
+java MB 3821
+[15:45:33] [Worker-ResourceReload-0/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: 	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+[15:45:33] [Render thread/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword TEST.png, ignoring
+[15:45:33] [Render thread/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword BASE.png, ignoring
+[15:45:34] [Worker-ResourceReload-0/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
