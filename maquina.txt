@@ -1,7 +1,7 @@
-Mem:            7931        5355        1531          35        1356        2576
+Mem:            7931        6018         860          35        1365        1913
 Swap:           3071         103        2968
- 10:15:14 up 19 min,  0 users,  load average: 4.59, 4.98, 3.30
-[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:levitation
-[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:mining_fatigue
-[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:water_breathing
-[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:wither
+ 10:15:28 up 19 min,  0 users,  load average: 4.79, 5.01, 3.34
+[10:15:26] [Render thread/INFO] [Veil/]: Loaded 0 quasar particles
+[10:15:26] [Render thread/INFO] [Veil/]: Loaded 0 templates
+[10:15:26] [Render thread/INFO] [Veil/]: Loaded 0 modules
+[10:15:27] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
