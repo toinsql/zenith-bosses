@@ -1,7 +1,7 @@
-Mem:            7931        7225         184          32         837         706
-Swap:           3071         725        2346
- 14:07:36 up 4 min,  0 users,  load average: 6.33, 2.81, 1.12
-[14:07:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=62, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='10:2(56): warning: `flw_vertexNormal' used uninitialized'
-[14:07:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=63, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='10:6(47): warning: `flw_vertexLight' used uninitialized'
-[14:07:36] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 400 microseconds a call on average, over four times its budget of 50
-[14:07:36] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/mowziesmobs is slow: 480 microseconds a call on average, over four times its budget of 50
+Mem:            7931        7239         181          32         825         692
+Swap:           3071         756        2315
+ 14:07:51 up 4 min,  0 users,  load average: 7.13, 3.09, 1.23
+[14:07:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -192, 33, 361)
+[14:07:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -186, 33, 368)
+[14:07:49] [Thread-39/INFO] [EMI/]: [EMI] Registering late recipes
+[14:07:49] [Thread-39/INFO] [EMI/]: [EMI] Baking recipes
