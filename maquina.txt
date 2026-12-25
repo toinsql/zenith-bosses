@@ -1,9 +1,8 @@
-Mem:            7931        4233         155          51        3907        3698
+Mem:            7931        4509         198          51        3588        3422
 Swap:           3071           0        3071
- 15:29:15 up 15 min,  0 users,  load average: 2.35, 0.97, 0.41
-java MB 3071
-[15:29:12] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
-[15:29:12] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
-[15:29:13] [modloading-worker-0/WARN] [mixin/]: Method overwrite conflict for getChildren in accessories-common.mixins.json:client.ModelPartAccessor from mod accessories, previously written by io.github.kosmx.bendylib.mixin.IModelPartMixin. Skipping method.
-[15:29:13] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for sealife:client
-[15:29:15] [modloading-worker-0/INFO] [co.le.co.Main/]: Hello from Corpse Curios Compat!
+ 15:29:30 up 16 min,  0 users,  load average: 2.36, 1.04, 0.44
+java MB 3352
+[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Config file '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/chat.json' does not exist. Creating it with default values.
+[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Serializing class dev.imb11.sounds.config.ChatSoundsConfig to '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/chat.json'
+[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Config file '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/mod_utils.json' does not exist. Creating it with default values.
+[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Serializing class dev.imb11.sounds.config.ModConfig to '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/mod_utils.json'
