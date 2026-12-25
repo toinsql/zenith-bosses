@@ -1,8 +1,8 @@
-Mem:            7931        4904         284          51        3098        3027
+Mem:            7931        5635         147          51        2497        2295
 Swap:           3071           0        3071
- 16:05:11 up 3 min,  0 users,  load average: 2.88, 1.39, 0.56
-java MB 3770
-[16:05:08] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/amendments-generated_pack in 24.99 ms
-[16:05:08] [Worker-ResourceReload-0/INFO] [Moonlight/]: Finished runtime resources generation for 4 packs in a total of 944.6 ms 
-[16:05:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok vivo 
-[16:05:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 16:05:26 up 3 min,  0 users,  load average: 3.36, 1.57, 0.63
+java MB 4509
+[16:05:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:post' referenced from: heralds_luna:block/post: java.io.FileNotFoundException: minecraft:models/post.json
+[16:05:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:flag' referenced from: heralds_luna:block/flag_white: java.io.FileNotFoundException: minecraft:models/flag.json
+[16:05:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[16:05:25] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
