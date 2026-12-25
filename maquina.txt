@@ -1,8 +1,8 @@
-Mem:            7931        7201         155          32         894         730
-Swap:           3071         290        2781
- 15:32:21 up 19 min,  0 users,  load average: 5.65, 2.82, 1.21
-java MB 6492
-[15:32:21] [Thread-42/INFO] [EMI/]: [EMI] Initialized plugin from chisel in 0ms
-[15:32:21] [Thread-42/INFO] [EMI/]: [EMI] Initializing plugin from extra_mod_integrations_core
-[15:32:21] [Thread-42/INFO] [EMI/]: [EMI] Initialized plugin from extra_mod_integrations_core in 0ms
-[15:32:21] [Thread-42/INFO] [EMI/]: [EMI] Processing tags
+Mem:            7931        7182         191          32         876         749
+Swap:           3071         419        2652
+ 15:32:38 up 19 min,  0 users,  load average: 5.84, 3.05, 1.32
+java MB 6471
+	at TRANSFORMER/voicechat@1.21.1-2.6.28/de.maxhenkel.voicechat.voice.client.microphone.JavaxMicrophone.getDefaultDevice(JavaxMicrophone.java:131) ~[voicechat-neoforge-1.21.1-2.6.28.jar%23632!/:?] {re:classloading}
+	... 6 more
+[15:32:33] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
+[15:32:33] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7215 advancements
