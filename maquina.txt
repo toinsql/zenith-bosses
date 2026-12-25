@@ -1,7 +1,7 @@
-Mem:            7931        7159         231          36         858         772
-Swap:           3071        1306        1765
- 14:15:06 up 12 min,  0 users,  load average: 4.89, 5.01, 3.05
-[14:12:46] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_nether
-[14:12:46] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/sableseas:belly
-[14:12:46] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
-[14:12:52] [iron431-patreon-service/ERROR] [io.re.ir.IronsLib/]: Failed to handle Data response: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+Mem:            7931         752        6625          32         866        7178
+Swap:           3071         127        2944
+ 14:15:14 up 12 min,  0 users,  load average: 4.81, 5.00, 3.06
+[14:15:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:15:08] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[14:15:08] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[14:15:08] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
