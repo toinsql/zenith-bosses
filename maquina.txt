@@ -1,8 +1,8 @@
-Mem:            7931        6053         169          51        2061        1878
+Mem:            7931        6603         165          51        1509        1328
 Swap:           3071           0        3071
- 15:30:15 up 16 min,  0 users,  load average: 3.56, 1.50, 0.62
-java MB 4903
-[15:30:14] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:cinnamon_leaves had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f8c9205f388@3c68a34a and will not use per-vertex coloring
-[15:30:14] [Worker-ResourceReload-0/INFO] [co.en.pr.Progressivestages/]: ProgressiveStages client setup
-[15:30:14] [Worker-ResourceReload-0/INFO] [obese_crops/]: Initializing obese_crops Client
-[15:30:15] [Render thread/INFO] [STDOUT/]: [com.dups.musicregions.config.ResourcePackGenerator:generate:137]: [Music Regions] Generated external resource pack.
+ 15:30:30 up 17 min,  0 users,  load average: 3.35, 1.55, 0.65
+java MB 5474
+[15:30:29] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[15:30:30] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[15:30:30] [Render thread/INFO] [co.to.pi.cl.Quality/]: Sable Seas quality profile FRACO (7.7 GB de RAM, 4.0 GB pro jogo, 2 linhas de processador, vídeo llvmpipe (LLVM 22.1.2, 256 bits))
+[15:30:30] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
