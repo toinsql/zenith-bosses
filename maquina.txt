@@ -1,8 +1,8 @@
-Mem:            7931        7546         236          33         457         384
+Mem:            7931        7573         195          33         472         358
 Swap:           3071         386        2685
- 15:24:02 up 8 min,  0 users,  load average: 10.50, 5.68, 2.48
-java MB 6862
-[15:23:52] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em null, custo 1500.0
-[15:23:52] [Render thread/WARN] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final dentro do jogo: sem mar livre carregado
-[15:23:57] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
-[15:23:58] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
+ 15:24:19 up 8 min,  0 users,  load average: 10.47, 5.91, 2.61
+java MB 6876
+[15:24:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
+[15:24:13] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 301 microseconds a call on average, over four times its budget of 50
+[15:24:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c2
+[15:24:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104

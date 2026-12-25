@@ -259,3 +259,7 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:23:51] [Render thread/WARN] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final dentro do jogo: sem mar livre carregado
 [15:23:52] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em null, custo 1500.0
 [15:23:52] [Render thread/WARN] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final dentro do jogo: sem mar livre carregado
+[15:24:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c1
+[15:24:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
+[15:24:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c2
+[15:24:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
