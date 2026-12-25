@@ -1,8 +1,8 @@
-Mem:            7931        7182         191          32         876         749
-Swap:           3071         419        2652
- 15:32:38 up 19 min,  0 users,  load average: 5.84, 3.05, 1.32
-java MB 6471
-	at TRANSFORMER/voicechat@1.21.1-2.6.28/de.maxhenkel.voicechat.voice.client.microphone.JavaxMicrophone.getDefaultDevice(JavaxMicrophone.java:131) ~[voicechat-neoforge-1.21.1-2.6.28.jar%23632!/:?] {re:classloading}
-	... 6 more
-[15:32:33] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
-[15:32:33] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7215 advancements
+Mem:            7931        7255         216          32         776         676
+Swap:           3071         484        2587
+ 15:32:55 up 19 min,  0 users,  load average: 7.22, 3.49, 1.49
+java MB 6525
+[15:32:51] [Thread-42/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
+[15:32:51] [Thread-42/INFO] [extra_mod_integrations_core/]: Creating new exmi/enable_config.json config.
+[15:32:51] [Thread-42/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
+[15:32:54] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
