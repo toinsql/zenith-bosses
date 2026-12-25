@@ -1,0 +1,33 @@
+vivo
+cria 20261224
+dentro
+espera 100
+fecha
+fecha
+opcao dist 5
+opcao part 1
+op gamerule announceAdvancements false
+op gamerule sendCommandFeedback false
+op weather clear 100000
+op time set 4000
+op gamemode spectator Dev
+prisao
+espera 500
+fecha
+op gamemode survival Dev
+op effect give Dev resistance infinite 10 true
+op effect give Dev saturation infinite 1 true
+acorda
+cena despertar
+semcena
+z
+espera 200
+z
+zfere 3 20
+z
+espera 200
+z
+zolha
+espera 10
+foto a01_luta
+sai
