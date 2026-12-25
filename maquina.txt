@@ -1,8 +1,8 @@
-Mem:            7931        7271         211          37         764         659
-Swap:           3071        1541        1530
- 15:52:14 up 11 min,  0 users,  load average: 7.06, 5.68, 2.86
-java MB 6562
-[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -39735, 33, 338)
-[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -39738, 33, 352)
-[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -39730, 33, 345)
-[15:52:01] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: -39732, 42, 325)
+Mem:            7931        7283         197          37         766         647
+Swap:           3071        1538        1533
+ 15:52:28 up 12 min,  0 users,  load average: 7.34, 5.81, 2.95
+java MB 6574
+[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
