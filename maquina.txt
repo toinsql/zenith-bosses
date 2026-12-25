@@ -1,7 +1,7 @@
-Mem:            7931        7237         199          36         811         694
-Swap:           3071        1541        1530
- 12:08:58 up 11 min,  0 users,  load average: 6.66, 5.86, 2.97
-[12:08:55] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
-[12:08:55] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
-[12:08:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a3_rei
-[12:08:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 140
+Mem:            7931        7217         183          36         848         714
+Swap:           3071        1539        1532
+ 12:09:19 up 11 min,  0 users,  load average: 8.11, 6.24, 3.15
+[12:09:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n2
+[12:09:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 140
+[12:09:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n3
+[12:09:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 480
