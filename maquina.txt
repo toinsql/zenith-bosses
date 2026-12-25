@@ -1,8 +1,8 @@
-Mem:            7931        2342         297          48        5652        5589
+Mem:            7931        3688         140          47        4479        4243
 Swap:           3071           0        3071
- 15:44:23 up 4 min,  0 users,  load average: 1.84, 0.80, 0.32
-java MB 1031
-		YUNG's Better Ocean Monuments 1.21.1-NeoForge-4.1.2 (betteroceanmonuments)
-		Zenith 2.1.0 (zenith)
-		Zeta 1.1-41 (zeta) 
-[m
+ 15:44:37 up 4 min,  0 users,  load average: 2.69, 1.04, 0.40
+java MB 2413
+[mWARN StatusConsoleListener Advanced terminal features are not available in this environment
+[15:44:36] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[15:44:37] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+[15:44:37] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
