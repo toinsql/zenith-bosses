@@ -1,7 +1,7 @@
-Mem:            7931        4203         195          51        3896        3728
+Mem:            7931        4344         160          51        3790        3587
 Swap:           3071           0        3071
- 09:10:16 up 3 min,  0 users,  load average: 3.80, 2.16, 0.88
-[09:10:12] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableClientModule/]: [Grapple <-> Sable] Client sub-level tracking registered on ClientTickEvents.END_WORLD_TICK.
-[09:10:12] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableCompatNeoForgeEntrypoint/]: [Grapple <-> Sable] Client integration module loaded SUCCESSFULLY.
-[09:10:13] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[09:10:13] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 09:10:30 up 3 min,  0 users,  load average: 3.48, 2.17, 0.91
+[09:10:30] [Render thread/INFO] [quark/]: Registering model layer quark:quark_boat#main
+[09:10:30] [Render thread/INFO] [quark/]: Registering model layer quark:foxhound#main
+[09:10:30] [Render thread/INFO] [quark/]: Registering model layer quark:shiba_armor#main
+[09:10:30] [Render thread/INFO] [quark/]: Registering model layer quark:backpack#main
