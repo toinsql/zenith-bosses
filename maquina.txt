@@ -1,7 +1,7 @@
-Mem:            7931        7610         186          34         442         321
+Mem:            7931        7620         174          34         443         310
 Swap:           3071         969        2102
- 09:22:36 up 15 min,  0 users,  load average: 6.32, 6.50, 4.21
-[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:abismo
-[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
-[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
-[09:22:19] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
+ 09:22:53 up 15 min,  0 users,  load average: 6.88, 6.61, 4.28
+[09:22:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste levantar
+[09:22:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 20
+[09:22:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:22:50] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto tide vida 620/620 em minecraft:overworld -40005, 64, 171 | eu minecraft:overworld -40000, 64, 169 vida 20 estado 
