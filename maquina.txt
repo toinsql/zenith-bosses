@@ -1,8 +1,8 @@
-Mem:            7931        7560         170          33         509         371
-Swap:           3071         374        2697
- 15:34:01 up 14 min,  0 users,  load average: 10.00, 5.53, 2.42
-java MB 6900
-[15:34:01] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 394, 33, 32)
-[15:34:01] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 400, 33, 39)
-[15:34:01] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 386, 33, 39)
-[15:34:01] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, 46)
+Mem:            7931        7560         181          33         499         371
+Swap:           3071         389        2682
+ 15:34:17 up 14 min,  0 users,  load average: 9.71, 5.68, 2.52
+java MB 6894
+[15:34:09] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: espera 440 cena canhao: fila vazia true | 620, 67, 6 Block{minecraft:spruce_planks} montado false carregado true | pedacos 0/4 camera (617.5499877929688, 69.5999984741211, 4.049999237060547) | [Pools: Geometry 0
+[15:34:11] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: espera 480 cena canhao: fila vazia true | 620, 67, 6 Block{minecraft:spruce_planks} montado false carregado true | pedacos 0/4 camera (617.5499877929688, 69.5999984741211, 4.049999237060547) | [Pools: Geometry 0
+[15:34:13] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: espera 520 cena canhao: fila vazia true | 620, 67, 6 Block{minecraft:spruce_planks} montado false carregado true | pedacos 0/4 camera (617.5499877929688, 69.5999984741211, 4.049999237060547) | [Pools: Geometry 0
+[15:34:15] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: espera 560 cena canhao: fila vazia true | 620, 67, 6 Block{minecraft:spruce_planks} montado false carregado true | pedacos 0/4 camera (617.5499877929688, 69.5999984741211, 4.049999237060547) | [Pools: Geometry 0
