@@ -1,8 +1,8 @@
-Mem:            7931        6444         782          28        1015        1487
-Swap:           3071         866        2205
- 15:38:45 up 3 min,  0 users,  load average: 4.22, 1.90, 0.74
-java MB 5746
-[15:38:45] [Render thread/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe cosmeticarmoursmod:copper_tiara_rec_alt: com.google.gson.JsonParseException: Map entry 'b' : Failed to parse either. First: Not a json array: {"item":"minecraft:copper_nugget"}; Second: No key tag in MapLike[{"i
-[15:38:45] [Render thread/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe cataclysm_spellbooks:the_combuster_upgrade: com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: {"item":"cataclysm_spellbooks:mechanical_weapon_parts"}; Second: No key tag in Map
-[15:38:45] [Render thread/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe cataclysm_spellbooks:excel_upgrade_cooldown: com.google.gson.JsonParseException: Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cataclysm_spellbooks:excel_upgrade_cooldown; Map entry 's' :
-[15:38:45] [Render thread/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe cataclysm_spellbooks:engineers_power_glove: com.google.gson.JsonParseException: Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cataclysm_spellbooks:engineers_power_glove
+Mem:            7931        6986         221          29        1036         945
+Swap:           3071         864        2207
+ 15:39:00 up 4 min,  0 users,  load average: 4.56, 2.08, 0.82
+java MB 6301
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+[15:38:58] [Render thread/WARN] [minecraft/ShaderInstance]: Shader moonlight:text_alpha_color could not find uniform named FogShape in the specified shader program.
+[15:39:00] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
