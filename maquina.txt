@@ -1,6 +1,6 @@
-Mem:            7931        7682         172          24         368         249
+Mem:            7931        7687         167          24         368         244
 Swap:           3071         494        2577
- 09:58:04 up 38 min,  0 users,  load average: 6.22, 6.47, 5.45
+ 09:58:19 up 39 min,  0 users,  load average: 5.90, 6.38, 5.44
 [09:57:38] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
 [09:57:38] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
 [09:57:38] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 1.8 s | 96% ServerPlayer.doTick | 96% LevelReader.getChunk | 96% Level.getChunk | 96% ServerPlayer.travel | 96% Player.tick | 96% Player.aiStep | 96% LivingEntity.tick | 96% ServerChunkCache.getChunk | 96% Entity.getBlockState
