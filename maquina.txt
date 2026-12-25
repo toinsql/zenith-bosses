@@ -1,7 +1,7 @@
-Mem:            7931        6807         244          33        1190        1123
-Swap:           3071         114        2957
- 09:41:45 up 22 min,  0 users,  load average: 5.08, 4.71, 2.78
-[09:41:40] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
-[09:41:40] [iron431-patreon-service/INFO] [io.re.ir.IronsLib/]: Loaded 298
-[09:41:41] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
-[09:41:42] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
+Mem:            7931        7048         211          33         982         883
+Swap:           3071         117        2954
+ 09:41:59 up 22 min,  0 users,  load average: 5.22, 4.76, 2.83
+[09:41:58] [Server thread/INFO] [minecraft/MinecraftServer]: Dev entrou no jogo
+[09:41:59] [Render thread/INFO] [Iris/]: Reloading pipeline on dimension change: null => minecraft:overworld
+[09:41:59] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[09:41:59] [Server thread/INFO] [xa.pa.OpenPartiesAndClaims/]: Updating all forceload tickets for 380df991-f603-344c-a090-369bad2a924a
