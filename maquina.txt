@@ -1,7 +1,7 @@
-Mem:            7931        7156         238          31         850         775
-Swap:           3071         949        2122
- 14:07:22 up 4 min,  0 users,  load average: 5.50, 2.48, 0.99
-[14:07:22] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
-[14:07:22] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 10 string chunks
-[14:07:22] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
-[14:07:22] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
+Mem:            7931        7225         184          32         837         706
+Swap:           3071         725        2346
+ 14:07:36 up 4 min,  0 users,  load average: 6.33, 2.81, 1.12
+[14:07:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=62, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='10:2(56): warning: `flw_vertexNormal' used uninitialized'
+[14:07:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=63, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='10:6(47): warning: `flw_vertexLight' used uninitialized'
+[14:07:36] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 400 microseconds a call on average, over four times its budget of 50
+[14:07:36] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/mowziesmobs is slow: 480 microseconds a call on average, over four times its budget of 50
