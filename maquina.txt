@@ -1,7 +1,7 @@
-Mem:            7931        3636         151          47        4505        4295
+Mem:            7931        3819         161          51        4315        4112
 Swap:           3071           0        3071
- 09:09:34 up 2 min,  0 users,  load average: 4.13, 1.96, 0.77
-[09:09:29] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[09:09:30] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[09:09:30] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[09:09:31] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (37.06 s after launch)
+ 09:09:48 up 2 min,  0 users,  load average: 4.11, 2.03, 0.80
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?] {}
+[09:09:47] [modloading-worker-0/INFO] [macu_lib/]: RoleChecker initialized with cache refresh every 720 minutes.
+[09:09:47] [modloading-worker-0/WARN] [Supplementaries/]: Dye color white produced diffuse color -1 (white), this should never happen
