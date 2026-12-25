@@ -214,3 +214,20 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:13:37] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.6 s | 100% IntegratedServer.tickServer | 82% ServerLevel.tick | 81% EntityTickList.forEach | 81% Level.guardEntityTick | 81% AdvancementHider.filterUpdate | 81% PlayerAdvancements.flushDirty | 81% ServerCommonPacketListenerImpl.localvar$gga000$progressivestages$filterAdvancements | 81% ServerLevel.tickNonPassenger | 81% ServerCommonPacketListenerImpl.send | 81% ServerPlayer.tick | 74% ConditionalLockEngine.resolveCompiled | 74% LockRegistry.isAdvancementHiddenFor | 74% LockRegistry.compiledRestrictions | 74% CompiledRuleEngine.resolve | 72% MinecraftConditionContextFactory.create | 24% RehaulRuntime.metricValues | 12% CounterKey.hashCode | 12% WindowCounterStore.value | 12% RehaulRuntime.key | 10% ServerPlayer.doTick | 10% ServerConnectionListener.tick | 10% ServerGamePacketListenerImpl.tick | 10% Player.tick | 1
 [09:13:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [09:13:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | tela punchymoves.client.tutorial.TutorialScreen@5f204f6c Punchy Moves
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tela 
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (650.5, 67.0, 0.5) olhando 90.0 0.0 bioma biomeswevegone:rainbow_beach hora 339 fps 2
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a00_mundo
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
+[09:14:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[09:14:22] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.7 s | 67% IntegratedServer.saveEverything | 67% IntegratedServer.tickServer | 33% PlayerList.saveAll | 33% IntegratedPlayerList.save | 33% PlayerList.save | 32% Encoder.encodeStart | 30% PlayerAdvancements.save | 27% MapCodec$MapCodecCodec.encode | 27% BaseMapCodec.encode | 27% Codec$2.encode | 27% Encoder$1.encode | 27% RecordCodecBuilder$2.encode | 25% UnboundedMapCodec.encode | 25% DataFixTypes$1.encode | 23% MapCodec$2.encode | 23% RecordCodecBuilder$Instance$4.encode | 18% OptionalFieldCodec.encode | 18% ServerLevel.save | 16% MapEncoder$1.encode | 15% LevelStorageSource$LevelStorageAccess.saveDataTag | 15% NbtIo.writeCompressed | 11% LevelStorageSource$LevelStorageAccess.saveLevelData | 10% ListTag.write | 10% NbtIo.writeUnnamedTag | 10% StringTag.write | 10% DelegateDataOutput.writeUTF
