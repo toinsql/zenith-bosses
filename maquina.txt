@@ -1,8 +1,8 @@
-Mem:            7775        6601         145          26        1328        1173
-Swap:           3071         530        2541
- 15:31:11 up 5 min,  0 users,  load average: 3.19, 1.64, 0.67
-java MB 5719
-[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 upgrade_aquatic:textures/atlas/glow_squid.png-atlas
-[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
-[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
-[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
+Mem:            7775        5728         864          28        1562        2046
+Swap:           3071        1890        1181
+ 15:31:26 up 5 min,  0 users,  load average: 3.32, 1.74, 0.72
+java MB 4177
+[15:31:21] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 649816
+[15:31:23] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+[15:31:25] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Native dependencies download completed. Success: true, FFmpeg: /home/runner/work/zenith-bosses/zenith-bosses/jogo/./.analoglib/bin/ffmpeg, yt-dlp: /home/runner/work/zenith-bosses/zenith-bosses/jogo/./.analoglib/bin/yt-dlp
+[15:31:25] [NativeMediaBinaryManager-Downloader/INFO] [co.co.to.tp.tp.FbGuests/]: FLOODBORN: ffmpeg e yt-dlp prontos
