@@ -1,7 +1,7 @@
-Mem:            7931        7637         177          27         414         294
+Mem:            7931        7648         249          27         330         282
 Swap:           3071         202        2869
- 10:20:44 up 24 min,  0 users,  load average: 9.02, 7.27, 4.79
-[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 103 ticks
-[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g08_queda
-[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
-[10:20:42] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Vindicator['Iron bolt Vindicador'/2064, l='ServerLevel[world]', x=92960.64, y=139.00, z=-7504.36] died: Iron bolt Vindicador foi levado pelo dilúvio
+ 10:21:01 up 24 min,  0 users,  load average: 8.49, 7.24, 4.82
+[10:20:54] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 5.3 s | 100% Trial.prepare | 100% FbDeluge.drop | 100% FbDeluge.fall | 100% Ismare.die | 100% TickTask.run | 100% SkyArenas.veil | 67% LevelReader.getChunk | 67% Level.getChunk | 67% SkyArenas.set | 64% ServerChunkCache.getChu
+[10:20:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 108 ticks
+[10:20:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g09_rasgo
+[10:20:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda
