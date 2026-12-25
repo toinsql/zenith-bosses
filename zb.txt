@@ -65,3 +65,19 @@ bichos
 comoeu zenith clear
 espera 40
 vai 1300 100 1300
+vai 1300 100 1300
+op time set 2000
+espera 130
+comoeu zenith arena zephyra
+espera 40
+pose orb=45,30,3,60 alvo=1300,106,1300
+foto zeph_a
+pose orb=22,30,3,60 alvo=1300,106,1300
+foto zeph_b
+pose orb=0,20,10,60 alvo=1300,106,1300
+foto zeph_c
+em 6 comoeu zenith awaken
+grava nome=zenith_zephyra_entrada_b q=168 borrao=2 aquece=16 orb=48,27,5,58;66,21,4,60 alvo=1300,107,1300 quadro=.5,.5 curva=leve mao=.4
+espera 20
+grava nome=zenith_zephyra_giro q=144 borrao=2 aquece=16 orb=300,20,-1,56;340,14,1,54 alvo=zephyra mais=0,3,0 quadro=.5,.55 curva=leve mao=.5
+comoeu zenith clear
