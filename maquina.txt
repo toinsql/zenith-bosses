@@ -1,7 +1,7 @@
-Mem:            7931        4726         230          51        3332        3204
+Mem:            7931        5822         139          51        2317        2109
 Swap:           3071           0        3071
- 15:06:46 up 6 min,  0 users,  load average: 3.11, 1.23, 0.46
-[15:06:45] [Worker-ResourceReload-0/INFO] [Moonlight/]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [suppsquared:dynamic_assets], requested by strategy CACHED_FOLDER
-[15:06:46] [Worker-ResourceReload-0/INFO] [Moonlight/]: Generated runtime CLIENT_RESOURCES for pack suppsquared:dynamic_assets in 101.8 ms
-[15:06:46] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/suppsquared-dynamic_assets in 6.596 ms
-[15:06:46] [Worker-ResourceReload-0/INFO] [Moonlight/]: Finished runtime resources generation for 4 packs in a total of 766.4 ms 
+ 15:07:01 up 7 min,  0 users,  load average: 3.09, 1.32, 0.50
+[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/runefused_carver' referenced from: simplymore:item/runefused_carver: java.io.FileNotFoundException: simplymore:models/item/runefused_carver.json
+[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/soul_foreseer' referenced from: simplymore:item/soul_foreseer: java.io.FileNotFoundException: simplymore:models/item/soul_foreseer.json
+[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_boots' referenced from: aces_spell_utils:item/example_armor_boots: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_boots.json
+[15:07:01] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'treasures_of_the_dead:item/bicorn_test' referenced from: treasures_of_the_dead:item/bicorn_test: java.io.FileNotFoundException: treasures_of_the_dead:models/item/bicorn_test.json
