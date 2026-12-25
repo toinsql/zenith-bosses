@@ -1,7 +1,7 @@
-Mem:            7931        7589         187          32         461         341
+Mem:            7931        7588         186          33         464         343
 Swap:           3071         423        2648
- 09:17:11 up 10 min,  0 users,  load average: 7.17, 5.91, 3.07
-[09:16:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
-[09:16:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
-[09:16:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
-[09:17:06] [Render thread/WARN] [Punchy/]: Punchy API: the hideArms callback of punchy/invisibility is slow: 294 microseconds a call on average, over four times its budget of 50
+ 09:17:26 up 10 min,  0 users,  load average: 7.10, 5.96, 3.13
+[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[09:17:22] [Worker-Main-5/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
