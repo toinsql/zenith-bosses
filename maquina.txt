@@ -1,8 +1,8 @@
-Mem:            7931        7570         179          33         490         361
-Swap:           3071         591        2480
- 15:40:55 up 6 min,  0 users,  load average: 7.19, 3.87, 1.62
-java MB 6924
-[15:40:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 394, 33, 32)
-[15:40:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 400, 33, 39)
-[15:40:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 386, 33, 39)
-[15:40:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, 46)
+Mem:            7931        7571         183          33         485         360
+Swap:           3071         651        2420
+ 15:41:10 up 6 min,  0 users,  load average: 7.35, 4.06, 1.72
+java MB 6902
+[15:41:05] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 150, 33, 816)
+[15:41:05] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 144, 33, 809)
+[15:41:05] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: 156, 42, 789)
+[15:41:09] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
