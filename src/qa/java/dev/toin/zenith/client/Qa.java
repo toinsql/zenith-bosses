@@ -726,8 +726,11 @@ final class Qa {
                 cmd("zenith goddess here 40", 0, Y, 0);
                 cmd("zenith goddess awaken", 0, Y, 0);
             }, () -> boss() != null, 100);
-            step("echoes call " + sword, () -> {}, () -> {
-                if (age == 200) cmd("zenith attack wings", 0, Y, 0);
+            step("echoes call " + sword, SEEN::clear, () -> {
+                if (age > 200 && age % 10 == 5 && !SEEN.contains("lift")) onBoss(z -> {
+                    z.invulnerableTime = 0;
+                    z.hurt(z.damageSources().playerAttack(z.getServer().getPlayerList().getPlayers().getFirst()), 60);
+                });
                 if (age % 60 == 0) me(p -> p.setHealth(p.getMaxHealth()));
                 if (age > 300 && age % 10 == 0) onBoss(z -> {
                     var p = z.getServer().getPlayerList().getPlayers().getFirst();
@@ -746,7 +749,7 @@ final class Qa {
                 if (b != null) SEEN.add(b.animator.clip());
                 return age > 400 && SEEN.contains("lift") && b != null && !b.animator.clip().equals("lift");
             }, 3600);
-            step("echoes result", () -> check("the echoes fall, sword " + sword, boss() != null && !boss().animator.clip().equals("lift"), SEEN + ""), () -> true, 5);
+            step("echoes result", () -> check("the echoes fall, sword " + sword, SEEN.contains("lift") && boss() != null && !boss().animator.clip().equals("lift"), SEEN + ""), () -> true, 5);
             step("echoes clear", () -> {
                 SEEN.clear();
                 cmd("zenith clear", 0, Y, 0);
