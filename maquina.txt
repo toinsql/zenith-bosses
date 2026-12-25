@@ -1,7 +1,7 @@
-Mem:            7931        4025         145          48        4122        3906
+Mem:            7931        4309         150          51        3834        3622
 Swap:           3071           0        3071
- 14:05:01 up 1 min,  0 users,  load average: 1.82, 0.70, 0.26
-[14:04:58] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[14:04:58] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[14:04:58] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (24.27 s after launch)
-[14:05:00] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getTemperature in lithium.mixins.json:world.temperature_cache.BiomeMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.perf.remove_biome_temperature_cache.BiomeMixin. Skipping method.
+ 14:05:15 up 2 min,  0 users,  load average: 2.47, 0.89, 0.33
+[14:05:13] [modloading-worker-0/INFO] [co.la.ap.AeronauticsPreflightChecklist/]: [APC] Loading Aeronautics Preflight Checklist...
+[14:05:13] [modloading-worker-0/INFO] [co.la.ap.AeronauticsPreflightChecklist/]: [APC] Loaded successfully!
+[14:05:13] [modloading-worker-0/INFO] [th.ko.ne.te.KotlinForForge/]: Kotlin For Forge Enabled!
+[14:05:13] [modloading-worker-0/INFO] [co.si.cr.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
