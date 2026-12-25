@@ -36,7 +36,7 @@ Quatro barras cheias. A vida dela para em pontos fixos e só continua depois do 
 - Sempre há um aviso no chão antes de cada golpe: círculo, faixa ou anel. Anel e maré baixa se pulam; no Olhar, escondam-se atrás das pedras.
 - Quem morrer volta pela fenda aberta onde a luta começou. Sem ninguém de pé: 1 minuto nas fases 1 e 2 e a luta recomeça; no céu, a fase recomeça em 12 s e a fenda fecha em 1 minuto.
 - Cada jogador a mais aumenta a vida (`healthPerExtraPlayer`) e em 6% o dano.
-- Os reforços usam Afogado, Enderman e Phantom. Com o L_Ender's Cataclysm instalado, entram também Deepling, Deepling Brute, Deepling Angler e Endermaptera, e os 4 Ecos viram Coralssus, Ender Golem, The Prowler e Ignited Revenant. Sem ele, o Zenith usa os próprios.
+- Os reforços usam Afogado, Enderman e Phantom. Com o L_Ender's Cataclysm instalado, entram também Deepling, Deepling Brute, Deepling Angler e Endermaptera, e os 4 Ecos viram Coralssus, Ender Golem, The Prowler e Ignited Revenant. Sem ele, o Zenith usa os próprios. Os Ecos não se curam, e um que ninguém consiga derrubar vai enfraquecendo depois de 90 s, pra fase nunca travar.
 
 Onde ela desperta:
 
