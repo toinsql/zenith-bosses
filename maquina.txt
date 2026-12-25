@@ -1,7 +1,7 @@
-Mem:            7930        6652         199          52        1415        1277
-Swap:           3071           0        3071
- 11:56:50 up 7 min,  0 users,  load average: 3.79, 2.07, 0.89
-[11:56:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[11:56:49] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 41443808 bytes from https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux
-[11:56:50] [Render thread/INFO] [co.si.cr.Create/]: Created 1072 recipes which will be injected into the game
-[11:56:50] [Render thread/INFO] [co.si.cr.Create/]: Created 3 tags which will be injected into the game
+Mem:            7930        6398         160          26        1728        1532
+Swap:           3071         534        2537
+ 11:57:09 up 7 min,  0 users,  load average: 4.68, 2.35, 0.99
+[11:56:52] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading FFmpeg (1/2) to ./.analoglib/bin/ffmpeg from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[11:56:52] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz ...
+[11:56:52] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65120864 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[11:56:55] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
