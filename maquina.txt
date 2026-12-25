@@ -1,8 +1,8 @@
-Mem:            7931        2925         161          48        5221        5005
+Mem:            7931        3889         249          48        4154        4042
 Swap:           3071           0        3071
- 15:36:52 up 1 min,  0 users,  load average: 1.75, 0.66, 0.24
-java MB 1651
-[m[33m[15:36:52.019] [main/WARN] [mixin/]: @Mixin target net/diebuddies/physics/PhysicsMod was not found visualhealth-compat.mixins.json:PhysicsModCompatMixin from mod visual_health 
-[m[33m[15:36:52.023] [main/WARN] [mixin/]: Error loading class: net/diebuddies/opengl/TextureHelper (java.lang.ClassNotFoundException: net.diebuddies.opengl.TextureHelper) 
-[m[33m[15:36:52.023] [main/WARN] [mixin/]: @Mixin target net/diebuddies/opengl/TextureHelper was not found visualhealth-compat.mixins.json:PhysicsTextureHelperMixin from mod visual_health 
-[m
+ 15:37:06 up 2 min,  0 users,  load average: 2.26, 0.82, 0.30
+java MB 2620
+[15:37:03] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getUpdateTag in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityUpdateMixin. Skipping method.
+[15:37:05] [pool-4-thread-1/WARN] [mixin/]: Mixin alexscaves.mixins.json:SwampHutPieceMixin from mod alexscaves has multiple constructors, <init>(Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;IIIIIILnet/minecraft/core/Direction;)V was selected
+
+[15:37:06] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: Vanilla bootstrap took 4866 milliseconds
