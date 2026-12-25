@@ -1,7 +1,7 @@
-Mem:            7931        6232         176          51        1866        1698
+Mem:            7931        7151         134          51         980         780
 Swap:           3071           0        3071
- 15:07:15 up 7 min,  0 users,  load average: 3.23, 1.40, 0.54
-[15:07:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:mining_fatigue
-[15:07:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:water_breathing
-[15:07:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:wither
-[15:07:15] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite corgilib:alert frame 2: 2
+ 15:07:29 up 7 min,  0 users,  load average: 3.47, 1.55, 0.60
+[15:07:27] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
+[15:07:27] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
+[15:07:27] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
+[15:07:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
