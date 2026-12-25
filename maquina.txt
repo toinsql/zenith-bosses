@@ -1,0 +1,7 @@
+Mem:            7931        1593        5671          31         974        6338
+Swap:           3071         104        2967
+ 10:12:52 up 16 min,  0 users,  load average: 5.58, 5.39, 3.15
+		Zeta 1.1-41 (zeta) 
+[m[32m[10:12:52.158] [main/INFO] [Configured Defaults/]: Applying default files... 
+[m[32m[10:12:52.165] [main/INFO] [loading.LanguageProviderLoader/]: PreloadingTricks calling PreloadingTricksCallbacks#SETUP_LANGUAGE_ADAPTER in `LanguageLoadingProvider#<init>` 
+[m
