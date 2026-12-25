@@ -1,7 +1,7 @@
-Mem:            7931        7239         181          32         825         692
-Swap:           3071         756        2315
- 14:07:51 up 4 min,  0 users,  load average: 7.13, 3.09, 1.23
-[14:07:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -192, 33, 361)
-[14:07:49] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -186, 33, 368)
-[14:07:49] [Thread-39/INFO] [EMI/]: [EMI] Registering late recipes
-[14:07:49] [Thread-39/INFO] [EMI/]: [EMI] Baking recipes
+Mem:            7931        7241         185          32         819         690
+Swap:           3071         909        2162
+ 14:08:06 up 4 min,  0 users,  load average: 7.69, 3.42, 1.36
+[14:08:02] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
+[14:08:02] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
+[14:08:02] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
+[14:08:02] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
