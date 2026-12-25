@@ -1,8 +1,8 @@
-Mem:            7931        5099         191          83        3026        2832
+Mem:            7931        5445         135          83        2733        2485
 Swap:              0           0           0
- 15:08:08 up 3 min,  0 users,  load average: 3.44, 1.73, 0.70
-java MB 3948
-[15:08:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:08:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:08:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:08:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+ 15:08:22 up 3 min,  0 users,  load average: 4.10, 1.96, 0.79
+java MB 4307
+[15:08:22] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/glimmerstep/shimmer frame 55: 16
+[15:08:22] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/glimmerstep/shimmer frame 56: 17
+[15:08:22] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/glimmerstep/shimmer frame 57: 18
+[15:08:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
