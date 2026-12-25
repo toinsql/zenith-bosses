@@ -1,8 +1,8 @@
-Mem:            7775        7543         175          19         339         232
-Swap:           3071         327        2744
- 15:49:47 up 37 min,  0 users,  load average: 8.81, 6.15, 3.44
-java MB 6926
-[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
-[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+Mem:            7775        7580         131          19         345         195
+Swap:           3071         339        2732
+ 15:50:01 up 38 min,  0 users,  load average: 8.31, 6.17, 3.50
+java MB 6919
+[15:49:54] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -688, 34, -105)
+[15:49:54] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -680, 34, -112)
+[15:49:54] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -674, 34, -105)
+[15:49:54] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -681, 34, -98)
