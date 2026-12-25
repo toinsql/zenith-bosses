@@ -1,0 +1,7 @@
+Mem:            7930        2023         689          47        5579        5907
+Swap:           3071           0        3071
+ 11:54:16 up 5 min,  0 users,  load average: 1.86, 0.77, 0.31
+[m[32m[11:54:15.809] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Zeta-1.1-41.jar" [locator: {mods folder locator at /home/runner/work/zenith-bosses/zenith-bosses/jogo/mods}, reader: mod manifest] 
+[m[32m[11:54:15.832] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: PreloadingTricks adding 0 additional dependency sources 
+[m[32m[11:54:15.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "config_manager-neoforge.jar" [parent: , locator: jarinjar, reader: mod manifest] 
+[m
