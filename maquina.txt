@@ -1,7 +1,7 @@
-Mem:            7930        1693        1097          48        5501        6237
+Mem:            7930        2806         189          48        5296        5124
 Swap:           3071           0        3071
- 10:41:10 up 2 min,  0 users,  load average: 2.39, 1.08, 0.41
-WARNING: Dynamic loading of agents will be disallowed by default in a future release
-[32m[10:41:09.929] [main/INFO] [Preloading Tricks/]: Preloading Tricks Installed 
-[m[32m[10:41:09.929] [main/INFO] [Preloading Tricks/]: Inject ClassTransformLaunchPlugin 
+ 10:41:24 up 2 min,  0 users,  load average: 2.49, 1.14, 0.44
+[m[33m[10:41:24.066] [main/WARN] [mixin/]: Reference map 'mixins.create_enhanced_schematicannon.refmap.json' for mixins.create_enhanced_schematicannon.json could not be read. If this is a development environment you can ignore this message 
+[m[33m[10:41:24.069] [main/WARN] [mixin/]: Reference map 'EpheroLib-refmap.json' for epherolib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[m[33m[10:41:24.074] [main/WARN] [mixin/]: Reference map 'quark.mixins.refmap.json' for quark_integrations.mixins.json could not be read. If this is a development environment you can ignore this message 
 [m
