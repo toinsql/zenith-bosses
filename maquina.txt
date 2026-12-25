@@ -1,7 +1,7 @@
-Mem:            7930        6622         679          27        1078        1308
-Swap:           3071         594        2477
- 14:18:47 up 4 min,  0 users,  load average: 4.31, 2.01, 0.80
-[14:18:46] [Render thread/INFO] [co.co.to.tp.tp.FbUnused/]: Pecas desativadas: 6 itens, 6 receitas
-[14:18:46] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:block] are present in data pack: cataclysm:needs_black_steel_tool, cataclysm:needs_monstrosity_tool
-[14:18:46] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: twilightforest:in_twilight_forest
-[14:18:46] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: alexscaves:cave_paintings
+Mem:            7930        7037         202          29        1004         893
+Swap:           3071         235        2836
+ 14:19:01 up 4 min,  0 users,  load average: 4.56, 2.18, 0.87
+[14:18:55] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+[14:18:55] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[14:18:56] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[14:18:56] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
