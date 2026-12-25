@@ -1,0 +1,46 @@
+vivo
+cria 20261224
+dentro
+espera 60
+fecha
+espera 10
+fecha
+espera 40
+fecha
+op gamerule doDaylightCycle false
+op gamerule doMobSpawning false
+op gamerule doWeatherCycle false
+op gamerule announceAdvancements false
+op gamerule mobGriefing false
+op gamemode spectator Toin
+opcao part 0
+nuvens 1
+hud 0
+comoeu pirates clima limpo 120
+fecha
+opcao dist 11
+vai 1300 100 1300
+espera 20
+pronto 9 240
+espera 60
+!printf 'SH_SKYLIGHT=false\nENTITY_SHADOWS=true\nBLOCK_ENTITY_SHADOWS=true\nVL=true\nENVIRONMENT_REFLECTIONS=true\nSHADOW_COLOR=true\nshadowMapResolution=2048\nSHADER_AO=SHADER_AO_GTAO\nVANILLA_SUN=true\nVIGNETTE=false\n' > "shaderpacks/photon_v1.4.zip.txt"
+shader photon_v1.4
+espera 40
+nuvens 0
+comoeu pirates clima limpo 120
+op time set 13000
+op gamemode creative Toin
+op time set 12500
+espera 60
+teste divindade
+espera 175
+em 0 bichos
+grava nome=divindade_ismare_rosto q=192 borrao=2 aquece=6 orb=338,24,2,54;12,14,.5,50 alvo=ismare mais=0,4.5,0 quadro=.5,.6 curva=leve mao=.4
+teste ato parar
+espera 60
+op time set 12000
+espera 100
+teste divindade
+espera 160
+grava nome=divindade_ismare_rosto_baixo q=168 borrao=2 aquece=6 orb=25,16,-3,60;-10,11,-3.4,56 alvo=ismare mais=0,5,0 quadro=.5,.55 curva=leve mao=.4
+sai
