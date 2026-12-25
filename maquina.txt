@@ -1,6 +1,6 @@
-Mem:            7931        7631         167          34         439         300
-Swap:           3071        1003        2068
- 09:25:08 up 18 min,  0 users,  load average: 4.23, 5.64, 4.23
+Mem:            7931        7567         235          34         436         364
+Swap:           3071        1041        2030
+ 09:25:23 up 18 min,  0 users,  load average: 4.40, 5.61, 4.25
 [09:24:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (-39997.68909155762, 64.0, 167.7985068127319) olhando -195.24042 -26.792501 bioma tpirateswg:mar_salmoura hora 13859 fps 9
 [09:24:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
 [09:24:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
