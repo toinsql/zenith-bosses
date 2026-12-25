@@ -1,8 +1,8 @@
-Mem:            7931        2745         204          48        5343        5186
+Mem:            7931        4024         187          48        4081        3907
 Swap:           3071           0        3071
- 15:28:44 up 15 min,  0 users,  load average: 1.72, 0.70, 0.31
-java MB 1497
-[m[33m[15:28:44.612] [main/WARN] [mixin/]: Reference map 'parcool_compat_addon.refmap.json' for parcool_compat_addon.mixins.json could not be read. If this is a development environment you can ignore this message 
-[m[33m[15:28:44.613] [main/WARN] [mixin/]: Reference map 'openpartiesandclaims.refmap.json' for openpartiesandclaims.mixins.json could not be read. If this is a development environment you can ignore this message 
-[m[33m[15:28:44.617] [main/WARN] [mixin/]: Reference map 'openpartiesandclaims.refmap.json' for openpartiesandclaims.create.mixins.json could not be read. If this is a development environment you can ignore this message 
-[m
+ 15:29:00 up 15 min,  0 users,  load average: 2.44, 0.91, 0.38
+java MB 2760
+[15:28:56] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[15:28:56] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[15:28:56] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[15:28:57] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (27.14 s after launch)
