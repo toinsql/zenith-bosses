@@ -42,7 +42,7 @@ JOGO=$!
 git init -q -b x controle; declare -A FEITO; n=0
 troca() {
   J=$(pgrep -f tpirateswg.roteiro | xargs -r ps -o pid=,comm= -p | awk '$2=="java"{print $1;exit}')
-  [ -n "$J" ] && echo "$(date +%T) $(awk '/VmRSS|RssAnon|VmSwap/{printf "%s %d ",$1,$2/1024}' /proc/$J/status) $(jstat -gc $J 2>/dev/null | awk 'NR==1{for(i=1;i<=NF;i++)h[i]=$i} NR==2{for(i=1;i<=NF;i++)v[h[i]]=$i; printf "heap %d/%d meta %d gcs %s pausa %s", (v["EU"]+v["OU"]+v["S0U"]+v["S1U"])/1024,(v["EC"]+v["OC"]+v["S0C"]+v["S1C"])/1024,v["MU"]/1024,v["YGC"]+v["FGC"],v["GCT"]}')" >> $SAIDA/mem.txt
+  [ -n "$J" ] && echo "$(date +%T) $(awk '/VmRSS|RssAnon|VmSwap/{printf "%s %d ",$1,$2/1024}' /proc/$J/status) $(timeout 20 jcmd $J GC.heap_info 2>/dev/null | grep -aE 'garbage-first|Metaspace' | sed 's/  */ /g;s/\[.*//' | tr '\n' ' ')" >> $SAIDA/mem.txt
   if git -C controle fetch -q --depth 1 "$REPO" telas-ordens 2>/dev/null; then
     git -C controle show FETCH_HEAD:$SALA.txt > novas.txt 2>/dev/null && [ $(wc -l < novas.txt) -gt $(wc -l < ordens.txt) ] && tail -n +$(($(wc -l < ordens.txt)+1)) novas.txt >> ordens.txt
   fi
