@@ -1,7 +1,7 @@
-Mem:            7931        7668         179          24         377         263
+Mem:            7931        7614         217          23         392         316
 Swap:           3071         219        2852
- 09:50:46 up 31 min,  0 users,  load average: 5.43, 6.43, 4.80
-[09:49:27] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/fightingarts:matter_domain
-[09:49:27] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/minecraft:the_end
-[09:50:05] [Server thread/WARN] [minecraft/PersistentEntitySectionManager]: UUID of added entity already exists: Drowned['Afogado'/3761, l='ServerLevel[world]', x=-6097.50, y=41.00, z=-15012.50]
-[09:50:05] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+ 09:51:03 up 31 min,  0 users,  load average: 5.31, 6.36, 4.80
+[09:51:02] [Worker-ResourceReload-3/WARN] [minecraft/ReloadableServerRegistries]: Found loot table element validation problem in {minecraft:loot_table:f-crate:crate_contents/rare/1}.pools[0].entries[0]->{f-crate:crate_contents/rare/custom/1}.pools[0].entries[8]: Unknown loot table called t-trink:ite
+[09:51:02] [Worker-ResourceReload-3/INFO] [sp.sp.Spmovesets/]: [Party] Comandos de party registrados
+[09:51:02] [Worker-ResourceReload-3/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
+[09:51:03] [Worker-ResourceReload-3/INFO] [ResourceLocation-DFU-Hybrid/]: Datafixing hybrid-aquatic:fishing_net to hapi:creature_net
