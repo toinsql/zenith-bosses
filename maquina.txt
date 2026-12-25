@@ -1,8 +1,8 @@
-Mem:            7775        6729         190          32        1155        1046
-Swap:           3071         118        2953
- 15:47:23 up 35 min,  0 users,  load average: 4.28, 4.72, 2.64
-java MB 6067
-[15:47:23] [Render thread/WARN] [EMI/]: [EMI] The following EMI classes have mixins applied to them, which could fundamentally alter behavior and cause issues.
-[15:47:23] [Render thread/WARN] [EMI/]: [EMI] dev.emi.emi.screen.RecipeScreen is tainted by
-	 * moe.prwk.emiffect.mixin.RecipeScreenAccessor
-[15:47:23] [Render thread/INFO] [EMI/]: [EMI] Recipes synchronized, waiting for tags to reload EMI...
+Mem:            7775        7018         251          32         802         756
+Swap:           3071         120        2951
+ 15:47:38 up 35 min,  0 users,  load average: 4.30, 4.71, 2.66
+java MB 6403
+[15:47:33] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
+[15:47:34] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+[15:47:36] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+[15:47:36] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
