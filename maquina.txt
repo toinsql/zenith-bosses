@@ -1,6 +1,6 @@
-Mem:            7931        7705         177          23         339         225
+Mem:            7931        7709         173          23         339         222
 Swap:           3071         316        2755
- 09:53:33 up 34 min,  0 users,  load average: 6.33, 6.49, 5.09
+ 09:53:48 up 34 min,  0 users,  load average: 6.29, 6.47, 5.11
 [09:52:10] [Server thread/INFO] [minecraft/MinecraftServer]: Não foi possível aplicar esse efeito (o alvo é imune a efeitos ou tem algo mais forte)
 [09:52:10] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 Ela já está acordada.
 [09:52:11] [Render thread/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
