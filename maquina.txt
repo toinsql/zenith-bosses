@@ -1,7 +1,7 @@
-Mem:            7931        7048         211          33         982         883
-Swap:           3071         117        2954
- 09:41:59 up 22 min,  0 users,  load average: 5.22, 4.76, 2.83
-[09:41:58] [Server thread/INFO] [minecraft/MinecraftServer]: Dev entrou no jogo
-[09:41:59] [Render thread/INFO] [Iris/]: Reloading pipeline on dimension change: null => minecraft:overworld
-[09:41:59] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
-[09:41:59] [Server thread/INFO] [xa.pa.OpenPartiesAndClaims/]: Updating all forceload tickets for 380df991-f603-344c-a090-369bad2a924a
+Mem:            7931        7323         245          33         672         608
+Swap:           3071         122        2949
+ 09:42:14 up 23 min,  0 users,  load average: 5.84, 4.92, 2.91
+[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
+[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from accessories
+[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
+[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from emiffect
