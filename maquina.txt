@@ -1,7 +1,7 @@
-Mem:            7931        6036         231          52        2007        1894
+Mem:            7931        6922         187          52        1158        1009
 Swap:           3071           0        3071
- 14:05:56 up 2 min,  0 users,  load average: 3.32, 1.33, 0.50
-[14:05:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[14:05:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[14:05:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[14:05:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 14:06:10 up 3 min,  0 users,  load average: 3.16, 1.39, 0.54
+[14:06:08] [Render thread/INFO] [Veil/]: Loaded 0 quasar particles
+[14:06:08] [Render thread/INFO] [Veil/]: Loaded 0 templates
+[14:06:08] [Render thread/INFO] [Veil/]: Loaded 0 modules
+[14:06:08] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
