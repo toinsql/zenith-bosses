@@ -1,8 +1,8 @@
-Mem:            7931        7569         169          34         502         362
-Swap:           3071         456        2615
- 15:34:55 up 15 min,  0 users,  load average: 9.31, 6.02, 2.76
-java MB 6901
-[15:34:49] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 0 de 5 cenas, espera 1200; seguem as gravadas
-[15:34:51] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
-[15:34:52] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[15:34:53] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118578 contas soltas
+Mem:            7931        7567         177          34         496         364
+Swap:           3071         458        2613
+ 15:35:10 up 15 min,  0 users,  load average: 9.02, 6.15, 2.87
+java MB 6906
+[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 158, 33, 809)
+[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 150, 33, 816)
+[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 144, 33, 809)
+[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: 156, 42, 789)
