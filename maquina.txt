@@ -1,7 +1,7 @@
-Mem:            7931        7538         243          32         457         393
-Swap:           3071         461        2610
- 10:36:05 up 22 min,  0 users,  load average: 9.19, 4.82, 2.08
-[10:35:57] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2017ms or 40 ticks behind
-[10:36:01] [Thread-40/INFO] [EMI/]: [EMI] Finishing up
-[10:36:01] [Thread-40/INFO] [EMI/]: [EMI] Reloaded EMI in 26915ms
-[10:36:05] [Server thread/INFO] [co.co.to.tp.tp.tpirateswg/]: [floodborn] cativeiro da ilha 124,-10 em 92895 142 -7529
+Mem:            7931        7603         167          32         467         327
+Swap:           3071         463        2608
+ 10:36:20 up 23 min,  0 users,  load average: 9.20, 5.04, 2.20
+[10:36:17] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Vindicator['Bolt trem Vindicador'/1976, l='ServerLevel[filme]', x=92956.18, y=139.00, z=-7503.62] died: Bolt trem Vindicador foi levado pelo dilúvio
+[10:36:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[10:36:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[10:36:18] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto scream vida 563/620 em minecraft:overworld 92962, 139, -7508 | eu minecraft:overworld 92960, 140, -7538 vida 20 estado 

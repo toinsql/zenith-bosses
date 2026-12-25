@@ -226,3 +226,15 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [10:35:42] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 null
 [10:35:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 4 ticks
 [10:35:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[10:36:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 387 ticks
+[10:36:15] [Server thread/WARN] [co.co.to.tp.tp.FbDeluge/]: ROTEIRO | golpe nela mob 30.421785 de Vindicator['Bolt trem Vindicador'/1976, l='ServerLevel[filme]', x=92962.50, y=139.00, z=-7505.76] por Vindicator['Bolt trem Vindicador'/1976, l='ServerLevel[filme]', x=92962.50, y=139.00, z=-7505.76]
+[10:36:15] [Server thread/WARN] [co.co.to.tp.tp.FbDeluge/]: ROTEIRO | vida dela caiu de 620 para 591 gesto scream
+[10:36:15] [Server thread/WARN] [co.co.to.tp.tp.FbDeluge/]: ROTEIRO | golpe nela mob 30.421785 de Vindicator['Bolt trem Vindicador'/1976, l='ServerLevel[filme]', x=92962.50, y=139.00, z=-7506.39] por Vindicator['Bolt trem Vindicador'/1976, l='ServerLevel[filme]', x=92962.50, y=139.00, z=-7506.39]
+[10:36:16] [Server thread/WARN] [co.co.to.tp.tp.FbDeluge/]: ROTEIRO | golpe nela mob 30.421785 de Vindicator['Bolt trem Vindicador'/1976, l='ServerLevel[filme]', x=92962.50, y=139.00, z=-7507.55] por Vindicator['Bolt trem Vindicador'/1976, l='ServerLevel[filme]', x=92962.50, y=139.00, z=-7507.55]
+[10:36:16] [Server thread/WARN] [co.co.to.tp.tp.FbDeluge/]: ROTEIRO | vida dela caiu de 591 para 563 gesto scream
+[10:36:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[10:36:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[10:36:16] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto scream vida 563/620 em minecraft:overworld 92962, 139, -7508 | eu minecraft:overworld 92961, 139, -7535 vida 20 estado 
+[10:36:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[10:36:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[10:36:18] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto scream vida 563/620 em minecraft:overworld 92962, 139, -7508 | eu minecraft:overworld 92960, 140, -7538 vida 20 estado 
