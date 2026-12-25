@@ -1,7 +1,7 @@
-Mem:            7930        7266         215          52         777         664
+Mem:            7930        7328         238          52         691         602
 Swap:           3071          20        3051
- 14:31:47 up 11 min,  0 users,  load average: 5.79, 3.17, 1.39
-[14:31:37] [Worker-Main-3/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
-[14:31:42] [Worker-Main-3/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
-[14:31:44] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named ColorModulator in the specified shader program.
-[14:31:44] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named color in the specified shader program.
+ 14:32:01 up 11 min,  0 users,  load average: 5.46, 3.23, 1.43
+[14:32:01] [Thread-42/WARN] [EMI/]: [EMI] dev.emi.emi.api.widget.SlotWidget is tainted by
+	 * com.enviouse.progressivestages.mixin.client.EmiStackWidgetMixin
+[14:32:01] [Thread-42/INFO] [EMI/]: [EMI] Initializing plugin from emi
+[14:32:01] [Render thread/INFO] [FTB Quests/]: Read 605 bytes, 1 objects
