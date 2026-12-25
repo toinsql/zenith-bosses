@@ -1,7 +1,7 @@
-Mem:            7930        2423         258          47        5609        5507
+Mem:            7930        3687         136          47        4467        4242
 Swap:           3071           0        3071
- 14:27:30 up 6 min,  0 users,  load average: 2.25, 0.73, 0.29
-[m[32m[14:27:29.837] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiling CustomSkinLoader transformation plan for official mappings 
-[m[32m[14:27:29.896] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiled 16 of 47 transformation rule(s) for 12 target class(es) 
-[m[32m[14:27:29.899] [main/INFO] [CustomSkinLoader Bootstrap/]: Created one ModLauncher transformer for 12 target class(es) 
+ 14:27:44 up 7 min,  0 users,  load average: 3.16, 1.00, 0.38
+[m[33m[14:27:44.102] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
+[m[33m[14:27:44.243] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval) 
+[m[33m[14:27:44.535] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
 [m
