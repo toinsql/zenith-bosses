@@ -222,3 +222,18 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [14:32:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
 [14:32:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
 [14:33:00] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 4.2 s | 53% IntegratedServer.saveEverything | 53% IntegratedServer.tickServer | 23% PlayerList.save | 23% PlayerList.saveAll | 23% IntegratedPlayerList.save | 17% NbtIo.writeCompressed | 17% PlayerAdvancements.save | 15% ServerLevel.save | 14% Encoder.encodeStart | 14% ListTag.write | 14% NbtIo.writeUnnamedTag | 14% NbtIo.write | 14% NbtIo.writeUnnamedTagWithFallback | 14% CompoundTag.write | 14% CompoundTag.writeNamedTag | 13% DelegateDataOutput.writeUTF | 13% BaseMapCodec.encode | 13% StringTag.write | 13% NbtIo$StringFallbackDataOutput.writeUTF | 13% LevelStorageSource$LevelStorageAccess.saveDataTag | 11% MapCodec$MapCodecCodec.encode | 11% Encoder$1.encode | 11% MapCodec$2.encode | 11% Codec$2.encode | 11% RecordCodecBuilder$Instance$4.encode | 11% DataFixTypes$1.encode
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[14:33:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[14:33:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[14:33:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op op Dev
+[14:33:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode creative Dev
+[14:33:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao dist 10
+[14:33:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 4
+[14:33:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 256

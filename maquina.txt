@@ -1,7 +1,7 @@
-Mem:            7930        7573         177          33         488         357
-Swap:           3071         164        2907
- 14:33:00 up 12 min,  0 users,  load average: 9.06, 4.62, 2.02
-[14:32:59] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 650561
-[14:32:59] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 141.4751 seconds
-[14:32:59] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 316.0681 seconds
-[14:33:00] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 4.2 s | 53% IntegratedServer.saveEverything | 53% IntegratedServer.tickServer | 23% PlayerList.save | 23% PlayerList.saveAll | 23% IntegratedPlayerList.save | 17% NbtIo.writeCompressed | 17% PlayerAdvancements.save | 15% Serve
+Mem:            7930        7567         180          33         490         362
+Swap:           3071         187        2884
+ 14:33:15 up 12 min,  0 users,  load average: 9.70, 4.98, 2.18
+[14:33:13] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[14:33:13] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[14:33:14] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em null, custo 1500.0
+[14:33:14] [Render thread/WARN] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final dentro do jogo: sem mar livre carregado
