@@ -1,7 +1,7 @@
-Mem:            7930        7630         213          35         395         300
-Swap:           3071         564        2507
- 13:55:05 up 13 min,  0 users,  load average: 6.98, 6.01, 3.08
-[13:55:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
-[13:55:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 1 cena 0 ceu true fase 4 gesto slam_l vida 900/900 em zenith:cosmos 0, 81, 0 | eu zenith:cosmos 23, 81, 14 vida 20 estado 
+Mem:            7930        7673         169          35         396         256
+Swap:           3071         563        2508
+ 13:55:19 up 13 min,  0 users,  load average: 6.77, 6.01, 3.12
 [13:55:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 3 ticks
 [13:55:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[13:55:18] [Server thread/INFO] [minecraft/MinecraftServer]: O silêncio acabou. O mar ficou.
+[13:55:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] O silêncio acabou. O mar ficou.
