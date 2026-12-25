@@ -1,7 +1,7 @@
-Mem:            7930        7594         216          33         427         335
+Mem:            7930        7602         208          33         428         328
 Swap:           3071         424        2647
- 13:52:10 up 10 min,  0 users,  load average: 9.05, 4.89, 2.15
-[13:52:08] [Thread-37/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
-[13:52:08] [Thread-37/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 57ms
-[13:52:08] [Thread-37/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[13:52:08] [Thread-37/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+ 13:52:25 up 10 min,  0 users,  load average: 9.57, 5.21, 2.30
+[13:52:17] [Thread-37/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2345ms
+[13:52:17] [Thread-37/INFO] [EMI/]: [EMI] Baking search
+[13:52:19] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2380ms
+[13:52:23] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/camera is slow: 412 microseconds a call on average, over four times its budget of 50
