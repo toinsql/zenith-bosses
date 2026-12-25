@@ -1,8 +1,8 @@
-Mem:            7775        7468         214          22         377         306
+Mem:            7775        7516         164          22         379         258
 Swap:           3071         190        2881
- 15:48:34 up 36 min,  0 users,  load average: 6.40, 5.18, 2.94
-java MB 6848
-[15:48:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 600
-[15:48:34] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 6, from 8
-[15:48:34] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
-[15:48:34] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+ 15:48:49 up 36 min,  0 users,  load average: 7.22, 5.41, 3.06
+java MB 6906
+[15:48:38] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[15:48:38] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
+[15:48:42] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3061ms or 61 ticks behind
+[15:48:45] [Render thread/WARN] [Punchy/]: Punchy API: the hideArms callback of punchy/invisibility is slow: 425 microseconds a call on average, over four times its budget of 50
