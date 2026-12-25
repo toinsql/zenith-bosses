@@ -1,8 +1,8 @@
-Mem:            7931        5566         240          52        2475        2364
+Mem:            7931        6001         197          52        2079        1929
 Swap:           3071           0        3071
- 15:30:05 up 10 min,  0 users,  load average: 4.15, 1.74, 0.71
-java MB 4435
-[15:30:05] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple linked cleanly with Aquaculture 2.
-[15:30:05] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple initialized! Tide2=true, Auto-Reel + 8 Challenges + 1:1 Physical Fish active.
-[15:30:05] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [sealife] Found status: UP_TO_DATE Current: 21.1.0 Target: null
-[15:30:05] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [fragmentum] Starting version check at https://raw.githubusercontent.com/ObscuriaLithium/modding/main/versions/fragmentum.json
+ 15:30:20 up 11 min,  0 users,  load average: 4.48, 1.94, 0.79
+java MB 4858
+    minecraft:textures/atlas/blocks.png:create_shimmer:fluid/shimmer_flow
+[15:30:20] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model arsenal:iron_pitchfork#inventory:
+    minecraft:textures/atlas/blocks.png:arsenal:model/pitchfork/diamond_pitchfork
+[15:30:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
