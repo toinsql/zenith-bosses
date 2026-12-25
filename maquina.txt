@@ -1,7 +1,7 @@
-Mem:            7930        6553         203          51        1514        1376
+Mem:            7930        6652         199          52        1415        1277
 Swap:           3071           0        3071
- 11:56:36 up 7 min,  0 users,  load average: 3.82, 1.99, 0.84
-[11:56:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/map_decorations.png-atlas
-[11:56:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
-[11:56:36] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[11:56:36] [Render thread/INFO] [co.to.pi.cl.Quality/]: Sable Seas quality profile FRACO (7.7 GB de RAM, 4.0 GB pro jogo, 2 linhas de processador, vídeo llvmpipe (LLVM 22.1.2, 256 bits))
+ 11:56:50 up 7 min,  0 users,  load average: 3.79, 2.07, 0.89
+[11:56:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[11:56:49] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 41443808 bytes from https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux
+[11:56:50] [Render thread/INFO] [co.si.cr.Create/]: Created 1072 recipes which will be injected into the game
+[11:56:50] [Render thread/INFO] [co.si.cr.Create/]: Created 3 tags which will be injected into the game
