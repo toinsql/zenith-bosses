@@ -1,7 +1,7 @@
-Mem:            7931        7704         184          23         333         227
-Swap:           3071         357        2714
- 09:54:22 up 35 min,  0 users,  load average: 6.49, 6.52, 5.18
-[09:54:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
-[09:54:16] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto lift vida 341/620 em minecraft:overworld 92961, 139, -7504 | eu minecraft:overworld 92954, 141, -7562 vida 20 estado 
-[09:54:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto d06_luta
-[09:54:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+Mem:            7931        7667         201          23         353         264
+Swap:           3071         362        2709
+ 09:54:38 up 35 min,  0 users,  load average: 5.81, 6.36, 5.15
+[09:54:38] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[09:54:38] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[09:54:38] [Server thread/INFO] [Puzzles Lib/]: Dispatching loading event for config sealife-server.toml
+[09:54:38] [Server thread/INFO] [Puzzles Lib/]: Dispatching loading event for config illagerinvasion-server.toml
