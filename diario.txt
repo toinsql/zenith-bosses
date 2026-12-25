@@ -119,3 +119,18 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [15:12:37] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_28' referenced from: minecraft:compass_28: java.io.FileNotFoundException: minecraft:models/compass_28.json
 [15:12:37] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_26' referenced from: minecraft:compass_26: java.io.FileNotFoundException: minecraft:models/compass_26.json
 [15:12:37] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_29' referenced from: minecraft:compass_29: java.io.FileNotFoundException: minecraft:models/compass_29.json
+java.lang.NoSuchMethodException: com.simibubi.create.impl.registry.SimpleRegistryImpl$SingleImpl.register(net.minecraft.world.level.block.Block,com.simibubi.create.api.behaviour.movement.MovementBehaviour)
+[15:12:38] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:12:49] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: sablefunnyimpact:lang/en_us.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Expected name at line 5 column 2 path $.sabledramaticimpact.configuration.section.sabledramaticimpact.common.toml.title)
+[15:12:50] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: better_lib:lang/en_us.json (java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonObject.entrySet()" because "jsonobject" is null)
+[15:12:50] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: mowziesmobs:lang/pt_br.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 239 column 5 path $.config.mowziesmobs.allowed_block_tags)

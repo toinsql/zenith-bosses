@@ -1,8 +1,8 @@
-Mem:            7931        6061         139          51        2075        1869
+Mem:            7931        6586         139          51        1546        1345
 Swap:           3071           0        3071
- 15:12:37 up 6 min,  0 users,  load average: 2.90, 1.27, 0.51
-java MB 4966
-[15:12:37] [Render thread/INFO] [quark-zeta/]: Common setup: Performing initial refresh of quark's config on thread 'Render thread'
-[15:12:37] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [corpse] Found status: UP_TO_DATE Current: 1.21.1-1.1.22 Target: null
-[15:12:37] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [searchables] Starting version check at https://updates.blamejared.com/get?n=searchables&gv=1.21.1&ml=neoforge
-[15:12:37] [Render thread/INFO] [quark-zeta/]: quark's config is now ready to accept filewatcher changes
+ 15:12:52 up 6 min,  0 users,  load average: 3.07, 1.38, 0.57
+java MB 5480
+[15:12:51] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/map_decorations.png-atlas
+[15:12:51] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[15:12:51] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[15:12:52] [Render thread/INFO] [co.to.pi.cl.Quality/]: Sable Seas quality profile FRACO (7.7 GB de RAM, 4.0 GB pro jogo, 2 linhas de processador, vídeo llvmpipe (LLVM 22.1.2, 256 bits))
