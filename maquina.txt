@@ -1,7 +1,7 @@
-Mem:            7930        5869         206          52        2201        2061
+Mem:            7930        5704         464          52        2107        2225
 Swap:           3071           0        3071
- 10:43:16 up 4 min,  0 users,  load average: 3.88, 2.02, 0.84
-[10:43:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[10:43:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[10:43:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[10:43:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 10:43:30 up 4 min,  0 users,  load average: 3.91, 2.12, 0.89
+[10:43:30] [Render thread/INFO] [CorgiLib/]: Initializing network...
+[10:43:30] [Render thread/INFO] [CorgiLib/]: Initialized network!
+[10:43:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[10:43:30] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: sablefunnyimpact:lang/en_us.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Expected name at line 5 column 2 path $.sabledramaticimpact.configuration.section.sabledramaticimpa
