@@ -1,0 +1,7 @@
+Mem:            7931        1981        5237          29        1019        5949
+Swap:           3071         113        2958
+ 09:39:23 up 20 min,  0 users,  load average: 6.49, 4.89, 2.52
+[m[32m[09:39:20.577] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiling CustomSkinLoader transformation plan for official mappings 
+[m[32m[09:39:20.648] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiled 16 of 47 transformation rule(s) for 12 target class(es) 
+[m[32m[09:39:20.649] [main/INFO] [CustomSkinLoader Bootstrap/]: Created one ModLauncher transformer for 12 target class(es) 
+[m
