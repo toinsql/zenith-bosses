@@ -1,7 +1,7 @@
-Mem:            7930        7424         139          38         683         506
-Swap:           3071          74        2997
- 10:45:14 up 6 min,  0 users,  load average: 6.59, 3.55, 1.54
-[10:45:13] [Render thread/WARN] [io.ne.bo.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0xc25a49d2]'
-[10:45:13] [Netty Server IO #1/INFO] [de.ry.sa.Sable/]: Server UDP channel active
-[10:45:13] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
-[10:45:13] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
+Mem:            7930        7525         221          39         496         404
+Swap:           3071          73        2998
+ 10:45:29 up 6 min,  0 users,  load average: 6.04, 3.53, 1.56
+[10:45:27] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
+[10:45:27] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[10:45:27] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
+[10:45:27] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.5 s | 100% IntegratedServer.tickServer | 78% ServerLevel.tick | 75% ServerLevel.tickNonPassenger | 75% EntityTickList.forEach | 75% Level.guardEntityTick | 70% ConditionalLockEngine.resolveCompiled | 70% LockRegistry.isAdvan
