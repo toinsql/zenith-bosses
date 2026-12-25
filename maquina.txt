@@ -1,8 +1,8 @@
-Mem:            7931        6729         196          52        1344        1202
-Swap:           3071           0        3071
- 15:30:35 up 11 min,  0 users,  load average: 4.17, 1.99, 0.83
-java MB 5573
-[15:30:32] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
-[15:30:32] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
-[15:30:32] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
-[15:30:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+Mem:            7931        6803         511          52         950        1128
+Swap:           3071          44        3027
+ 15:30:51 up 11 min,  0 users,  load average: 4.56, 2.19, 0.91
+java MB 5607
+[15:30:41] [Render thread/INFO] [Moonlight/]: Regenerating Dynamic SERVER_DATA Resources Provider [amendments:generated_server_pack], requested by strategy REGEN_ON_EVERY_RELOAD
+[15:30:41] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack amendments:generated_server_pack in 15.09 ms
+[15:30:41] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 657.8 ms 
+[15:30:50] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
