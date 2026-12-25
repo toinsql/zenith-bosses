@@ -1,8 +1,8 @@
-Mem:            7931        7288         211          38         748         643
-Swap:           3071        1542        1529
- 15:58:08 up 17 min,  0 users,  load average: 3.02, 4.27, 3.19
-java MB 6560
-[15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:empireo
+Mem:            7931        7293         206          38         748         638
+Swap:           3071        1535        1536
+ 15:58:22 up 18 min,  0 users,  load average: 3.08, 4.23, 3.19
+java MB 6568
 [15:58:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2400 ticks
 [15:58:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
 [15:58:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[15:58:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
