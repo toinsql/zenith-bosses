@@ -1,7 +1,7 @@
-Mem:            7930        7328         238          52         691         602
+Mem:            7930        7389         168          52         701         541
 Swap:           3071          20        3051
- 14:32:01 up 11 min,  0 users,  load average: 5.46, 3.23, 1.43
-[14:32:01] [Thread-42/WARN] [EMI/]: [EMI] dev.emi.emi.api.widget.SlotWidget is tainted by
-	 * com.enviouse.progressivestages.mixin.client.EmiStackWidgetMixin
-[14:32:01] [Thread-42/INFO] [EMI/]: [EMI] Initializing plugin from emi
-[14:32:01] [Render thread/INFO] [FTB Quests/]: Read 605 bytes, 1 objects
+ 14:32:16 up 11 min,  0 users,  load average: 6.04, 3.47, 1.54
+	... 6 more
+[14:32:13] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
+[14:32:14] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7215 advancements
+[14:32:14] [Render thread/WARN] [minecraft/SoundEngine]: Unable to play empty soundEvent: minecraft:entity.tropical_fish.ambient
