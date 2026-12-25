@@ -1,7 +1,7 @@
-Mem:            7931        7406         149          34         689         525
-Swap:           3071        1495        1576
- 15:10:47 up 10 min,  0 users,  load average: 8.34, 4.73, 2.02
-[15:10:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c5
-[15:10:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 3643 MB, cena cpu 824 ms, tela 1280x720
-[15:10:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[15:10:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 400
+Mem:            7931        7376         180          34         687         555
+Swap:           3071        1515        1556
+ 15:11:03 up 11 min,  0 users,  load average: 8.44, 4.93, 2.13
+[15:10:55] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
+[15:10:55] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
+[15:10:55] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
+[15:11:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c6
