@@ -1,7 +1,7 @@
-Mem:            7931        7677         202          23         342         253
+Mem:            7931        7686         194          23         342         245
 Swap:           3071         494        2577
- 09:56:17 up 37 min,  0 users,  load average: 6.21, 6.46, 5.31
-[09:56:17] [Thread-144/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Skipping Rechiseled Integration...
-[09:56:17] [Thread-144/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_rechiseled in 7ms
-[09:56:17] [Thread-144/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
-[09:56:17] [Thread-144/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
+ 09:56:32 up 37 min,  0 users,  load average: 6.68, 6.55, 5.36
+[09:56:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[09:56:26] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto rain2 vida 760/760 em zenith:veil 1, 81, -11 | eu zenith:veil 16, 81, 1 vida 20 estado 
+[09:56:30] [Thread-144/INFO] [EMI/]: [EMI] Finishing up
+[09:56:30] [Thread-144/INFO] [EMI/]: [EMI] Reloaded EMI in 17692ms
