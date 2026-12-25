@@ -1,7 +1,7 @@
-Mem:            7930        7597         179          35         462         333
+Mem:            7930        7632         132          35         474         298
 Swap:           3071        1037        2034
- 12:04:19 up 15 min,  0 users,  load average: 6.51, 6.11, 3.36
-[12:04:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
-[12:04:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a1_nova_era
-[12:04:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
-[12:04:19] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
+ 12:04:39 up 15 min,  0 users,  load average: 7.70, 6.40, 3.52
+[12:04:37] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40289, 21, 422)
+[12:04:37] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
+[12:04:37] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
+[12:04:38] [Worker-Main-1/WARN] [co.co.to.tp.tp.SmpChunkWait/]: [floodborn] com.google.common.collect.ImmutableList.forEach pediu um chunk pronto durante a geracao; respondi vazio para nao travar
