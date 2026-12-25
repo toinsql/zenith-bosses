@@ -1,7 +1,7 @@
-Mem:            7931        7086         149          30        1007         845
+Mem:            7931        7291         233          31         716         639
 Swap:           3071         354        2717
- 10:34:08 up 20 min,  0 users,  load average: 5.13, 2.48, 1.06
-[10:34:07] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/stage.toml
-[10:34:07] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/rules.toml
-[10:34:07] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
-[10:34:08] [Server thread/INFO] [co.en.pr.co.ta.StageTagRegistry/]: [ProgressiveStages] Built dynamic stage tags: 50 stages, 0 total items
+ 10:34:23 up 21 min,  0 users,  load average: 5.85, 2.77, 1.17
+[10:34:21] [Server thread/INFO] [co.pa.an.AnalogAudio/]: Bound Voicechat Server API.
+[10:34:21] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[10:34:21] [VoiceChatServerThread/INFO] [voicechat/]: [voicechat] Voice chat server started at port 36050
+[10:34:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] DinoBriks Rum now loaded!
