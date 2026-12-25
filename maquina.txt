@@ -1,8 +1,7 @@
-Mem:            7931        6626         567          31        1052        1304
+Mem:            7931        6693         490          32        1063        1238
 Swap:           3071         442        2629
- 12:03:17 up 5 min,  0 users,  load average: 4.12, 1.85, 0.73
-[12:03:17] [Render thread/INFO] [co.to.pi.cr.ShipDefinitions/]: Loaded 27 crewed ships
-[12:03:17] [Render thread/INFO] [ne.ch.le.co.st.StatReloadListener/]: Load 47 stat definition
-[12:03:17] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
-[12:03:17] [Render thread/INFO] [Curios API/]: Loaded 21 curio slots
-[12:03:17] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
+ 12:03:31 up 5 min,  0 users,  load average: 5.01, 2.16, 0.85
+[12:03:31] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[12:03:31] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[12:03:31] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[12:03:31] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
