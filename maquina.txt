@@ -1,8 +1,8 @@
-Mem:            7931        6604         697          23        1069        1327
-Swap:           3071         853        2218
- 15:13:23 up 6 min,  0 users,  load average: 4.89, 1.99, 0.79
-java MB 5760
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.ServerFunctionLibrary.lambda$reload$2(ServerFunctionLibrary.java:89) ~[client-1.21.1-20240808.144430-srg.jar%23411!/:?] {re:classloading}
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?] {}
-	... 6 more
-[15:13:23] [Render thread/INFO] [co.te.bl.co.Blueprint/]: Advancement Modification Manager has loaded 8 modifier groups
+Mem:            7931        6725         561          28        1089        1206
+Swap:           3071         849        2222
+ 15:13:37 up 7 min,  0 users,  load average: 4.86, 2.12, 0.86
+java MB 5941
+[15:13:37] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:13:37] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:13:37] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:13:37] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
