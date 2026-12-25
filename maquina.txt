@@ -1,7 +1,7 @@
-Mem:            7930        7572         240          33         425         357
+Mem:            7930        7594         216          33         427         335
 Swap:           3071         424        2647
- 13:51:55 up 10 min,  0 users,  load average: 8.87, 4.65, 2.02
-[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 1 memoria usada 3504 MB, cena cpu 0 ms, tela 1280x720
-[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
-[13:51:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+ 13:52:10 up 10 min,  0 users,  load average: 9.05, 4.89, 2.15
+[13:52:08] [Thread-37/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
+[13:52:08] [Thread-37/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 57ms
+[13:52:08] [Thread-37/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
+[13:52:08] [Thread-37/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
