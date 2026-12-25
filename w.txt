@@ -36,3 +36,14 @@ foto c5
 espera 400
 z
 foto c6
+pausa
+espera 20
+clique .22 .695
+espera 20
+foto p2
+fecha
+espera 20
+reis 1
+espera 215
+foto p3
+espera 600
