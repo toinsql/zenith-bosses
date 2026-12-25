@@ -1,6 +1,6 @@
-Mem:            7931        7666         181          24         376         265
+Mem:            7931        7668         179          24         377         263
 Swap:           3071         219        2852
- 09:50:32 up 31 min,  0 users,  load average: 5.37, 6.47, 4.78
+ 09:50:46 up 31 min,  0 users,  load average: 5.43, 6.43, 4.80
 [09:49:27] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/fightingarts:matter_domain
 [09:49:27] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/minecraft:the_end
 [09:50:05] [Server thread/WARN] [minecraft/PersistentEntitySectionManager]: UUID of added entity already exists: Drowned['Afogado'/3761, l='ServerLevel[world]', x=-6097.50, y=41.00, z=-15012.50]
