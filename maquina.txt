@@ -1,7 +1,7 @@
-Mem:            7931        7629         153          31         450         302
+Mem:            7931        7630         151          31         450         301
 Swap:           3071         211        2860
- 09:48:05 up 29 min,  0 users,  load average: 8.36, 7.53, 4.79
-[09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
-[09:46:45] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6117, 34, -15075 vida 20 estado 
-[09:47:27] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2998ms or 59 ticks behind
-[09:47:27] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.9 s | 100% ServerPlayer.doTick | 100% SingleThreadEventExecutor.execute0 | 100% Connection.sendPacket | 100% Connection.send | 100% ServerCommonPacketListenerImpl.send | 100% Player.tick | 100% UAEvents.onPlayerTick | 100% E
+ 09:48:20 up 29 min,  0 users,  load average: 7.75, 7.43, 4.79
+[09:48:07] [Server thread/WARN] [minecraft/PersistentEntitySectionManager]: UUID of added entity already exists: Drowned['Afogado'/3366, l='ServerLevel[world]', x=-6088.50, y=42.00, z=-15010.50]
+[09:48:08] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[09:48:14] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[09:48:20] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
