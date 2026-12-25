@@ -1,7 +1,7 @@
-Mem:            7930        7131         369          52         758         799
+Mem:            7930        7219         273          52         765         711
 Swap:           3071          20        3051
- 14:31:17 up 10 min,  0 users,  load average: 4.98, 2.74, 1.19
-[14:31:16] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[14:31:16] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[14:31:17] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[14:31:17] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 14:31:32 up 10 min,  0 users,  load average: 5.84, 3.05, 1.32
+[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: end_protocol/progression.toml
+[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/stage.toml
+[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/rules.toml
+[14:31:32] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
