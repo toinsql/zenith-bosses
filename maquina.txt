@@ -1,6 +1,6 @@
-Mem:            7930        7147         648          35         442         782
+Mem:            7930        7140         656          35         442         790
 Swap:           3071         807        2264
- 14:21:30 up 39 min,  0 users,  load average: 0.24, 0.32, 1.39
+ 14:21:44 up 40 min,  0 users,  load average: 0.41, 0.36, 1.38
 [14:01:34] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [14:01:35] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
 [14:01:35] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
