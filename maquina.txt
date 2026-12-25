@@ -1,8 +1,8 @@
-Mem:            7931        7851         160          83         213          80
+Mem:            7931        7857         161          83         197          73
 Swap:              0           0           0
- 15:20:32 up 11 min,  0 users,  load average: 9.17, 6.49, 3.34
-java MB 7057
-[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
-[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:attack_damage'
-[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+ 15:20:50 up 11 min,  0 users,  load average: 8.96, 6.58, 3.42
+java MB 7090
+[15:20:45] [Worker-Main-3/ERROR] [minecraft/SignBlockEntity]: Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: Not a json array: null; Second: Not a JSON object: null; Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: N
+[15:20:45] [Worker-Main-3/ERROR] [minecraft/SignBlockEntity]: Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: Not a json array: null; Second: Not a JSON object: null; Failed to parse either. First: Failed to parse either. First: Not a string: null; Second: N
+[15:20:48] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3534ms or 70 ticks behind
+[15:20:48] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.6 s | 100% Trial.prepare | 100% Commands.performCommand | 100% FbPatio.run | 100% Commands.performPrefixedCommand | 100% FbDeluge.fall | 100% ExecuteCommand.redirect$geh000$progressivestages$checkExecution | 100% CommandQueu
