@@ -1,6 +1,6 @@
-Mem:            7931        7662         187          24         374         269
+Mem:            7931        7663         184          24         376         268
 Swap:           3071         219        2852
- 09:49:49 up 30 min,  0 users,  load average: 5.05, 6.61, 4.74
+ 09:50:03 up 30 min,  0 users,  load average: 5.19, 6.56, 4.75
 [09:49:27] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/irons_spellbooks:pocket_dimension
 [09:49:27] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/zenith:cosmos
 [09:49:27] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/fightingarts:matter_domain
