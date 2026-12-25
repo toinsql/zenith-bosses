@@ -1,35 +1,3 @@
-[m[33m[09:39:31.583] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval) 
-[m[33m[09:39:31.892] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
-java.io.FileNotFoundException: https://raw.githubusercontent.com/macuguita/macuguita-website/refs/heads/main/supporters.json
-[09:40:23] [Render thread/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource)
-[09:40:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok vivo 
-[09:40:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:30] [Worker-ResourceReload-0/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: Geckolib.CompoundException: Unable to parse animation: sit
-[09:40:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-java.lang.NoSuchMethodException: com.simibubi.create.impl.registry.SimpleRegistryImpl$SingleImpl.register(net.minecraft.world.level.block.Block,com.simibubi.create.api.behaviour.movement.MovementBehaviour)
-[09:40:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-com.google.gson.JsonParseException: Invalid rotation 40.0 found, only -45/-22.5/0/22.5/45 allowed
-com.google.gson.JsonParseException: Invalid rotation 42.5 found, only -45/-22.5/0/22.5/45 allowed
-com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registered loaders: supplementaries:extra_rotation, supplementaries:blackboard, neoforge:item_layers, amendments:waterlogged_lily, supplementaries:flower_box, amendments:hanging_pot, neoforge:fluid_container, neoforge:composite, supplementaries:rope_knot, supplementaries:jar, supplementaries:book_pile, amendments:carpet_overlay, supplementaries:faucet, supplementaries:random_rotation, amendments:cauldron, neoforge:empty, amendments:tool_hook, supplementaries:goblet, neoforge:separate_transforms, supplementaries:frame_block, neoforge:elements, amendments:wall_lantern, neoforge:obj, supplementaries:way_sign, supplementaries:rope_bunting
-[09:40:38] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:41] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:post' referenced from: heralds_luna:block/post: java.io.FileNotFoundException: minecraft:models/post.json
-[09:40:41] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:flag' referenced from: heralds_luna:block/flag_white: java.io.FileNotFoundException: minecraft:models/flag.json
-[09:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/runefused_carver' referenced from: simplymore:item/runefused_carver: java.io.FileNotFoundException: simplymore:models/item/runefused_carver.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/soul_foreseer' referenced from: simplymore:item/soul_foreseer: java.io.FileNotFoundException: simplymore:models/item/soul_foreseer.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_boots' referenced from: aces_spell_utils:item/example_armor_boots: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_boots.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'treasures_of_the_dead:item/bicorn_test' referenced from: treasures_of_the_dead:item/bicorn_test: java.io.FileNotFoundException: treasures_of_the_dead:models/item/bicorn_test.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/scarab_roller' referenced from: simplymore:item/scarab_roller: java.io.FileNotFoundException: simplymore:models/item/scarab_roller.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_helmet' referenced from: aces_spell_utils:item/example_armor_helmet: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_helmet.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/netherfused_carver' referenced from: simplymore:item/netherfused_carver: java.io.FileNotFoundException: simplymore:models/item/netherfused_carver.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/molten_flare' referenced from: simplymore:item/molten_flare: java.io.FileNotFoundException: simplymore:models/item/molten_flare.json
 [09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_chestplate' referenced from: aces_spell_utils:item/example_armor_chestplate: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_chestplate.json
 [09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_leggings' referenced from: aces_spell_utils:item/example_armor_leggings: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_leggings.json
 [09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/mimicry' referenced from: simplymore:item/mimicry: java.io.FileNotFoundException: simplymore:models/item/mimicry.json
@@ -498,3 +466,35 @@ de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgume
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 [09:54:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [09:54:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[09:55:10] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto lift vida 341/620 em minecraft:overworld 92961, 139, -7504 | eu minecraft:overworld 92954, 141, -7562 vida 20 estado 
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e01_voltou
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena queda
+[09:55:10] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 184 ceu false fase 2 gesto ascend vida 341/694 em minecraft:overworld 92961, 139, -7504 | eu minecraft:overworld 92954, 141, -7562 vida 20 estado 
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:55:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 98
+[09:55:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 96 ticks
+[09:55:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e02_queda
+[09:55:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 125
+[09:55:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 25 ticks
+[09:55:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e03_queda
+[09:55:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[09:55:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 67 ticks
+[09:55:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:55:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
+[09:55:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[09:55:21] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 2 gesto stagger2 vida 618/694 em minecraft:overworld 92961, 139, -7506 | eu minecraft:overworld 92954, 141, -7561 vida 20 estado 
+[09:55:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e04_diluvio
+[09:55:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
+[09:55:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
+[09:55:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:55:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 100
+[09:55:25] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 138 ceu false fase 2 gesto leave vida 486/694 em minecraft:overworld 92961, 139, -7506 | eu minecraft:overworld 92955, 141, -7560 vida 20 estado 
+[09:55:25] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.0 s | 100% Trial.prepare | 100% FbDeluge.drop | 100% FbDeluge.fall | 100% Ismare.die | 100% TickTask.run | 100% SkyArenas.veil | 80% Level.getChunk | 78% LevelReader.getChunk | 76% SkyArenas.set | 76% ServerChunkCache.getChunk | 74% ServerChunkCache$MainThreadExecutor.managedBlock | 70% Level.setBlock | 64% LevelChunk.setBlockState | 58% SubLevelPhysicsSystem.handleBlockChange | 58% LevelChunk.wrapOperation$ibl000$sable$setBlockState | 58% SableCommonEvents.handleBlockChange | 58% RapierPhysicsPipeline.handleBlockChange | 50% VoxelNeighborhoodState.getState | 50% LevelAccelerator.getBlockState | 49% LevelAccelerator.getChunk | 49% LevelAccelerator.grabChunkFast | 29% Level.getBlockState | 13% SkyArenas.blob | 3% Level.handler$dcb000$lithium$updateHopperOnUpdateSuppression | 3% HopperHelper.updateHopperOnUpdateSup
+[09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 98 ticks
+[09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e05_rasgo
+[09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
