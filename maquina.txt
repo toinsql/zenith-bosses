@@ -1,7 +1,7 @@
-Mem:            7930        5184         211          51        2888        2746
+Mem:            7930        5664         135          51        2480        2266
 Swap:           3071           0        3071
- 11:55:55 up 6 min,  0 users,  load average: 3.40, 1.67, 0.69
-[11:55:54] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple linked cleanly with Aquaculture 2.
-[11:55:54] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple initialized! Tide2=true, Auto-Reel + 8 Challenges + 1:1 Physical Fish active.
-[11:55:54] [Render thread/INFO] [Moonlight/]: Initialized color sets in 199ms
-[11:55:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 11:56:09 up 6 min,  0 users,  load average: 3.50, 1.74, 0.72
+[11:56:08] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword TEST.png, ignoring
+[11:56:08] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword BASE.png, ignoring
+[11:56:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[11:56:09] [Worker-ResourceReload-0/INFO] [co.co.to.tp.tp.FbAtlas/]: Folha dos blocos: 3027 peles de bicho ficam, 2673 saem (96 milhoes de pontos)
