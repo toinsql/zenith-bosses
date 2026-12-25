@@ -1,7 +1,7 @@
-Mem:            7931        6655         368          25        1302        1276
-Swap:           3071         988        2083
- 15:07:45 up 7 min,  0 users,  load average: 4.02, 1.79, 0.70
-[15:07:35] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack supplementaries:generated_pack in 42.70 ms
-[15:07:35] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/supplementaries-generated_pack in 1.473 ms
-[15:07:35] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 199.8 ms 
-[15:07:36] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+Mem:            7931        5890        1006          26        1343        2041
+Swap:           3071        1508        1563
+ 15:08:01 up 8 min,  0 users,  load average: 4.12, 1.93, 0.76
+[15:08:00] [Worker-ResourceReload-0/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:baby_pheonix, que nao existe
+[15:08:00] [Worker-ResourceReload-0/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:pheonix, que nao existe
+[15:08:00] [Worker-ResourceReload-0/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:wind_pheonix, que nao existe
+[15:08:00] [Worker-ResourceReload-0/INFO] [ResourceLocation-DFU-Hybrid/]: Datafixing hybrid-aquatic:fishing_net to hapi:creature_net
