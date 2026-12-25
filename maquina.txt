@@ -1,7 +1,7 @@
-Mem:            7931        7281         165          35         801         650
-Swap:           3071        1130        1941
- 12:05:30 up 7 min,  0 users,  load average: 9.30, 4.52, 1.86
-[12:05:24] [Thread-38/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2573ms
-[12:05:24] [Thread-38/INFO] [EMI/]: [EMI] Baking search
+Mem:            7931        7275         171          35         800         656
+Swap:           3071        1176        1895
+ 12:05:45 up 7 min,  0 users,  load average: 9.80, 4.87, 2.01
 [12:05:24] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3342ms or 66 ticks behind
 [12:05:26] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2774ms
+[12:05:38] [Thread-38/INFO] [EMI/]: [EMI] Finishing up
+[12:05:38] [Thread-38/INFO] [EMI/]: [EMI] Reloaded EMI in 32017ms
