@@ -1,8 +1,8 @@
-Mem:            7931        5933         131          82        2245        1998
+Mem:            7931        6093         138          82        2076        1838
 Swap:              0           0           0
- 15:13:13 up 3 min,  0 users,  load average: 3.65, 1.71, 0.68
-java MB 4792
-[15:13:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:13:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:13:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:13:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 15:13:27 up 3 min,  0 users,  load average: 3.81, 1.84, 0.74
+java MB 4957
+[15:13:27] [Worker-ResourceReload-0/INFO] [sn.ja.Jade/]: Start loading plugin from dev.mgcode.sablejade.SableJadePlugin
+[15:13:27] [Worker-ResourceReload-0/INFO] [sn.ja.Jade/]: Start loading plugin from org.violetmoon.quark.integration.jade.QuarkJadePlugin
+[15:13:27] [Worker-ResourceReload-0/INFO] [sn.ja.Jade/]: Start loading plugin from net.mehvahdjukaar.supplementaries.integration.JadeCompat
+[15:13:27] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: JARs internos: 398 copias em memoria, 712 indices, 177 MB repetidos soltos
