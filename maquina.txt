@@ -1,8 +1,8 @@
-Mem:            7931        3913         148          51        4234        4018
+Mem:            7931        4148         220          51        3927        3782
 Swap:           3071           0        3071
- 16:04:27 up 2 min,  0 users,  load average: 2.61, 1.08, 0.42
-java MB 2762
-[16:04:26] [Render thread/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target com/mojang/blaze3d/platform/NativeImage with [customskinloader:interface-patch/native-image.interface]
-[16:04:26] [Render thread/INFO] [Iris/]: Debug functionality is disabled.
-[16:04:26] [Render thread/INFO] [Iris/]: OpenGL 4.5 detected, enabling DSA.
-[16:04:27] [Render thread/INFO] [Iris/]: Shaders are disabled because no valid shaderpack is selected
+ 16:04:42 up 3 min,  0 users,  load average: 2.84, 1.21, 0.47
+java MB 3003
+[16:04:41] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
+[16:04:41] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
+[16:04:42] [modloading-worker-0/INFO] [CodecUI/]: Codec construction mixins inactive (Codec, MapCodec, RecordCodecBuilder) - expected on NeoForge; using reflective schema inference (numeric ranges recovered, optional-field defaults not).
+[16:04:42] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:common
