@@ -1,8 +1,7 @@
-Mem:            7931        7565         202          35         472         365
-Swap:           3071         936        2135
- 15:48:46 up 13 min,  0 users,  load average: 3.13, 3.46, 2.38
-java MB 6867
-[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
-[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
-[15:46:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c5
-[15:46:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 330
+Mem:            7931         785        6966          32         485        7146
+Swap:           3071         112        2959
+ 15:49:01 up 14 min,  0 users,  load average: 2.86, 3.39, 2.37
+[15:48:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:48:57] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[15:48:57] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[15:48:57] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
