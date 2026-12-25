@@ -1,7 +1,7 @@
-Mem:            7931        7516         181          30         534         414
+Mem:            7931        7533         262          30         436         398
 Swap:           3071         211        2860
- 09:45:35 up 26 min,  0 users,  load average: 8.78, 6.95, 4.13
-[09:44:55] [Render thread/INFO] [ModernFix/]: Cleared 0 unneeded book NBT tags
+ 09:45:50 up 26 min,  0 users,  load average: 8.45, 6.97, 4.18
 [09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
 [09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
 [09:44:55] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7261 advancements
+[09:45:49] [Worker-Main-2/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 140 private templates from smp-structures/outer_ilha_02.nbt
