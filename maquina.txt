@@ -1,7 +1,7 @@
-Mem:            7931        7250         181          34         816         681
-Swap:           3071         616        2455
- 12:04:31 up 6 min,  0 users,  load average: 6.96, 3.15, 1.27
-[12:04:30] [Thread-38/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_rechiseled in 0ms
-[12:04:30] [Thread-38/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
-[12:04:30] [Thread-38/INFO] [extra_mod_integrations_core/]: Creating new exmi/enable_config.json config.
-[12:04:30] [Thread-38/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
+Mem:            7931        7272         167          34         807         659
+Swap:           3071         735        2336
+ 12:04:46 up 6 min,  0 users,  load average: 7.86, 3.54, 1.42
+[12:04:42] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 1340 microseconds a call on average, over four times its budget of 50
+[12:04:42] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 257 microseconds a call on average, over four times its budget of 50
+[12:04:45] [Thread-38/INFO] [EMI/]: [EMI] Baked 67637 recipes in 3387ms
+[12:04:45] [Thread-38/INFO] [EMI/]: [EMI] Baking search
