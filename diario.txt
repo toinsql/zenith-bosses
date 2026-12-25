@@ -148,3 +148,11 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [14:29:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 [14:29:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 [14:29:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[14:29:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[14:29:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[14:29:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[14:29:55] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: sablefunnyimpact:lang/en_us.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Expected name at line 5 column 2 path $.sabledramaticimpact.configuration.section.sabledramaticimpact.common.toml.title)
+[14:29:55] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: better_lib:lang/en_us.json (java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonObject.entrySet()" because "jsonobject" is null)
+[14:29:55] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: mowziesmobs:lang/pt_br.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 239 column 5 path $.config.mowziesmobs.allowed_block_tags)
+java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
+[14:30:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224

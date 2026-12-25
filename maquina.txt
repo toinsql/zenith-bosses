@@ -1,7 +1,7 @@
-Mem:            7930        6320         158          51        1794        1610
+Mem:            7930        7042         165          51        1058         887
 Swap:           3071           0        3071
- 14:29:51 up 9 min,  0 users,  load average: 4.05, 2.00, 0.83
-[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:plum_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
-[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:starfruit_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
-[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:walnut_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
-[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:cinnamon_leaves had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
+ 14:30:05 up 9 min,  0 users,  load average: 3.44, 1.97, 0.84
+[14:30:05] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
+[14:30:05] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
+[14:30:05] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
+[14:30:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
