@@ -52,3 +52,8 @@
 [m[33m[09:09:22.730] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
 java.io.FileNotFoundException: https://raw.githubusercontent.com/macuguita/macuguita-website/refs/heads/main/supporters.json
 [09:10:28] [Render thread/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource)
+[09:10:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok vivo 
+[09:10:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[09:10:37] [Worker-ResourceReload-0/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: Geckolib.CompoundException: Unable to parse animation: sit
+java.lang.NoSuchMethodException: com.simibubi.create.impl.registry.SimpleRegistryImpl$SingleImpl.register(net.minecraft.world.level.block.Block,com.simibubi.create.api.behaviour.movement.MovementBehaviour)
+[09:10:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
