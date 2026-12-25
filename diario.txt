@@ -1,27 +1,3 @@
-[m[33m[09:09:15.232] [main/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource) 
-[m[33m[09:09:15.237] [main/WARN] [mixin/]: Error loading class: net/diebuddies/physics/PhysicsMod (java.lang.ClassNotFoundException: net.diebuddies.physics.PhysicsMod) 
-[m[33m[09:09:15.240] [main/WARN] [mixin/]: Error loading class: net/diebuddies/opengl/TextureHelper (java.lang.ClassNotFoundException: net.diebuddies.opengl.TextureHelper) 
-[m[33m[09:09:16.202] [main/WARN] [mixin/]: Error loading class: com/portingdeadmods/cable_facades/events/GameClientEvents$2 (java.lang.ClassNotFoundException: com.portingdeadmods.cable_facades.events.GameClientEvents$2) 
-[m[33m[09:09:16.204] [main/WARN] [mixin/]: Error loading class: com/direwolf20/justdirethings/client/renderers/OurRenderTypes (java.lang.ClassNotFoundException: com.direwolf20.justdirethings.client.renderers.OurRenderTypes) 
-[m[33m[09:09:16.206] [main/WARN] [mixin/]: Error loading class: mekanism/client/render/entity/RenderFlame (java.lang.ClassNotFoundException: mekanism.client.render.entity.RenderFlame) 
-[m[33m[09:09:16.208] [main/WARN] [mixin/]: Error loading class: mekanism/client/render/armor/MekaSuitArmor (java.lang.ClassNotFoundException: mekanism.client.render.armor.MekaSuitArmor) 
-[m[33m[09:09:16.211] [main/WARN] [mixin/]: Error loading class: mekanism/client/render/lib/effect/BillboardingEffectRenderer (java.lang.ClassNotFoundException: mekanism.client.render.lib.effect.BillboardingEffectRenderer) 
-[m[33m[09:09:16.217] [main/WARN] [mixin/]: Error loading class: blusunrize/immersiveengineering/client/utils/IEGLShaders (java.lang.ClassNotFoundException: blusunrize.immersiveengineering.client.utils.IEGLShaders) 
-[m[33m[09:09:17.015] [main/WARN] [mixin/]: Error loading class: dev/tr7zw/notenoughanimations/logic/PlayerTransformer (java.lang.ClassNotFoundException: dev.tr7zw.notenoughanimations.logic.PlayerTransformer) 
-[m[33m[09:09:17.019] [main/WARN] [mixin/]: Error loading class: strm/touchnmotion/TouchNMotionHook$Drawn (java.lang.ClassNotFoundException: strm.touchnmotion.TouchNMotionHook$Drawn) 
-[m[33m[09:09:17.023] [main/WARN] [mixin/]: Error loading class: strm/touchnmotion/TouchNMotionHook (java.lang.ClassNotFoundException: strm.touchnmotion.TouchNMotionHook) 
-[m[33m[09:09:17.027] [main/WARN] [mixin/]: Error loading class: com/blackgear/vanillabackport/common/level/items/spear/SpearAnimations (java.lang.ClassNotFoundException: com.blackgear.vanillabackport.common.level.items.spear.SpearAnimations) 
-[m[33m[09:09:17.030] [main/WARN] [mixin/]: Error loading class: org/tastytrash/spatialGUI/util/CameraUtil (java.lang.ClassNotFoundException: org.tastytrash.spatialGUI.util.CameraUtil) 
-[m[33m[09:09:17.032] [main/WARN] [mixin/]: Error loading class: org/tastytrash/spatialGUI/util/RenderUtil (java.lang.ClassNotFoundException: org.tastytrash.spatialGUI.util.RenderUtil) 
-[m[33m[09:09:17.035] [main/WARN] [mixin/]: Error loading class: org/tastytrash/spatialGUI/render/InventoryRenderer (java.lang.ClassNotFoundException: org.tastytrash.spatialGUI.render.InventoryRenderer) 
-[m[33m[09:09:17.038] [main/WARN] [mixin/]: Error loading class: org/tastytrash/spatialGUI/render/WorldScreenRenderer (java.lang.ClassNotFoundException: org.tastytrash.spatialGUI.render.WorldScreenRenderer) 
-[m[33m[09:09:17.129] [main/WARN] [mixin/]: Error loading class: xfacthd/framedblocks/common/blockentity/doubled/slab/FramedAdjustableDoubleBlockEntity (java.lang.ClassNotFoundException: xfacthd.framedblocks.common.blockentity.doubled.slab.FramedAdjustableDoubleBlockEntity) 
-[m[33m[09:09:17.896] [main/WARN] [mixin/]: Error loading class: traben/entity_model_features/models/animation/EMFAnimationEntityContext (java.lang.ClassNotFoundException: traben.entity_model_features.models.animation.EMFAnimationEntityContext) 
-[m[33m[09:09:17.921] [main/WARN] [mixin/]: Error loading class: mezz/jei/library/load/PluginCaller (java.lang.ClassNotFoundException: mezz.jei.library.load.PluginCaller) 
-[m[33m[09:09:18.497] [main/WARN] [mixin/]: Error loading class: io/github/mortuusars/exposure/client/camera/CameraClient (java.lang.ClassNotFoundException: io.github.mortuusars.exposure.client.camera.CameraClient) 
-[m[33m[09:09:18.501] [main/WARN] [mixin/]: Error loading class: fuzs/swordblockingmechanics/handler/SwordBlockingHandler (java.lang.ClassNotFoundException: fuzs.swordblockingmechanics.handler.SwordBlockingHandler) 
-[m[33m[09:09:18.505] [main/WARN] [mixin/]: Error loading class: fuzs/swordblockingmechanics/client/handler/FirstPersonRenderingHandler (java.lang.ClassNotFoundException: fuzs.swordblockingmechanics.client.handler.FirstPersonRenderingHandler) 
-[m[33m[09:09:19.037] [main/WARN] [mixin/]: Error loading class: com/evandev/fieldguide/client/gui/util/EntryRenderHelper (java.lang.ClassNotFoundException: com.evandev.fieldguide.client.gui.util.EntryRenderHelper) 
 [m[33m[09:09:19.040] [main/WARN] [mixin/]: Error loading class: com/evandev/fieldguide/client/gui/screens/FieldGuideEntryScreen (java.lang.ClassNotFoundException: com.evandev.fieldguide.client.gui.screens.FieldGuideEntryScreen) 
 [m[33m[09:09:19.042] [main/WARN] [mixin/]: Error loading class: com/evandev/fieldguide/client/gui/util/IconCacheManager (java.lang.ClassNotFoundException: com.evandev.fieldguide.client.gui.util.IconCacheManager) 
 [m[33m[09:09:19.240] [main/WARN] [mixin/]: Error loading class: net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackItem (java.lang.ClassNotFoundException: net.p3pp3rf1y.sophisticatedbackpacks.backpack.BackpackItem) 
@@ -493,3 +469,32 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:21:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio true deusas 0 lutaram 1 no fim 1 cena 0 ceu true sem ela | eu minecraft:overworld -39983, 49, 203 vida 20 estado 
 [09:21:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto i06_reis
 [09:21:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
+[09:21:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto i07_depois
+[09:21:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:21:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (-39982.7904990995, 36.977324142045084, 203.21977121084248) olhando -195.24042 -26.792501 bioma tpirateswg:mar_salmoura hora 9704 fps 2
+[09:21:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
+[09:21:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste levantar
+[09:21:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
+[09:21:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[09:21:31] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio true deusas 0 lutaram 1 no fim 1 cena 0 ceu false sem ela | eu minecraft:overworld -39983, 36, 203 vida 20 estado 
+[09:21:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 46 ticks
+[09:21:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 24
+[09:21:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 22 ticks
+[09:21:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto j01_grupo
+[09:21:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 70
+[09:21:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 44 ticks
+[09:21:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto j02_pessoa
+[09:21:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 110
+[09:21:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 38 ticks
+[09:21:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto j03_pessoa
+[09:21:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato corpo
+[09:21:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[09:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect clear Dev
+[09:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste cair
+[09:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[09:21:42] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 141 ceu false fase 1 gesto spawn vida 620/620 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[09:21:44] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 101 ceu false fase 1 gesto spawn vida 620/620 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -40000, 64, 170 vida 5 estado 
+[09:21:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:21:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto k01_caido
+[09:21:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1300
