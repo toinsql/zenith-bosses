@@ -1,7 +1,7 @@
-Mem:            7931        7257         176          36         813         674
-Swap:           3071        1535        1536
- 12:08:41 up 10 min,  0 users,  load average: 6.09, 5.71, 2.87
-[12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
-[12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
-[12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
-[12:08:41] [Server thread/INFO] [minecraft/MinecraftServer]: O silêncio acabou. O mar ficou.
+Mem:            7931        7237         199          36         811         694
+Swap:           3071        1541        1530
+ 12:08:58 up 11 min,  0 users,  load average: 6.66, 5.86, 2.97
+[12:08:55] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
+[12:08:55] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
+[12:08:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a3_rei
+[12:08:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 140

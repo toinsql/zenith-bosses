@@ -257,3 +257,12 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
 [12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
 [12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[12:08:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 350 ticks
+[12:08:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[12:08:48] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.8 s | 97% IntegratedServer.tickServer | 95% LivingEntity.tick | 95% ServerPlayer.doTick | 95% ServerChunkCache.getChunk | 95% Entity.getBlockStateOn | 95% LevelReader.getChunk | 95% LivingEntity.travel | 95% Player.travel | 95% Level.getChunk | 95% ServerConnectionListener.tick | 95% Level.getBlockState | 95% ServerPlayer.travel | 95% ServerGamePacketListenerImpl.tick | 95% Player.tick | 95% LivingEntity.aiStep | 95% ServerChunkCache$MainThreadExecutor.managedBlock | 95% Connection.tick | 95% LivingEntity.redirect$gde000$crittersandcompanions$redirectIsInWater | 95% Player.aiStep | 4% ServerChunkCache$MainThreadExecutor.pollTask | 2% LevelChunk.postProcessGeneration | 2% LevelChunk.tpirateswg$closed | 2% PalettedContainer.get | 2% ChunkTracker.checkNeighborsAfterUpdate | 2% PalettedContainer.write | 2% DistanceMa
+[12:08:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a1_nova_era
+[12:08:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[12:08:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a2_nova_era
+[12:08:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
+[12:08:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a3_rei
+[12:08:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 140
