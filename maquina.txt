@@ -1,7 +1,7 @@
-Mem:            7930        3570         186          48        4535        4360
+Mem:            7930        3778         155          51        4360        4151
 Swap:           3071           0        3071
- 13:47:18 up 5 min,  0 users,  load average: 2.67, 1.08, 0.43
-[13:47:16] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getTemperature in lithium.mixins.json:world.temperature_cache.BiomeMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.perf.remove_biome_temperature_cache.BiomeMixin. Skipping method.
-[13:47:17] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for setChanged in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityMixin. Skipping method.
-[13:47:17] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getUpdatePacket in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityUpdateMixin. Skipping method.
-[13:47:17] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getUpdateTag in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityUpdateMixin. Skipping method.
+ 13:47:32 up 5 min,  0 users,  load average: 2.82, 1.19, 0.47
+[13:47:31] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
+[13:47:31] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
+[13:47:32] [modloading-worker-0/WARN] [mixin/]: Method overwrite conflict for getChildren in accessories-common.mixins.json:client.ModelPartAccessor from mod accessories, previously written by io.github.kosmx.bendylib.mixin.IModelPartMixin. Skipping method.
+[13:47:32] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for sealife:client
