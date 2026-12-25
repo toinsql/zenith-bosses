@@ -351,3 +351,33 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 12 ticks
 [09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e03_queda
 [09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 150
+[09:19:25] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 36 ticks
+[09:19:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e04_queda
+[09:19:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[09:19:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 33 ticks
+[09:19:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:19:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[09:19:29] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 2 gesto stare vida 694/694 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -39999, 64, 169 vida 20 estado 
+[09:19:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
+[09:19:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 4
+[09:19:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e05_diluvio
+[09:19:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zgesto fury
+[09:19:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 80
+[09:19:30] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 2 gesto fury vida 694/694 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -39999, 64, 169 vida 20 estado 
+[09:19:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
+[09:19:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 4
+[09:19:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e06_abismo
+[09:19:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:19:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
+[09:19:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
+[09:19:35] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 2 gesto fury vida 694/694 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[09:19:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 8 ticks
+[09:19:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 40
+[09:19:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 38 ticks
+[09:19:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f01_rasgo
+[09:19:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 100
+[09:19:40] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 138 ceu false fase 2 gesto leave vida 249/694 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[09:19:40] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 4.7 s | 100% Trial.prepare | 100% FbDeluge.drop | 100% FbDeluge.fall | 100% TickTask.run | 100% SkyArenas.veil | 100% Ismare.die | 84% ServerChunkCache.getChunk | 84% LevelReader.getChunk | 84% Level.getChunk | 83% ServerChunkCache$MainThreadExecutor.managedBlock | 75% SkyArenas.set | 66% Level.setBlock | 64% LevelChunk.setBlockState | 58% LevelChunk.wrapOperation$ibl000$sable$setBlockState | 58% SableCommonEvents.handleBlockChange | 55% SubLevelPhysicsSystem.handleBlockChange | 55% RapierPhysicsPipeline.handleBlockChange | 53% VoxelNeighborhoodState.getState | 53% LevelAccelerator.getBlockState | 53% LevelAccelerator.getChunk | 53% LevelAccelerator.grabChunkFast | 34% Level.getBlockState | 17% SkyArenas.blob | 2% LevelChunk.handler$lgg000$create_submarine$createsubmarine$onSetBlockState | 2% PalettedContainer.get 
+[09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 58 ticks
+[09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f02_rasgo
+[09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda

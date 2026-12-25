@@ -1,7 +1,7 @@
-Mem:            7931        7605         175          33         457         326
-Swap:           3071         626        2445
- 09:19:25 up 12 min,  0 users,  load average: 7.76, 6.46, 3.65
-[09:19:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 112
-[09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 12 ticks
-[09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e03_queda
-[09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 150
+Mem:            7931        7602         169          33         466         329
+Swap:           3071         679        2392
+ 09:19:47 up 12 min,  0 users,  load average: 7.64, 6.53, 3.73
+[09:19:40] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 4.7 s | 100% Trial.prepare | 100% FbDeluge.drop | 100% FbDeluge.fall | 100% TickTask.run | 100% SkyArenas.veil | 100% Ismare.die | 84% ServerChunkCache.getChunk | 84% LevelReader.getChunk | 84% Level.getChunk | 83% ServerChunk
+[09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 58 ticks
+[09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f02_rasgo
+[09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda
