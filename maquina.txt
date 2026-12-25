@@ -1,8 +1,8 @@
-Mem:            7775        5886         176          51        2047        1888
+Mem:            7775        6218         227          51        1658        1556
 Swap:           3071           0        3071
- 15:30:39 up 4 min,  0 users,  load average: 3.07, 1.46, 0.59
-java MB 4780
-[15:30:38] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
-[15:30:38] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
-[15:30:39] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Unused frames in sprite cataclysm_spellbooks:item/abyssal_upgrade_orb: [4]
-[15:30:39] [Worker-ResourceReload-0/WARN] [minecraft/SpriteLoader]: Texture create_abyss:block/geothermal/geothermal_deepslate with size 35x44 limits mip level from 2 to 0
+ 15:30:55 up 4 min,  0 users,  load average: 3.05, 1.53, 0.63
+java MB 5082
+[15:30:55] [Worker-ResourceReload-0/INFO] [voicechat/]: [voicechat] Successfully initialized LAME
+[15:30:55] [Worker-ResourceReload-0/INFO] [voicechat/]: [voicechat] Using Cloth Config GUI
+[15:30:55] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Reloading reverb parameters
+[15:30:55] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Using Cloth Config GUI

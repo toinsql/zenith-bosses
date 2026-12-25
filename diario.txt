@@ -109,3 +109,10 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [15:30:34] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_28' referenced from: minecraft:compass_28: java.io.FileNotFoundException: minecraft:models/compass_28.json
 [15:30:34] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_26' referenced from: minecraft:compass_26: java.io.FileNotFoundException: minecraft:models/compass_26.json
 [15:30:34] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_29' referenced from: minecraft:compass_29: java.io.FileNotFoundException: minecraft:models/compass_29.json
+[15:30:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:30:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:30:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:30:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | FALHA op gamemode creative Dev java.lang.NullPointerException: Cannot invoke "net.minecraft.client.server.IntegratedServer.execute(java.lang.Runnable)" because "s" is null
+[15:30:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | FALHA op time set 5000 java.lang.NullPointerException: Cannot invoke "net.minecraft.client.server.IntegratedServer.execute(java.lang.Runnable)" because "s" is null
+[15:30:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | FALHA op weather clear 100000 java.lang.NullPointerException: Cannot invoke "net.minecraft.client.server.IntegratedServer.execute(java.lang.Runnable)" because "s" is null
+[15:30:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 600
