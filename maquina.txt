@@ -1,8 +1,8 @@
-Mem:            7931        4509         198          51        3588        3422
+Mem:            7931        4700         222          51        3373        3230
 Swap:           3071           0        3071
- 15:29:30 up 16 min,  0 users,  load average: 2.36, 1.04, 0.44
-java MB 3352
-[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Config file '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/chat.json' does not exist. Creating it with default values.
-[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Serializing class dev.imb11.sounds.config.ChatSoundsConfig to '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/chat.json'
-[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Config file '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/mod_utils.json' does not exist. Creating it with default values.
-[15:29:30] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Serializing class dev.imb11.sounds.config.ModConfig to '/home/runner/work/zenith-bosses/zenith-bosses/jogo/config/sounds/mod_utils.json'
+ 15:29:45 up 16 min,  0 users,  load average: 2.28, 1.08, 0.46
+java MB 3560
+[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:quark_boat#main
+[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:foxhound#main
+[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:shiba_armor#main
+[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:backpack#main
