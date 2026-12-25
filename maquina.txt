@@ -1,7 +1,7 @@
-Mem:            7931        6397         378          35        1468        1533
-Swap:           3071         103        2968
- 10:15:42 up 19 min,  0 users,  load average: 4.61, 4.96, 3.35
-[10:15:39] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 75.17 ms
-[10:15:39] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 5.006 ms
-[10:15:39] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 225.1 ms 
-[10:15:41] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
+Mem:            7931        6855         202          36        1186        1076
+Swap:           3071         102        2969
+ 10:15:56 up 19 min,  0 users,  load average: 4.35, 4.89, 3.35
+[10:15:56] [Render thread/INFO] [co.co.to.tp.tp.FbUnused/]: Pecas desativadas: 6 itens, 6 receitas
+[10:15:56] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: twilightforest:in_twilight_forest
+[10:15:56] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:block] are present in data pack: cataclysm:needs_black_steel_tool, cataclysm:needs_monstrosity_tool
+[10:15:56] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: alexscaves:cave_paintings
