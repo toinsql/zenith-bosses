@@ -1,8 +1,8 @@
-Mem:            7931        7222         260          33         763         709
+Mem:            7931        7235         240          33         770         696
 Swap:           3071         895        2176
- 15:16:06 up 9 min,  0 users,  load average: 8.85, 4.79, 2.04
-java MB 6562
-[15:16:05] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[15:16:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=64, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:6(36): warning: `flw_vertexPos' used uninitialized'
-[15:16:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=65, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:9(59): warning: `flw_vertexNormal' used uninitialized'
-[15:16:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=66, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:11(53): warning: `flw_vertexLight' used uninitialized'
+ 15:16:20 up 9 min,  0 users,  load average: 9.56, 5.14, 2.20
+java MB 6575
+[15:16:07] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=67, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:3(42): warning: `flw_vertexPos' used uninitialized'
+[15:16:07] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=68, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:4(40): warning: `flw_vertexNormal' used uninitialized'
+[15:16:07] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=69, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:8(47): warning: `flw_vertexLight' used uninitialized'
+[15:16:07] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.BufferBuilder does not support optimized vertex writing code paths, which may cause reduced rendering performance
