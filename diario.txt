@@ -279,3 +279,20 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [10:20:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 43 ticks
 [10:20:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g05_nome
 [10:20:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 380
+[10:20:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 33 ticks
+[10:20:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g06_nome
+[10:20:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[10:20:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 7 ticks
+[10:20:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[10:20:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
+[10:20:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[10:20:29] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto lift vida 341/620 em minecraft:overworld 92961, 139, -7504 | eu minecraft:overworld 92961, 139, -7522 vida 20 estado 
+[10:20:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g07_luta
+[10:20:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
+[10:20:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena queda
+[10:20:30] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 184 ceu false fase 2 gesto ascend vida 341/694 em minecraft:overworld 92961, 139, -7504 | eu minecraft:overworld 92961, 139, -7521 vida 20 estado 
+[10:20:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 3 ticks
+[10:20:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 105
+[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 103 ticks
+[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g08_queda
+[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 

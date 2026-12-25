@@ -1,7 +1,7 @@
-Mem:            7931        7603         226          27         398         328
+Mem:            7931        7637         177          27         414         294
 Swap:           3071         202        2869
- 10:20:24 up 24 min,  0 users,  load average: 8.35, 7.03, 4.65
-[10:20:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 345
-[10:20:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 43 ticks
-[10:20:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g05_nome
-[10:20:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 380
+ 10:20:44 up 24 min,  0 users,  load average: 9.02, 7.27, 4.79
+[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 103 ticks
+[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g08_queda
+[10:20:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[10:20:42] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Vindicator['Iron bolt Vindicador'/2064, l='ServerLevel[world]', x=92960.64, y=139.00, z=-7504.36] died: Iron bolt Vindicador foi levado pelo dilúvio
