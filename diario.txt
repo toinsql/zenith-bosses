@@ -232,3 +232,22 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [10:17:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok junto 
 [10:17:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
 [10:17:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
+[10:18:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:18:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok casco 
+[10:18:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok conves 9
+[10:18:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok junto 
+[10:18:09] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | conves em 639 75 0
+[10:18:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[10:18:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[10:18:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok casco 
+[10:18:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (639.5, 75.62316131591797, 0.49997708201408386) olhando 0.0 0.0 bioma biomeswevegone:rainbow_beach hora 4617 fps 1
+[10:18:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
+[10:18:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok olha 0 60
+[10:18:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[10:18:17] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | casco em 639.5 66.6 0.5 seco 0 relatorio Água • massa 8.50 • carga extra 0.00 • calado 0.57 • borda 0.43 • reserva 6.56/GM 0.98 • banda -0.0° • trim -0.0° • arrasto 0.0 • Eleve a borda ou alivie a carga/Porão 0.00 • aberturas 0
+[10:18:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a01_navio
+[10:18:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok olha 90 20
+[10:18:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a02_navio
+[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
+[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 500

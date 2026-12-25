@@ -1,7 +1,7 @@
-Mem:            7931        7415         235          33         588         516
+Mem:            7931        7460         183          33         595         471
 Swap:           3071         180        2891
- 10:18:06 up 21 min,  0 users,  load average: 9.09, 6.35, 4.07
-[10:18:01] [Thread-42/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
-[10:18:02] [Thread-42/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 79ms
-[10:18:02] [Thread-42/INFO] [EMI/]: [EMI] Loading plugin from emi
-[10:18:03] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+ 10:18:23 up 22 min,  0 users,  load average: 8.84, 6.46, 4.16
+[10:18:18] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2077ms or 41 ticks behind
+[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a02_navio
+[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
+[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 500
