@@ -1,8 +1,8 @@
-Mem:            7931        5278         242          51        2762        2653
+Mem:            7931        6061         139          51        2075        1869
 Swap:           3071           0        3071
- 15:12:23 up 5 min,  0 users,  load average: 2.40, 1.09, 0.45
-java MB 4162
-[15:12:21] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity upgrade_aquatic:lionfish is using legacy invisible texture, please update it to use the new system!
-[15:12:22] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
-[15:12:22] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
-[15:12:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 15:12:37 up 6 min,  0 users,  load average: 2.90, 1.27, 0.51
+java MB 4966
+[15:12:37] [Render thread/INFO] [quark-zeta/]: Common setup: Performing initial refresh of quark's config on thread 'Render thread'
+[15:12:37] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [corpse] Found status: UP_TO_DATE Current: 1.21.1-1.1.22 Target: null
+[15:12:37] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [searchables] Starting version check at https://updates.blamejared.com/get?n=searchables&gv=1.21.1&ml=neoforge
+[15:12:37] [Render thread/INFO] [quark-zeta/]: quark's config is now ready to accept filewatcher changes
