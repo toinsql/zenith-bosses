@@ -1,7 +1,7 @@
-Mem:            7931        7471         238          30         522         460
+Mem:            7931        7505         203          30         523         426
 Swap:           3071         211        2860
- 09:44:20 up 25 min,  0 users,  load average: 8.11, 6.36, 3.72
-[09:44:19] [Netty Local Client IO #3/INFO] [de.ry.sa.Sable/]: Client UDP channel active
-[09:44:19] [Render thread/INFO] [co.si.cr.Create/]: Created 1072 recipes which will be injected into the game
-[09:44:19] [Render thread/INFO] [co.si.cr.Create/]: Created 3 tags which will be injected into the game
-[09:44:20] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
+ 09:44:35 up 25 min,  0 users,  load average: 7.75, 6.36, 3.76
+[09:44:33] [Thread-72/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Skipping Rechiseled Integration...
+[09:44:33] [Thread-72/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_rechiseled in 0ms
+[09:44:33] [Thread-72/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
+[09:44:33] [Thread-72/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...

@@ -313,3 +313,18 @@ com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at posit
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 103: ...on_round"}<--[HERE]
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]
+[09:44:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[09:44:25] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 6.2 s | 50% TickTask.run | 47% ServerConfigurationPacketListenerImpl.handleConfigurationFinished | 47% ServerboundFinishConfigurationPacket.handle | 32% PlayerList.getPlayerForLogin | 32% PlayerAdvancements.load | 32% ServerPlayer.<init> | 32% PlayerList.getPlayerAdvancements | 32% PlayerAdvancements.<init> | 30% Decoder$2.decode | 30% DataFixTypes$1.decode | 30% DataResult$Success.flatMap | 30% Codec$2.decode | 30% UnboundedMapCodec.decode | 30% Decoder.parse | 30% BaseMapCodec.decode | 30% Decoder.decode | 26% Object2ObjectMap.putIfAbsent | 22% ServerChunkCache.pollTask | 22% ChunkSerializer.read | 22% ServerChunkCache$MainThreadExecutor.pollTask | 22% ServerChunkCache$MainThreadExecutor.doRunTask | 16% StructureStart.loadStaticStart | 16% StructureTemplateManager.readStructure | 16% PoolElementStructurePiece.<in
+java.util.concurrent.CompletionException: java.lang.UnsupportedOperationException
+Caused by: java.lang.UnsupportedOperationException
+java.util.concurrent.CompletionException: java.lang.UnsupportedOperationException
+Caused by: java.lang.UnsupportedOperationException
+de.maxhenkel.voicechat.voice.client.MicrophoneException: Failed to open microphone
+de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
+Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
+[09:44:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | tela net.minecraft.client.gui.screens.ReceivingLevelScreen@103a7204 
+[09:44:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tela 
+[09:44:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok botao (Prosseguir|Continuar|Sei o que estou fazendo.*|Proceed|I Know What I'm Doing.*|Entendido.*)
+[09:44:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[09:44:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[09:44:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
