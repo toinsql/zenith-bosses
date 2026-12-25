@@ -1,7 +1,7 @@
-Mem:            7931        7560         204          33         473         370
-Swap:           3071         294        2777
- 09:14:51 up 7 min,  0 users,  load average: 8.66, 5.06, 2.35
-[09:14:50] [Thread-40/INFO] [EMI/]: [EMI] Constructing index
-[09:14:50] [Thread-40/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
-[09:14:50] [Thread-40/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 221ms
-[09:14:50] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from emi
+Mem:            7931        7582         178          34         478         349
+Swap:           3071         293        2778
+ 09:15:06 up 8 min,  0 users,  load average: 9.70, 5.47, 2.53
+[09:15:06] [Thread-40/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
+[09:15:06] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 35ms
+[09:15:06] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
+[09:15:06] [Thread-40/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
