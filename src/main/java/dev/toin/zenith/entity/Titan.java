@@ -716,7 +716,7 @@ public class Titan extends PartedBoss {
             l.add(p.getScoreboardName());
         }
         dev.toin.zenith.net.Caption.send(w, position(), new dev.toin.zenith.net.Caption(dev.toin.zenith.net.Caption.Kind.ERA, net.minecraft.network.chat.Component.translatable("chapter.zenith.era"), names, GOLD, 200, 0, 0));
-        w.getServer().getPlayerList().broadcastSystemMessage(net.minecraft.network.chat.Component.translatable("trial.zenith.era", names).withStyle(net.minecraft.ChatFormatting.GOLD), false);
+        w.getServer().getPlayerList().broadcastSystemMessage(net.minecraft.network.chat.Component.translatable(l.isEmpty() ? "trial.zenith.era.quiet" : "trial.zenith.era", names).withStyle(net.minecraft.ChatFormatting.GOLD), false);
         Trial.of(w.getServer()).victory(l);
         dev.toin.zenith.api.BossEvent.post(this, dev.toin.zenith.api.BossEvent.Moment.NEW_ERA);
     }

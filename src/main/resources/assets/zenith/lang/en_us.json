@@ -263,6 +263,7 @@
   "phase.zenith.4": "The Silence",
   "phase.zenith.fury": "Abyss",
   "trial.zenith.era": "The silence is over. The sea remains. They made it so: %s",
+  "trial.zenith.era.quiet": "The silence is over. The sea remains.",
   "subtitles.zenith.slash": "Blade cuts the air",
   "subtitles.zenith.charge": "Power gathers",
   "subtitles.zenith.black_hole": "Black hole roars",
