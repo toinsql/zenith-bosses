@@ -1,7 +1,7 @@
-Mem:            7931        7632         165          34         440         299
-Swap:           3071         972        2099
- 09:23:52 up 16 min,  0 users,  load average: 5.07, 6.15, 4.27
-[09:23:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
-[09:23:47] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto rain vida 620/620 em minecraft:overworld -39997, 64, 170 | eu minecraft:overworld -39998, 64, 167 vida 1 estado caido
+Mem:            7931        7606         194          34         438         325
+Swap:           3071        1003        2068
+ 09:24:08 up 17 min,  0 users,  load average: 5.03, 6.09, 4.28
 [09:23:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
 [09:23:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1400
+[09:23:55] [Server thread/INFO] [minecraft/MinecraftServer]: Dev morreu
+[09:23:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev morreu
