@@ -1,7 +1,7 @@
-Mem:            7930        7614         205          34         418         315
+Mem:            7930        7590         229          34         419         340
 Swap:           3071         492        2579
- 13:53:23 up 11 min,  0 users,  load average: 7.96, 5.61, 2.62
-	at java.base@21.0.13.1/java.lang.Thread.runWith(Thread.java:1596)
+ 13:53:38 up 11 min,  0 users,  load average: 7.45, 5.61, 2.67
 	at java.base@21.0.13.1/java.lang.Thread.run(Thread.java:1583)
 
 
+[13:53:37] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 58.8 s | 100% FbPatio.arena | 100% EventHooks.fireServerTickPost | 100% EventBus.post | 100% FbPatio.tick | 100% IntegratedServer.tickServer | 99% Level.setBlock | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChun
