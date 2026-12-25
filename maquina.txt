@@ -1,7 +1,7 @@
-Mem:            7930        7228         153          51         877         702
-Swap:           3071          84        2987
- 14:30:20 up 9 min,  0 users,  load average: 4.32, 2.23, 0.94
-[14:30:18] [Render thread/INFO] [Moonlight/]: Regenerating Dynamic SERVER_DATA Resources Provider [suppsquared:dynamic_assets], requested by strategy CACHED_FOLDER
-[14:30:18] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 195.7 ms
-[14:30:18] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 4.843 ms
-[14:30:18] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 401.0 ms 
+Mem:            7930        6931         596          52         730         999
+Swap:           3071          20        3051
+ 14:30:34 up 9 min,  0 users,  load average: 3.96, 2.23, 0.96
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.ServerFunctionLibrary.lambda$reload$2(ServerFunctionLibrary.java:89) ~[client-1.21.1-20240808.144430-srg.jar%23411!/:?] {re:classloading}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?] {}
+	... 6 more
+[14:30:34] [Render thread/INFO] [co.te.bl.co.Blueprint/]: Advancement Modification Manager has loaded 8 modifier groups
