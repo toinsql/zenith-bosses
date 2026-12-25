@@ -1,12 +1,3 @@
-[m[33m[09:39:30.604] [main/WARN] [mixin/]: Error loading class: com/berksire/furniture/core/entity/ChairEntity (java.lang.ClassNotFoundException: com.berksire.furniture.core.entity.ChairEntity) 
-[m[33m[09:39:30.604] [main/WARN] [mixin/]: Error loading class: com/berksire/furniture/core/util/GeneralUtil (java.lang.ClassNotFoundException: com.berksire.furniture.core.util.GeneralUtil) 
-[m[33m[09:39:30.605] [main/WARN] [mixin/]: Error loading class: com/berksire/furniture/core/util/GeneralUtil (java.lang.ClassNotFoundException: com.berksire.furniture.core.util.GeneralUtil) 
-[m[33m[09:39:30.606] [main/WARN] [mixin/]: Error loading class: com/berksire/furniture/core/util/GeneralUtil (java.lang.ClassNotFoundException: com.berksire.furniture.core.util.GeneralUtil) 
-[m[33m[09:39:30.814] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/components/toasts/ToastManager (java.lang.ClassNotFoundException: net.minecraft.client.gui.components.toasts.ToastManager) 
-[m[33m[09:39:30.845] [main/WARN] [mixin/]: Error loading class: noobanidus/mods/lootr/common/impl/LootrServiceRegistry (java.lang.ClassNotFoundException: noobanidus.mods.lootr.common.impl.LootrServiceRegistry) 
-[m[33m[09:39:31.003] [main/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource) 
-[m[33m[09:39:31.006] [main/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource) 
-[m[33m[09:39:31.527] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
 [m[33m[09:39:31.583] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval) 
 [m[33m[09:39:31.892] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
 java.io.FileNotFoundException: https://raw.githubusercontent.com/macuguita/macuguita-website/refs/heads/main/supporters.json
@@ -498,3 +489,12 @@ com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at posit
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]
 [09:54:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
 [09:54:52] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 4.7 s | 68% TickTask.run | 67% ServerConfigurationPacketListenerImpl.handleConfigurationFinished | 67% ServerboundFinishConfigurationPacket.handle | 46% PlayerList.getPlayerForLogin | 46% PlayerAdvancements.load | 46% ServerPlayer.<init> | 46% PlayerList.getPlayerAdvancements | 46% PlayerAdvancements.<init> | 45% Decoder$2.decode | 45% DataFixTypes$1.decode | 45% DataResult$Success.flatMap | 45% Codec$2.decode | 45% UnboundedMapCodec.decode | 45% Decoder.parse | 45% BaseMapCodec.decode | 45% Decoder.decode | 43% Object2ObjectMap.putIfAbsent | 26% Object2ObjectArrayMap.findKey | 20% PlayerList.placeNewPlayer | 16% EventBus.post | 16% Object2ObjectArrayMap.get | 13% Object2ObjectArrayMap.put | 13% EventHooks.firePlayerLoggedIn | 12% Object2ObjectArrayMap.containsKey | 8% FbJets.spot | 8% FbJets.login
+java.util.concurrent.CompletionException: java.lang.UnsupportedOperationException
+Caused by: java.lang.UnsupportedOperationException
+java.util.concurrent.CompletionException: java.lang.UnsupportedOperationException
+Caused by: java.lang.UnsupportedOperationException
+de.maxhenkel.voicechat.voice.client.MicrophoneException: Failed to open microphone
+de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
+Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
+[09:54:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[09:54:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200

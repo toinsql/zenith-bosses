@@ -1,7 +1,7 @@
-Mem:            7931        7694         166          23         362         237
-Swap:           3071         362        2709
- 09:54:53 up 35 min,  0 users,  load average: 6.03, 6.38, 5.17
-[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:redwood_chest_boat
-[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:socotra_chest_boat
-[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:willow_chest_boat
-[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:wisteria_chest_boat
+Mem:            7931        7717         166          23         338         214
+Swap:           3071         378        2693
+ 09:55:08 up 36 min,  0 users,  load average: 6.83, 6.54, 5.25
+[09:55:05] [Thread-118/INFO] [EMI/]: [EMI] Baking recipes
+[09:55:06] [Thread-118/INFO] [EMI/]: [EMI] Baked 67637 recipes in 1307ms
+[09:55:06] [Thread-118/INFO] [EMI/]: [EMI] Baking search
+[09:55:07] [Thread-122/INFO] [EMI/]: [EMI] Baked recipes after reload in 1100ms
