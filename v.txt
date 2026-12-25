@@ -93,4 +93,6 @@ foto g7
 espera 330
 op floodborn telas jogo
 espera 20
+!for j in $(find . -iname "*entityculling*.jar" | head -1); do echo CULL $j; unzip -l $j | grep -i cullable; for c in $(unzip -l $j | awk '{print $4}' | grep -i "cullable.class"); do javap -cp $j $c; done; done
+espera 20
 sai
