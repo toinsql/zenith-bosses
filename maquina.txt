@@ -1,7 +1,7 @@
-Mem:            7931        7590         192          33         456         341
-Swap:           3071         582        2489
- 09:19:07 up 12 min,  0 users,  load average: 7.62, 6.34, 3.55
-[09:19:00] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto lift vida 341/620 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -40001, 64, 176 vida 20 estado 
-[09:19:00] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[09:19:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
-[09:19:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto lift vida 341/620 em minecraft:overworld -40000, 64, 190 | eu minecraft:overworld -40000, 64, 177 vida 20 estado 
+Mem:            7931        7605         175          33         457         326
+Swap:           3071         626        2445
+ 09:19:25 up 12 min,  0 users,  load average: 7.76, 6.46, 3.65
+[09:19:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 112
+[09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 12 ticks
+[09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e03_queda
+[09:19:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 150
