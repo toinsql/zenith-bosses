@@ -1,8 +1,8 @@
-Mem:            7931        4635         198          51        3456        3296
+Mem:            7931        5278         242          51        2762        2653
 Swap:           3071           0        3071
- 15:12:08 up 5 min,  0 users,  load average: 2.20, 0.99, 0.40
-java MB 3511
-[15:12:05] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableClientModule/]: [Grapple <-> Sable] Client sub-level tracking registered on ClientTickEvents.END_WORLD_TICK.
-[15:12:05] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableCompatNeoForgeEntrypoint/]: [Grapple <-> Sable] Client integration module loaded SUCCESSFULLY.
-[15:12:05] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[15:12:05] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 15:12:23 up 5 min,  0 users,  load average: 2.40, 1.09, 0.45
+java MB 4162
+[15:12:21] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity upgrade_aquatic:lionfish is using legacy invisible texture, please update it to use the new system!
+[15:12:22] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[15:12:22] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[15:12:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
