@@ -1,8 +1,8 @@
-Mem:            7931        6181         210          51        1883        1749
+Mem:            7931        7006         283          52         981         925
 Swap:           3071           0        3071
- 15:38:02 up 3 min,  0 users,  load average: 3.29, 1.36, 0.52
-java MB 5070
-[15:38:02] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model create_connected:fan_transmutation_catalyst#inventory:
-    minecraft:textures/atlas/blocks.png:create_shimmer:fluid/shimmer_flow
-[15:38:02] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model arsenal:iron_pitchfork#inventory:
-    minecraft:textures/atlas/blocks.png:arsenal:model/pitchfork/diamond_pitchfork
+ 15:38:16 up 3 min,  0 users,  load average: 3.43, 1.49, 0.57
+java MB 5862
+[15:38:14] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
+[15:38:14] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
+[15:38:14] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
+[15:38:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
