@@ -1,8 +1,8 @@
-Mem:            7931        7601         173          35         465         330
-Swap:           3071         590        2481
- 16:12:14 up 10 min,  0 users,  load average: 9.56, 6.41, 3.18
-java MB 6941
-[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40272, 21, 429)
-[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40289, 21, 422)
-[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
-[16:12:12] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
+Mem:            7931        7603         175          35         462         328
+Swap:           3071         684        2387
+ 16:12:31 up 10 min,  0 users,  load average: 9.21, 6.49, 3.26
+java MB 6910
+[16:12:30] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[16:12:30] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[16:12:30] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[16:12:30] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
