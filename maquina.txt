@@ -1,7 +1,7 @@
-Mem:            7930        5713         200          51        2363        2217
+Mem:            7930        6102         170          51        2001        1828
 Swap:           3071           0        3071
- 14:17:50 up 3 min,  0 users,  load average: 3.35, 1.44, 0.55
-[14:17:49] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/glimmerstep/shimmer frame 57: 18
-[14:17:49] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/stasis frame 236: 31
-[14:17:49] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Unused frames in sprite relics:item/springy_boot_flawless: [21, 22, 23, 24, 25]
-[14:17:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 14:18:04 up 3 min,  0 users,  load average: 3.45, 1.52, 0.59
+[14:18:04] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:walnut_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f474f030cb0@53f2ea8c and will not use per-vertex coloring
+[14:18:04] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:cinnamon_leaves had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f474f030cb0@53f2ea8c and will not use per-vertex coloring
+[14:18:04] [Worker-ResourceReload-0/INFO] [co.en.pr.Progressivestages/]: ProgressiveStages client setup
+[14:18:04] [Worker-ResourceReload-0/INFO] [obese_crops/]: Initializing obese_crops Client
