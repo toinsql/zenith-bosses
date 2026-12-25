@@ -41,3 +41,37 @@ comoeu zenith arena vesper
 espera 60
 bichos
 foto ves0
+!printf 'SH_SKYLIGHT=false\nENTITY_SHADOWS=true\nBLOCK_ENTITY_SHADOWS=true\nVL=true\nENVIRONMENT_REFLECTIONS=true\nSHADOW_COLOR=true\nshadowMapResolution=2048\nSHADER_AO=SHADER_AO_GTAO\nVANILLA_SUN=true\nVIGNETTE=false\n' > "shaderpacks/photon_v1.4.zip.txt"
+shader photon_v1.4
+espera 40
+nuvens 0
+op time set 12700
+comoeu zenith arena vesper
+espera 40
+pose k=1300,112,1345,0,0,60 alvo=1300,104,1300
+espera 40
+foto ves1
+ator Ana nasce 1300 chao 1316 180 d136fd15
+ator Ana imortal 1
+ator Ana kit santoryu
+ator Ana estilo common
+espera 60
+em 6 comoeu zenith awaken
+em 40 bichos
+em 90 bichos
+grava nome=zenith_vesper_entrada q=192 borrao=2 aquece=16 k=1305,101,1328,0,0,56;1303,100.4,1323,0,0,60 alvo=1300,106,1300 quadro=.5,.5 curva=leve mao=.4
+bichos
+foto ves2
+vai 92961 210 -7440
+espera 20
+comoeu pirates clima limpo 120
+pronto 10 200
+espera 60
+op time set 12500
+grava nome=prisao_divindade_aereo q=156 borrao=2 aquece=20 orb=24,150,50,46;-14,108,24,46 alvo=92961,166,-7504 quadro=.5,.52 curva=leve
+grava nome=prisao_divindade_correntes q=144 borrao=2 aquece=20 k=92985,149,-7405,0,0,50;92966,150,-7428,0,0,56 alvo=92961,168,-7504 quadro=.5,.5 curva=leve
+prisao
+espera 60
+bichos
+eu
+foto pris1
