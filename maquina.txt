@@ -1,7 +1,7 @@
-Mem:            7930        3926         200          51        4167        4004
+Mem:            7930        4164         162          51        3967        3766
 Swap:           3071           0        3071
- 14:16:53 up 2 min,  0 users,  load average: 2.35, 0.87, 0.32
-[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Grab Chickens...
-[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Grate...
-[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Gravisand...
-[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Greener Grass...
+ 14:17:07 up 2 min,  0 users,  load average: 2.85, 1.05, 0.39
+[14:17:06] [modloading-worker-0/INFO] [ew.mu.MusketMod/]: Configuration has been loaded
+[14:17:07] [modloading-worker-0/INFO] [co.ma.Ab.CreateAbyss/]: Create Abyss is in development, content disabled in production
+[14:17:07] [modloading-worker-0/INFO] [STDOUT/]: [com.dups.musicregions.config.ResourcePackGenerator:generate:137]: [Music Regions] Generated external resource pack.
+[14:17:07] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config fzzy_config:keybinds in 29ms
