@@ -1,7 +1,7 @@
-Mem:            7931        7373         282          33         582         557
+Mem:            7931        7415         235          33         588         516
 Swap:           3071         180        2891
- 10:17:52 up 21 min,  0 users,  load average: 8.75, 6.14, 3.97
-[10:17:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok junto 
-[10:17:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
-[10:17:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
-[10:17:47] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:screen could not find uniform named Time in the specified shader program.
+ 10:18:06 up 21 min,  0 users,  load average: 9.09, 6.35, 4.07
+[10:18:01] [Thread-42/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
+[10:18:02] [Thread-42/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 79ms
+[10:18:02] [Thread-42/INFO] [EMI/]: [EMI] Loading plugin from emi
+[10:18:03] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
