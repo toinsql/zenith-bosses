@@ -1,8 +1,8 @@
-Mem:            7931        6832         158          31        1254        1099
-Swap:           3071         252        2819
- 16:07:10 up 5 min,  0 users,  load average: 4.71, 2.54, 1.08
-java MB 6172
-[16:07:08] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[16:07:09] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[16:07:09] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[16:07:10] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+Mem:            7931        6952         133          31        1159         979
+Swap:           3071         251        2820
+ 16:07:25 up 5 min,  0 users,  load average: 5.37, 2.79, 1.19
+java MB 6297
+[16:07:23] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
+[16:07:23] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 33670 ms
+[16:07:23] [iron431-patreon-service/INFO] [io.re.ir.IronsLib/]: Loaded 298
+[16:07:23] [Server thread/INFO] [co.en.pr.co.ta.StageTagRegistry/]: [ProgressiveStages] Built dynamic stage tags: 50 stages, 0 total items
