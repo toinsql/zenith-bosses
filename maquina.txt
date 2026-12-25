@@ -1,8 +1,8 @@
-Mem:            7931        6634         143          83        1520        1296
+Mem:            7931        6445         410          83        1442        1486
 Swap:              0           0           0
- 15:09:06 up 4 min,  0 users,  load average: 4.87, 2.42, 1.01
-java MB 5443
-[15:09:05] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=1, source=API, type=ERROR, severity=HIGH, message='GL_INVALID_OPERATION in glBindTextureUnit(target)'
-[15:09:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=1, source=API, type=ERROR, severity=HIGH, message='GL_INVALID_OPERATION in glBindTextureUnit(target)'
-[15:09:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:09:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+ 15:09:21 up 4 min,  0 users,  load average: 4.72, 2.51, 1.06
+java MB 5604
+[15:09:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:09:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:09:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:09:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
