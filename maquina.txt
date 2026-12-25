@@ -1,8 +1,8 @@
-Mem:            7931        7830         151          83         272         101
+Mem:            7931        7841         155          83         241          89
 Swap:              0           0           0
- 15:19:56 up 10 min,  0 users,  load average: 7.36, 5.86, 3.01
-java MB 7038
-[15:19:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
-[15:19:33] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto plunge vida 620/620 em minecraft:overworld -39999, 64, 186 | eu minecraft:overworld -40000, 64, 164 vida 20 estado 
-[15:19:37] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[15:19:47] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2018ms or 40 ticks behind
+ 15:20:14 up 10 min,  0 users,  load average: 8.01, 6.10, 3.15
+java MB 7050
+[15:20:11] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[15:20:13] [Server thread/INFO] [minecraft/MinecraftServer]: Dev alcançou o progresso [Hybrid Aquatic]
+[15:20:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev alcançou o progresso [Hybrid Aquatic]
+[15:20:13] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7261 advancements
