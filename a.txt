@@ -1,0 +1,41 @@
+vivo
+cria 20261224
+dentro
+espera 100
+tela
+fecha
+fecha
+op gamerule sendCommandFeedback false
+op gamerule doMobSpawning false
+op gamemode survival Dev
+op effect give Dev resistance infinite 10 true
+op effect give Dev saturation infinite 1 true
+op time set 5000
+op weather clear 100000
+eu
+foto a00_mundo
+teste divindade
+cena despertar
+quadro 24
+foto a01_grupo
+quadro 120
+foto a02_esfera
+quadro 196
+foto a03_nasce
+quadro 250
+foto a04_nasce
+quadro 325
+foto a05_nome
+quadro 370
+foto a06_fala
+semcena
+z
+espera 20
+zolha
+espera 4
+foto b01_luta
+espera 60
+zolha
+espera 4
+foto b02_luta
+z
