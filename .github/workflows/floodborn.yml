@@ -59,6 +59,7 @@ jobs:
         run: |
           mkdir -p jogador/floodborn saida; cd jogador; ls mods 2>/dev/null | sort > ../saida/antes.txt || true
           [ -f floodborn/atualizador.jar ] || curl -sL https://github.com/toinsql/FLOODBORN/releases/download/arquivos/atualizador.jar -o floodborn/atualizador.jar
+          for i in $(seq 1 30); do curl -sL https://raw.githubusercontent.com/toinsql/FLOODBORN/main/manifesto.txt | grep -q zenith && break; sleep 20; done
           timeout 1200 java -Djava.awt.headless=true -jar floodborn/atualizador.jar . > ../saida/log.txt 2>&1; echo "saiu $?" >> ../saida/log.txt
           ls mods | sort > ../saida/depois.txt; sha512sum mods/tpirateswg* mods/Toin* mods/fighting* mods/zenith* > ../saida/somas.txt 2>&1 || true
           curl -sL https://raw.githubusercontent.com/toinsql/FLOODBORN/main/manifesto.txt -o ../saida/manifesto.txt; awk -F'\t' '$1=="sempre"&&NF>4{print $2"  "$4}' ../saida/manifesto.txt | sha512sum -c 2>&1 | grep -v ': OK' > ../saida/diferente.txt || true
@@ -66,3 +67,13 @@ jobs:
           git push -q -f "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" x:refs/heads/telas-saida-atualizador
       - uses: actions/cache/save@v4
         with: { path: jogador, key: "jogador-${{ github.run_id }}" }
+      - uses: actions/checkout@v4
+        with: { path: ordens }
+      - uses: actions/cache/restore@v4
+        with: { path: "lar\npacote", key: floodborn-v1 }
+      - name: Servidor dedicado com os mods que o atualizador baixou
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          export LAR=$PWD/lar P=$PWD/jogador SAIDA=$PWD/saida; bash ordens/floodborn/servidor.sh novo || true
+          tail -60 srv_novo.log | cut -c1-300 > saida/srv_fim.txt; tail -20 inst.log > saida/inst.txt
+          cd saida; git add -A; git commit -qm servidor; git push -q -f "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" x:refs/heads/telas-saida-atualizador
