@@ -1,8 +1,8 @@
-Mem:            7931        3889         249          48        4154        4042
+Mem:            7931        4166         157          51        3972        3765
 Swap:           3071           0        3071
- 15:37:06 up 2 min,  0 users,  load average: 2.26, 0.82, 0.30
-java MB 2620
-[15:37:03] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getUpdateTag in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityUpdateMixin. Skipping method.
-[15:37:05] [pool-4-thread-1/WARN] [mixin/]: Mixin alexscaves.mixins.json:SwampHutPieceMixin from mod alexscaves has multiple constructors, <init>(Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;IIIIIILnet/minecraft/core/Direction;)V was selected
-
-[15:37:06] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: Vanilla bootstrap took 4866 milliseconds
+ 15:37:20 up 2 min,  0 users,  load average: 2.65, 0.98, 0.36
+java MB 2986
+[15:37:20] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
+[15:37:20] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
+[15:37:20] [modloading-worker-0/INFO] [CodecUI/]: Codec construction mixins inactive (Codec, MapCodec, RecordCodecBuilder) - expected on NeoForge; using reflective schema inference (numeric ranges recovered, optional-field defaults not).
+[15:37:20] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:common
