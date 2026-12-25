@@ -217,3 +217,5 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 de.maxhenkel.voicechat.voice.client.MicrophoneException: Failed to open microphone
 de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
+[14:32:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[14:32:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
