@@ -93,3 +93,87 @@ fecha
 z
 eu
 foto c07_voltou_ceu
+janela 960 540
+op gamemode spectator Dev
+espera 20
+prisao
+espera 400
+eu
+foto d00_prisao
+op gamemode survival Dev
+op effect give Dev resistance infinite 10 true
+acorda
+cena despertar
+quadro 24
+foto d01_grupo
+quadro 170
+foto d02_esfera
+quadro 235
+foto d03_nasce
+quadro 325
+foto d04_nome
+quadro 370
+foto d05_nome
+semcena
+z
+zolha
+espera 10
+foto d06_luta
+espera 100
+zolha
+foto d07_luta
+fora
+espera 60
+abre velho
+espera 100
+dentro
+espera 200
+fecha
+z
+zolha
+espera 10
+foto e01_voltou
+zcai
+cena queda
+quadro 98
+foto e02_queda
+quadro 125
+foto e03_queda
+semcena
+z
+zolha
+espera 10
+foto e04_diluvio
+zcai
+cena rasgo
+quadro 100
+foto e05_rasgo
+quadro 120
+foto e06_rasgo
+cena fenda
+quadro 145
+foto e07_fenda
+quadro 170
+foto e08_fenda
+semcena
+z
+fora
+espera 60
+abre velho
+espera 100
+dentro
+espera 200
+fecha
+z
+eu
+espera 200
+z
+foto f01_voltou_ceu
+op effect clear Dev
+teste cair
+espera 60
+z
+espera 700
+z
+eu
+foto f02_expulso
