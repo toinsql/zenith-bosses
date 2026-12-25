@@ -1,7 +1,7 @@
-Mem:            7931        7437         181          33         621         493
-Swap:           3071         124        2947
- 09:42:29 up 23 min,  0 users,  load average: 7.35, 5.30, 3.07
-[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from chisel in 14ms
-[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_core
-[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 6ms
-[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Baking index
+Mem:            7931        7449         187          33         604         482
+Swap:           3071         136        2935
+ 09:42:43 up 23 min,  0 users,  load average: 8.14, 5.58, 3.20
+[09:42:40] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 68.48925 seconds
+[09:42:40] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 196.33925 seconds
+[09:42:41] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:screen could not find uniform named Time in the specified shader program.
+[09:42:43] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/create_extendo_grip is slow: 203 microseconds a call on average, over four times its budget of 50
