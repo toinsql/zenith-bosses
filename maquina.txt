@@ -1,8 +1,8 @@
-Mem:            7775        4376        2426          32        1271        3398
+Mem:            7775        5541        1212          32        1320        2234
 Swap:           3071         118        2953
- 15:46:27 up 34 min,  0 users,  load average: 4.66, 4.83, 2.53
-java MB 3710
-[15:46:26] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
-[15:46:26] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
-[15:46:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
-[15:46:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+ 15:46:41 up 34 min,  0 users,  load average: 4.57, 4.81, 2.56
+java MB 4867
+[15:46:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:41] [Worker-ResourceReload-1/INFO] [ne.mc.co.aerocopycats/]: HELLO FROM COMMON SETUP
+[15:46:41] [Worker-ResourceReload-1/INFO] [co.cf.sc.SchematicFixMod/]: Initializing Schematic Fix Mod
+[15:46:41] [Worker-ResourceReload-1/INFO] [co.cf.sc.SchematicNBTDetector/]: [94mLoaded 3 filter rules from config[0m
