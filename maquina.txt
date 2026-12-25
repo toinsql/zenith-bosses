@@ -1,7 +1,7 @@
-Mem:            7931        7680         189          23         352         250
+Mem:            7931        7672         165          23         384         258
 Swap:           3071         481        2590
- 09:55:47 up 36 min,  0 users,  load average: 6.79, 6.60, 5.32
-[09:55:44] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
-[09:55:44] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
-[09:55:44] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
-[09:55:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+ 09:56:02 up 36 min,  0 users,  load average: 6.11, 6.46, 5.30
+[09:56:02] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+[09:56:02] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[09:56:02] [Server thread/INFO] [biolith/]: Ignoring world 'minecraft:server_projectile_test_level'; unknown dimension type: tpirateswg:natural_overworld
+[09:56:02] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: UnregisteredShipsManager loaded, ships: 1
