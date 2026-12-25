@@ -1,7 +1,7 @@
-Mem:            7931        6137         744          30        1362        1794
-Swap:           3071        1505        1566
- 15:08:15 up 8 min,  0 users,  load average: 4.37, 2.08, 0.83
-[15:08:15] [Server thread/INFO] [biolith/]: Ignoring world 'spmovesets:abismo'; unknown dimension type: spmovesets:abismo
-[15:08:15] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
-[15:08:15] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
-[15:08:15] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+Mem:            7931        6195         679          32        1371        1736
+Swap:           3071        1163        1908
+ 15:08:30 up 8 min,  0 users,  load average: 5.00, 2.30, 0.92
+[15:08:28] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:08:28] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:08:29] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:08:29] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
