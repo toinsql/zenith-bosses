@@ -1,8 +1,8 @@
-Mem:            7931        7056         216          31         971         875
+Mem:            7931        7168         193          31         881         763
 Swap:           3071         863        2208
- 15:39:14 up 4 min,  0 users,  load average: 4.69, 2.23, 0.89
-java MB 6378
-[15:39:13] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:39:13] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:39:14] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:39:14] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 15:39:29 up 4 min,  0 users,  load average: 4.82, 2.34, 0.94
+java MB 6489
+[15:39:28] [Server thread/INFO] [co.pa.an.AnalogAudio/]: Bound Voicechat Server API.
+[15:39:28] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[15:39:28] [VoiceChatServerThread/INFO] [voicechat/]: [voicechat] Voice chat server started at port 36357
+[15:39:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] DinoBriks Rum now loaded!
