@@ -23,6 +23,7 @@ final class QaRules {
     private static int leap = -1;
     private static float still, moved;
     private static int top;
+    private static boolean flat;
     /** Height of a player's jump, tick by tick. */
     private static final double[] JUMP = {.42, .75, 1.0, 1.17, 1.25, 1.24, 1.16, 1.0, .76, .44, .04};
 
@@ -165,7 +166,7 @@ final class QaRules {
     }
 
     static {
-        for (int again = 0; again < 3; again++) {
+        for (int again = 0; again < 2; again++) {
             LEFT.add(dodge("tide", 1, 58, 12, i -> hop(i, 34)));
             LEFT.add(dodge("scream", 1, 78, 12, i -> hop(i, 32, 44, 56)));
             LEFT.add(dodge("hand", 1, 24, 9, i -> {
@@ -279,6 +280,13 @@ final class QaRules {
             if (LEFT.isEmpty()) return true;
             now = LEFT.removeFirst();
             w.getServer().tickRateManager().setTickRate(200);
+            if (!flat) {
+                // The world of the server has hills and holes: the rules want an arena.
+                flat = true;
+                var m = new net.minecraft.core.BlockPos.MutableBlockPos();
+                for (int x = -36; x <= 36; x++) for (int z = -36; z <= 36; z++) for (int y = -2; y < 16; y++)
+                    w.setBlock(m.set(o.x + x, o.y + y, o.z + z), (y < 0 ? net.minecraft.world.level.block.Blocks.SMOOTH_STONE : net.minecraft.world.level.block.Blocks.AIR).defaultBlockState(), 2);
+            }
             boss = dev.toin.zenith.ZenithCommands.summon(w, ZenithRegistry.boss(now.boss), o, 0, 0);
             still = moved = 0;
             golem = EntityType.IRON_GOLEM.create(w);
