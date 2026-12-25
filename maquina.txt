@@ -1,6 +1,6 @@
-Mem:            7931        7579         189          34         470         352
-Swap:           3071         298        2773
- 09:15:35 up 8 min,  0 users,  load average: 8.95, 5.71, 2.71
+Mem:            7931        7597         180          34         462         334
+Swap:           3071         317        2754
+ 09:15:49 up 8 min,  0 users,  load average: 8.06, 5.67, 2.74
 [09:15:18] [Thread-40/INFO] [EMI/]: [EMI] Baking search
 [09:15:20] [Thread-49/INFO] [EMI/]: [EMI] Baked recipes after reload in 2167ms
 [09:15:35] [Thread-40/INFO] [EMI/]: [EMI] Finishing up
