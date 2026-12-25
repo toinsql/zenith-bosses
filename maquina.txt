@@ -1,7 +1,7 @@
-Mem:            7931        7244         255          37         748         687
-Swap:           3071        1548        1523
- 15:53:54 up 13 min,  0 users,  load average: 5.66, 5.76, 3.19
-java MB 6567
+Mem:            7931        7273         225          37         749         657
+Swap:           3071        1547        1524
+ 15:54:08 up 13 min,  0 users,  load average: 5.15, 5.64, 3.19
+java MB 6582
 [15:52:46] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40272, 21, 429)
 [15:52:46] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40289, 21, 422)
 [15:52:46] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
