@@ -1,7 +1,7 @@
-Mem:            7930        7594         204          33         439         336
+Mem:            7930        7608         182          33         447         321
 Swap:           3071         381        2690
- 14:21:48 up 7 min,  0 users,  load average: 9.62, 5.33, 2.28
-[14:21:37] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 384, 33, -216)
-[14:21:37] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
-[14:21:37] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
-[14:21:37] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
+ 14:22:02 up 7 min,  0 users,  load average: 9.70, 5.56, 2.41
+[14:21:51] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=67, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:3(42): warning: `flw_vertexPos' used uninitialized'
+[14:21:51] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=68, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:4(40): warning: `flw_vertexNormal' used uninitialized'
+[14:21:51] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=69, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:8(47): warning: `flw_vertexLight' used uninitialized'
+[14:21:58] [Render thread/INFO] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: o navio montou 0 de 5 cenas a tempo; seguem as gravadas
