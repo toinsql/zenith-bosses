@@ -1,7 +1,7 @@
-Mem:            7931        7537         231          35         472         394
-Swap:           3071         937        2134
- 15:48:18 up 13 min,  0 users,  load average: 3.20, 3.49, 2.35
-java MB 6827
+Mem:            7931        7568         200          35         472         363
+Swap:           3071         936        2135
+ 15:48:32 up 13 min,  0 users,  load average: 3.38, 3.52, 2.38
+java MB 6867
 [15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
 [15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
 [15:46:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c5
