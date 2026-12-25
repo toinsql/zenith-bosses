@@ -45,3 +45,24 @@ jobs:
           gh run download $id -R toinsql/ToinPiratesWorldGen -n tpirateswg -D tp; cd tp; gh api repos/toinsql/ToinPiratesWorldGen/actions/runs/$id --jq .head_sha > origem.txt
           git init -q -b x; git config user.name ci; git config user.email ci@users.noreply.github.com; git add -A; git commit -qm jar
           git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" x:refs/heads/telas-jar
+  # [atualizador] faz o que o jogador faz: roda o atualizador publicado na mesma pasta de jogo, guardada de uma vez para a outra.
+  atualizador:
+    if: contains(github.event.head_commit.message, '[atualizador]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: actions/cache/restore@v4
+        with: { path: jogador, key: "jogador-${{ github.run_id }}", restore-keys: jogador- }
+      - env: { TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p jogador/floodborn saida; cd jogador; ls mods 2>/dev/null | sort > ../saida/antes.txt || true
+          [ -f floodborn/atualizador.jar ] || curl -sL https://github.com/toinsql/FLOODBORN/releases/download/arquivos/atualizador.jar -o floodborn/atualizador.jar
+          timeout 1200 java -Djava.awt.headless=true -jar floodborn/atualizador.jar . > ../saida/log.txt 2>&1; echo "saiu $?" >> ../saida/log.txt
+          ls mods | sort > ../saida/depois.txt; sha512sum mods/tpirateswg* mods/Toin* mods/fighting* mods/zenith* > ../saida/somas.txt 2>&1 || true
+          curl -sL https://raw.githubusercontent.com/toinsql/FLOODBORN/main/manifesto.txt -o ../saida/manifesto.txt; awk -F'\t' '$1=="sempre"&&NF>4{print $2"  "$4}' ../saida/manifesto.txt | sha512sum -c 2>&1 | grep -v ': OK' > ../saida/diferente.txt || true
+          cd ../saida; tail -c 20000 log.txt > l && mv l log.txt; git init -q -b x; git config user.name ci; git config user.email ci@users.noreply.github.com; git add -A; git commit -qm atualizador
+          git push -q -f "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" x:refs/heads/telas-saida-atualizador
+      - uses: actions/cache/save@v4
+        with: { path: jogador, key: "jogador-${{ github.run_id }}" }
