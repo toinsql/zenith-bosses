@@ -1,8 +1,8 @@
 Mem:            7931        7211         248          34         786         719
 Swap:           3071        1035        2036
- 15:18:10 up 11 min,  0 users,  load average: 7.69, 5.99, 2.85
-java MB 6525
-[15:17:57] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena mastro a 7.616859 quadros por segundo
-[15:18:01] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 7.3123713 quadros por segundo
-[15:18:04] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena mastro a 9.016544 quadros por segundo
-[15:18:08] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena proa a 8.806348 quadros por segundo
+ 15:18:24 up 11 min,  0 users,  load average: 6.96, 5.91, 2.87
+java MB 6526
+[15:18:15] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 9.840178 quadros por segundo
+[15:18:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 5.27 por segundo
+[15:18:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[15:18:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
