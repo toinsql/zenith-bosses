@@ -1,8 +1,8 @@
-Mem:            7931        6718         672          52         881        1213
-Swap:           3071         284        2787
- 15:31:01 up 17 min,  0 users,  load average: 3.47, 1.76, 0.75
-java MB 5770
-[15:31:00] [Worker-ResourceReload-1/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:baby_pheonix, que nao existe
-[15:31:00] [Worker-ResourceReload-1/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:pheonix, que nao existe
-[15:31:00] [Worker-ResourceReload-1/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:wind_pheonix, que nao existe
-[15:31:01] [Worker-ResourceReload-1/WARN] [ne.ne.ne.re.DataMapLoader/]: Found data map file for non-existent data map type 'create_dragons_plus:fan_processing_catalysts/coloring' on registry 'minecraft:block'.
+Mem:            7931        7172         191          38         892         758
+Swap:           3071          71        3000
+ 15:31:17 up 18 min,  0 users,  load average: 3.99, 1.98, 0.85
+java MB 6427
+[15:31:16] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[15:31:17] [Server thread/WARN] [biolith/]: More than one End dimension world created; cowardly ignoring 'fightingarts:matter_domain' in favor of 'minecraft:the_end'
+[15:31:17] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[15:31:17] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
