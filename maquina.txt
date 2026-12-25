@@ -1,8 +1,8 @@
-Mem:            7931        7521         219          34         506         410
+Mem:            7931        7548         191          34         507         383
 Swap:           3071         483        2588
- 15:34:52 up 21 min,  0 users,  load average: 8.26, 4.92, 2.24
-java MB 6782
-[15:34:43] [Worker-Main-5/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
-[15:34:43] [Worker-Main-5/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
-[15:34:43] [Worker-Main-5/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
-[15:34:46] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4663ms or 93 ticks behind
+ 15:35:09 up 21 min,  0 users,  load average: 7.82, 5.04, 2.34
+java MB 6793
+[15:35:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto p2
+[15:35:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 4 memoria usada 3309 MB, cena cpu 0 ms, tela 1280x720
+[15:35:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[15:35:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 601
