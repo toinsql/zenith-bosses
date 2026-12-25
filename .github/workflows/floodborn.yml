@@ -1,0 +1,32 @@
+# Testa o Zenith dentro do pacote FLOODBORN. So existe na branch floodborn-teste.
+name: floodborn
+on:
+  push:
+    branches: [floodborn-teste]
+permissions:
+  contents: write
+jobs:
+  sala:
+    if: contains(github.event.head_commit.message, '[sala:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: toinsql/ToinPiratesWorldGen, ref: boss-zenith, path: principal }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: actions/cache@v4
+        with: { path: "lar\npacote", key: floodborn-v1 }
+      - name: JAR do mod principal
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          id=$(gh api "repos/toinsql/ToinPiratesWorldGen/actions/runs?branch=boss-zenith&status=success&per_page=1" --jq '.workflow_runs[0].id')
+          gh run download $id -R toinsql/ToinPiratesWorldGen -n tpirateswg -D tp && ls -l tp
+      - name: Joga
+        env: { TOKEN: "${{ github.token }}", MSG: "${{ github.event.head_commit.message }}" }
+        run: |
+          export SALA=$(printf '%s' "$MSG" | sed -n 's/.*\[sala:\([a-z0-9]*\)\].*/\1/p' | head -1)
+          printf '%s' "$MSG" | grep -q '\[sem_zenith\]' && export SEM_ZENITH=1
+          printf '%s' "$MSG" | grep -q '\[jogador\]' && export COMO_JOGADOR=1
+          bash floodborn/sala.sh
