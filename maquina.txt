@@ -1,7 +1,7 @@
-Mem:            7930        2023         689          47        5579        5907
+Mem:            7930        3044         201          47        5045        4885
 Swap:           3071           0        3071
- 11:54:16 up 5 min,  0 users,  load average: 1.86, 0.77, 0.31
-[m[32m[11:54:15.809] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Zeta-1.1-41.jar" [locator: {mods folder locator at /home/runner/work/zenith-bosses/zenith-bosses/jogo/mods}, reader: mod manifest] 
-[m[32m[11:54:15.832] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: PreloadingTricks adding 0 additional dependency sources 
-[m[32m[11:54:15.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "config_manager-neoforge.jar" [parent: , locator: jarinjar, reader: mod manifest] 
+ 11:54:31 up 5 min,  0 users,  load average: 2.56, 0.98, 0.39
+[m[32m[11:54:31.268] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.ServerChunkCacheMixin' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children 
+[m[32m[11:54:31.269] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_ticking.spread_ice.BiomeMixin' as rule 'mixin.world.chunk_ticking' (added by mods [sable]) disables it and children 
+[m[32m[11:54:31.278] [main/INFO] [Lithium/]: Force-disabling mixin 'world.tick_scheduler.LevelChunkTicksMixin' as rule 'mixin.world.tick_scheduler' (added by mods [sable]) disables it and children 
 [m
