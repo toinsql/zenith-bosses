@@ -1,7 +1,7 @@
-Mem:            7930        4426         186          51        3679        3504
+Mem:            7930        4573         147          52        3570        3356
 Swap:           3071           0        3071
- 10:42:20 up 3 min,  0 users,  load average: 3.06, 1.57, 0.63
-[10:42:20] [modloading-worker-0/INFO] [co.pa.an.AnalogAudio/]: Activating integration with Simple Voice Chat.
-[10:42:20] [modloading-worker-0/INFO] [Towns and Towers/]: Loading T&T
-[10:42:20] [modloading-worker-0/INFO] [Tide/]: Initialized Tide on Neoforge 1.21.1
-[10:42:20] [modloading-worker-0/INFO] [owo/]: Its called Unobtainium until you obtain it, thats the thing
+ 10:42:34 up 3 min,  0 users,  load average: 3.20, 1.67, 0.68
+[10:42:33] [modloading-sync-worker/INFO] [co.pa.an.AnalogAudio/]: Registered radio arm interaction point for Create
+[10:42:34] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+[10:42:34] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+[10:42:34] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
