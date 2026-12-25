@@ -52,3 +52,4 @@
 [m[33m[12:01:12.531] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
 java.io.IOException: Server returned HTTP response code: 503 for URL: https://raw.githubusercontent.com/macuguita/macuguita-website/refs/heads/main/supporters.json
 [12:01:46] [Moonlight Hub Fetcher/WARN] [Moonlight/]: Failed to fetch hub info from https://raw.githubusercontent.com/MehVahdJukaar/Moonlight/1.21/supplementaries_team_info.json: net.mehvahdjukaar.moonlight.api.util.FileDownloadUtils$HttpStatusException: HTTP 503 for URL: https://raw.githubusercontent.com/MehVahdJukaar/Moonlight/1.21/supplementaries_team_info.json
+[12:01:56] [Render thread/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource)

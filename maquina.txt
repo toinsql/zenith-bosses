@@ -1,7 +1,7 @@
-Mem:            7931        4415         216          51        3660        3515
+Mem:            7931        4617         207          51        3467        3314
 Swap:           3071           0        3071
- 12:01:47 up 3 min,  0 users,  load average: 2.51, 0.95, 0.36
-[12:01:46] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableClientModule/]: [Grapple <-> Sable] Client sub-level tracking registered on ClientTickEvents.END_WORLD_TICK.
-[12:01:46] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableCompatNeoForgeEntrypoint/]: [Grapple <-> Sable] Client integration module loaded SUCCESSFULLY.
-[12:01:46] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[12:01:46] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 12:02:01 up 4 min,  0 users,  load average: 2.54, 1.03, 0.39
+[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/suppsquared-dynamic_assets in 8.581 ms
+[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [moonlight:dynamic_resources], requested by strategy REGEN_ON_EVERY_RELOAD
+[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Generated runtime CLIENT_RESOURCES for pack moonlight:dynamic_resources in 2.949 ms
+[12:02:00] [Worker-ResourceReload-0/INFO] [Moonlight/]: Finished runtime resources generation for 4 packs in a total of 758.7 ms 
