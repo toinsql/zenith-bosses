@@ -1,8 +1,8 @@
-Mem:            7931        6511         179          35        1560        1419
+Mem:            7931        6598         190          35        1462        1332
 Swap:           3071        1212        1859
- 15:48:00 up 7 min,  0 users,  load average: 6.12, 3.09, 1.31
-java MB 5806
-[15:47:52] [Server thread/INFO] [co.ma.ae.cl.ClaimManager/]: [AeroClaims] Using Open Parties and Claims for party permission checks.
-[15:47:52] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
-[15:47:53] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
-[15:47:56] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
+ 15:48:14 up 7 min,  0 users,  load average: 5.94, 3.20, 1.37
+java MB 5942
+[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
+[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
+[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
