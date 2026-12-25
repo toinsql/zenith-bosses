@@ -1,8 +1,8 @@
-Mem:            7931        7265         189          31         789         666
-Swap:           3071         254        2817
- 16:07:54 up 6 min,  0 users,  load average: 6.06, 3.17, 1.37
-java MB 6634
-	at java.desktop/javax.sound.sampled.AudioSystem.getLine(AudioSystem.java:423) ~[?:?] {}
-	at TRANSFORMER/voicechat@1.21.1-2.6.28/de.maxhenkel.voicechat.voice.client.microphone.JavaxMicrophone.getDefaultDevice(JavaxMicrophone.java:131) ~[voicechat-neoforge-1.21.1-2.6.28.jar%23632!/:?] {re:classloading}
-	... 6 more
-[16:07:53] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
+Mem:            7931        7531         176          32         531         399
+Swap:           3071         259        2812
+ 16:08:10 up 6 min,  0 users,  load average: 7.34, 3.60, 1.54
+java MB 6877
+[16:08:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[16:08:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[16:08:05] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
+[16:08:09] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
