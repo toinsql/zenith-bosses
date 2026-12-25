@@ -1,8 +1,8 @@
-Mem:            7931        6952         133          31        1159         979
+Mem:            7931        7047         224          31         973         884
 Swap:           3071         251        2820
- 16:07:25 up 5 min,  0 users,  load average: 5.37, 2.79, 1.19
-java MB 6297
-[16:07:23] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
-[16:07:23] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 33670 ms
-[16:07:23] [iron431-patreon-service/INFO] [io.re.ir.IronsLib/]: Loaded 298
-[16:07:23] [Server thread/INFO] [co.en.pr.co.ta.StageTagRegistry/]: [ProgressiveStages] Built dynamic stage tags: 50 stages, 0 total items
+ 16:07:39 up 6 min,  0 users,  load average: 5.04, 2.85, 1.24
+java MB 6394
+[16:07:38] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 10 string chunks
+[16:07:39] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+[16:07:39] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
+[16:07:39] [Render thread/WARN] [minecraft/PathPackResources]: Non [a-z0-9_.-] character in namespace .DS_Store in pack , ignoring
