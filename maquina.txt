@@ -1,7 +1,7 @@
-Mem:            7931        7636         144          31         451         294
+Mem:            7931        7638         134          31         459         293
 Swap:           3071         211        2860
- 09:49:05 up 30 min,  0 users,  load average: 5.91, 6.99, 4.77
-[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
+ 09:49:20 up 30 min,  0 users,  load average: 5.36, 6.81, 4.74
 [09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
 [09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c04_rasgo
 [09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda
+[09:49:19] [iron431-patreon-service/INFO] [io.re.ir.IronsLib/]: Loaded 298
