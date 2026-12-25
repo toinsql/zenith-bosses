@@ -1,8 +1,8 @@
-Mem:            7931        7252         201          35         791         678
-Swap:           3071        1272        1799
- 15:48:43 up 8 min,  0 users,  load average: 7.59, 3.84, 1.64
-java MB 6580
-[15:48:42] [Thread-42/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 0ms
-[15:48:42] [Thread-42/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[15:48:42] [Thread-42/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
-[15:48:42] [Thread-42/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
+Mem:            7931        7283         177          36         785         648
+Swap:           3071        1412        1659
+ 15:48:58 up 8 min,  0 users,  load average: 7.84, 4.08, 1.76
+java MB 6601
+[15:48:51] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[15:48:54] [Thread-42/INFO] [EMI/]: [EMI] Baked 67637 recipes in 3962ms
+[15:48:54] [Thread-42/INFO] [EMI/]: [EMI] Baking search
+[15:48:57] [Thread-47/INFO] [EMI/]: [EMI] Baked recipes after reload in 2604ms
