@@ -1,7 +1,7 @@
-Mem:            7931        7396         160          35         688         535
-Swap:           3071        1535        1536
- 15:13:14 up 13 min,  0 users,  load average: 6.34, 5.64, 2.79
-[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
-[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+Mem:            7931         752        6794          32         695        7179
+Swap:           3071         127        2944
+ 15:13:28 up 13 min,  0 users,  load average: 5.34, 5.46, 2.77
+[15:13:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:13:24] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[15:13:24] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[15:13:24] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
