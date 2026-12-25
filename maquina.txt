@@ -1,7 +1,7 @@
-Mem:            7931        7543         251          30         437         388
+Mem:            7931        7545         249          30         437         386
 Swap:           3071         211        2860
- 09:46:05 up 26 min,  0 users,  load average: 8.70, 7.10, 4.27
-[09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
+ 09:46:19 up 27 min,  0 users,  load average: 8.64, 7.17, 4.34
 [09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
 [09:44:55] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7261 advancements
 [09:45:49] [Worker-Main-2/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 140 private templates from smp-structures/outer_ilha_02.nbt
+[09:46:18] [Worker-Main-2/WARN] [co.co.to.tp.tp.SmpOuterSeas/]: SMP Outer landmark ilha_eletrica eletrica_marco x=-4355 y=113 z=-13341 turn=2
