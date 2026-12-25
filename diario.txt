@@ -1,19 +1,3 @@
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_chestplate' referenced from: aces_spell_utils:item/example_armor_chestplate: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_chestplate.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_leggings' referenced from: aces_spell_utils:item/example_armor_leggings: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_leggings.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/mimicry' referenced from: simplymore:item/mimicry: java.io.FileNotFoundException: simplymore:models/item/mimicry.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/exedrill' referenced from: simplymore:item/exedrill: java.io.FileNotFoundException: simplymore:models/item/exedrill.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_11' referenced from: minecraft:compass_11: java.io.FileNotFoundException: minecraft:models/compass_11.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_10' referenced from: minecraft:compass_10: java.io.FileNotFoundException: minecraft:models/compass_10.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_09' referenced from: minecraft:compass_09: java.io.FileNotFoundException: minecraft:models/compass_09.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass' referenced from: minecraft:compass: java.io.FileNotFoundException: minecraft:models/compass.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_01' referenced from: minecraft:compass_01: java.io.FileNotFoundException: minecraft:models/compass_01.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_00' referenced from: minecraft:compass_00: java.io.FileNotFoundException: minecraft:models/compass_00.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_03' referenced from: minecraft:compass_03: java.io.FileNotFoundException: minecraft:models/compass_03.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_02' referenced from: minecraft:compass_02: java.io.FileNotFoundException: minecraft:models/compass_02.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_05' referenced from: minecraft:compass_05: java.io.FileNotFoundException: minecraft:models/compass_05.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_06' referenced from: minecraft:compass_06: java.io.FileNotFoundException: minecraft:models/compass_06.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_04' referenced from: minecraft:compass_04: java.io.FileNotFoundException: minecraft:models/compass_04.json
-[09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_08' referenced from: minecraft:compass_08: java.io.FileNotFoundException: minecraft:models/compass_08.json
 [09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_07' referenced from: minecraft:compass_07: java.io.FileNotFoundException: minecraft:models/compass_07.json
 [09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_21' referenced from: minecraft:compass_21: java.io.FileNotFoundException: minecraft:models/compass_21.json
 [09:40:45] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_20' referenced from: minecraft:compass_20: java.io.FileNotFoundException: minecraft:models/compass_20.json
@@ -498,3 +482,19 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 98 ticks
 [09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e05_rasgo
 [09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
+[09:55:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 18 ticks
+[09:55:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e06_rasgo
+[09:55:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda
+[09:55:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 78 ticks
+[09:55:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 145
+[09:55:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 143 ticks
+[09:55:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e07_fenda
+[09:55:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 170
+[09:55:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 28 ticks
+[09:55:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e08_fenda
+[09:55:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[09:55:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 13 ticks
+[09:55:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:55:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fora 
+[09:55:43] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto cast2 vida 760/760 em zenith:veil 1, 81, -11 | eu zenith:veil 15, 81, 0 vida 20 estado 
+[09:55:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60

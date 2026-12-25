@@ -1,7 +1,7 @@
-Mem:            7931        7696         180          23         345         235
-Swap:           3071         416        2655
- 09:55:28 up 36 min,  0 users,  load average: 7.63, 6.74, 5.34
-[09:55:25] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.0 s | 100% Trial.prepare | 100% FbDeluge.drop | 100% FbDeluge.fall | 100% Ismare.die | 100% TickTask.run | 100% SkyArenas.veil | 80% Level.getChunk | 78% LevelReader.getChunk | 76% SkyArenas.set | 76% ServerChunkCache.getChu
-[09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 98 ticks
-[09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto e05_rasgo
-[09:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
+Mem:            7931        7680         189          23         352         250
+Swap:           3071         481        2590
+ 09:55:47 up 36 min,  0 users,  load average: 6.79, 6.60, 5.32
+[09:55:44] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[09:55:44] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[09:55:44] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[09:55:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
