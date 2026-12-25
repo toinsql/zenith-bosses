@@ -75,3 +75,8 @@ espera 60
 bichos
 eu
 foto pris1
+grava nome=prisao_divindade_aereo_b q=156 borrao=2 aquece=20 orb=24,150,50,46;-14,108,24,46 alvo=92961,166,-7504 quadro=.5,.52 curva=leve
+op time set 15500
+espera 130
+grava nome=prisao_divindade_noite q=150 borrao=2 aquece=20 orb=-20,120,-12,50;12,88,-14,54 alvo=92961,170,-7504 quadro=.5,.5 curva=leve
+sai
