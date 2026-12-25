@@ -1,7 +1,7 @@
-Mem:            7930        3744         151          48        4396        4186
+Mem:            7930        4031         160          50        4102        3899
 Swap:           3071           0        3071
- 10:41:38 up 2 min,  0 users,  load average: 2.67, 1.25, 0.49
-[10:41:33] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[10:41:33] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[10:41:36] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
-[10:41:38] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 494 milliseconds
+ 10:41:52 up 2 min,  0 users,  load average: 3.03, 1.40, 0.55
+[10:41:50] [Render thread/INFO] [mixin/]:     BeforeConstant found a matching constant TYPE at ordinal 5
+[10:41:50] [Render thread/INFO] [mixin/]:       BeforeConstant found LdcInsn [CHAT] {}
+[10:41:50] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[10:41:51] [Thread-3/WARN] [Iris/]: [Iris Update Check] This version doesn't have an update index, skipping.
