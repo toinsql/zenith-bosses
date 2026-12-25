@@ -1,7 +1,7 @@
-Mem:            7930        7495         237          33         505         434
-Swap:           3071         420        2651
- 13:51:26 up 9 min,  0 users,  load average: 7.32, 3.97, 1.73
-[13:51:24] [Thread-37/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 21ms
-[13:51:24] [Thread-37/INFO] [EMI/]: [EMI] Baking index
-[13:51:24] [Thread-37/INFO] [EMI/]: [EMI] Registering late recipes
-[13:51:24] [Thread-37/INFO] [EMI/]: [EMI] Baking recipes
+Mem:            7930        7559         256          33         422         371
+Swap:           3071         424        2647
+ 13:51:41 up 9 min,  0 users,  load average: 7.78, 4.23, 1.85
+[13:51:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
+[13:51:40] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
+[13:51:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[filme]'/minecraft:the_end
+[13:51:40] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
