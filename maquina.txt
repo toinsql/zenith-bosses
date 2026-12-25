@@ -1,8 +1,8 @@
-Mem:            7931        7283         197          37         766         647
-Swap:           3071        1538        1533
- 15:52:28 up 12 min,  0 users,  load average: 7.34, 5.81, 2.95
-java MB 6574
-[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
-[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
-[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
-[15:52:22] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+Mem:            7931        7254         242          37         750         676
+Swap:           3071        1540        1531
+ 15:52:43 up 12 min,  0 users,  load average: 7.27, 5.87, 3.02
+java MB 6556
+[15:52:32] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:52:32] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:52:32] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:52:32] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
