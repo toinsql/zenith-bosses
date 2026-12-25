@@ -1,8 +1,8 @@
-Mem:            7775        6218         227          51        1658        1556
-Swap:           3071           0        3071
- 15:30:55 up 4 min,  0 users,  load average: 3.05, 1.53, 0.63
-java MB 5082
-[15:30:55] [Worker-ResourceReload-0/INFO] [voicechat/]: [voicechat] Successfully initialized LAME
-[15:30:55] [Worker-ResourceReload-0/INFO] [voicechat/]: [voicechat] Using Cloth Config GUI
-[15:30:55] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Reloading reverb parameters
-[15:30:55] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Using Cloth Config GUI
+Mem:            7775        6601         145          26        1328        1173
+Swap:           3071         530        2541
+ 15:31:11 up 5 min,  0 users,  load average: 3.19, 1.64, 0.67
+java MB 5719
+[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 upgrade_aquatic:textures/atlas/glow_squid.png-atlas
+[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
+[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
+[15:31:07] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
