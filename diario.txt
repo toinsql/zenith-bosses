@@ -52,3 +52,6 @@
 [m[33m[15:17:53.936] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
 java.io.FileNotFoundException: https://raw.githubusercontent.com/macuguita/macuguita-website/refs/heads/main/supporters.json
 [15:18:58] [Render thread/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource)
+[15:19:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok vivo 
+[15:19:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:19:09] [Worker-ResourceReload-0/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: Geckolib.CompoundException: Unable to parse animation: sit
