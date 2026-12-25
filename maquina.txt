@@ -1,7 +1,7 @@
-Mem:            7930        4216         151          51        3927        3714
+Mem:            7930        4403         176          51        3713        3527
 Swap:           3071           0        3071
- 11:55:27 up 6 min,  0 users,  load average: 3.47, 1.50, 0.60
-[11:55:25] [modloading-worker-0/INFO] [co.we.gr.co.cr.CreateCompatNeoForgeEntrypoint/]: [Grapple <-> Create] SPI integration module loaded SUCCESSFULLY.
-[11:55:25] [modloading-worker-0/INFO] [be.fl.ex.ExpandAbility/]: ExpandAbility here, who dis?
-[11:55:25] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[11:55:25] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 11:55:41 up 6 min,  0 users,  load average: 3.22, 1.54, 0.63
+[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:quark_boat#main
+[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:foxhound#main
+[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:shiba_armor#main
+[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:backpack#main
