@@ -1,8 +1,8 @@
-Mem:            7775        3910         211          50        4009        3865
+Mem:            7775        4219         200          50        3708        3555
 Swap:           3071           0        3071
- 15:29:39 up 3 min,  0 users,  load average: 2.35, 1.00, 0.39
-java MB 2791
-[15:29:39] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Chains Connect Blocks...
-[15:29:39] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Cherry Grove Water Petals...
-[15:29:39] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Chest Searching...
-[15:29:39] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Chorus Vegetation...
+ 15:29:54 up 3 min,  0 users,  load average: 2.57, 1.12, 0.44
+java MB 3101
+[15:29:53] [modloading-worker-0/INFO] [STDOUT/]: [com.dups.musicregions.config.ResourcePackGenerator:generate:137]: [Music Regions] Generated external resource pack.
+[15:29:53] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config fzzy_config:keybinds in 29ms
+[15:29:54] [modloading-worker-0/INFO] [Collective/]: Loading Collective version 8.99.
+[15:29:54] [modloading-worker-0/INFO] [me.ju.sp.cl.SpyglassImprovementsClient/]: Spyglass Improvements Client Initialized
