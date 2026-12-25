@@ -1,8 +1,8 @@
-Mem:            7931        7587         199          35         453         343
-Swap:           3071        1017        2054
- 16:13:51 up 12 min,  0 users,  load average: 5.91, 6.11, 3.40
-java MB 6902
-[16:13:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
-[16:13:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
-[16:13:50] [Server thread/INFO] [minecraft/MinecraftServer]: O silêncio acabou. O mar ficou.
-[16:13:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] O silêncio acabou. O mar ficou.
+Mem:            7931        7560         233          35         446         371
+Swap:           3071        1074        1997
+ 16:14:06 up 12 min,  0 users,  load average: 5.96, 6.11, 3.44
+java MB 6895
+[16:13:58] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=68, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:4(40): warning: `flw_vertexNormal' used uninitialized'
+[16:13:58] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=69, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:8(47): warning: `flw_vertexLight' used uninitialized'
+[16:14:00] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[16:14:00] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.BufferBuilder does not support optimized vertex writing code paths, which may cause reduced rendering performance
