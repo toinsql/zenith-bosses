@@ -1,7 +1,7 @@
-Mem:            7931        6374         207          51        1688        1557
-Swap:           3071           0        3071
- 09:11:41 up 4 min,  0 users,  load average: 4.18, 2.60, 1.15
-[09:11:37] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
-[09:11:37] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
-[09:11:37] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:screen could not find uniform named Time in the specified shader program.
-[09:11:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+Mem:            7931        6571         143          28        1529        1360
+Swap:           3071          94        2977
+ 09:11:55 up 4 min,  0 users,  load average: 4.55, 2.76, 1.23
+[09:11:49] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 7.759 ms
+[09:11:49] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 214.2 ms 
+[09:11:50] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65120864 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[09:11:52] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
