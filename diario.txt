@@ -216,3 +216,15 @@ de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgume
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 [15:22:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [15:22:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[15:22:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:22:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[15:22:55] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.4 s | 38% IntegratedServer.saveEverything | 38% IntegratedServer.tickServer | 21% PlayerList.save | 21% PlayerList.saveAll | 21% IntegratedPlayerList.save | 20% PlayerAdvancements.save | 18% Encoder.encodeStart | 16% BaseMapCodec.encode | 16% DataFixTypes$1.encode | 14% UnboundedMapCodec.encode | 14% MapCodec$MapCodecCodec.encode | 14% Encoder$1.encode | 14% MapCodec$2.encode | 14% Codec$2.encode | 14% RecordCodecBuilder$Instance$4.encode | 14% RecordCodecBuilder$2.encode | 12% MapEncoder$1.encode | 12% OptionalFieldCodec.encode | 9% NbtIo.writeCompressed | 9% LevelStorageSource$LevelStorageAccess.saveDataTag | 7% DelegateDataOutput.writeUTF | 7% ListTag.write | 7% NbtIo.writeUnnamedTag | 7% StringTag.write | 7% LevelStorageSource$LevelStorageAccess.saveLevelData | 7% NbtIo$StringFallbackDataOutput.writeUTF
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[15:22:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
