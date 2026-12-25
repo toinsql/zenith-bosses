@@ -1,8 +1,8 @@
-Mem:            7931        7529         214          32         494         402
+Mem:            7931        7525         209          32         502         405
 Swap:           3071         580        2491
- 15:40:12 up 5 min,  0 users,  load average: 7.27, 3.30, 1.33
-java MB 6834
-[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -183, 33, 354)
-[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -178, 33, 361)
-[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -192, 33, 361)
-[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -186, 33, 368)
+ 15:40:26 up 5 min,  0 users,  load average: 7.68, 3.58, 1.45
+java MB 6879
+[15:40:25] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
+[15:40:25] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from accessories
+[15:40:25] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
+[15:40:25] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from emiffect
