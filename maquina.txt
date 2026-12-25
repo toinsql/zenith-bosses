@@ -1,8 +1,8 @@
-Mem:            7931        7314         134          32         793         616
+Mem:            7931        7491         214          32         532         440
 Swap:           3071         500        2571
- 15:39:43 up 4 min,  0 users,  load average: 5.09, 2.52, 1.02
-java MB 6617
-[15:39:43] [Render thread/INFO] [ModernFix/]: Cleared 0 unneeded book NBT tags
-[15:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Sua jangada está na areia. Suba nela com o remo na mão e agache para lançá-la ao mar.
-[15:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev alcançou o progresso [To the Heights of Glory]
-[15:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev alcançou o progresso [Icy Crown]
+ 15:39:57 up 5 min,  0 users,  load average: 6.32, 2.92, 1.18
+java MB 6827
+[15:39:55] [Thread-41/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+[15:39:56] [Thread-41/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
+[15:39:56] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
+[15:39:56] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class punchy.client.render.NoVertices does not support optimized vertex writing code paths, which may cause reduced rendering performance
