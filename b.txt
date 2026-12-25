@@ -1,0 +1,95 @@
+vivo
+abre velho
+espera 60
+tela
+botao (Prosseguir|Continuar|Sei o que estou fazendo.*|Proceed|I Know What I'm Doing.*|Entendido.*)
+espera 40
+dentro
+espera 200
+fecha
+fecha
+janela 960 540
+opcao dist 5
+opcao part 1
+op gamerule announceAdvancements false
+op gamerule sendCommandFeedback false
+conves 5
+junto
+espera 60
+estado
+foto a01_navio
+op gamemode survival Dev
+op effect give Dev resistance infinite 10 true
+op effect give Dev saturation infinite 1 true
+op time set 5000
+prisao
+espera 300
+eu
+op gamemode creative Dev
+espera 200
+acorda
+cena despertar
+quadro 24
+foto b01_grupo
+quadro 160
+foto b02_esfera
+quadro 250
+foto b03_nasce
+quadro 325
+foto b04_nome
+quadro 370
+foto b05_nome
+semcena
+op gamemode survival Dev
+z
+zolha
+espera 10
+foto b06_luta
+fora
+espera 60
+abre velho
+espera 60
+tela
+botao (Prosseguir|Continuar|Sei o que estou fazendo.*|Proceed|I Know What I'm Doing.*|Entendido.*)
+espera 40
+dentro
+espera 200
+fecha
+z
+zolha
+espera 10
+foto b07_voltou
+zcai
+cena queda
+quadro 98
+foto c01_queda
+quadro 125
+foto c02_queda
+semcena
+z
+zcai
+cena rasgo
+quadro 100
+foto c03_rasgo
+quadro 120
+foto c04_rasgo
+cena fenda
+quadro 145
+foto c05_fenda
+quadro 170
+foto c06_fenda
+semcena
+z
+fora
+espera 60
+abre velho
+espera 100
+tela
+botao (Prosseguir|Continuar|Sei o que estou fazendo.*|Proceed|I Know What I'm Doing.*|Entendido.*)
+espera 40
+dentro
+espera 200
+fecha
+z
+eu
+foto c07_voltou_ceu
