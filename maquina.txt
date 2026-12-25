@@ -1,8 +1,8 @@
-Mem:            7931        4700         222          51        3373        3230
+Mem:            7931        5545         201          51        2541        2386
 Swap:           3071           0        3071
- 15:29:45 up 16 min,  0 users,  load average: 2.28, 1.08, 0.46
-java MB 3560
-[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:quark_boat#main
-[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:foxhound#main
-[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:shiba_armor#main
-[15:29:44] [Render thread/INFO] [quark/]: Registering model layer quark:backpack#main
+ 15:30:00 up 16 min,  0 users,  load average: 2.67, 1.23, 0.52
+java MB 4393
+[15:29:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:29:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:30:00] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:post' referenced from: heralds_luna:block/post: java.io.FileNotFoundException: minecraft:models/post.json
+[15:30:00] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:flag' referenced from: heralds_luna:block/flag_white: java.io.FileNotFoundException: minecraft:models/flag.json
