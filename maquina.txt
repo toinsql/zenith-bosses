@@ -1,8 +1,8 @@
-Mem:            7931        7318         242          33         687         612
+Mem:            7931        7396         259          33         591         535
 Swap:           3071         484        2587
- 15:33:11 up 19 min,  0 users,  load average: 7.22, 3.68, 1.59
-java MB 6589
-[15:33:05] [Thread-42/INFO] [EMI/]: [EMI] Registering late recipes
-[15:33:05] [Thread-42/INFO] [EMI/]: [EMI] Baking recipes
-[15:33:08] [Thread-42/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2835ms
-[15:33:08] [Thread-42/INFO] [EMI/]: [EMI] Baking search
+ 15:33:27 up 20 min,  0 users,  load average: 7.13, 3.89, 1.70
+java MB 6657
+[15:33:17] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
+[15:33:19] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 133.50133 seconds
+[15:33:19] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 262.68634 seconds
+[15:33:19] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 650561
