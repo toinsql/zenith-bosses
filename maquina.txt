@@ -1,8 +1,8 @@
-Mem:            7775        7554         148          19         355         220
-Swap:           3071         408        2663
- 15:50:30 up 38 min,  0 users,  load average: 8.21, 6.36, 3.64
-java MB 6809
-[15:50:13] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -40041, 33, 208)
-[15:50:13] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -40041, 33, 222)
-[15:50:13] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -40048, 33, 214)
-[15:50:13] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -40034, 33, 217)
+Mem:            7775        7552         148          20         358         223
+Swap:           3071         421        2650
+ 15:50:45 up 38 min,  0 users,  load average: 8.09, 6.42, 3.71
+java MB 6803
+[15:50:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[15:50:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
+[15:50:40] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7238 advancements
+[15:50:41] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
