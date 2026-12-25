@@ -1,8 +1,8 @@
-Mem:            7931        7486         240          33         513         444
-Swap:           3071          95        2976
- 15:32:24 up 13 min,  0 users,  load average: 6.92, 3.51, 1.49
-java MB 6813
-	... 6 more
-[15:32:18] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
-[15:32:24] [Render thread/INFO] [Punchy/]: Punchy: drawing the first-person arms through Minecraft's hand code for artifacts
-[15:32:24] [Render thread/INFO] [Punchy/]: Punchy: built-in mod support on for punchy/playeranimator, punchy/mowziesmobs, punchy/carryon, punchy/camera, punchy/invisibility, punchy/accessories, punchy/create_backtank, punchy/create_extendo_grip, punchy/brush, punchy/charged_throw
+Mem:            7931        7483         243          32         512         447
+Swap:           3071         216        2855
+ 15:32:41 up 13 min,  0 users,  load average: 8.08, 4.00, 1.70
+java MB 6839
+[15:32:35] [Thread-40/INFO] [extra_mod_integrations_core/]: Creating new exmi/enable_config.json config.
+[15:32:35] [Thread-40/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
+[15:32:36] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
+[15:32:38] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class punchy.client.render.NoVertices does not support optimized vertex writing code paths, which may cause reduced rendering performance
