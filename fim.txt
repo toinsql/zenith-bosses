@@ -1,0 +1,40 @@
+[10:22:42] [Server thread/INFO] [xa.pa.OpenPartiesAndClaims/]: Stopped IO worker!
+[10:22:42] [Server thread/WARN] [FTB Library/]: Overriding existing game stages provider: ProgressiveStagesStageProvider -> Entity Tags
+[10:22:42] [Server thread/INFO] [co.en.pr.co.ft.FtbQuestsHooks/]: [ProgressiveStages] Restored previous stage provider: dev.ftb.mods.ftblibrary.integration.stages.EntityTagStageProvider@7fe7af7b
+[10:22:42] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[10:22:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[10:22:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/minecraft:overworld
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/spmovesets:empireo
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/spmovesets:empireo
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/minecraft:the_end
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/irons_spellbooks:pocket_dimension
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/irons_spellbooks:pocket_dimension
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/zenith:cosmos
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/zenith:cosmos
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/sableseas:belly
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/sableseas:belly
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/fightingarts:matter_domain
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/fightingarts:matter_domain
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/minecraft:the_nether
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/zenith:veil
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/zenith:veil
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/spmovesets:abismo
+[10:22:43] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[world]'/spmovesets:abismo
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (velho): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (empireo): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (cosmos): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (belly): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (matter_domain): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (veil): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (abismo): All chunks are saved
+[10:22:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[10:22:44] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[10:22:44] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[10:22:44] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
