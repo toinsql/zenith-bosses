@@ -1,7 +1,7 @@
-Mem:            7931        7246         171          36         825         685
-Swap:           3071         116        2955
- 10:16:39 up 20 min,  0 users,  load average: 5.04, 4.98, 3.45
-[10:16:38] [Render thread/INFO] [Moonlight/]: Overriding configs supplementaries-common.toml with synced configs (editable)
-[10:16:38] [Render thread/INFO] [Moonlight/]: Synced supplementaries-common.toml configs
-[10:16:38] [Render thread/INFO] [Moonlight/]: Overriding configs suppsquared-common.toml with synced configs (editable)
-[10:16:38] [Render thread/INFO] [Moonlight/]: Synced suppsquared-common.toml configs
+Mem:            7931        7271         196          36         774         659
+Swap:           3071         128        2943
+ 10:16:53 up 20 min,  0 users,  load average: 6.29, 5.24, 3.56
+	... 6 more
+[10:16:46] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
+[10:16:53] [Render thread/INFO] [Punchy/]: Punchy: drawing the first-person arms through Minecraft's hand code for artifacts
+[10:16:53] [Render thread/INFO] [Punchy/]: Punchy: built-in mod support on for punchy/playeranimator, punchy/mowziesmobs, punchy/carryon, punchy/camera, punchy/invisibility, punchy/accessories, punchy/create_backtank, punchy/create_extendo_grip, punchy/brush, punchy/charged_throw
