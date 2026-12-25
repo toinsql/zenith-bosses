@@ -1,8 +1,8 @@
-Mem:            7931        7034         218          51        1013         897
-Swap:           3071         215        2856
- 15:13:07 up 6 min,  0 users,  load average: 4.21, 1.71, 0.69
-java MB 5937
-[15:13:04] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 358.9 ms 
-[15:13:05] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading FFmpeg (1/2) to ./.analoglib/bin/ffmpeg from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
-[15:13:05] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz ...
-[15:13:06] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+Mem:            7931        6604         697          23        1069        1327
+Swap:           3071         853        2218
+ 15:13:23 up 6 min,  0 users,  load average: 4.89, 1.99, 0.79
+java MB 5760
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.ServerFunctionLibrary.lambda$reload$2(ServerFunctionLibrary.java:89) ~[client-1.21.1-20240808.144430-srg.jar%23411!/:?] {re:classloading}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?] {}
+	... 6 more
+[15:13:23] [Render thread/INFO] [co.te.bl.co.Blueprint/]: Advancement Modification Manager has loaded 8 modifier groups
