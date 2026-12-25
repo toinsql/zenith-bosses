@@ -1,7 +1,7 @@
-Mem:            7930        4157         148          51        3989        3773
+Mem:            7930        4333         172          51        3788        3597
 Swap:           3071           0        3071
- 14:28:12 up 7 min,  0 users,  load average: 3.60, 1.28, 0.49
-[14:28:12] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
-[14:28:12] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
-[14:28:12] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for sealife:client
-[14:28:12] [modloading-worker-0/WARN] [mixin/]: Method overwrite conflict for getChildren in accessories-common.mixins.json:client.ModelPartAccessor from mod accessories, previously written by io.github.kosmx.bendylib.mixin.IModelPartMixin. Skipping method.
+ 14:28:27 up 7 min,  0 users,  load average: 3.81, 1.44, 0.56
+[14:28:25] [modloading-worker-0/INFO] [STDOUT/]: [com.vayns_skywhaleship.neoforge.NeoForgeEntrypoint:<init>:9]: Sky Whale Ship load
+[14:28:26] [modloading-worker-0/INFO] [ew.mu.MusketMod/]: Configuration file not found, default created
+[14:28:26] [modloading-worker-0/INFO] [ew.mu.MusketMod/]: Configuration file belongs to older version, updating
+[14:28:26] [modloading-worker-0/INFO] [ew.mu.MusketMod/]: Configuration has been loaded
