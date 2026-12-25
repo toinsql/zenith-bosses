@@ -1,7 +1,7 @@
-Mem:            7930        7609         175          35         459         321
-Swap:           3071         968        2103
- 12:04:04 up 14 min,  0 users,  load average: 7.32, 6.23, 3.36
-[12:03:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
-[12:03:52] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 1 cena 0 ceu true fase 4 gesto slam_l vida 900/900 em zenith:cosmos 0, 81, 0 | eu zenith:cosmos 18, 58, 26 vida 20 estado 
-[12:03:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2 ticks
-[12:03:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+Mem:            7930        7597         179          35         462         333
+Swap:           3071        1037        2034
+ 12:04:19 up 15 min,  0 users,  load average: 6.51, 6.11, 3.36
+[12:04:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[12:04:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a1_nova_era
+[12:04:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[12:04:19] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
