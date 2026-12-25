@@ -1,7 +1,7 @@
-Mem:            7931        6018         860          35        1365        1913
+Mem:            7931        6397         378          35        1468        1533
 Swap:           3071         103        2968
- 10:15:28 up 19 min,  0 users,  load average: 4.79, 5.01, 3.34
-[10:15:26] [Render thread/INFO] [Veil/]: Loaded 0 quasar particles
-[10:15:26] [Render thread/INFO] [Veil/]: Loaded 0 templates
-[10:15:26] [Render thread/INFO] [Veil/]: Loaded 0 modules
-[10:15:27] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
+ 10:15:42 up 19 min,  0 users,  load average: 4.61, 4.96, 3.35
+[10:15:39] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 75.17 ms
+[10:15:39] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 5.006 ms
+[10:15:39] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 225.1 ms 
+[10:15:41] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
