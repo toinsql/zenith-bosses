@@ -1,8 +1,8 @@
-Mem:            7931        6920         268          52        1075        1011
+Mem:            7931        7108         168          52         987         823
 Swap:           3071          14        3057
- 15:31:06 up 11 min,  0 users,  load average: 4.29, 2.24, 0.95
-java MB 6152
-[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for biomeswevegone:sierra_badlands biome! Mobs should be added to biomes under the same mob category that the mob was 
-[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for biomeswevegone:sierra_badlands biome! Mobs should be added to biomes under the same mob category that the mob was 
-[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:silver_birch_forest biome! Mobs should be added to biomes under the same mob category that the 
-[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:silver_birch_forest biome! Mobs should be added to biomes under the same mob category that the 
+ 15:31:22 up 12 min,  0 users,  load average: 4.92, 2.48, 1.05
+java MB 6334
+[15:31:14] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:31:20] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
+[15:31:21] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named ColorModulator in the specified shader program.
+[15:31:21] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named color in the specified shader program.
