@@ -1,8 +1,8 @@
-Mem:            7931        7556         219          34         465         375
+Mem:            7931        7589         182          34         468         342
 Swap:           3071         563        2508
- 16:11:42 up 10 min,  0 users,  load average: 7.29, 5.64, 2.82
-java MB 6908
-[16:11:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 3287 MB, cena cpu 0 ms, tela 1280x720
-[16:11:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[16:11:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato diluvio
-[16:11:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 250
+ 16:11:58 up 10 min,  0 users,  load average: 8.61, 6.02, 2.99
+java MB 6926
+[16:11:48] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[16:11:48] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[16:11:49] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.EntityMeshBoundsCache$BoundsCollector does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[16:11:49] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
