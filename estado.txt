@@ -1,1 +1,4 @@
 16:03:02 baixando
+curl: (22) The requested URL returned error: 503
+16:03:26 mods 225
+16:03:42 abrindo
