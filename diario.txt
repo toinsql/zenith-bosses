@@ -235,3 +235,9 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [13:53:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
 [13:53:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
 [13:53:39] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[13:54:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 383 ticks
+[13:54:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[13:54:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato espaco
+[13:54:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 900
+[13:54:10] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto beam vida 620/620 em minecraft:overworld -39999, 64, 187 | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
+[13:54:12] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.8 s | 100% Trial.jump | 100% Commands.performCommand | 100% FbPatio.run | 100% Commands.performPrefixedCommand | 100% ExecuteCommand.redirect$geh000$progressivestages$checkExecution | 100% CommandQueueEntry.execute | 100% ExecutionContext.runCommandQueue | 100% FbZenith.skip | 100% FbPatio.act | 100% FbDeluge.skip | 100% ContextChain.runExecutable | 100% TickTask.run | 100% Commands.executeCommandInContext | 100% FbDeluge.climb | 100% ExecuteCommand.execute | 89% Trial.prepare | 89% SkyArenas.cosmos | 85% LevelReader.getChunk | 85% Level.getChunk | 83% ServerChunkCache.getChunk | 83% ServerChunkCache$MainThreadExecutor.managedBlock | 66% Level.getBlockState | 33% SkyArenas.set | 25% SubLevelPhysicsSystem.handleBlockChange | 25% LevelChunk.setBlockState | 25% SableCommonEvents.handleBlockChange
