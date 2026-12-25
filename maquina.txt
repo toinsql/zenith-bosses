@@ -1,7 +1,7 @@
-Mem:            7930        4403         176          51        3713        3527
+Mem:            7930        5184         211          51        2888        2746
 Swap:           3071           0        3071
- 11:55:41 up 6 min,  0 users,  load average: 3.22, 1.54, 0.63
-[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:quark_boat#main
-[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:foxhound#main
-[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:shiba_armor#main
-[11:55:40] [Render thread/INFO] [quark/]: Registering model layer quark:backpack#main
+ 11:55:55 up 6 min,  0 users,  load average: 3.40, 1.67, 0.69
+[11:55:54] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple linked cleanly with Aquaculture 2.
+[11:55:54] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple initialized! Tide2=true, Auto-Reel + 8 Challenges + 1:1 Physical Fish active.
+[11:55:54] [Render thread/INFO] [Moonlight/]: Initialized color sets in 199ms
+[11:55:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
