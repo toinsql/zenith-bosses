@@ -1,7 +1,7 @@
-Mem:            7931        7495         162          32         581         436
-Swap:           3071         149        2922
- 09:43:14 up 24 min,  0 users,  load average: 8.48, 5.90, 3.38
-[09:43:12] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
-[09:43:12] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[09:43:12] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
-[09:43:13] [Thread-54/INFO] [EMI/]: [EMI] Baked recipes after reload in 2691ms
+Mem:            7931        7492         179          33         567         438
+Swap:           3071         173        2898
+ 09:43:30 up 24 min,  0 users,  load average: 8.38, 6.01, 3.46
+[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
+[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Loading plugin from accessories
+[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
+[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Loading plugin from emiffect

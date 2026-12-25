@@ -232,3 +232,12 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:43:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
 [09:43:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode creative Dev
 [09:43:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[09:43:16] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.4 s | 100% ServerPlayer.doTick | 100% Player.tick | 100% IntegratedServer.tickServer | 100% ServerConnectionListener.tick | 100% ServerGamePacketListenerImpl.tick | 100% Connection.tick | 97% LithiumEntityCollisions.doesBoxCollideWithBlocks | 97% Level.noCollision | 97% Level.getChunk | 97% Player.updatePlayerPose | 97% Player.mixinextras$bridge$noCollision$411 | 97% ChunkAwareBlockCollisionSweeper.computeNext | 97% ServerChunkCache.getChunk | 97% Player.canPlayerFitWithinBlocksAndEntitiesWhen | 97% Player.wrapOperation$ifo000$sable$noCollisionWithSubLevels | 97% ChunkAwareBlockCollisionSweeper.nextSection | 97% ServerChunkCache$MainThreadExecutor.managedBlock | 2% Goddy_ManoDeDios.onHandTick | 2% EventBridge.playerPost | 2% EventBus.post | 2% ServerChunkCache.getVisibleChunkIfPresent | 2% EventHooks.firePlayerTi
+[09:43:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok acorda 
+[09:43:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[09:43:22] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 null
+[09:43:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 5 ticks
+[09:43:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 24
+[09:43:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 22 ticks
+[09:43:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto b01_grupo
+[09:43:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 160
