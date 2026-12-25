@@ -1,7 +1,7 @@
-Mem:            7931        6719         135          51        1411        1212
-Swap:           3071         349        2722
- 15:46:31 up 6 min,  0 users,  load average: 3.51, 1.79, 0.75
-java MB 5903
+Mem:            7931        6137         251          32        1910        1794
+Swap:           3071        1407        1664
+ 15:46:47 up 6 min,  0 users,  load average: 5.28, 2.29, 0.93
+java MB 4973
 [15:46:30] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 90.36 ms
 [15:46:30] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 5.742 ms
 [15:46:30] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 179.4 ms 
