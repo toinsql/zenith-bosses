@@ -1,0 +1,92 @@
+vivo
+abre velho
+espera 100
+dentro
+espera 200
+fecha
+fecha
+janela 1280 720
+opcao dist 6
+op gamerule announceAdvancements false
+op gamerule sendCommandFeedback false
+op weather clear 100000
+op time set 4000
+op gamemode spectator Dev
+pilares 1
+junto
+espera 300
+fecha
+casco
+conves 9
+junto
+espera 100
+casco
+eu
+olha 0 60
+espera 10
+foto a01_navio
+olha 90 20
+espera 10
+foto a02_navio
+prisao
+espera 500
+eu
+op gamemode survival Dev
+op effect give Dev resistance infinite 10 true
+op effect give Dev saturation infinite 1 true
+op gamerule doMobSpawning false
+op kill @e[type=!minecraft:player,distance=..200]
+acorda
+cena despertar
+quadro 24
+foto g01_grupo
+quadro 170
+foto g02_esfera
+quadro 235
+foto g03_nasce
+quadro 300
+foto g04_nome
+quadro 345
+foto g05_nome
+quadro 380
+foto g06_nome
+semcena
+z
+zolha
+espera 10
+foto g07_luta
+zcai
+cena queda
+quadro 105
+foto g08_queda
+semcena
+zcai
+cena rasgo
+quadro 110
+foto g09_rasgo
+cena fenda
+quadro 150
+foto g10_dragao
+semcena
+zcai
+cena subida
+cena noite
+semcena
+z
+zcai
+espera 60
+zquebra
+cena fim
+quadro 300
+espera 60
+z
+espera 60
+eu
+espera 700
+fecha
+eu
+acorda
+z
+espera 40
+foto h01_fim
+sai
