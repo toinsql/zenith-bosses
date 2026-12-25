@@ -1,7 +1,7 @@
-Mem:            7931        1981        5237          29        1019        5949
+Mem:            7931        2801        4331          29        1106        5130
 Swap:           3071         113        2958
- 09:39:23 up 20 min,  0 users,  load average: 6.49, 4.89, 2.52
-[m[32m[09:39:20.577] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiling CustomSkinLoader transformation plan for official mappings 
-[m[32m[09:39:20.648] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiled 16 of 47 transformation rule(s) for 12 target class(es) 
-[m[32m[09:39:20.649] [main/INFO] [CustomSkinLoader Bootstrap/]: Created one ModLauncher transformer for 12 target class(es) 
-[m
+ 09:39:37 up 20 min,  0 users,  load average: 5.96, 4.85, 2.55
+[09:39:32] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+[09:39:32] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+[09:39:34] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[09:39:37] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 611 milliseconds
