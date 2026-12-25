@@ -47,3 +47,26 @@ foto div4
 teste ato fim_do_mundo
 espera 100
 foto div5
+op gamemode creative Toin
+op time set 13000
+eu
+teste ato parar
+espera 40
+teste divindade
+espera 20
+eu
+bichos
+pose orb=20,60,10,60 alvo=eu mais=0,10,0
+foto dv1
+espera 30
+foto dv2
+bichos
+espera 60
+foto dv3
+espera 60
+foto dv4
+bichos
+espera 100
+foto dv5
+bichos
+eu
