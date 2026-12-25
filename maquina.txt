@@ -1,7 +1,7 @@
-Mem:            7931        7614         217          23         392         316
+Mem:            7931        7617         198          23         407         314
 Swap:           3071         219        2852
- 09:51:03 up 31 min,  0 users,  load average: 5.31, 6.36, 4.80
-[09:51:02] [Worker-ResourceReload-3/WARN] [minecraft/ReloadableServerRegistries]: Found loot table element validation problem in {minecraft:loot_table:f-crate:crate_contents/rare/1}.pools[0].entries[0]->{f-crate:crate_contents/rare/custom/1}.pools[0].entries[8]: Unknown loot table called t-trink:ite
-[09:51:02] [Worker-ResourceReload-3/INFO] [sp.sp.Spmovesets/]: [Party] Comandos de party registrados
-[09:51:02] [Worker-ResourceReload-3/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[09:51:03] [Worker-ResourceReload-3/INFO] [ResourceLocation-DFU-Hybrid/]: Datafixing hybrid-aquatic:fishing_net to hapi:creature_net
+ 09:51:18 up 32 min,  0 users,  load average: 5.48, 6.35, 4.82
+[09:51:15] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+[09:51:15] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[09:51:15] [Server thread/INFO] [biolith/]: Ignoring world 'minecraft:server_projectile_test_level'; unknown dimension type: tpirateswg:natural_overworld
+[09:51:15] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: UnregisteredShipsManager loaded, ships: 1
