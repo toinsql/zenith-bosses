@@ -1,6 +1,6 @@
-Mem:            7930        7636         147          35         454         293
-Swap:           3071        1362        1709
- 12:06:12 up 16 min,  0 users,  load average: 8.65, 7.14, 4.07
+Mem:            7930        7636         148          35         453         294
+Swap:           3071        1413        1658
+ 12:06:27 up 17 min,  0 users,  load average: 8.86, 7.26, 4.16
 [12:05:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
 [12:05:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 780
 [12:06:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 15
