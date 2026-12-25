@@ -224,3 +224,6 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:42:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c1
 [15:42:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
 [15:42:45] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 9.174626 quadros por segundo
+[15:43:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c2
+[15:43:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
+[15:43:37] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena mastro a 11.042909 quadros por segundo

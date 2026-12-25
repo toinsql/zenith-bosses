@@ -1,8 +1,8 @@
-Mem:            7931        7570         191          35         479         361
-Swap:           3071         846        2225
- 15:43:33 up 8 min,  0 users,  load average: 4.07, 4.04, 2.05
-java MB 6897
-[15:41:56] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 5 de 5 cenas, espera 0
-[15:42:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c1
-[15:42:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
-[15:42:45] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 9.174626 quadros por segundo
+Mem:            7931        7526         241          35         473         405
+Swap:           3071         888        2183
+ 15:43:49 up 8 min,  0 users,  load average: 3.84, 3.98, 2.07
+java MB 6873
+[15:43:43] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -688, 34, -105)
+[15:43:43] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -680, 34, -112)
+[15:43:43] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -674, 34, -105)
+[15:43:43] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -681, 34, -98)
