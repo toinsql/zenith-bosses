@@ -1,7 +1,7 @@
-Mem:            7930        6837         130          51        1297        1093
-Swap:           3071         368        2703
- 14:18:33 up 3 min,  0 users,  load average: 4.33, 1.89, 0.74
-[14:18:21] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading FFmpeg (1/2) to ./.analoglib/bin/ffmpeg from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
-[14:18:21] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz ...
-[14:18:22] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
-[14:18:27] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
+Mem:            7930        6622         679          27        1078        1308
+Swap:           3071         594        2477
+ 14:18:47 up 4 min,  0 users,  load average: 4.31, 2.01, 0.80
+[14:18:46] [Render thread/INFO] [co.co.to.tp.tp.FbUnused/]: Pecas desativadas: 6 itens, 6 receitas
+[14:18:46] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:block] are present in data pack: cataclysm:needs_black_steel_tool, cataclysm:needs_monstrosity_tool
+[14:18:46] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: twilightforest:in_twilight_forest
+[14:18:46] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: alexscaves:cave_paintings
