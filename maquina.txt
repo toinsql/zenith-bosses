@@ -1,7 +1,7 @@
-Mem:            7930        7625         198          35         415         305
-Swap:           3071         553        2518
- 13:54:51 up 13 min,  0 users,  load average: 7.36, 6.03, 3.03
-[13:54:13] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
-[13:54:13] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
-[13:54:13] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
-[13:54:43] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118575 contas soltas
+Mem:            7930        7630         213          35         395         300
+Swap:           3071         564        2507
+ 13:55:05 up 13 min,  0 users,  load average: 6.98, 6.01, 3.08
+[13:55:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
+[13:55:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 1 cena 0 ceu true fase 4 gesto slam_l vida 900/900 em zenith:cosmos 0, 81, 0 | eu zenith:cosmos 23, 81, 14 vida 20 estado 
+[13:55:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 3 ticks
+[13:55:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
