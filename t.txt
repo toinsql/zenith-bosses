@@ -34,40 +34,31 @@ espera 110
 foto a3_rei
 espera 140
 foto a4_reis
-espera 400
+foto n1
+espera 90
+foto n2
+espera 140
+foto n3
+espera 480
 z
-foto a5_mundo
+foto n4
 peso
-reis 5
-espera 230
-foto b1
-espera 104
-foto b2
-espera 104
-foto b3
-espera 104
-foto b4
+reis 4
+espera 240
+foto n5
 peso
-espera 260
-foto b5
+espera 780
+reis 15
+espera 1515
+foto n6
 peso
-espera 350
-reis 20
-espera 1850
-foto c1
-espera 250
-reis 7
-espera 900
-foto c2
-espera 200
+espera 330
 janela 854 480
 espera 60
-reis 2
-espera 220
-foto d1
-espera 300
-foto d2
+reis 5
+espera 860
+foto n7
 peso
-espera 250
-foto d3
+espera 330
+foto n8
 sai
