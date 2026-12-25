@@ -1,8 +1,8 @@
-Mem:            7931        7516         214          33         508         415
-Swap:           3071         422        2649
- 16:08:40 up 7 min,  0 users,  load average: 8.78, 4.32, 1.84
-java MB 6852
-[16:08:38] [Server thread/INFO] [minecraft/MinecraftServer]: Você definiu o tempo para limpo
-[16:08:38] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
-[16:08:38] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
-[16:08:39] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2524ms or 50 ticks behind
+Mem:            7931        7555         182          33         501         376
+Swap:           3071         426        2645
+ 16:08:55 up 7 min,  0 users,  load average: 9.67, 4.73, 2.02
+java MB 6888
+[16:08:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 1 memoria usada 3387 MB, cena cpu 0 ms, tela 1280x720
+[16:08:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[16:08:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
+[16:08:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
