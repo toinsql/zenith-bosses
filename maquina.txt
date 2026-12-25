@@ -1,7 +1,7 @@
-Mem:            7931        7404         151          34         689         527
-Swap:           3071        1340        1731
- 15:10:12 up 10 min,  0 users,  load average: 9.13, 4.37, 1.80
-[15:10:06] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2032ms or 40 ticks behind
-[15:10:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=68, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:3(42): warning: `flw_vertexPos' used uninitialized'
-[15:10:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=69, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:4(40): warning: `flw_vertexNormal' used uninitialized'
-[15:10:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=70, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:8(47): warning: `flw_vertexLight' used uninitialized'
+Mem:            7931        7397         155          34         691         533
+Swap:           3071        1460        1611
+ 15:10:29 up 10 min,  0 users,  load average: 9.25, 4.63, 1.93
+[15:10:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c1
+[15:10:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
+[15:10:25] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c2
+[15:10:25] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
