@@ -1,8 +1,8 @@
-Mem:            7931        7551         250          36         438         379
+Mem:            7931        7572         227          36         441         359
 Swap:           3071        1206        1865
- 16:17:39 up 16 min,  0 users,  load average: 3.82, 4.92, 3.53
-java MB 6874
-[16:17:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n5
-[16:17:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op tick rate 20
-[16:17:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 600
-[16:17:32] [Server thread/INFO] [minecraft/MinecraftServer]: Você definiu a taxa de tiques para 20.0 por segundo
+ 16:17:54 up 16 min,  0 users,  load average: 3.86, 4.87, 3.53
+java MB 6890
+[16:17:41] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
+[16:17:41] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
+[16:17:41] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
+[16:17:41] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_nether
