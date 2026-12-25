@@ -1,7 +1,7 @@
-Mem:            7931        7631         150          31         450         300
+Mem:            7931        7637         143          31         451         294
 Swap:           3071         211        2860
- 09:48:34 up 29 min,  0 users,  load average: 7.04, 7.29, 4.79
-[09:48:08] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
-[09:48:14] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
-[09:48:20] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
-[09:48:26] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118573 contas soltas
+ 09:48:51 up 29 min,  0 users,  load average: 6.52, 7.15, 4.79
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c04_rasgo
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda

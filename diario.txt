@@ -352,3 +352,11 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
 [09:46:45] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6117, 34, -15075 vida 20 estado 
 [09:47:27] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.9 s | 100% ServerPlayer.doTick | 100% SingleThreadEventExecutor.execute0 | 100% Connection.sendPacket | 100% Connection.send | 100% ServerCommonPacketListenerImpl.send | 100% Player.tick | 100% UAEvents.onPlayerTick | 100% EventBus.post | 100% EventFD.set0 | 100% EventHooks.firePlayerTickPost | 100% SingleThreadEventExecutor.execute | 100% EventFD.set | 100% IntegratedServer.tickServer | 100% SelectedSelectionKeySetSelector.wakeup | 100% EPollSelectorImpl.wakeup | 100% ServerConnectionListener.tick | 100% ServerGamePacketListenerImpl.tick | 100% Connection.tick
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2400 ticks
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 100
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c03_rasgo
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c04_rasgo
+[09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda
