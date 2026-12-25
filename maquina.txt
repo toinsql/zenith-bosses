@@ -1,8 +1,8 @@
-Mem:            7931        7147         224          30         876         783
-Swap:           3071         210        2861
- 15:31:50 up 18 min,  0 users,  load average: 4.85, 2.38, 1.02
-java MB 6446
-[15:31:48] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:31:49] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:31:49] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 2%
-[15:31:49] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 2%
+Mem:            7931        7186         179          30         882         745
+Swap:           3071         270        2801
+ 15:32:06 up 18 min,  0 users,  load average: 5.61, 2.68, 1.14
+java MB 6466
+[15:31:58] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
+[15:32:03] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named ColorModulator in the specified shader program.
+[15:32:03] [Render thread/WARN] [minecraft/ShaderInstance]: Shader relics:reveal_panel could not find uniform named color in the specified shader program.
+[15:32:05] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
