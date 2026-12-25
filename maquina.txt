@@ -1,6 +1,6 @@
-Mem:            7775         853        5719          28        1582        6921
+Mem:            7775         844        5728          28        1582        6930
 Swap:           3071         108        2963
- 15:32:58 up 6 min,  0 users,  load average: 2.70, 2.00, 0.92
+ 15:33:00 up 6 min,  0 users,  load average: 2.70, 2.00, 0.92
 [15:32:52] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
 [15:32:52] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Using client-provided common config.
 [15:32:53] [Render thread/INFO] [analoglib/]: Force-stop triggered by LOGOUT. Deactivated: true. Active: 0, Standby: 0
