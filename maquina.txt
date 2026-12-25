@@ -1,7 +1,7 @@
-Mem:            7931        7254         188          35         804         677
-Swap:           3071        1046        2025
- 12:05:15 up 7 min,  0 users,  load average: 9.07, 4.24, 1.72
-[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
-[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Loading plugin from accessories
-[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
-[12:05:10] [Thread-38/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+Mem:            7931        7281         165          35         801         650
+Swap:           3071        1130        1941
+ 12:05:30 up 7 min,  0 users,  load average: 9.30, 4.52, 1.86
+[12:05:24] [Thread-38/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2573ms
+[12:05:24] [Thread-38/INFO] [EMI/]: [EMI] Baking search
+[12:05:24] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3342ms or 66 ticks behind
+[12:05:26] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2774ms
