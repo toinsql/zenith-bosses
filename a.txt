@@ -218,3 +218,36 @@ foto k02_perdeu
 teste levantar
 espera 20
 z
+teste cair
+espera 40
+z
+espera 1400
+z
+foto k03_dormiu
+teste levantar
+espera 20
+eu
+teste divindade
+cena despertar
+quadro 200
+teste ato corpo
+espera 40
+teste ato fim_do_mundo
+cena fenda
+semcena
+espera 40
+z
+teste cair
+espera 60
+z
+foto k04_caido_ceu
+espera 300
+z
+foto k05_ceu
+espera 1500
+z
+foto k06_fora
+eu
+teste levantar
+espera 40
+z
