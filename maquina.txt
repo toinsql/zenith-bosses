@@ -1,7 +1,7 @@
-Mem:            7931        7696         185          27         346         235
-Swap:           3071         202        2869
- 10:21:31 up 25 min,  0 users,  load average: 8.08, 7.27, 4.90
-[10:21:22] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
-[10:21:22] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
-[10:21:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 95 ticks
-[10:21:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+Mem:            7931        7719         213          23         291         211
+Swap:           3071         215        2856
+ 10:21:46 up 25 min,  0 users,  load average: 8.14, 7.32, 4.96
+[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zquebra 
+[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
+[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 1 ticks
+[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 300
