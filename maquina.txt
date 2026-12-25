@@ -1,7 +1,7 @@
-Mem:            7931        5789         181          51        2307        2142
+Mem:            7931        6167         191          51        1917        1764
 Swap:           3071           0        3071
- 12:02:16 up 4 min,  0 users,  load average: 3.22, 1.26, 0.48
-[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_chestplate' referenced from: aces_spell_utils:item/example_armor_chestplate: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_chestplate.json
-[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_leggings' referenced from: aces_spell_utils:item/example_armor_leggings: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_leggings.json
-[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/mimicry' referenced from: simplymore:item/mimicry: java.io.FileNotFoundException: simplymore:models/item/mimicry.json
-[12:02:16] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/exedrill' referenced from: simplymore:item/exedrill: java.io.FileNotFoundException: simplymore:models/item/exedrill.json
+ 12:02:30 up 4 min,  0 users,  load average: 3.41, 1.36, 0.52
+[12:02:29] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model arsenal:iron_pitchfork#inventory:
+    minecraft:textures/atlas/blocks.png:arsenal:model/pitchfork/diamond_pitchfork
+[12:02:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[12:02:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
