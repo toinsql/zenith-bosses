@@ -1,0 +1,146 @@
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileQaJava UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :writeServerLegacyClasspath UP-TO-DATE
+> Task :prepareServerRun
+> Task :processQaResources NO-SOURCE
+> Task :qaClasses UP-TO-DATE
+
+> Task :runServer
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[01:36:36] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.265, --fml.neoFormVersion, 20240808.144430, --nogui]
+[01:36:36] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[01:36:36] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1024-azure
+[01:36:36] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
+[01:36:36] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2394!/ Service=ModLauncher Env=SERVER
+[01:36:37] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[01:36:37] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.265 (neoforge)
+		Zenith 2.1.0 (zenith)
+[01:36:38] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[01:36:38] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, ., --nogui]
+[01:36:40] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[01:36:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[01:36:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[01:36:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[01:36:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[01:36:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[01:36:50] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[01:36:50] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[01:36:50] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[01:36:50] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[01:36:51] [main/INFO] [minecraft/Main]: No existing world data, creating new world
+[01:36:51] [main/ERROR] [minecraft/DedicatedServerProperties]: No key layers in MapLike[{}]
+[01:36:53] [main/INFO] [minecraft/RecipeManager]: Loaded 1291 recipes
+[01:36:53] [main/INFO] [minecraft/AdvancementTree]: Loaded 1412 advancements
+[01:36:53] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.1
+[01:36:53] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[01:36:53] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[01:36:53] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[01:36:54] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[01:36:54] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[01:36:54] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[01:36:54] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[01:36:54] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[01:36:54] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[01:36:54] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[01:36:55] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[01:36:55] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:36:55] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 484 ms
+[01:36:55] [Server thread/INFO] [minecraft/DedicatedServer]: Done (1.439s)! For help, type "help"
+[01:36:55] [Server thread/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: []
+[01:36:55] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[01:38:12] [Server thread/INFO] [minecraft/PlayerList]: Ana[/127.0.0.1:34932] logged in with entity id 1 at (6.5, -60.0, 10.5)
+[01:38:12] [Server thread/INFO] [minecraft/MinecraftServer]: Ana joined the game
+[01:38:45] [Server thread/INFO] [minecraft/PlayerList]: Beto[/127.0.0.1:60804] logged in with entity id 90 at (8.5, -60.0, -2.5)
+[01:38:45] [Server thread/INFO] [minecraft/MinecraftServer]: Beto joined the game
+[01:38:48] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] both are here
+[01:38:48] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step ready at tick 2248
+[01:38:48] [Server thread/INFO] [minecraft/MinecraftServer]: Beto has made the advancement [Cover Me with Diamonds]
+[01:38:53] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step island at tick 2349
+[01:38:56] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Ana moved too quickly! 1191.0,0.10000000000000142,4.0
+[01:38:56] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Beto moved too quickly! 1195.0,0.10000000000000142,17.0
+[01:38:56] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2952ms or 59 ticks behind
+[01:39:00] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step she wakes at tick 2430
+[01:39:02] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS she answers the call: 
+[01:39:02] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step phase 1 at tick 2431
+[01:39:29] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step phase 2 at tick 3023
+[01:39:57] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Ana moved too quickly! -8.010149285904617,0.0,6.017710943811731
+[01:39:57] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: Beto moved too quickly! 4.247119233159992,0.0,9.147769507241692
+[01:39:57] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 5922ms or 118 ticks behind
+[01:40:06] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step crossing 2 at tick 3590
+[01:40:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step together 2 at tick 3691
+[01:40:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS Ana crossed to phase 3: zenith:veil (5.013812288932464, 81.0, -2.4402328208322883)
+[01:40:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS Beto crossed to phase 3: zenith:veil (12.33836097791323, 81.0, -4.269419949845081)
+[01:40:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step phase 3 at tick 3692
+[01:40:25] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3748ms or 74 ticks behind
+[01:40:34] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:spawn t=1 at step tick 427, health 1024.0 of 1024.0, clip spawn, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=9.75, y=81.00, z=8.97], party [Ana(9.750103879484941, 81.0, 8.973433437879597), Beto(-2.1946817178522258, 81.0, 14.939574781621936)]
+[01:40:34] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step crossing 3 at tick 4119
+[01:40:39] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step together 3 at tick 4220
+[01:40:39] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS Ana crossed to phase 4: zenith:cosmos (-2.20513194742042, 81.0, 6.896776528224452)
+[01:40:39] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS Beto crossed to phase 4: zenith:cosmos (6.891557312186255, 81.0, 3.1160497498637745)
+[01:40:39] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step phase 4 at tick 4221
+[01:40:46] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:null t=241 at step tick 138, health 1024.0 of 1024.0, clip idle, target ServerPlayer['Beto'/90, l='ServerLevel[world]', x=0.67, y=81.00, z=-6.40], party [Ana(-2.7790437797351677, 81.0, -5.624664959478783), Beto(0.668940483069757, 81.0, -6.397866435632912)]
+[01:40:46] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:hurt_l t=1 at step tick 145, health 968.2433 of 1024.0, clip hurt_l, target ServerPlayer['Beto'/90, l='ServerLevel[world]', x=-0.40, y=81.00, z=-6.38], party [Ana(-1.599778468699731, 81.0, -6.037430403710671), Beto(-0.4048401443141172, 81.0, -6.375802885611009)]
+[01:40:50] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:null t=81 at step tick 225, health 819.2 of 1024.0, clip idle, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=6.06, y=81.00, z=-3.58], party [Ana(6.060005330184256, 81.0, -3.581706391679301), Beto(-6.354504864815771, 81.0, -0.7237324362265192)]
+[01:40:51] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:ember t=0 at step tick 240, health 819.2 of 1024.0, clip idle, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=6.08, y=81.00, z=-3.52], party [Ana(6.081079463763929, 81.0, -3.5211128401076563), Beto(-6.370488279552163, 81.0, 1.397625635657214)]
+[01:40:57] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:bare t=1 at step tick 361, health 763.4433 of 1024.0, clip bare, target ServerPlayer['Beto'/90, l='ServerLevel[world]', x=-0.37, y=83.02, z=6.20], party [Ana(5.6826861143808705, 83.12071023723334, 6.357531357396606), Beto(-0.36800360859186365, 83.01557583451422, 6.202019682686511)]
+[01:41:05] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:null t=155 at step tick 515, health 563.2 of 1024.0, clip idle, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=-6.36, y=81.00, z=1.35], party [Ana(-6.359756049929107, 81.0, 1.3483498121421646), Beto(7.139279791980052, 81.0, 2.5027473641027123)]
+[01:41:06] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:ember t=0 at step tick 531, health 563.2 of 1024.0, clip idle, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=-9.23, y=85.85, z=3.47], party [Ana(-9.234481681661107, 85.84883273212486, 3.466090163862502), Beto(9.990740739492015, 85.93471616104011, 4.82479325313092)]
+[01:41:12] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:bare t=1 at step tick 657, health 507.4433 of 1024.0, clip bare, target ServerPlayer['Beto'/90, l='ServerLevel[world]', x=3.01, y=81.00, z=-6.00], party [Ana(-1.6047429356098513, 82.55895598500062, -5.579417588807219), Beto(3.012167817543365, 81.0, -5.999080920551457)]
+[01:41:20] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:null t=155 at step tick 811, health 286.72 of 1024.0, clip idle, target ServerPlayer['Beto'/90, l='ServerLevel[world]', x=-5.56, y=81.00, z=3.75], party [Ana(7.343049191776564, 81.0, 1.8504484889283845), Beto(-5.562729675548279, 81.0, 3.752003523360268)]
+[01:41:20] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:ember t=0 at step tick 820, health 286.72 of 1024.0, clip idle, target ServerPlayer['Beto'/90, l='ServerLevel[world]', x=-5.56, y=81.00, z=3.75], party [Ana(9.193925742256708, 84.14630779245797, 4.158268469453264), Beto(-5.562729675548279, 81.0, 3.752003523360268)]
+[01:41:26] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:bare t=1 at step tick 945, health 230.96324 of 1024.0, clip bare, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=-4.67, y=81.00, z=5.18], party [Ana(-4.668039141932237, 81.0, 5.17604899771065), Beto(6.326745717331006, 81.0, 4.275779103592875)]
+[01:41:28] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:silence t=1 at step tick 977, health 1.0 of 1024.0, clip silence, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=-3.16, y=81.00, z=5.72], party [Ana(-3.1619521579789627, 81.0, 5.719860026843985), Beto(7.3002359363183125, 81.0, 2.1057345141569623)]
+[01:41:29] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:silence t=24 at step tick 1000, health 1.0 of 1024.0, clip silence, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=-2.31, y=81.00, z=1.42], party [Ana(-2.306017481200268, 81.0, 1.4158215027010106), Beto(2.9192767107322504, 81.0, 2.248159679271025)]
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] 4:death t=0 at step tick 1018, health 1.0 of 1024.0, clip death, target ServerPlayer['Ana'/1, l='ServerLevel[world]', x=-0.63, y=81.06, z=1.61], party [Ana(-0.6293187136955205, 81.06471999931335, 1.6093187144848407), Beto(1.70265121411108, 81.0, 1.644271786638137)]
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step scenes at tick 5239
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 1:wings: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 1:enough: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 2:seals: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 2:fury: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 3:chains: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 4:ember: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 4:bare: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the fight had 4:silence: 
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] saw [1:spawn, 1:null, 1:stagger, 1:wings, 1:enough, 2:ascend, 2:null, 2:stagger, 2:seals, 2:fury, 2:beam, 2:leave, 3:ascend, 3:stagger, 3:chains, 3:leave, 4:spawn, 4:null, 4:hurt_l, 4:ember, 4:bare, 4:silence]
+[01:41:30] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step home at tick 5240
+[01:41:43] [Server thread/INFO] [minecraft/MinecraftServer]: The silence is over. The sea remains. They made it so: Beto, Ana
+[01:41:47] [Server thread/INFO] [minecraft/MinecraftServer]: Ana has completed the challenge [After the Flood]
+[01:41:47] [Server thread/INFO] [minecraft/MinecraftServer]: Beto has completed the challenge [After the Flood]
+[01:42:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] step spoils at tick 6020
+[01:42:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the goddess gives Ana a share: 1 at (1197.4480715105535, -59.8, -2.6112196291234344)
+[01:42:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] PASS the goddess gives Beto a share: 1 at (1204.2248696343838, -59.8, 0.11326796779061929)
+[01:42:09] [Server thread/INFO] [de.to.ze.Zenith/]: [QA] DONE party
+[01:42:09] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[01:42:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[01:42:09] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Beto lost connection: Server closed
+[01:42:09] [Server thread/INFO] [minecraft/MinecraftServer]: Beto left the game
+[01:42:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/zenith:veil
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/zenith:cosmos
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (veil): All chunks are saved
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (cosmos): All chunks are saved
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:42:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798162593784.json
+
+BUILD SUCCESSFUL in 5m 39s
+8 actionable tasks: 2 executed, 6 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html
