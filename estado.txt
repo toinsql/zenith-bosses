@@ -2,3 +2,4 @@
 curl: (22) The requested URL returned error: 503
 12:00:37 mods 225
 12:00:48 abrindo
+12:13:15 jogo fechou

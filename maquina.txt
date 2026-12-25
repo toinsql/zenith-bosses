@@ -1,7 +1,7 @@
-Mem:            7931        7202         199          35         845         729
-Swap:           3071        1531        1540
- 12:13:06 up 15 min,  0 users,  load average: 4.58, 5.77, 3.67
-[12:12:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n7
-[12:12:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 14 memoria usada 3178 MB, cena cpu 1119 ms, tela 854x480
-[12:12:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
-[12:12:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 330
+Mem:            7931         750        6637          33         857        7181
+Swap:           3071         131        2940
+ 12:13:15 up 15 min,  0 users,  load average: 4.17, 5.64, 3.66
+[12:13:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[12:13:08] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[12:13:08] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[12:13:08] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
