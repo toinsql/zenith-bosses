@@ -1,8 +1,8 @@
-Mem:            7775        4461         170          50        3494        3314
+Mem:            7775        5247         146          51        2724        2527
 Swap:           3071           0        3071
- 15:30:09 up 4 min,  0 users,  load average: 2.78, 1.24, 0.49
-java MB 3334
-[15:30:08] [modloading-sync-worker/INFO] [co.pa.an.AnalogAudio/]: Registered radio arm interaction point for Create
-[15:30:09] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
-[15:30:09] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
-[15:30:09] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+ 15:30:24 up 4 min,  0 users,  load average: 2.92, 1.34, 0.54
+java MB 4141
+[15:30:24] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [emotecraft] Found status: OUTDATED Current: 2.4.12 Target: 2.4.12+1.21.1-forge
+[15:30:24] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [voicechat] Starting version check at https://update.maxhenkel.de/neoforge/voicechat
+[15:30:24] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [voicechat] Found status: UP_TO_DATE Current: 1.21.1-2.6.28 Target: null
+[15:30:24] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [sound_physics_remastered] Starting version check at https://update.maxhenkel.de/neoforge/sound_physics_remastered
