@@ -141,3 +141,16 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [12:02:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 [12:02:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 [12:02:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[12:02:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[12:02:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[12:02:33] [Placebo Patreon Trail Loader/ERROR] [placebo/]: Exception loading patreon trails data!
+[12:02:33] [Placebo Patreon Trail Loader/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: java.io.IOException: Server returned HTTP response code: 503 for URL: https://raw.githubusercontent.com/Shadows-of-Fire/Placebo/1.16/PatreonTrails.txt
+[12:02:33] [Placebo Patreon Wing Loader/ERROR] [placebo/]: Exception loading patreon wing data!
+[12:02:33] [Placebo Patreon Wing Loader/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: java.io.IOException: Server returned HTTP response code: 503 for URL: https://raw.githubusercontent.com/Shadows-of-Fire/Placebo/1.16/PatreonWings.txt
+[12:02:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[12:02:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[12:02:35] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: sablefunnyimpact:lang/en_us.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Expected name at line 5 column 2 path $.sabledramaticimpact.configuration.section.sabledramaticimpact.common.toml.title)
+[12:02:35] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: better_lib:lang/en_us.json (java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonObject.entrySet()" because "jsonobject" is null)
+[12:02:35] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: mowziesmobs:lang/pt_br.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 239 column 5 path $.config.mowziesmobs.allowed_block_tags)
+java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
+[12:02:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
