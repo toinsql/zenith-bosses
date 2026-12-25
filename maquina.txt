@@ -1,7 +1,7 @@
-Mem:            7930        7142         249          32         851         788
+Mem:            7930        7354         225          33         661         576
 Swap:           3071         420        2651
- 13:50:42 up 9 min,  0 users,  load average: 6.18, 3.30, 1.41
-[13:50:41] [Server thread/INFO] [co.co.to.tp.tp.FbPort/]: Porto: 3 navios fixos, 1 especiais
-[13:50:41] [Server thread/INFO] [co.pa.an.AnalogAudio/]: Bound Voicechat Server API.
-[13:50:41] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
-[13:50:41] [VoiceChatServerThread/INFO] [voicechat/]: [voicechat] Voice chat server started at port 50293
+ 13:50:56 up 9 min,  0 users,  load average: 6.16, 3.45, 1.49
+[13:50:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT]  - GitHub (Source / Issues)
+[13:50:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT]  - ZAP-Hosting 20% off game servers with code Reggarf-1047
+[13:50:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] This is a one-time message.
+[13:50:56] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Using server-provided common config.
