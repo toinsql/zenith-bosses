@@ -1,7 +1,7 @@
-Mem:            7931        7630         151          31         450         301
+Mem:            7931        7631         150          31         450         300
 Swap:           3071         211        2860
- 09:48:20 up 29 min,  0 users,  load average: 7.75, 7.43, 4.79
-[09:48:07] [Server thread/WARN] [minecraft/PersistentEntitySectionManager]: UUID of added entity already exists: Drowned['Afogado'/3366, l='ServerLevel[world]', x=-6088.50, y=42.00, z=-15010.50]
+ 09:48:34 up 29 min,  0 users,  load average: 7.04, 7.29, 4.79
 [09:48:08] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
 [09:48:14] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
 [09:48:20] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[09:48:26] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118573 contas soltas
