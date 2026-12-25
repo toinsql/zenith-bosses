@@ -1,7 +1,7 @@
-Mem:            7930        6217         181          51        1875        1713
+Mem:            7930        6320         158          51        1794        1610
 Swap:           3071           0        3071
- 14:29:37 up 8 min,  0 users,  load average: 3.67, 1.83, 0.76
-[14:29:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[14:29:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[14:29:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[14:29:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 14:29:51 up 9 min,  0 users,  load average: 4.05, 2.00, 0.83
+[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:plum_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
+[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:starfruit_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
+[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:walnut_crop had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
+[14:29:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:cinnamon_leaves had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f54eb068440@549e20e9 and will not use per-vertex coloring
