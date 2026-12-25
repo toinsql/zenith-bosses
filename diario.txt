@@ -491,3 +491,5 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:21:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
 [09:21:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
 [09:21:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio true deusas 0 lutaram 1 no fim 1 cena 0 ceu true sem ela | eu minecraft:overworld -39983, 49, 203 vida 20 estado 
+[09:21:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto i06_reis
+[09:21:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
