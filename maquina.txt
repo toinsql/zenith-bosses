@@ -1,7 +1,7 @@
-Mem:            7931        7176         234          35         835         755
+Mem:            7931        7225         181          35         839         706
 Swap:           3071          87        2984
- 09:12:53 up 5 min,  0 users,  load average: 5.55, 3.30, 1.50
-[09:12:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[09:12:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[09:12:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[09:12:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 09:13:07 up 6 min,  0 users,  load average: 5.97, 3.50, 1.59
+  • create (loaded): FULL (drops via vanilla events)
+[09:13:07] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:server_faucet_test_level] using RapierPhysicsPipelineProvider
+[2026-12-25T09:13:07.581493258Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
+[09:13:07] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step

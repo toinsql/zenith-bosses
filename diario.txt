@@ -205,3 +205,4 @@ com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at posit
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 103: ...on_round"}<--[HERE]
 com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]
 java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, zenith:galaxy) : 0:181(12): error: operands of `==' must have the same type
+java.io.IOException: Couldn't compile dynamic fragment program (relics:astral_nebula, relics:astral_nebula) : 0:78(18): error: operands to arithmetic operators must be numeric
