@@ -1,7 +1,7 @@
-Mem:            7931        5501         256          51        2523        2429
+Mem:            7931        5807         207          51        2262        2124
 Swap:           3071           0        3071
- 09:10:58 up 4 min,  0 users,  load average: 3.34, 2.23, 0.97
-[09:10:57] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_26' referenced from: minecraft:compass_26: java.io.FileNotFoundException: minecraft:models/compass_26.json
-[09:10:57] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_29' referenced from: minecraft:compass_29: java.io.FileNotFoundException: minecraft:models/compass_29.json
-[09:10:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[09:10:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 09:11:13 up 4 min,  0 users,  load average: 3.56, 2.34, 1.02
+[09:11:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[09:11:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[09:11:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[09:11:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
