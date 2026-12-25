@@ -1,7 +1,7 @@
-Mem:            7931        4309         150          51        3834        3622
+Mem:            7931        4611         160          51        3518        3320
 Swap:           3071           0        3071
- 14:05:15 up 2 min,  0 users,  load average: 2.47, 0.89, 0.33
-[14:05:13] [modloading-worker-0/INFO] [co.la.ap.AeronauticsPreflightChecklist/]: [APC] Loading Aeronautics Preflight Checklist...
-[14:05:13] [modloading-worker-0/INFO] [co.la.ap.AeronauticsPreflightChecklist/]: [APC] Loaded successfully!
-[14:05:13] [modloading-worker-0/INFO] [th.ko.ne.te.KotlinForForge/]: Kotlin For Forge Enabled!
-[14:05:13] [modloading-worker-0/INFO] [co.si.cr.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+ 14:05:28 up 2 min,  0 users,  load average: 3.17, 1.13, 0.41
+[14:05:22] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplymore:client in 1ms
+[14:05:22] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
+[14:05:22] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+[14:05:28] [modloading-sync-worker/INFO] [SimpleHats/]: Generated 293 hat items from hat entries.
