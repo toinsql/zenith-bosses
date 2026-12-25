@@ -1,7 +1,7 @@
-Mem:            7931        7505         203          30         523         426
+Mem:            7931        7511         194          30         526         420
 Swap:           3071         211        2860
- 09:44:35 up 25 min,  0 users,  load average: 7.75, 6.36, 3.76
-[09:44:33] [Thread-72/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Skipping Rechiseled Integration...
-[09:44:33] [Thread-72/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_rechiseled in 0ms
-[09:44:33] [Thread-72/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
-[09:44:33] [Thread-72/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
+ 09:44:51 up 25 min,  0 users,  load average: 8.66, 6.66, 3.91
+[09:44:43] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6077, 260, -15047 vida 20 estado 
+[09:44:44] [Thread-72/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2135ms
+[09:44:44] [Thread-72/INFO] [EMI/]: [EMI] Baking search
+[09:44:47] [Thread-76/INFO] [EMI/]: [EMI] Baked recipes after reload in 2377ms
