@@ -1,7 +1,7 @@
-Mem:            7931        6922         187          52        1158        1009
-Swap:           3071           0        3071
- 14:06:10 up 3 min,  0 users,  load average: 3.16, 1.39, 0.54
-[14:06:08] [Render thread/INFO] [Veil/]: Loaded 0 quasar particles
-[14:06:08] [Render thread/INFO] [Veil/]: Loaded 0 templates
-[14:06:08] [Render thread/INFO] [Veil/]: Loaded 0 modules
-[14:06:08] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
+Mem:            7931        6925         173          52        1224        1005
+Swap:           3071         339        2732
+ 14:06:24 up 3 min,  0 users,  load average: 3.97, 1.65, 0.64
+[14:06:17] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack amendments:generated_server_pack in 8.100 ms
+[14:06:17] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 345.1 ms 
+[14:06:20] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[14:06:21] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
