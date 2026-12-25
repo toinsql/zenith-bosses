@@ -1,0 +1,26 @@
+vivo
+no_menu
+espera 100
+foto menu
+abre velho
+espera 60
+tela
+botao (Prosseguir|Continuar|Sei o que estou fazendo.*|Proceed|I Know What I'm Doing.*|Entendido.*)
+espera 40
+dentro
+espera 200
+fecha
+fecha
+op gamemode creative Dev
+opcao dist 6
+espera 600
+foto mundo
+espera 1200
+foto mundo2
+peso
+teste divindade
+espera 600
+foto luta
+peso
+espera 300
+sai
