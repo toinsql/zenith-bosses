@@ -1,8 +1,8 @@
-Mem:            7931        7018         249          32         977         913
+Mem:            7931        7117         241          32         887         814
 Swap:           3071         387        2684
- 15:21:35 up 5 min,  0 users,  load average: 6.32, 2.96, 1.22
-java MB 6367
-[15:21:33] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: UnregisteredShipsManager loaded, ships: 0
-[15:21:33] [Server thread/INFO] [co.ma.ae.cl.ClaimManager/]: [AeroClaims] Using Open Parties and Claims for party permission checks.
-[15:21:33] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
-[15:21:34] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+ 15:21:49 up 6 min,  0 users,  load average: 6.53, 3.18, 1.32
+java MB 6464
+[15:21:46] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
+[15:21:46] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
+[15:21:48] [Render thread/INFO] [co.si.cr.Create/]: Created 1072 recipes which will be injected into the game
+[15:21:48] [Render thread/INFO] [co.si.cr.Create/]: Created 3 tags which will be injected into the game
