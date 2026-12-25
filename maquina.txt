@@ -1,7 +1,7 @@
-Mem:            7931        7348         198          33         691         583
-Swap:           3071         179        2892
- 10:17:23 up 21 min,  0 users,  load average: 8.22, 5.82, 3.81
-[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 11ms
-[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Baking index
-[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Registering late recipes
-[10:17:21] [Thread-42/INFO] [EMI/]: [EMI] Baking recipes
+Mem:            7931        7379         277          33         581         551
+Swap:           3071         180        2891
+ 10:17:37 up 21 min,  0 users,  load average: 8.52, 6.01, 3.91
+[10:17:26] [Thread-42/INFO] [EMI/]: [EMI] Baking search
+[10:17:30] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 92.51981 seconds
+[10:17:30] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 268.85382 seconds
+[10:17:30] [Thread-47/INFO] [EMI/]: [EMI] Baked recipes after reload in 3900ms
