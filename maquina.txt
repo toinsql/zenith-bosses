@@ -1,7 +1,7 @@
-Mem:            7931        7172         294          34         780         759
-Swap:           3071        1071        2000
- 15:19:52 up 13 min,  0 users,  load average: 4.68, 5.36, 2.96
-java MB 6507
+Mem:            7931        7171         293          34         782         759
+Swap:           3071        1070        2001
+ 15:20:07 up 13 min,  0 users,  load average: 4.44, 5.28, 2.97
+java MB 6508
 [15:19:49] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
 [15:19:49] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
 [15:19:49] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
