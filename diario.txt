@@ -200,3 +200,15 @@ de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgume
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 [14:19:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [14:19:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[14:20:22] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.1 s | 83% IntegratedServer.saveEverything | 83% IntegratedServer.tickServer | 36% PlayerList.saveAll | 36% IntegratedPlayerList.save | 36% PlayerList.save | 30% ServerLevel.save | 26% PlayerAdvancements.save | 26% NbtIo.writeCompressed | 23% ListTag.write | 23% NbtIo.writeUnnamedTag | 23% ModuleClassLoader.loadClass | 23% ModuleClassLoader.readerToClass | 23% ModuleClassLoader.loadFromModule | 23% ModuleClassLoader.findClass | 23% NbtIo.write | 23% NbtIo.writeUnnamedTagWithFallback | 23% CompoundTag.write | 23% CompoundTag.writeNamedTag | 20% Encoder.encodeStart | 20% IOUtil.readIntoNativeBuffer | 20% JarModuleFinder$JarModuleReader.open | 20% ServerLevel.handler$ibo000$sable$saveSubLevels | 20% UnionFileSystemProvider.newByteChannel | 20% FileChannelImpl.readInternal | 20% SubLevelHoldingChunkMap.moveAndSaveSubL
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[14:20:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
