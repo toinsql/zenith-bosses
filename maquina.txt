@@ -1,7 +1,7 @@
-Mem:            7931        7234         176          51         920         697
-Swap:           3071         234        2837
- 10:33:09 up 19 min,  0 users,  load average: 3.82, 1.81, 0.77
-[10:33:00] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack supplementaries:generated_pack in 77.94 ms
-[10:33:00] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/supplementaries-generated_pack in 3.361 ms
-[10:33:00] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 415.7 ms 
-[10:33:06] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
+Mem:            7931        6562         726          30         954        1369
+Swap:           3071         354        2717
+ 10:33:25 up 20 min,  0 users,  load average: 3.85, 1.91, 0.82
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) [?:?] {}
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?] {}
