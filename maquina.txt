@@ -1,7 +1,7 @@
-Mem:            7931        7594         178          33         466         337
-Swap:           3071         423        2648
- 09:17:55 up 10 min,  0 users,  load average: 6.21, 5.84, 3.18
-[09:17:53] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
-[09:17:53] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 157.6 s | 99% FbPatio.arena | 99% EventHooks.fireServerTickPost | 99% FbPatio.tick | 99% IntegratedServer.tickServer | 99% EventBus.post | 99% Level.setBlock | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChunkCac
-[09:17:53] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 
-[09:17:53] [Server thread/INFO] [minecraft/MinecraftServer]: Regra do jogo announceAdvancements alterada para false
+Mem:            7931        7594         177          33         467         337
+Swap:           3071         458        2613
+ 09:18:12 up 11 min,  0 users,  load average: 6.36, 5.90, 3.24
+[09:18:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
+[09:18:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 94 ticks
+[09:18:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c02_esfera
+[09:18:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 196
