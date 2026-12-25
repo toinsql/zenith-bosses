@@ -1,7 +1,7 @@
-Mem:            7931        7719         213          23         291         211
+Mem:            7931        7730         201          23         292         200
 Swap:           3071         215        2856
- 10:21:46 up 25 min,  0 users,  load average: 8.14, 7.32, 4.96
-[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zquebra 
-[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
-[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 1 ticks
-[10:21:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 300
+ 10:22:00 up 25 min,  0 users,  load average: 7.65, 7.26, 4.98
+[10:21:59] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
+[10:22:00] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7310 advancements
+[10:22:00] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
+[10:22:00] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
