@@ -1,7 +1,7 @@
-Mem:            7931        7215         214          36         818         716
+Mem:            7931        7237         191          36         820         694
 Swap:           3071        1417        1654
- 12:07:28 up 9 min,  0 users,  load average: 7.86, 5.62, 2.59
-[12:07:27] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -39735, 33, 338)
-[12:07:27] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -39738, 33, 352)
-[12:07:27] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -39730, 33, 345)
-[12:07:27] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: -39732, 42, 325)
+ 12:07:43 up 9 min,  0 users,  load average: 7.96, 5.75, 2.69
+[12:07:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[12:07:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato espaco
+[12:07:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 900
+[12:07:41] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto plunge vida 620/620 em minecraft:overworld -39999, 64, 186 | eu minecraft:overworld -40000, 64, 162 vida 20 estado 
