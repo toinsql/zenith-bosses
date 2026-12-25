@@ -339,3 +339,18 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [10:22:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (92975.93816146103, 141.0, -7518.749245673977) olhando 1.0182343 -14.038651 bioma tpirateswg:smp/afrodite hora 7894 fps 5
 [10:22:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
 [10:22:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 700
+[10:22:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:22:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (92975.93816146103, 141.0, -7518.749245673977) olhando 1.0182343 -14.038651 bioma tpirateswg:smp/afrodite hora 8594 fps 9
+[10:22:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
+[10:22:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok acorda 
+[10:22:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[10:22:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[10:22:39] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 Ela dorme. Volta a acordar em 6 dias.
+[10:22:39] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 1 no fim 1 cena 0 ceu false sem ela | eu minecraft:overworld 92961, 139, -7524 vida 47 estado 
+[10:22:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto h01_fim
+[10:22:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok sai 
+[10:22:42] [Netty Server IO #2/ERROR] [minecraft/Connection]: Exception caught in connection
+java.nio.channels.ClosedChannelException: null
+[10:22:42] [Netty Server IO #2/ERROR] [minecraft/Connection]: Exception caught in connection
+java.nio.channels.ClosedChannelException: null
+[10:22:42] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Internal Exception: java.nio.channels.ClosedChannelException
