@@ -1,7 +1,7 @@
-Mem:            7931        7241         185          32         819         690
-Swap:           3071         909        2162
- 14:08:06 up 4 min,  0 users,  load average: 7.69, 3.42, 1.36
-[14:08:02] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
-[14:08:02] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
-[14:08:02] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[14:08:02] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
+Mem:            7931        7207         208          32         829         724
+Swap:           3071        1003        2068
+ 14:08:21 up 5 min,  0 users,  load average: 9.23, 4.04, 1.61
+[14:08:19] [Thread-39/INFO] [EMI/]: [EMI] Baking index
+[14:08:20] [Thread-39/INFO] [EMI/]: [EMI] Registering late recipes
+[14:08:20] [Thread-39/INFO] [EMI/]: [EMI] Baking recipes
+[14:08:20] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 237 microseconds a call on average, over four times its budget of 50
