@@ -1,7 +1,7 @@
-Mem:            7931        6934         268          51        1063         997
-Swap:           3071           0        3071
- 12:02:45 up 4 min,  0 users,  load average: 3.23, 1.43, 0.56
-[12:02:41] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
-[12:02:41] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
-[12:02:41] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
-[12:02:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+Mem:            7931        6882         129          30        1253        1048
+Swap:           3071         519        2552
+ 12:03:01 up 5 min,  0 users,  load average: 4.32, 1.78, 0.69
+[12:02:54] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz ...
+[12:02:54] [floodborn-atualizacao/WARN] [co.co.to.tp.tp.FbUpdate/]: Atualizacao: FALHA	progressivestages.toml: o servidor respondeu 503.
+[12:02:54] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65120864 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[12:02:56] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
