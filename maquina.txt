@@ -1,8 +1,8 @@
-Mem:            7931        4404         178          51        3711        3527
+Mem:            7931        4904         284          51        3098        3027
 Swap:           3071           0        3071
- 16:04:56 up 3 min,  0 users,  load average: 3.22, 1.38, 0.54
-java MB 3253
-[16:04:50] [modloading-worker-0/INFO] [Better lib/]: Hello NeoForge world!
-[16:04:51] [modloading-worker-0/INFO] [be.fl.ex.ExpandAbility/]: ExpandAbility here, who dis?
-[16:04:51] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[16:04:51] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 16:05:11 up 3 min,  0 users,  load average: 2.88, 1.39, 0.56
+java MB 3770
+[16:05:08] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/amendments-generated_pack in 24.99 ms
+[16:05:08] [Worker-ResourceReload-0/INFO] [Moonlight/]: Finished runtime resources generation for 4 packs in a total of 944.6 ms 
+[16:05:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok vivo 
+[16:05:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
