@@ -1,6 +1,6 @@
-Mem:            7931        7680         196          23         345         250
+Mem:            7931        7678         198          23         346         252
 Swap:           3071         494        2577
- 09:57:19 up 38 min,  0 users,  load average: 6.92, 6.62, 5.44
+ 09:57:34 up 38 min,  0 users,  load average: 6.10, 6.45, 5.41
 [09:57:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (24.359652897133778, 81.0, 4.064426263323701) olhando -7.8009644 -2.4460437 bioma zenith:veil hora 19378 fps 6
 [09:57:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
 [09:57:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f02_expulso
