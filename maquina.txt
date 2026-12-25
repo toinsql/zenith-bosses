@@ -1,7 +1,7 @@
-Mem:            7931        7548         191          34         507         383
-Swap:           3071         483        2588
- 15:35:09 up 21 min,  0 users,  load average: 7.82, 5.04, 2.34
-java MB 6793
+Mem:            7931        7558         177          38         516         373
+Swap:           3071         480        2591
+ 15:35:25 up 22 min,  0 users,  load average: 7.49, 5.10, 2.40
+java MB 6796
 [15:35:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto p2
 [15:35:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 4 memoria usada 3309 MB, cena cpu 0 ms, tela 1280x720
 [15:35:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
