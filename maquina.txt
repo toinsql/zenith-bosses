@@ -1,6 +1,6 @@
-Mem:            7931        7689         186          24         346         241
+Mem:            7931        7685         185          24         352         246
 Swap:           3071         494        2577
- 09:59:04 up 39 min,  0 users,  load average: 5.99, 6.31, 5.45
+ 09:59:19 up 40 min,  0 users,  load average: 6.08, 6.31, 5.47
 [09:58:24] [Server thread/INFO] [minecraft/MinecraftServer]: Você aplicou o efeito Resistência a Dev
 [09:58:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok acorda 
 [09:58:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
