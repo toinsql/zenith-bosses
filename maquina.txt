@@ -1,8 +1,8 @@
-Mem:            7931        4329         191          51        3787        3601
+Mem:            7931        4635         198          51        3456        3296
 Swap:           3071           0        3071
- 15:11:54 up 5 min,  0 users,  load average: 2.25, 0.94, 0.38
-java MB 3197
-[15:11:54] [modloading-worker-0/INFO] [STDOUT/]: [yalter.mousetweaks.Logger:Log:6]: [Mouse Tweaks] Main.initialize()
-[15:11:54] [modloading-worker-0/INFO] [STDOUT/]: [yalter.mousetweaks.Logger:Log:6]: [Mouse Tweaks] Generating the config file at: /home/runner/work/zenith-bosses/zenith-bosses/jogo/config/MouseTweaks.cfg
-[15:11:54] [modloading-worker-0/INFO] [STDOUT/]: [yalter.mousetweaks.Logger:Log:6]: [Mouse Tweaks] Created the config file.
-[15:11:54] [modloading-worker-0/INFO] [STDOUT/]: [yalter.mousetweaks.Logger:Log:6]: [Mouse Tweaks] Initialized.
+ 15:12:08 up 5 min,  0 users,  load average: 2.20, 0.99, 0.40
+java MB 3511
+[15:12:05] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableClientModule/]: [Grapple <-> Sable] Client sub-level tracking registered on ClientTickEvents.END_WORLD_TICK.
+[15:12:05] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableCompatNeoForgeEntrypoint/]: [Grapple <-> Sable] Client integration module loaded SUCCESSFULLY.
+[15:12:05] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
+[15:12:05] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
