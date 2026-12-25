@@ -1,8 +1,8 @@
-Mem:            7775        3907        2946          32        1221        3868
+Mem:            7775        4376        2426          32        1271        3398
 Swap:           3071         118        2953
- 15:46:14 up 34 min,  0 users,  load average: 4.94, 4.90, 2.52
-java MB 3228
-[15:46:13] [modloading-sync-worker/INFO] [SimpleHats/]: Generated 293 hat items from hat entries.
-[15:46:13] [modloading-sync-worker/WARN] [Moonlight/]: Failed to find child for WoodType: luminous_nether:mushroom - stripped_log. Ignored! ERROR: No value present
-[15:46:13] [modloading-sync-worker/INFO] [Moonlight/]: Skipping leaves_type croptopia:cinnamon: main child Block{croptopia:cinnamon_leaves} has no item
-[15:46:13] [modloading-sync-worker/INFO] [Moonlight/]: Initialized block sets in 76ms
+ 15:46:27 up 34 min,  0 users,  load average: 4.66, 4.83, 2.53
+java MB 3710
+[15:46:26] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[15:46:26] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[15:46:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
