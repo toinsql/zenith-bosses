@@ -1,8 +1,8 @@
-Mem:            7931        7396         210          32         637         535
+Mem:            7931        7431         169          33         643         500
 Swap:           3071         386        2685
- 15:22:33 up 6 min,  0 users,  load average: 6.99, 3.75, 1.60
-java MB 6723
-[15:22:32] [Thread-39/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 0ms
-[15:22:32] [Thread-39/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[15:22:32] [Thread-39/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
-[15:22:32] [Thread-39/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
+ 15:22:48 up 7 min,  0 users,  load average: 7.17, 3.96, 1.70
+java MB 6759
+[15:22:47] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -183, 33, 354)
+[15:22:47] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -178, 33, 361)
+[15:22:47] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -192, 33, 361)
+[15:22:47] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -186, 33, 368)
