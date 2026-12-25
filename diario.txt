@@ -242,3 +242,11 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [12:02:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 900
 [12:02:58] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto trident vida 620/620 em minecraft:overworld -40001, 64, 175 | eu minecraft:overworld -40000, 34, 170 vida 20 estado 
 [12:03:04] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 6.3 s | 100% Trial.jump | 100% Commands.performCommand | 100% FbPatio.run | 100% Commands.performPrefixedCommand | 100% ExecuteCommand.redirect$geh000$progressivestages$checkExecution | 100% CommandQueueEntry.execute | 100% ExecutionContext.runCommandQueue | 100% FbZenith.skip | 100% FbPatio.act | 100% FbDeluge.skip | 100% ContextChain.runExecutable | 100% TickTask.run | 100% Commands.executeCommandInContext | 100% FbDeluge.climb | 100% ExecuteCommand.execute | 95% Trial.prepare | 95% SkyArenas.cosmos | 93% LevelReader.getChunk | 93% Level.getChunk | 91% ServerChunkCache.getChunk | 91% ServerChunkCache$MainThreadExecutor.managedBlock | 86% Level.getBlockState | 14% SkyArenas.set | 9% Level.setBlock | 7% LevelChunk.setBlockState | 6% LevelChunk.wrapOperation$ibm000$sable$setBlockState
+[12:03:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[12:03:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[12:03:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[12:03:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato vence
+[12:03:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
+[12:03:52] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 1 cena 0 ceu true fase 4 gesto slam_l vida 900/900 em zenith:cosmos 0, 81, 0 | eu zenith:cosmos 18, 58, 26 vida 20 estado 
+[12:03:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2 ticks
+[12:03:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
