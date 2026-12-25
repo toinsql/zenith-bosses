@@ -1,7 +1,7 @@
-Mem:            7930        6286         486          26        1515        1643
-Swap:           3071         711        2360
- 11:57:38 up 8 min,  0 users,  load average: 4.29, 2.50, 1.09
-[11:57:37] [Render thread/INFO] [EMI/]: [EMI] Recipes synchronized, waiting for tags to reload EMI...
-[11:57:37] [Render thread/WARN] [ModernFix/]: Initial datapack load took 47.05 s
-[11:57:37] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Using client-provided common config.
-[11:57:38] [Render thread/INFO] [analoglib/]: Force-stop triggered by LOGOUT. Deactivated: true. Active: 0, Standby: 0
+Mem:            7930        6572         249          31        1425        1358
+Swap:           3071         706        2365
+ 11:57:52 up 8 min,  0 users,  load average: 4.65, 2.66, 1.16
+[11:57:49] [Server thread/INFO] [biolith/]: Ignoring world 'irons_spellbooks:pocket_dimension'; unknown dimension type: irons_spellbooks:pocket_dimension_type
+[11:57:49] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[11:57:49] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
+[11:57:50] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
