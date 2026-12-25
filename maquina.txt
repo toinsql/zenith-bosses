@@ -1,8 +1,8 @@
-Mem:            7931        3770         218          48        4303        4160
+Mem:            7931        3913         148          51        4234        4018
 Swap:           3071           0        3071
- 16:04:12 up 2 min,  0 users,  load average: 2.23, 0.93, 0.36
-java MB 2554
-[16:04:09] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[16:04:09] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[16:04:09] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[16:04:11] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+ 16:04:27 up 2 min,  0 users,  load average: 2.61, 1.08, 0.42
+java MB 2762
+[16:04:26] [Render thread/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target com/mojang/blaze3d/platform/NativeImage with [customskinloader:interface-patch/native-image.interface]
+[16:04:26] [Render thread/INFO] [Iris/]: Debug functionality is disabled.
+[16:04:26] [Render thread/INFO] [Iris/]: OpenGL 4.5 detected, enabling DSA.
+[16:04:27] [Render thread/INFO] [Iris/]: Shaders are disabled because no valid shaderpack is selected
