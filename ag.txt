@@ -1,0 +1,23 @@
+vivo
+cria 20261224
+espera 600
+fecha
+fecha
+fecha
+op gamemode creative Dev
+op time set 5000
+op weather clear 100000
+espera 600
+fecha
+peso
+foto p0
+teste divindade
+espera 300
+foto p1
+peso
+espera 600
+foto p2
+peso
+espera 600
+foto p3
+peso
