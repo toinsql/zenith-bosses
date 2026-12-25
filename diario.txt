@@ -142,3 +142,5 @@ java.lang.NoSuchMethodException: com.simibubi.create.impl.registry.SimpleRegistr
 [15:46:12] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: better_lib:lang/en_us.json (java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonObject.entrySet()" because "jsonobject" is null)
 [15:46:12] [Render thread/WARN] [minecraft/ClientLanguage]: Skipped language file: mowziesmobs:lang/pt_br.json (com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 239 column 5 path $.config.mowziesmobs.allowed_block_tags)
 java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
+[15:46:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:46:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
