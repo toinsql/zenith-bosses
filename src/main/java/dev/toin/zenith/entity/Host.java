@@ -27,7 +27,8 @@ import net.neoforged.neoforge.event.entity.living.LivingExperienceDropEvent;
  * and one of hers takes its place.
  */
 public final class Host {
-    public static final String TAG = "zenith_host";
+    public static final String TAG = "zenith_host", ECHO = "zenith_echo";
+    private static final String SEEN = "zenith_health", LOST = "zenith_lost";
     private static final int BLUE = 0x4fb8ff;
     private final ZBoss boss;
     private final List<LivingEntity> here = new ArrayList<>();
@@ -127,6 +128,24 @@ public final class Host {
 
     public static void grief(EntityMobGriefingEvent e) {
         if (of(e.getEntity())) e.setCanGrief(false);
+    }
+
+    /** Some of the borrowed ones sleep, hide behind a shield or shrug blows off. A player strikes an echo: remember how it stood. */
+    public static void struck(net.neoforged.neoforge.event.entity.player.AttackEntityEvent e) {
+        if (e.getTarget() instanceof LivingEntity l && !l.level().isClientSide && l.getTags().contains(ECHO) && !l.getPersistentData().contains(SEEN)) l.getPersistentData().putFloat(SEEN, l.getHealth());
+    }
+
+    /** After three blows in vain the next ones count anyway. */
+    static void answer(LivingEntity l) {
+        var d = l.getPersistentData();
+        if (!d.contains(SEEN)) return;
+        boolean vain = l.getHealth() >= d.getFloat(SEEN);
+        d.remove(SEEN);
+        int lost = vain ? d.getInt(LOST) + 1 : 0;
+        d.putInt(LOST, lost);
+        if (lost <= 3) return;
+        l.setHealth(l.getHealth() - Math.max(7, l.getMaxHealth() * .06F));
+        if (l.level() instanceof ServerLevel w) Fx.send(w, Fx.Kind.BURST, l.getId(), l.position().add(0, l.getBbHeight() * .6, 0), Vec3.ZERO, Vec3.ZERO, 14, .5, BLUE, 18);
     }
 
     /** Whoever puts one down gets a breath back. */

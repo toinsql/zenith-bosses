@@ -129,9 +129,11 @@ final class FloodRites {
         for (int i = 0; i < 4; i++) {
             LivingEntity e = echoes[i];
             int c = Minion.WINGS[i];
+            if (!fallen[i] && e != null) Host.answer(e);
             if (!fallen[i] && (e == null || e.isRemoved() || !e.isAlive())) {
                 // One wing is torn from her.
                 fallen[i] = true;
+                if (e != null && !(e instanceof Minion)) Host.leave(e);
                 team(i, null, false);
                 b.fx(Fx.Kind.FLASH, b.center(), Vec3.ZERO, .4, 0, c, 14);
                 b.fx(Fx.Kind.NOVA, b.center(), Vec3.ZERO, 11, 0, c, 18);
@@ -145,6 +147,8 @@ final class FloodRites {
             }
             if (t % 20 == 0) {
                 b.fx(Fx.Kind.LINK, b.center(), e.position(), .24, e.getId(), c, 21);
+                // A borrowed guard that cannot be put down does not hold the fight for ever.
+                if (t > 1800 && !(e instanceof Minion)) e.setHealth(e.getHealth() - e.getMaxHealth() * .04F);
                 if (e.getY() < b.home().y - 16 || e.position().subtract(b.home()).horizontalDistance() > b.reach() + 14) {
                     Vec3 g = corner(i, 18);
                     e.teleportTo(g.x, g.y + .1, g.z);
@@ -181,6 +185,7 @@ final class FloodRites {
         } else {
             // A borrowed creature shines in the colour of its wing.
             e.setGlowingTag(true);
+            e.addTag(Host.ECHO);
             team(i, e, true);
         }
         return e;

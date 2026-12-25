@@ -22,6 +22,7 @@ final class QaRules {
     private static Vec3 spot = Vec3.ZERO;
     private static int leap = -1;
     private static float still, moved;
+    private static int top;
     /** Height of a player's jump, tick by tick. */
     private static final double[] JUMP = {.42, .75, 1.0, 1.17, 1.25, 1.24, 1.16, 1.0, .76, .44, .04};
 
@@ -61,6 +62,7 @@ final class QaRules {
                 golem.setSilent(true);
                 golem.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH).setBaseValue(1000);
                 golem.setItemSlot(net.minecraft.world.entity.EquipmentSlot.HEAD, net.minecraft.world.item.Items.IRON_HELMET.getDefaultInstance());
+                golem.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.FIRE_RESISTANCE, -1));
                 boss.level().addFreshEntity(golem);
                 boss.setTarget(golem);
             }
@@ -82,12 +84,14 @@ final class QaRules {
             }
             golem.setPos(spot.add(0, up, 0));
             golem.setOnGround(up == 0);
+            top = Math.max(top, boss.attackTick);
             if (i == a + len || i == b + len) {
                 float lost = golem.getMaxHealth() - golem.getHealth();
                 if (i == a + len) still = lost;
                 else {
                     moved = lost;
-                    Zenith.LOGGER.info("[QA] {}: {} lost standing still, {} lost moving", attack, still, moved);
+                    Zenith.LOGGER.info("[QA] {}: {} lost standing still, {} lost moving; last tick {}, dummy {} {} at {}, she at {}, target {}", attack, still, moved, top, golem.isAlive(), golem.tickCount, golem.position().subtract(boss.home()), boss.position().subtract(boss.home()), boss.getTarget() == golem);
+                    top = 0;
                 }
                 boss.tasksOff();
                 boss.setNoAi(true);
@@ -161,25 +165,27 @@ final class QaRules {
     }
 
     static {
-        LEFT.add(dodge("tide", 1, 58, 12, i -> hop(i, 34)));
-        LEFT.add(dodge("scream", 1, 78, 12, i -> hop(i, 32, 44, 56)));
-        LEFT.add(dodge("hand", 1, 24, 9, i -> {
-            if (i > 5) go(-8, 9);
-        }));
-        LEFT.add(dodge("geyser", 1, 70, 12, i -> {
-            if (i > 21) go(i < 43 ? 5 : -2, 12);
-        }));
-        LEFT.add(dodge("charge", 1, 48, 12, i -> {
-            if (i > 11) go(8, 12);
-        }));
-        LEFT.add(dodge("plunge", 1, 60, 12, i -> {
-            if (i > 17) go(12, 12);
-            hop(i, 36);
-        }));
-        LEFT.add(dodge("eruption", 1, 90, 13.3, i -> {
-            if (i > 37) go(0, 11.3);
-        }));
-        LEFT.add(dodge("stare", 2, 205, 6, QaRules::behindStone));
+        for (int again = 0; again < 3; again++) {
+            LEFT.add(dodge("tide", 1, 58, 12, i -> hop(i, 34)));
+            LEFT.add(dodge("scream", 1, 78, 12, i -> hop(i, 32, 44, 56)));
+            LEFT.add(dodge("hand", 1, 24, 9, i -> {
+                if (i > 5) go(-8, 9);
+            }));
+            LEFT.add(dodge("geyser", 1, 70, 12, i -> {
+                if (i > 21) go(i < 43 ? 5 : -2, 12);
+            }));
+            LEFT.add(dodge("charge", 1, 48, 12, i -> {
+                if (i > 11) go(8, 12);
+            }));
+            LEFT.add(dodge("plunge", 1, 60, 12, i -> {
+                if (i > 17) go(12, 12);
+                hop(i, 36);
+            }));
+            LEFT.add(dodge("eruption", 1, 90, 13.3, i -> {
+                if (i > 37) go(0, 11.3);
+            }));
+            LEFT.add(dodge("stare", 2, 205, 6, QaRules::behindStone));
+        }
         LEFT.add(new Rule("ismare", "no single blow skips the wings", i -> {
             if (i == 230) for (int k = 0; k < 40; k++) {
                 boss.invulnerableTime = 0;

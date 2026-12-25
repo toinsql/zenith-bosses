@@ -66,6 +66,7 @@ public final class Zenith {
         NeoForge.EVENT_BUS.addListener(Host::experience);
         NeoForge.EVENT_BUS.addListener(Host::grief);
         NeoForge.EVENT_BUS.addListener(Host::fell);
+        NeoForge.EVENT_BUS.addListener(Host::struck);
         NeoForge.EVENT_BUS.addListener(Host::joined);
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> dev.toin.zenith.entity.Orogath.LOADED.removeIf(o -> !o.level().isClientSide));
     }

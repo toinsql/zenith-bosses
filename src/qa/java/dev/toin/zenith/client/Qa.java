@@ -210,6 +210,7 @@ final class Qa {
         if (all || WANT.contains("items")) items();
         if (all || WANT.contains("soak")) for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (!b.equals("ismare")) soak(b);
         for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (WANT.contains("soak_" + b)) soak(b);
+        if (WANT.contains("echoes")) echoes();
         if (WANT.contains("trial")) trial();
     }
 
@@ -707,6 +708,49 @@ final class Qa {
                 var x = dev.toin.zenith.shrine.ShrineEntity.near(w, net.minecraft.core.BlockPos.containing(spot), 40, who);
                 check("shrine of " + n + " rests", x != null, "");
             }), () -> ++wait > 10, 20);
+        }
+    }
+
+    /** The four guards of the wings, whoever they are, struck as a player strikes. */
+    private static void echoes() {
+        for (int mode = 0; mode < 2; mode++) {
+            boolean sword = mode == 1;
+            step("echoes", () -> {
+                Y = -60;
+                rate(60);
+                cmd("zenith clear", 0, Y, 0);
+                cmd("zenith arena ismare", 0, Y, 0);
+                me(p -> p.teleportTo(0, Y, 14));
+            }, () -> ++wait > 80, 120);
+            step("echoes wake", () -> {
+                cmd("zenith goddess here 40", 0, Y, 0);
+                cmd("zenith goddess awaken", 0, Y, 0);
+            }, () -> boss() != null, 100);
+            step("echoes call " + sword, () -> {}, () -> {
+                if (age == 200) cmd("zenith attack wings", 0, Y, 0);
+                if (age % 60 == 0) me(p -> p.setHealth(p.getMaxHealth()));
+                if (age > 300 && age % 10 == 0) onBoss(z -> {
+                    var p = z.getServer().getPlayerList().getPlayers().getFirst();
+                    for (var x : z.level().getEntitiesOfClass(net.minecraft.world.entity.LivingEntity.class, z.getBoundingBox().inflate(70), q -> q.getTags().contains(dev.toin.zenith.entity.Host.ECHO) || q instanceof dev.toin.zenith.entity.Minion)) {
+                        float h = x.getHealth();
+                        x.invulnerableTime = 0;
+                        boolean r;
+                        if (sword) {
+                            p.attack(x);
+                            r = x.getHealth() < h;
+                        } else r = x.hurt(z.damageSources().playerAttack(p), 16);
+                        if (age % 100 == 0) Zenith.LOGGER.info("[QA] {} at {}: {} of {}, was {}, hit {}, alive {}", x.getType().toShortString(), x.blockPosition(), x.getHealth(), x.getMaxHealth(), h, r, x.isAlive());
+                    }
+                });
+                ZBoss b = boss();
+                if (b != null) SEEN.add(b.animator.clip());
+                return age > 400 && SEEN.contains("lift") && b != null && !b.animator.clip().equals("lift");
+            }, 3600);
+            step("echoes result", () -> check("the echoes fall, sword " + sword, boss() != null && !boss().animator.clip().equals("lift"), SEEN + ""), () -> true, 5);
+            step("echoes clear", () -> {
+                SEEN.clear();
+                cmd("zenith clear", 0, Y, 0);
+            }, () -> ++wait > 60, 100);
         }
     }
 
