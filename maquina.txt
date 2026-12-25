@@ -1,7 +1,7 @@
-Mem:            7930        7042         165          51        1058         887
-Swap:           3071           0        3071
- 14:30:05 up 9 min,  0 users,  load average: 3.44, 1.97, 0.84
-[14:30:05] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
-[14:30:05] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
-[14:30:05] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
-[14:30:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+Mem:            7930        7228         153          51         877         702
+Swap:           3071          84        2987
+ 14:30:20 up 9 min,  0 users,  load average: 4.32, 2.23, 0.94
+[14:30:18] [Render thread/INFO] [Moonlight/]: Regenerating Dynamic SERVER_DATA Resources Provider [suppsquared:dynamic_assets], requested by strategy CACHED_FOLDER
+[14:30:18] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 195.7 ms
+[14:30:18] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 4.843 ms
+[14:30:18] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 401.0 ms 
