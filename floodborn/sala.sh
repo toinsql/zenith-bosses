@@ -45,7 +45,7 @@ troca() {
     git -C controle show FETCH_HEAD:$SALA.txt > novas.txt 2>/dev/null && [ $(wc -l < novas.txt) -gt $(wc -l < ordens.txt) ] && tail -n +$(($(wc -l < ordens.txt)+1)) novas.txt >> ordens.txt
   fi
   for f in $P/screenshots/*.png; do [ -f "$f" ] || continue; b=$(basename $f .png); [ -n "${FEITO[$b]:-}" ] && continue; sleep 1; convert "$f" -quality 90 $SAIDA/$b.jpg && FEITO[$b]=1; done
-  grep -aE 'ROTEIRO|FALHA|Exception|Caused by|OutOfMemory|zenith.*(ERROR|WARN)|tpirateswg.*(ERROR|WARN)' jogo.log | tail -500 | cut -c1-900 > $SAIDA/diario.txt
+  grep -aE 'ROTEIRO|floodborn\]|FALHA|Exception|Caused by|OutOfMemory|zenith.*(ERROR|WARN)|tpirateswg.*(ERROR|WARN)' jogo.log | tail -500 | cut -c1-2500 > $SAIDA/diario.txt
   { free -m | sed -n 2,3p; uptime; ps -C java -o rss=,vsz= --sort=-rss | head -1 | awk '{print "java MB", int($1/1024)}'; tail -4 jogo.log | cut -c1-300; } > $SAIDA/maquina.txt
 }
 while kill -0 $JOGO 2>/dev/null; do sleep 6; n=$((n+1)); troca; [ $((n % 2)) = 0 ] && manda; done
