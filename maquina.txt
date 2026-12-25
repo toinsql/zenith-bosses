@@ -1,7 +1,7 @@
-Mem:            7931        3151        3909          33        1181        4780
+Mem:            7931        3543        3452          33        1246        4388
 Swap:           3071         113        2958
- 09:39:51 up 20 min,  0 users,  load average: 5.44, 4.79, 2.57
-[09:39:50] [modloading-worker-0/INFO] [LetMeDespawn/]: LetMeDespawn initializing on NeoForge (production)
-[09:39:51] [modloading-worker-0/INFO] [wi.de.vi.VisualHealth/]: Visual Health (NEOFORGE) starting!
-[09:39:51] [modloading-worker-0/INFO] [wi.de.vi.VisualHealth/]: Visual Health (NEOFORGE) initialization complete!
-[09:39:51] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+ 09:40:05 up 21 min,  0 users,  load average: 5.21, 4.77, 2.58
+[09:40:03] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:common
+[09:40:03] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:client
+[09:40:05] [modloading-worker-0/INFO] [analoglib/]: AnalogLib initialized.
+[09:40:05] [modloading-worker-0/INFO] [STDOUT/]: [com.vayns_skywhaleship.neoforge.NeoForgeEntrypoint:<init>:9]: Sky Whale Ship load
