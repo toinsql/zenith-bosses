@@ -17,7 +17,7 @@ novos() { rm -f $P/mods/Toin-Pirate-Sable-Seas-*.jar $P/mods/fighting-arts-*.jar
 cp floodborn/jars/*.jar tp/tpirateswg-2.0.0.jar $P/mods/
 [ "${SEM_ZENITH:-}" = 1 ] && rm -f $P/mods/zenith-*.jar
 diz "mods $(ls $P/mods | wc -l)"; }
-[ "${VELHO:-}" = 1 ] || novos
+[ "${VELHO:-}${PUBLICADO:-}" = "" ] && novos
 cp pacote/mods/Toin-Pirate-Sable-Seas-0.5.0.jar fb_velho.jar
 sed -i '/earlyWindowControl/d' $P/config/fml.toml; sed -i '1i earlyWindowControl = false' $P/config/fml.toml
 sed -i '/^renderDistance/d' $P/options.txt; printf 'renderDistance:6\nsimulationDistance:5\nmaxFps:20\nenableVsync:false\npauseOnLostFocus:false\nsoundCategory_master:0.0\n' >> $P/options.txt
@@ -32,6 +32,10 @@ if [ "${VELHO:-}" = 1 ]; then
   grep -a ROTEIRO antes.log | cut -c1-900 > $SAIDA/antes.txt; for f in $P/screenshots/*.png; do convert "$f" -quality 90 $SAIDA/antes_$(basename $f .png).jpg; rm "$f"; done; manda
   novos
 fi
+if [ "${APERTADO:-}" = 1 ]; then
+  # Como um notebook de 8 GB: sem troca em disco e com o resto da memoria ocupado.
+  sudo swapoff -a; M=$(( $(free -m | awk '/^Mem/{print $2}') - 7900 )); sudo mkdir -p /peso; sudo mount -t tmpfs -o size=${M}m x /peso; sudo dd if=/dev/zero of=/peso/a bs=1M count=$M status=none; diz "memoria livre $(free -m | awk '/^Mem/{print $7}') MB"
+fi
 touch ordens.txt; diz abrindo; manda
 timeout ${LIMITE:-4200} xvfb-run -a -s "-screen 0 1280x720x24" python3 floodborn/abrir.py joga $LAR $P ${HEAP:-4g} -Dtpirateswg.roteiro=$RAIZ/ordens.txt > jogo.log 2>&1 &
 JOGO=$!
@@ -42,7 +46,7 @@ troca() {
   fi
   for f in $P/screenshots/*.png; do [ -f "$f" ] || continue; b=$(basename $f .png); [ -n "${FEITO[$b]:-}" ] && continue; sleep 1; convert "$f" -quality 90 $SAIDA/$b.jpg && FEITO[$b]=1; done
   grep -aE 'ROTEIRO|FALHA|Exception|Caused by|OutOfMemory|zenith.*(ERROR|WARN)|tpirateswg.*(ERROR|WARN)' jogo.log | tail -500 | cut -c1-900 > $SAIDA/diario.txt
-  { free -m | sed -n 2,3p; uptime; tail -4 jogo.log | cut -c1-300; } > $SAIDA/maquina.txt
+  { free -m | sed -n 2,3p; uptime; ps -C java -o rss=,vsz= --sort=-rss | head -1 | awk '{print "java MB", int($1/1024)}'; tail -4 jogo.log | cut -c1-300; } > $SAIDA/maquina.txt
 }
 while kill -0 $JOGO 2>/dev/null; do sleep 6; n=$((n+1)); troca; [ $((n % 2)) = 0 ] && manda; done
 troca; diz "jogo fechou"; if [ "${VELHO:-}" = 1 ]; then rm -rf srv/world; cp -r $P/saves/velho srv/world; bash floodborn/servidor.sh novo; fi; gzip -c $P/logs/latest.log > $SAIDA/latest.log.gz; tail -40 jogo.log | cut -c1-500 > $SAIDA/fim.txt; cp $P/crash-reports/*.txt $SAIDA/ 2>/dev/null; manda

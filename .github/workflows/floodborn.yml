@@ -30,6 +30,8 @@ jobs:
           printf '%s' "$MSG" | grep -q '\[sem_zenith\]' && export SEM_ZENITH=1
           printf '%s' "$MSG" | grep -q '\[jogador\]' && export COMO_JOGADOR=1
           printf '%s' "$MSG" | grep -q '\[velho\]' && export VELHO=1
+          printf '%s' "$MSG" | grep -q '\[apertado\]' && export APERTADO=1
+          printf '%s' "$MSG" | grep -q '\[publicado\]' && export PUBLICADO=1
           bash floodborn/sala.sh
   # [jar] traz o JAR do mod principal para a branch telas-jar, de onde ele segue para a entrega.
   jar:
