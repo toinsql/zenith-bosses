@@ -218,3 +218,5 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:40:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 4
 [15:40:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
 [15:40:57] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em BlockPos{x=612, y=61, z=-23}, custo 261.6
+[15:41:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c0
+[15:41:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
