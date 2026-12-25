@@ -1,8 +1,8 @@
-Mem:            7931        3786         210          48        4296        4145
+Mem:            7931        3919         150          51        4226        4012
 Swap:           3071           0        3071
- 15:18:03 up 2 min,  0 users,  load average: 2.37, 0.82, 0.30
-java MB 2543
-[15:18:01] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:18:01] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:18:01] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:18:02] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (36.63 s after launch)
+ 15:18:17 up 2 min,  0 users,  load average: 2.51, 0.93, 0.34
+java MB 2756
+[15:18:17] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
+[15:18:17] [modloading-worker-0/INFO] [zeta/]: Doing super early config setup for zeta
+[15:18:17] [modloading-worker-0/INFO] [biolith/]: Biolith for NeoForge is initializing...
+[15:18:17] [modloading-worker-0/INFO] [biolith/]: Enabling Biolith's TerraBlender compatibility layer.
