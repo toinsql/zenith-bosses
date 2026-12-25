@@ -1,7 +1,7 @@
-Mem:            7931        7467         259          30         505         464
+Mem:            7931        7471         238          30         522         460
 Swap:           3071         211        2860
- 09:44:05 up 25 min,  0 users,  load average: 8.77, 6.40, 3.68
-[09:44:05] [Worker-ResourceReload-2/WARN] [minecraft/ReloadableServerRegistries]: Found loot table element validation problem in {minecraft:loot_table:f-crate:crate_contents/rare/1}.pools[0].entries[0]->{f-crate:crate_contents/rare/custom/1}.pools[0].entries[8]: Unknown loot table called t-trink:ite
-[09:44:05] [Worker-ResourceReload-2/INFO] [sp.sp.Spmovesets/]: [Party] Comandos de party registrados
-[09:44:05] [Worker-ResourceReload-2/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
-[09:44:05] [Worker-ResourceReload-2/INFO] [ResourceLocation-DFU-Hybrid/]: Datafixing hybrid-aquatic:fishing_net to hapi:creature_net
+ 09:44:20 up 25 min,  0 users,  load average: 8.11, 6.36, 3.72
+[09:44:19] [Netty Local Client IO #3/INFO] [de.ry.sa.Sable/]: Client UDP channel active
+[09:44:19] [Render thread/INFO] [co.si.cr.Create/]: Created 1072 recipes which will be injected into the game
+[09:44:19] [Render thread/INFO] [co.si.cr.Create/]: Created 3 tags which will be injected into the game
+[09:44:20] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
