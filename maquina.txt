@@ -1,7 +1,7 @@
-Mem:            7931        7686         194          23         342         245
+Mem:            7931        7689         190          23         342         242
 Swap:           3071         494        2577
- 09:56:32 up 37 min,  0 users,  load average: 6.68, 6.55, 5.36
-[09:56:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
-[09:56:26] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto rain2 vida 760/760 em zenith:veil 1, 81, -11 | eu zenith:veil 16, 81, 1 vida 20 estado 
-[09:56:30] [Thread-144/INFO] [EMI/]: [EMI] Finishing up
-[09:56:30] [Thread-144/INFO] [EMI/]: [EMI] Reloaded EMI in 17692ms
+ 09:56:48 up 37 min,  0 users,  load average: 6.24, 6.46, 5.35
+[09:56:36] [Server thread/INFO] [minecraft/MinecraftServer]: Você removeu todos os efeitos de Dev
+[09:56:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:56:39] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto feathers vida 760/760 em zenith:veil 2, 81, -10 | eu zenith:veil 24, 81, 4 vida 1 estado caido
+[09:56:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 700
