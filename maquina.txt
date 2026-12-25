@@ -1,7 +1,7 @@
-Mem:            7931        7206         191          36         851         725
+Mem:            7931        7205         185          36         858         726
 Swap:           3071        1535        1536
- 12:11:20 up 13 min,  0 users,  load average: 6.56, 6.38, 3.59
-[12:09:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 780
-[12:10:21] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118417 contas soltas
-[12:10:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 15
-[12:10:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1515
+ 12:11:35 up 13 min,  0 users,  load average: 6.44, 6.36, 3.63
+[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/fightingarts:matter_domain
+[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_nether
+[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/sableseas:belly
+[12:11:22] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:empireo
