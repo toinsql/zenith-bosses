@@ -272,3 +272,8 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [16:12:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato fim_do_mundo
 [16:12:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 250
 [16:12:25] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.6 s | 100% Trial.prepare | 100% Commands.performCommand | 100% FbPatio.run | 100% Commands.performPrefixedCommand | 100% FbDeluge.fall | 100% ExecuteCommand.redirect$geh000$progressivestages$checkExecution | 100% CommandQueueEntry.execute | 100% ExecutionContext.runCommandQueue | 100% FbZenith.skip | 100% Ismare.die | 100% FbPatio.act | 100% FbDeluge.skip | 100% ContextChain.runExecutable | 100% TickTask.run | 100% Commands.executeCommandInContext | 100% FbDeluge.climb | 100% ExecuteCommand.execute | 100% SkyArenas.veil | 81% LevelReader.getChunk | 81% Level.getChunk | 81% ServerChunkCache.getChunk | 81% ServerChunkCache$MainThreadExecutor.managedBlock | 59% SkyArenas.set | 49% Level.setBlock | 49% Level.getBlockState | 47% LevelChunk.setBlockState
+[16:12:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a4
+[16:12:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 3393 MB, cena cpu 0 ms, tela 1280x720
+[16:12:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[16:12:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato espaco
+[16:12:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 400

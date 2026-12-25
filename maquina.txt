@@ -1,8 +1,8 @@
-Mem:            7931        7603         175          35         462         328
-Swap:           3071         684        2387
- 16:12:31 up 10 min,  0 users,  load average: 9.21, 6.49, 3.26
-java MB 6910
-[16:12:30] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
-[16:12:30] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
-[16:12:30] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
-[16:12:30] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
+Mem:            7931        7573         197          35         470         358
+Swap:           3071         812        2259
+ 16:12:47 up 11 min,  0 users,  load average: 8.37, 6.43, 3.30
+java MB 6908
+[16:12:43] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[16:12:43] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
+[16:12:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
+[16:12:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
