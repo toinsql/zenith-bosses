@@ -1,8 +1,8 @@
-Mem:            7931        6093         138          82        2076        1838
+Mem:            7931        6945         199          82        1149         986
 Swap:              0           0           0
- 15:13:27 up 3 min,  0 users,  load average: 3.81, 1.84, 0.74
-java MB 4957
-[15:13:27] [Worker-ResourceReload-0/INFO] [sn.ja.Jade/]: Start loading plugin from dev.mgcode.sablejade.SableJadePlugin
-[15:13:27] [Worker-ResourceReload-0/INFO] [sn.ja.Jade/]: Start loading plugin from org.violetmoon.quark.integration.jade.QuarkJadePlugin
-[15:13:27] [Worker-ResourceReload-0/INFO] [sn.ja.Jade/]: Start loading plugin from net.mehvahdjukaar.supplementaries.integration.JadeCompat
-[15:13:27] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: JARs internos: 398 copias em memoria, 712 indices, 177 MB repetidos soltos
+ 15:13:41 up 4 min,  0 users,  load average: 3.61, 1.86, 0.76
+java MB 5753
+[15:13:41] [Render thread/WARN] [ModernFix/]: Game took 139.906 seconds to start
+[15:13:41] [Render thread/INFO] [co.co.to.tp.tp.FbProfile/]: Perfil de video: Leve
+[15:13:41] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading yt-dlp (1/2) to ./.analoglib/bin/yt-dlp from https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux
+[15:13:41] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux ...
