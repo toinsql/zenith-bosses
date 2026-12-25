@@ -381,3 +381,45 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 58 ticks
 [09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f02_rasgo
 [09:19:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda
+[09:19:49] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.6 s | 97% LivingEntity.tick | 97% IntegratedServer.tickServer | 97% LivingEntity.aiStep | 95% ServerChunkCache.getChunk | 95% LevelReader.getChunk | 95% Level.getChunk | 95% Level.getBlockState | 93% ServerChunkCache$MainThreadExecutor.managedBlock | 83% ServerChunkCache$MainThreadExecutor.pollTask | 81% ServerChunkCache$MainThreadExecutor.doRunTask | 76% ChunkSerializer.read | 74% ServerPlayer.doTick | 74% Entity.getBlockStateOn | 74% LivingEntity.travel | 74% Player.travel | 74% ServerConnectionListener.tick | 74% ServerPlayer.travel | 74% ServerGamePacketListenerImpl.tick | 74% Player.tick | 74% Connection.tick | 74% LivingEntity.redirect$gde000$crittersandcompanions$redirectIsInWater | 74% Player.aiStep | 41% Heightmap.primeHeightmaps | 25% PoiManager.checkConsistencyWithBlocks | 25% SectionStorage.getOrLoad 
+[09:19:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 140 ticks
+[09:19:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 30
+[09:19:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 28 ticks
+[09:19:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f03_fenda
+[09:19:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 85
+[09:19:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 53 ticks
+[09:19:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f04_fenda
+[09:19:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 112
+[09:19:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 25 ticks
+[09:19:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f05_fenda
+[09:19:56] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 150
+[09:19:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 36 ticks
+[09:19:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f06_fenda
+[09:19:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[09:20:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 33 ticks
+[09:20:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:20:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[09:20:01] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto dive vida 760/760 em zenith:veil 2, 81, 18 | eu zenith:veil 2, 81, 11 vida 20 estado 
+[09:20:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
+[09:20:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 4
+[09:20:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f07_fim
+[09:20:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zvida 0.57
+[09:20:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[09:20:02] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto walk2 vida 440/760 em zenith:veil 3, 81, 17 | eu zenith:veil 2, 81, 11 vida 20 estado 
+[09:20:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto lift2 vida 440/760 em zenith:veil 1, 81, -2 | eu zenith:veil 2, 81, 11 vida 20 estado 
+[09:20:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:20:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto f08_correntes
+[09:20:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zquebra 
+[09:20:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[09:20:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quebrou 7
+[09:20:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto stagger2 vida 440/760 em zenith:veil 1, 81, -2 | eu zenith:veil 2, 81, 11 vida 20 estado 
+[09:20:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:20:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
+[09:20:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena subida
+[09:20:07] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu true fase 3 gesto lift2 vida 440/760 em zenith:veil 0, 81, -12 | eu zenith:veil 2, 81, 11 vida 20 estado 
+[09:20:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:20:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 40
+[09:20:08] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 138 ceu true fase 3 gesto leave vida 440/760 em zenith:veil 0, 81, -12 | eu zenith:veil 2, 81, 11 vida 20 estado 
+[09:20:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 38 ticks
+[09:20:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g01_subida
+[09:20:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 95
