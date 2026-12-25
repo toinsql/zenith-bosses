@@ -1,7 +1,7 @@
-Mem:            7930        3277         153          48        4860        4652
+Mem:            7930        3570         186          48        4535        4360
 Swap:           3071           0        3071
- 13:47:03 up 5 min,  0 users,  load average: 2.60, 0.98, 0.39
-[m[33m[13:47:02.733] [main/WARN] [mixin/]: Error loading class: com/javic/slimpatch/events/VanillaReplacementHandler (java.lang.ClassNotFoundException: com.javic.slimpatch.events.VanillaReplacementHandler) 
-[m[32m[13:47:03.805] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/client/resources/SkinManager with [customskinloader:skin-manager-patch/skin-manager.cache-key-inner-class, customskinloader:skin-manager-patch/skin-manager.constructor.v2, customskinloader:skin-manager-patch/
-[m[32m[13:47:03.805] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/resources/SkinManager with [customskinloader:skin-manager-patch/skin-manager.cache-key-inner-class, customskinloader:skin-manager-patch/skin-manager.constructor.v2, customskinloader:
-[m
+ 13:47:18 up 5 min,  0 users,  load average: 2.67, 1.08, 0.43
+[13:47:16] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getTemperature in lithium.mixins.json:world.temperature_cache.BiomeMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.perf.remove_biome_temperature_cache.BiomeMixin. Skipping method.
+[13:47:17] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for setChanged in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityMixin. Skipping method.
+[13:47:17] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getUpdatePacket in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityUpdateMixin. Skipping method.
+[13:47:17] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getUpdateTag in irons_spellbooks.mixins.json:LecternBlockEntityMixin from mod irons_spellbooks, previously written by net.mehvahdjukaar.amendments.mixins.LecternBlockEntityUpdateMixin. Skipping method.
