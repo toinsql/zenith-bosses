@@ -1,8 +1,8 @@
-Mem:            7931        7210         230          33         805         720
-Swap:           3071         977        2094
- 15:17:27 up 11 min,  0 users,  load average: 9.38, 5.96, 2.70
-java MB 6578
-[15:17:21] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[15:17:21] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
-[15:17:22] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 5 de 5 cenas, espera 16
-[15:17:25] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 2.2826471 quadros por segundo
+Mem:            7931        7194         265          33         786         737
+Swap:           3071        1036        2035
+ 15:17:42 up 11 min,  0 users,  load average: 9.09, 6.06, 2.78
+java MB 6522
+[15:17:28] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena mastro a 3.6086001 quadros por segundo
+[15:17:32] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena proa a 3.9525795 quadros por segundo
+[15:17:35] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena leme a 5.1643243 quadros por segundo
+[15:17:39] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 5.4400735 quadros por segundo
