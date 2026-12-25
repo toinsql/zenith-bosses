@@ -1,6 +1,6 @@
-Mem:            7931        7469         169          33         600         462
+Mem:            7931        7473         263          33         502         458
 Swap:           3071         180        2891
- 10:18:53 up 22 min,  0 users,  load average: 9.29, 6.80, 4.35
+ 10:19:07 up 22 min,  0 users,  load average: 8.78, 6.81, 4.39
 [10:18:48] [Server thread/INFO] [minecraft/MinecraftServer]: Regra do jogo doMobSpawning alterada para false
 [10:18:49] [Server thread/INFO] [minecraft/MinecraftServer]: Você matou 27 entidade(s)
 [10:18:52] [Thread-42/INFO] [EMI/]: [EMI] Finishing up
