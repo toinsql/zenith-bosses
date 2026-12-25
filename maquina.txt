@@ -1,7 +1,7 @@
-Mem:            7931        7518         216          37         509         413
-Swap:           3071          86        2985
- 09:13:51 up 6 min,  0 users,  load average: 6.39, 3.96, 1.84
-[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
-[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
-[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
-[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
+Mem:            7931        7554         179          33         505         377
+Swap:           3071         126        2945
+ 09:14:06 up 7 min,  0 users,  load average: 7.17, 4.26, 1.97
+[09:13:59] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
+[09:13:59] [Thread-40/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+[09:13:59] [Thread-40/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
+[09:14:05] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 20857ms or 417 ticks behind
