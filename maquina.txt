@@ -1,8 +1,8 @@
-Mem:            7931        7117         241          32         887         814
+Mem:            7931        7247         201          32         795         683
 Swap:           3071         387        2684
- 15:21:49 up 6 min,  0 users,  load average: 6.53, 3.18, 1.32
-java MB 6464
-[15:21:46] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
-[15:21:46] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
-[15:21:48] [Render thread/INFO] [co.si.cr.Create/]: Created 1072 recipes which will be injected into the game
-[15:21:48] [Render thread/INFO] [co.si.cr.Create/]: Created 3 tags which will be injected into the game
+ 15:22:04 up 6 min,  0 users,  load average: 6.38, 3.30, 1.39
+java MB 6591
+[15:22:01] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:redwood_chest_boat
+[15:22:01] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:socotra_chest_boat
+[15:22:01] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:willow_chest_boat
+[15:22:01] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:wisteria_chest_boat
