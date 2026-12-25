@@ -148,8 +148,8 @@ final class FloodRites {
             if (t % 20 == 0) {
                 b.fx(Fx.Kind.LINK, b.center(), e.position(), .24, e.getId(), c, 21);
                 // A borrowed guard that cannot be put down does not hold the fight for ever.
-                if (t > 1800 && !(e instanceof Minion)) e.setHealth(e.getHealth() - e.getMaxHealth() * .04F);
-                if (e.getY() < b.home().y - 16 || e.position().subtract(b.home()).horizontalDistance() > b.reach() + 14) {
+                if (t > 1800 && !(e instanceof Minion)) e.setHealth(Math.min(e.getHealth(), e.getMaxHealth() * (1 - (t - 1800) / 500F)));
+                if (e.getY() < b.home().y - 12 || e.position().subtract(b.home()).horizontalDistance() > b.reach() + 4) {
                     Vec3 g = corner(i, 18);
                     e.teleportTo(g.x, g.y + .1, g.z);
                 }

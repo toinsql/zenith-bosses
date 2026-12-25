@@ -787,6 +787,11 @@ final class Qa {
                     for (var x : z.level().getEntitiesOfClass(Entity.class, z.getBoundingBox().inflate(70), q -> q instanceof dev.toin.zenith.entity.ZProp || q instanceof dev.toin.zenith.entity.Minion || dev.toin.zenith.entity.Host.of(q))) {
                         x.invulnerableTime = 0;
                         x.hurt(hit, 16);
+                        // The creatures of other mods only answer to someone who stands close.
+                        if (x.getTags().contains(dev.toin.zenith.entity.Host.ECHO)) {
+                            p.teleportTo(x.getX() + 2, x.getY(), x.getZ());
+                            p.attack(x);
+                        }
                         // The last blow is a touch.
                         if (x instanceof dev.toin.zenith.entity.ZProp h && h.kind() == dev.toin.zenith.entity.ZProp.HEART && z.animator.clip().equals("silence")) p.teleportTo(h.getX() + 1, h.getY(), h.getZ() + 1);
                     }

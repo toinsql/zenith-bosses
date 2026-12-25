@@ -135,6 +135,11 @@ public final class Host {
         if (e.getTarget() instanceof LivingEntity l && !l.level().isClientSide && l.getTags().contains(ECHO) && !l.getPersistentData().contains(SEEN)) l.getPersistentData().putFloat(SEEN, l.getHealth());
     }
 
+    /** What was taken from an echo stays taken, even when its own habit is to rest and recover. */
+    public static void mend(net.neoforged.neoforge.event.entity.living.LivingHealEvent e) {
+        if (e.getEntity().getTags().contains(ECHO)) e.setCanceled(true);
+    }
+
     /** After three blows in vain the next ones count anyway. */
     static void answer(LivingEntity l) {
         var d = l.getPersistentData();
