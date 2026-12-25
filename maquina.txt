@@ -1,7 +1,7 @@
-Mem:            7931        7019         220          30        1002         912
+Mem:            7931        7086         149          30        1007         845
 Swap:           3071         354        2717
- 10:33:54 up 20 min,  0 users,  load average: 4.72, 2.26, 0.96
-[10:33:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[10:33:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[10:33:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[10:33:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 10:34:08 up 20 min,  0 users,  load average: 5.13, 2.48, 1.06
+[10:34:07] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/stage.toml
+[10:34:07] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/rules.toml
+[10:34:07] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
+[10:34:08] [Server thread/INFO] [co.en.pr.co.ta.StageTagRegistry/]: [ProgressiveStages] Built dynamic stage tags: 50 stages, 0 total items
