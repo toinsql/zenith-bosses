@@ -1,7 +1,7 @@
-Mem:            7930        6972         139          51        1153         958
-Swap:           3071           0        3071
- 14:18:18 up 3 min,  0 users,  load average: 3.46, 1.61, 0.63
-	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23154!/:?] {}
-	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
-	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
-[14:18:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+Mem:            7930        6837         130          51        1297        1093
+Swap:           3071         368        2703
+ 14:18:33 up 3 min,  0 users,  load average: 4.33, 1.89, 0.74
+[14:18:21] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading FFmpeg (1/2) to ./.analoglib/bin/ffmpeg from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[14:18:21] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz ...
+[14:18:22] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[14:18:27] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
