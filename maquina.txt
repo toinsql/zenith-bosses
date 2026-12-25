@@ -1,7 +1,7 @@
-Mem:            7930        7599         222          34         417         331
+Mem:            7930        7614         205          34         418         315
 Swap:           3071         492        2579
- 13:53:08 up 11 min,  0 users,  load average: 8.77, 5.64, 2.58
-[13:53:07] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[13:53:07] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
-[13:53:07] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
-[13:53:07] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+ 13:53:23 up 11 min,  0 users,  load average: 7.96, 5.61, 2.62
+	at java.base@21.0.13.1/java.lang.Thread.runWith(Thread.java:1596)
+	at java.base@21.0.13.1/java.lang.Thread.run(Thread.java:1583)
+
+
