@@ -1,7 +1,7 @@
-Mem:            7931        5099         252          51        2933        2831
+Mem:            7931        5784         145          51        2349        2146
 Swap:           3071           0        3071
- 10:32:09 up 18 min,  0 users,  load average: 2.79, 1.27, 0.54
-[10:32:09] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity alexsmobs:cockroach is using legacy invisible texture, please update it to use the new system!
-[10:32:09] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity alexsmobs:fly is using legacy invisible texture, please update it to use the new system!
-[10:32:09] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity alexsmobs:leafcutter_ant is using legacy invisible texture, please update it to use the new system!
-[10:32:09] [Worker-ResourceReload-0/INFO] [xa.pa.OpenPartiesAndClaims/]: Loading Open Parties and Claims!
+ 10:32:23 up 19 min,  0 users,  load average: 2.98, 1.36, 0.57
+[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: knavesneeds:textures/item/soulsweapons/translucent/translucent_sword TEST.png, ignoring
+[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: knavesneeds:textures/item/soulsweapons/translucent/translucent_sword BASE.png, ignoring
+[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword TEST.png, ignoring
+[10:32:23] [Worker-ResourceReload-0/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword BASE.png, ignoring
