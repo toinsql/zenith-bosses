@@ -1,8 +1,8 @@
-Mem:            7931        6945         199          82        1149         986
+Mem:            7931        6623         628          82        1037        1307
 Swap:              0           0           0
- 15:13:41 up 4 min,  0 users,  load average: 3.61, 1.86, 0.76
-java MB 5753
-[15:13:41] [Render thread/WARN] [ModernFix/]: Game took 139.906 seconds to start
-[15:13:41] [Render thread/INFO] [co.co.to.tp.tp.FbProfile/]: Perfil de video: Leve
-[15:13:41] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading yt-dlp (1/2) to ./.analoglib/bin/yt-dlp from https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux
-[15:13:41] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux ...
+ 15:13:57 up 4 min,  0 users,  load average: 4.21, 2.12, 0.87
+java MB 5738
+[15:13:45] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/supplementaries-generated_pack in 1.462 ms
+[15:13:45] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 291.0 ms 
+[15:13:45] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+[15:13:50] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
