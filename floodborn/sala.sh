@@ -9,7 +9,8 @@ diz() { echo "$(date +%T) $*" | tee -a $SAIDA/estado.txt; }
 diz baixando; manda
 (python3 floodborn/abrir.py instala $LAR > instala.log 2>&1; echo "saiu $?" >> instala.log) &
 git clone -q --depth 1 https://github.com/toinsql/FLOODBORN.git fb
-for i in 1 2 3; do (cd principal && bash tools/nuvem/preparar.sh tudo $RAIZ/pacote) > baixa.log 2>&1 && break; tail -3 baixa.log; sleep 10; done
+for i in 1 2 3 4 5 6; do (cd principal && bash tools/nuvem/preparar.sh tudo $RAIZ/pacote) > baixa.log 2>&1 && break; tail -3 baixa.log | tee -a $SAIDA/estado.txt; sleep 20; done
+[ $(ls pacote/mods | wc -l) -gt 200 ] || { diz "pacote incompleto"; manda; exit 1; }
 wait; tail -3 instala.log
 cp -rl pacote/. $P/; cp -r fb/arquivos/. $P/
 novos() { rm -f $P/mods/Toin-Pirate-Sable-Seas-*.jar $P/mods/fighting-arts-*.jar $P/mods/tpirateswg-*.jar
