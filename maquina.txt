@@ -1,7 +1,7 @@
-Mem:            7931        7582         179          34         478         349
+Mem:            7931        7591         167          34         481         340
 Swap:           3071         813        2258
- 15:42:51 up 7 min,  0 users,  load average: 4.42, 4.11, 1.99
-java MB 6896
+ 15:43:05 up 8 min,  0 users,  load average: 4.04, 4.04, 2.00
+java MB 6901
 [15:41:56] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 5 de 5 cenas, espera 0
 [15:42:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c1
 [15:42:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
