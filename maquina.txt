@@ -1,8 +1,8 @@
-Mem:            7931        6590         647          52        1028        1341
+Mem:            7931        6736         492          52        1037        1195
 Swap:           3071           9        3062
- 15:20:52 up 5 min,  0 users,  load average: 4.26, 2.17, 0.90
-java MB 5849
-[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:20:51] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 15:21:06 up 5 min,  0 users,  load average: 5.24, 2.49, 1.02
+java MB 5993
+[15:21:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:21:04] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:21:04] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:21:05] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
