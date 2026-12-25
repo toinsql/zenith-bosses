@@ -1,8 +1,8 @@
-Mem:            7931        6001         197          52        2079        1929
+Mem:            7931        6729         196          52        1344        1202
 Swap:           3071           0        3071
- 15:30:20 up 11 min,  0 users,  load average: 4.48, 1.94, 0.79
-java MB 4858
-    minecraft:textures/atlas/blocks.png:create_shimmer:fluid/shimmer_flow
-[15:30:20] [Worker-ResourceReload-0/WARN] [minecraft/ModelManager]: Missing textures in model arsenal:iron_pitchfork#inventory:
-    minecraft:textures/atlas/blocks.png:arsenal:model/pitchfork/diamond_pitchfork
-[15:30:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 15:30:35 up 11 min,  0 users,  load average: 4.17, 1.99, 0.83
+java MB 5573
+[15:30:32] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
+[15:30:32] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
+[15:30:32] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
+[15:30:32] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
