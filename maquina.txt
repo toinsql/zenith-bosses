@@ -1,7 +1,7 @@
-Mem:            7930        7602         208          33         428         328
+Mem:            7930        7620         188          33         429         310
 Swap:           3071         424        2647
- 13:52:25 up 10 min,  0 users,  load average: 9.57, 5.21, 2.30
-[13:52:17] [Thread-37/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2345ms
-[13:52:17] [Thread-37/INFO] [EMI/]: [EMI] Baking search
-[13:52:19] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2380ms
+ 13:52:39 up 10 min,  0 users,  load average: 9.79, 5.48, 2.43
 [13:52:23] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/camera is slow: 412 microseconds a call on average, over four times its budget of 50
+[13:52:25] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 7307ms or 146 ticks behind
+[13:52:37] [Thread-37/INFO] [EMI/]: [EMI] Finishing up
+[13:52:37] [Thread-37/INFO] [EMI/]: [EMI] Reloaded EMI in 37215ms
