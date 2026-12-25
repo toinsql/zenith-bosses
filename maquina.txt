@@ -1,7 +1,7 @@
-Mem:            7930        5619         167          51        2493        2311
+Mem:            7930        5898         152          51        2226        2032
 Swap:           3071           0        3071
- 14:29:09 up 8 min,  0 users,  load average: 3.04, 1.53, 0.63
-[14:29:08] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
-[14:29:08] [Render thread/INFO] [Moonlight/]: Initialized color sets in 257ms
-[14:29:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[14:29:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 14:29:23 up 8 min,  0 users,  load average: 3.38, 1.68, 0.69
+[14:29:22] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_28' referenced from: minecraft:compass_28: java.io.FileNotFoundException: minecraft:models/compass_28.json
+[14:29:22] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_26' referenced from: minecraft:compass_26: java.io.FileNotFoundException: minecraft:models/compass_26.json
+[14:29:22] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_29' referenced from: minecraft:compass_29: java.io.FileNotFoundException: minecraft:models/compass_29.json
+[14:29:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
