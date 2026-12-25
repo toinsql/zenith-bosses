@@ -1,7 +1,7 @@
-Mem:            7931        7648         249          27         330         282
+Mem:            7931        7658         233          27         337         273
 Swap:           3071         202        2869
- 10:21:01 up 24 min,  0 users,  load average: 8.49, 7.24, 4.82
-[10:20:54] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 5.3 s | 100% Trial.prepare | 100% FbDeluge.drop | 100% FbDeluge.fall | 100% Ismare.die | 100% TickTask.run | 100% SkyArenas.veil | 67% LevelReader.getChunk | 67% Level.getChunk | 67% SkyArenas.set | 64% ServerChunkCache.getChu
-[10:20:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 108 ticks
-[10:20:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g09_rasgo
-[10:20:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fenda
+ 10:21:17 up 25 min,  0 users,  load average: 8.39, 7.28, 4.87
+[10:21:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena subida
+[10:21:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2 ticks
+[10:21:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena noite
+[10:21:16] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 138 ceu true fase 3 gesto leave vida 440/760 em zenith:veil 1, 81, -10 | eu zenith:veil 16, 81, 4 vida 20 estado 
