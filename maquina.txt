@@ -1,8 +1,8 @@
-Mem:            7931        7224         279          39         745         707
+Mem:            7931        7245         255          39         748         686
 Swap:           3071        1556        1515
- 16:01:02 up 20 min,  0 users,  load average: 3.68, 4.13, 3.32
-java MB 6517
-[15:59:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n1
-[15:59:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
-[16:00:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n2
-[16:00:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
+ 16:01:16 up 20 min,  0 users,  load average: 3.90, 4.16, 3.34
+java MB 6518
+[16:01:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:cosmos
+[16:01:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
+[16:01:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
+[16:01:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/spmovesets:empireo
