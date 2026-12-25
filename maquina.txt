@@ -1,7 +1,7 @@
-Mem:            7931        7449         187          33         604         482
-Swap:           3071         136        2935
- 09:42:43 up 23 min,  0 users,  load average: 8.14, 5.58, 3.20
-[09:42:40] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 68.48925 seconds
-[09:42:40] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 196.33925 seconds
-[09:42:41] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:screen could not find uniform named Time in the specified shader program.
-[09:42:43] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/create_extendo_grip is slow: 203 microseconds a call on average, over four times its budget of 50
+Mem:            7931        7478         182          32         578         452
+Swap:           3071         149        2922
+ 09:42:59 up 23 min,  0 users,  load average: 8.22, 5.73, 3.28
+[09:42:56] [Thread-52/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
+[09:42:56] [Thread-52/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 269ms
+[09:42:56] [Thread-52/INFO] [EMI/]: [EMI] Loading plugin from emi
+[09:42:58] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4762ms or 95 ticks behind
