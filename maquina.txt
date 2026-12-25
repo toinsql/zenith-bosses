@@ -1,7 +1,7 @@
-Mem:            7931        7554         179          33         505         377
-Swap:           3071         126        2945
- 09:14:06 up 7 min,  0 users,  load average: 7.17, 4.26, 1.97
-[09:13:59] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[09:13:59] [Thread-40/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
-[09:13:59] [Thread-40/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
-[09:14:05] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 20857ms or 417 ticks behind
+Mem:            7931        7513         250          33         474         417
+Swap:           3071         268        2803
+ 09:14:21 up 7 min,  0 users,  load average: 7.73, 4.52, 2.10
+[09:14:17] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2197ms
+[09:14:19] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[09:14:20] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[filme]'/minecraft:overworld
+[09:14:20] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:overworld
