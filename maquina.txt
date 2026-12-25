@@ -1,8 +1,8 @@
-Mem:            7931        6603         165          51        1509        1328
-Swap:           3071           0        3071
- 15:30:30 up 17 min,  0 users,  load average: 3.35, 1.55, 0.65
-java MB 5474
-[15:30:29] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
-[15:30:30] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[15:30:30] [Render thread/INFO] [co.to.pi.cl.Quality/]: Sable Seas quality profile FRACO (7.7 GB de RAM, 4.0 GB pro jogo, 2 linhas de processador, vídeo llvmpipe (LLVM 22.1.2, 256 bits))
-[15:30:30] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
+Mem:            7931        7063         154          51        1056         868
+Swap:           3071           2        3069
+ 15:30:46 up 17 min,  0 users,  load average: 3.41, 1.66, 0.70
+java MB 5796
+[15:30:42] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 83.23 ms
+[15:30:42] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 59.66 ms
+[15:30:42] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 218.8 ms 
+[15:30:43] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
