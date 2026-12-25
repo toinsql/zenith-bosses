@@ -91,3 +91,107 @@ z
 zquebra
 espera 60
 z
+zcai
+cena queda
+quadro 40
+foto e01_queda
+quadro 98
+foto e02_queda
+quadro 112
+foto e03_queda
+quadro 150
+foto e04_queda
+semcena
+z
+espera 10
+zolha
+espera 4
+foto e05_diluvio
+zgesto fury
+espera 80
+zolha
+espera 4
+foto e06_abismo
+z
+zcai
+cena rasgo
+quadro 40
+foto f01_rasgo
+quadro 100
+foto f02_rasgo
+cena fenda
+quadro 30
+foto f03_fenda
+quadro 85
+foto f04_fenda
+quadro 112
+foto f05_fenda
+quadro 150
+foto f06_fenda
+semcena
+z
+espera 10
+zolha
+espera 4
+foto f07_fim
+zvida 0.57
+espera 40
+z
+foto f08_correntes
+zquebra
+espera 60
+z
+zcai
+cena subida
+quadro 40
+foto g01_subida
+quadro 95
+foto g02_subida
+cena noite
+quadro 40
+foto g03_noite
+quadro 100
+foto g04_noite
+quadro 160
+foto g05_noite
+quadro 200
+foto g06_noite
+semcena
+z
+espera 10
+zolha
+espera 4
+foto h01_titan
+zgesto slam_r
+espera 30
+foto h02_mao
+zvida 0.79
+espera 60
+z
+foto h03_estrela
+zquebra
+espera 60
+z
+zcai
+espera 60
+z
+foto h04_juntos
+zquebra
+cena fim
+quadro 60
+foto i01_fim
+quadro 150
+foto i02_fim
+quadro 240
+foto i03_fim
+quadro 300
+foto i04_fim
+espera 120
+foto i05_reis
+z
+espera 200
+foto i06_reis
+espera 300
+foto i07_depois
+z
+eu
