@@ -271,3 +271,14 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [13:56:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 4
 [13:56:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
 [13:56:30] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio true deusas 0 lutaram 1 no fim 1 cena 0 ceu false sem ela | eu minecraft:overworld -40013, 64, 173 vida 20 estado 
+[13:56:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 3 memoria usada 3595 MB, cena cpu 0 ms, tela 1280x720
+[13:56:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[13:56:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[13:56:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto l1
+[13:56:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 3142 MB, cena cpu 0 ms, tela 1280x720
+[13:56:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[13:56:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto l2
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 2978 MB, cena cpu 0 ms, tela 1280x720
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104

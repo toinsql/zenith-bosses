@@ -1,7 +1,7 @@
-Mem:            7930        7580         268          35         390         350
+Mem:            7930        7607         234          35         397         323
 Swap:           3071         712        2359
- 13:56:38 up 14 min,  0 users,  load average: 9.41, 7.01, 3.72
-[13:56:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=67, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:3(42): warning: `flw_vertexPos' used uninitialized'
-[13:56:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=68, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:4(40): warning: `flw_vertexNormal' used uninitialized'
-[13:56:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=69, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:8(47): warning: `flw_vertexLight' used uninitialized'
-[13:56:35] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.BufferBuilder does not support optimized vertex writing code paths, which may cause reduced rendering performance
+ 13:56:56 up 15 min,  0 users,  load average: 9.00, 7.03, 3.78
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto l2
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 2978 MB, cena cpu 0 ms, tela 1280x720
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[13:56:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
