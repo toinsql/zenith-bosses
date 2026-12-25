@@ -1,7 +1,7 @@
-Mem:            7931        7227         187          36         832         703
-Swap:           3071        1539        1532
- 12:10:07 up 12 min,  0 users,  load average: 7.92, 6.50, 3.41
-[12:09:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n5
+Mem:            7931        7232         179          36         837         699
+Swap:           3071        1537        1534
+ 12:10:22 up 12 min,  0 users,  load average: 7.49, 6.47, 3.45
 [12:09:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 9 memoria usada 2962 MB, cena cpu 529 ms, tela 1280x720
 [12:09:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
 [12:09:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 780
+[12:10:21] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118417 contas soltas
