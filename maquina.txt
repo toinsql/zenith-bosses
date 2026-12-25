@@ -1,8 +1,8 @@
-Mem:            7931        7504         232          32         502         426
-Swap:           3071         331        2740
- 15:32:56 up 13 min,  0 users,  load average: 8.26, 4.24, 1.81
-java MB 6822
-[15:32:48] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 23230ms or 464 ticks behind
-[15:32:50] [Thread-40/INFO] [EMI/]: [EMI] Baked 67637 recipes in 3297ms
-[15:32:50] [Thread-40/INFO] [EMI/]: [EMI] Baking search
-[15:32:53] [Thread-45/INFO] [EMI/]: [EMI] Baked recipes after reload in 2412ms
+Mem:            7931        7560         171          33         507         370
+Swap:           3071         338        2733
+ 15:33:13 up 13 min,  0 users,  load average: 8.65, 4.52, 1.95
+java MB 6888
+[15:33:11] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
+[15:33:11] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
+[15:33:11] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
+[15:33:11] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
