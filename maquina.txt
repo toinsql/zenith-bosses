@@ -1,8 +1,8 @@
-Mem:            7931        7168         267          29         807         762
-Swap:           3071         486        2585
- 15:14:21 up 7 min,  0 users,  load average: 5.55, 2.69, 1.11
-java MB 6541
-[15:14:19] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 1.8 s | 100% IntegratedServer.tickServer | 60% EntityTickList.forEach | 60% Level.guardEntityTick | 60% ServerLevel.tickNonPassenger | 60% ServerLevel.tick | 56% AdvancementHider.filterUpdate | 56% PlayerAdvancements.flushDirt
-[15:14:21] [Server thread/INFO] [co.en.pr.se.in.FTBTeamsIntegration/]: Player Dev joined team 380df991-f603-344c-a090-369bad2a924a
-[15:14:21] [Server thread/INFO] [co.en.pr.co.te.TeamStageSync/]: Team 380df991-f603-344c-a090-369bad2a924a is now aligned - stages will sync
-[15:14:21] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: New unregistered ship detected: id=3d824a56-a877-4756-8fe2-3b743cf1e91d name=ship
+Mem:            7931        7267         182          29         794         664
+Swap:           3071         498        2573
+ 15:14:36 up 8 min,  0 users,  load average: 7.17, 3.20, 1.30
+java MB 6633
+[15:14:32] [Thread-39/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+[15:14:32] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 684 microseconds a call on average, over four times its budget of 50
+[15:14:32] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 488 microseconds a call on average, over four times its budget of 50
+[15:14:34] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
