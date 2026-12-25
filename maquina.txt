@@ -1,6 +1,6 @@
-Mem:            7931        7166         245          35         836         765
+Mem:            7931        7171         239          35         836         759
 Swap:           3071        1307        1764
- 14:11:48 up 8 min,  0 users,  load average: 4.97, 5.27, 2.65
+ 14:12:02 up 8 min,  0 users,  load average: 4.90, 5.24, 2.68
 [14:10:03] [Worker-Main-2/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
 [14:10:03] [Worker-Main-2/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
 [14:10:03] [Worker-Main-2/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
