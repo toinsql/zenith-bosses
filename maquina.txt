@@ -1,7 +1,7 @@
-Mem:            7931        6195         679          32        1371        1736
+Mem:            7931        6628         241          32        1376        1303
 Swap:           3071        1163        1908
- 15:08:30 up 8 min,  0 users,  load average: 5.00, 2.30, 0.92
-[15:08:28] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:08:28] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:08:29] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:08:29] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 15:08:44 up 8 min,  0 users,  load average: 5.75, 2.59, 1.04
+[15:08:42] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: UnregisteredShipsManager loaded, ships: 0
+[15:08:42] [Server thread/INFO] [co.ma.ae.cl.ClaimManager/]: [AeroClaims] Using Open Parties and Claims for party permission checks.
+[15:08:42] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
+[15:08:42] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
