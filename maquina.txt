@@ -1,8 +1,8 @@
-Mem:            7775        6556         194          32        1324        1219
+Mem:            7775        6729         190          32        1155        1046
 Swap:           3071         118        2953
- 15:47:09 up 35 min,  0 users,  load average: 4.72, 4.83, 2.63
-java MB 5800
-[15:47:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
-[15:47:07] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=1, source=API, type=ERROR, severity=HIGH, message='GL_INVALID_OPERATION in glBindTextureUnit(target)'
-[15:47:07] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=1, source=API, type=ERROR, severity=HIGH, message='GL_INVALID_OPERATION in glBindTextureUnit(target)'
-[15:47:08] [Render thread/WARN] [minecraft/ShaderInstance]: Shader moonlight:text_alpha_color could not find uniform named FogShape in the specified shader program.
+ 15:47:23 up 35 min,  0 users,  load average: 4.28, 4.72, 2.64
+java MB 6067
+[15:47:23] [Render thread/WARN] [EMI/]: [EMI] The following EMI classes have mixins applied to them, which could fundamentally alter behavior and cause issues.
+[15:47:23] [Render thread/WARN] [EMI/]: [EMI] dev.emi.emi.screen.RecipeScreen is tainted by
+	 * moe.prwk.emiffect.mixin.RecipeScreenAccessor
+[15:47:23] [Render thread/INFO] [EMI/]: [EMI] Recipes synchronized, waiting for tags to reload EMI...
