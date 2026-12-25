@@ -47,3 +47,5 @@
 16:09:36 VmRSS: 6844 RssAnon: 6737 VmSwap: 191   garbage-first heap total 4194304K, used 2843760K   Metaspace used 708648K, committed 718912K, reserved 1638400K 
 16:09:43 VmRSS: 6854 RssAnon: 6748 VmSwap: 190   garbage-first heap total 4194304K, used 3511472K   Metaspace used 709307K, committed 719680K, reserved 1638400K 
 16:09:51 VmRSS: 6874 RssAnon: 6768 VmSwap: 189   garbage-first heap total 4194304K, used 3415108K   Metaspace used 709872K, committed 720256K, reserved 1638400K 
+16:09:58 VmRSS: 6877 RssAnon: 6771 VmSwap: 189   garbage-first heap total 4194304K, used 3486770K   Metaspace used 710212K, committed 720576K, reserved 1638400K 
+16:10:06 VmRSS: 6872 RssAnon: 6766 VmSwap: 195   garbage-first heap total 4194304K, used 3079801K   Metaspace used 710349K, committed 720768K, reserved 1638400K 
