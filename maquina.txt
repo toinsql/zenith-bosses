@@ -1,7 +1,7 @@
-Mem:            7930        7656         189          35         392         273
-Swap:           3071         795        2276
- 13:59:45 up 18 min,  0 users,  load average: 6.71, 7.01, 4.34
-[13:59:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g5
-[13:59:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 5 memoria usada 3128 MB, cena cpu 1452 ms, tela 1280x720
+Mem:            7930        7602         262          35         374         328
+Swap:           3071         807        2264
+ 14:00:01 up 18 min,  0 users,  load average: 7.09, 7.09, 4.41
 [13:59:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
 [13:59:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 330
+[13:59:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 15
+[13:59:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1515
