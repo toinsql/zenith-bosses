@@ -1,8 +1,8 @@
-Mem:            7931        7264         219          32         762         667
-Swap:           3071         779        2292
- 15:15:51 up 9 min,  0 users,  load average: 9.01, 4.67, 1.97
-java MB 6624
-[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 384, 33, -216)
-[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
-[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
-[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
+Mem:            7931        7222         260          33         763         709
+Swap:           3071         895        2176
+ 15:16:06 up 9 min,  0 users,  load average: 8.85, 4.79, 2.04
+java MB 6562
+[15:16:05] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[15:16:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=64, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:6(36): warning: `flw_vertexPos' used uninitialized'
+[15:16:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=65, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:9(59): warning: `flw_vertexNormal' used uninitialized'
+[15:16:06] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=66, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:11(53): warning: `flw_vertexLight' used uninitialized'
