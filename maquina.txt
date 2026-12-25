@@ -1,8 +1,8 @@
-Mem:            7931        3696         144          48        4452        4235
+Mem:            7931        3793         224          48        4275        4137
 Swap:           3071           0        3071
- 15:28:51 up 9 min,  0 users,  load average: 2.64, 1.01, 0.41
-java MB 2429
-[m[33m[15:28:49.463] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval) 
-[m[33m[15:28:49.742] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal) 
-[mWARN StatusConsoleListener Advanced terminal features are not available in this environment
-[15:28:50] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+ 15:29:06 up 9 min,  0 users,  load average: 2.59, 1.08, 0.44
+java MB 2621
+[15:29:04] [Render thread/INFO] [mixin/]:     BeforeConstant found a matching constant TYPE at ordinal 5
+[15:29:04] [Render thread/INFO] [mixin/]:       BeforeConstant found LdcInsn [CHAT] {}
+[15:29:04] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[15:29:05] [Thread-3/WARN] [Iris/]: [Iris Update Check] This version doesn't have an update index, skipping.
