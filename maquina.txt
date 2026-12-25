@@ -1,9 +1,8 @@
-Mem:            7931        2911         229          47        5151        5019
+Mem:            7931        4161         165          47        3965        3770
 Swap:           3071           0        3071
- 15:11:25 up 4 min,  0 users,  load average: 1.56, 0.68, 0.28
-java MB 1670
-[m[33m[15:11:25.248] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message 
-[m[33m[15:11:25.249] [main/WARN] [mixin/]: Reference map 'ironssablecompat.refmap.json' for mixins.ironssablecompat.json could not be read. If this is a development environment you can ignore this message 
-[m[33m[15:11:25.274] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.predicates.mixin.json could not be read. If this is a development environment you can ignore this message 
-[m[33m[15:11:25.276] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.fastmap.mixin.json could not be read. If this is a development environment you can ignore this message 
-[m
+ 15:11:39 up 5 min,  0 users,  load average: 2.02, 0.83, 0.33
+java MB 2891
+[15:11:36] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[15:11:36] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[15:11:36] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (24.04 s after launch)
+[15:11:39] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getTemperature in lithium.mixins.json:world.temperature_cache.BiomeMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.perf.remove_biome_temperature_cache.BiomeMixin. Skipping method.
