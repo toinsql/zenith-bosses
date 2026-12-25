@@ -1,7 +1,7 @@
-Mem:            7931        6741         220          33        1280        1190
+Mem:            7931        6807         244          33        1190        1123
 Swap:           3071         114        2957
- 09:41:31 up 22 min,  0 users,  load average: 4.53, 4.60, 2.72
-[09:41:30] [Render thread/INFO] [co.co.to.tp.tp.FbUnused/]: Pecas desativadas: 6 itens, 6 receitas
-[09:41:30] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: alexscaves:cave_paintings
-[09:41:30] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:block] are present in data pack: cataclysm:needs_black_steel_tool, cataclysm:needs_monstrosity_tool
-[09:41:30] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: twilightforest:in_twilight_forest
+ 09:41:45 up 22 min,  0 users,  load average: 5.08, 4.71, 2.78
+[09:41:40] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
+[09:41:40] [iron431-patreon-service/INFO] [io.re.ir.IronsLib/]: Loaded 298
+[09:41:41] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+[09:41:42] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
