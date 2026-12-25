@@ -1,7 +1,7 @@
-Mem:            7931        7557         202          34         480         374
+Mem:            7931        7588         171          34         480         343
 Swap:           3071         762        2309
- 15:42:07 up 7 min,  0 users,  load average: 5.96, 4.24, 1.92
-java MB 6889
+ 15:42:22 up 7 min,  0 users,  load average: 5.54, 4.23, 1.95
+java MB 6920
 [15:41:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
 [15:41:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c0
 [15:41:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
