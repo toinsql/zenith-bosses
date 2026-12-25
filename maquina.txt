@@ -1,7 +1,7 @@
-Mem:            7930        7419         161          32         661         511
-Swap:           3071         234        2837
- 14:19:59 up 5 min,  0 users,  load average: 6.32, 3.06, 1.25
-[14:19:57] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 4ms
-[14:19:57] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from emiffect
-[14:19:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[14:19:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+Mem:            7930        7591         162          32         484         339
+Swap:           3071         235        2836
+ 14:20:13 up 5 min,  0 users,  load average: 7.44, 3.46, 1.41
+[14:20:11] [Thread-40/INFO] [EMI/]: [EMI] Baking index
+[14:20:12] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 11769ms or 235 ticks behind
+[14:20:12] [Thread-40/INFO] [EMI/]: [EMI] Registering late recipes
+[14:20:12] [Thread-40/INFO] [EMI/]: [EMI] Baking recipes
