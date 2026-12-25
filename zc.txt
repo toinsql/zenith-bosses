@@ -110,3 +110,19 @@ teste divindade
 espera 165
 grava nome=divindade_ismare_aereo q=168 borrao=2 aquece=6 orb=150,58,26,54;195,34,9,54 alvo=ismare mais=0,5,0 quadro=.5,.55 curva=leve mao=.4
 sai
+corta
+teste ato parar
+espera 60
+op time set 12500
+espera 100
+teste divindade
+espera 160
+grava nome=divindade_ismare_rosto q=192 borrao=2 aquece=6 orb=338,24,2,54;12,14,.5,50 alvo=ismare mais=0,4.5,0 quadro=.5,.6 curva=leve mao=.4
+teste ato parar
+espera 60
+op time set 12200
+espera 100
+teste divindade
+espera 165
+grava nome=divindade_ismare_aereo q=168 borrao=2 aquece=6 orb=330,58,26,54;15,34,9,54 alvo=ismare mais=0,5,0 quadro=.5,.55 curva=leve mao=.4
+sai
