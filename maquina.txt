@@ -1,7 +1,7 @@
-Mem:            7930        6724         258          29        1262        1205
-Swap:           3071         421        2650
- 13:49:58 up 8 min,  0 users,  load average: 5.70, 2.82, 1.18
-[13:49:53] [Server thread/WARN] [biolith/]: More than one End dimension world created; cowardly ignoring 'minecraft:the_end' in favor of 'fightingarts:matter_domain'
-[13:49:54] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
-[13:49:54] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
-[13:49:55] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+Mem:            7930        7034         172          32        1038         895
+Swap:           3071         420        2651
+ 13:50:13 up 8 min,  0 users,  load average: 5.87, 3.01, 1.27
+[13:50:10] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[13:50:11] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[13:50:12] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[13:50:12] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
