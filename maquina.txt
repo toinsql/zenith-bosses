@@ -1,0 +1,8 @@
+Mem:            7931        2192         242          48        5857        5738
+Swap:           3071           0        3071
+ 15:28:36 up 9 min,  0 users,  load average: 1.90, 0.79, 0.33
+java MB 867
+[m[32m[15:28:35.684] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "com.kneelawk.extra-mod-integrations.extra-mod-integrations-core-neoforge-1.0.3+1.21.1.jar" [parent: extra-mod-integrations-all-neoforge-1.0.3+1.21.1.jar, locator: jarinjar, reader: mod manifest] 
+[m[32m[15:28:35.684] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "atomicfu-jvm-0.33.0.jar" [parent: KotlinLangForge-2.20.2-k2.5.0-3.0+neoforge.jar, locator: jarinjar] 
+[m[32m[15:28:35.688] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: PreloadingTricks calling PreloadingTricksCallbacks#SETUP_MODS in `ModDiscoverer#discoverMods` 
+[m
