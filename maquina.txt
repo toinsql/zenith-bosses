@@ -1,0 +1,8 @@
+Mem:            7775        2057        5036          27         975        5718
+Swap:           3071         122        2949
+ 15:45:18 up 33 min,  0 users,  load average: 7.39, 5.19, 2.46
+java MB 1318
+[m[33m[15:45:18.753] [main/WARN] [mixin/]: Reference map 'parcool_compat_addon.refmap.json' for parcool_compat_addon.mixins.json could not be read. If this is a development environment you can ignore this message 
+[m[33m[15:45:18.756] [main/WARN] [mixin/]: Reference map 'openpartiesandclaims.refmap.json' for openpartiesandclaims.mixins.json could not be read. If this is a development environment you can ignore this message 
+[m[33m[15:45:18.760] [main/WARN] [mixin/]: Reference map 'openpartiesandclaims.refmap.json' for openpartiesandclaims.create.mixins.json could not be read. If this is a development environment you can ignore this message 
+[m
