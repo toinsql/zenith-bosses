@@ -1,7 +1,7 @@
-Mem:            7930        7564         226          33         446         366
-Swap:           3071         335        2736
- 10:47:24 up 8 min,  0 users,  load average: 9.32, 5.52, 2.53
-[10:46:55] [Thread-50/INFO] [EMI/]: [EMI] Baked recipes after reload in 2063ms
-[10:47:11] [Thread-40/INFO] [EMI/]: [EMI] Finishing up
-[10:47:11] [Thread-40/INFO] [EMI/]: [EMI] Reloaded EMI in 36124ms
-[10:47:13] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 8747ms or 174 ticks behind
+Mem:            7930        7542         250          33         444         388
+Swap:           3071         371        2700
+ 10:47:39 up 8 min,  0 users,  load average: 8.96, 5.57, 2.57
+[10:47:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 387 ticks
+[10:47:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[10:47:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[10:47:34] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto walk vida 620/620 em minecraft:overworld 92970, 139, -7533 | eu minecraft:overworld 92971, 139, -7535 vida 20 estado 
