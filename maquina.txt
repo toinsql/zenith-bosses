@@ -1,8 +1,8 @@
-Mem:            7931        7546         199          34         494         385
+Mem:            7931        7555         190          34         494         376
 Swap:           3071         519        2552
- 16:10:10 up 8 min,  0 users,  load average: 7.36, 5.32, 2.45
-java MB 6873
-	at java.base@21.0.13.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-
-
-
+ 16:10:24 up 8 min,  0 users,  load average: 6.81, 5.30, 2.49
+java MB 6878
+[16:10:16] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 384, 33, -216)
+[16:10:16] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
+[16:10:16] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
+[16:10:16] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
