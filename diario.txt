@@ -249,3 +249,5 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [10:48:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
 [10:48:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
 [10:48:07] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto geyser vida 563/620 em minecraft:overworld 92960, 139, -7534 | eu minecraft:overworld 92958, 139, -7529 vida 20 estado 
+[10:48:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a01_luta
+[10:48:08] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok sai 

@@ -1,7 +1,7 @@
-Mem:            7930        7554         244          33         439         376
-Swap:           3071         420        2651
- 10:48:07 up 9 min,  0 users,  load average: 9.58, 6.05, 2.83
-[10:48:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
-[10:48:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zolha 
-[10:48:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
-[10:48:07] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto geyser vida 563/620 em minecraft:overworld 92960, 139, -7534 | eu minecraft:overworld 92958, 139, -7529 vida 20 estado 
+Mem:            7930         749        7011          30         473        7181
+Swap:           3071         133        2938
+ 10:48:16 up 9 min,  0 users,  load average: 8.77, 5.99, 2.84
+[10:48:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[10:48:11] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[10:48:11] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[10:48:11] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
