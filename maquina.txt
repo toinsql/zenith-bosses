@@ -1,6 +1,6 @@
-Mem:            7931        7181         230          35         835         750
+Mem:            7931        7184         224          35         838         747
 Swap:           3071        1531        1540
- 12:12:20 up 14 min,  0 users,  load average: 5.08, 6.02, 3.65
+ 12:12:35 up 14 min,  0 users,  load average: 5.07, 5.97, 3.67
 [12:12:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok janela 854 480
 [12:12:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
 [12:12:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 5
