@@ -1,8 +1,8 @@
-Mem:            7931        7531         176          32         531         399
-Swap:           3071         259        2812
- 16:08:10 up 6 min,  0 users,  load average: 7.34, 3.60, 1.54
-java MB 6877
-[16:08:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[16:08:03] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
-[16:08:05] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
-[16:08:09] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
+Mem:            7931        7548         168          33         522         383
+Swap:           3071         357        2714
+ 16:08:25 up 6 min,  0 users,  load average: 8.36, 4.01, 1.71
+java MB 6872
+[16:08:23] [Thread-38/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 11ms
+[16:08:23] [Thread-38/INFO] [EMI/]: [EMI] Baking index
+[16:08:24] [Thread-38/INFO] [EMI/]: [EMI] Registering late recipes
+[16:08:24] [Thread-38/INFO] [EMI/]: [EMI] Baking recipes
