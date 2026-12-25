@@ -1,8 +1,8 @@
-Mem:            7931        7267         182          29         794         664
-Swap:           3071         498        2573
- 15:14:36 up 8 min,  0 users,  load average: 7.17, 3.20, 1.30
-java MB 6633
-[15:14:32] [Thread-39/INFO] [EMI/]: [EMI] Loading plugin from emiffect
-[15:14:32] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 684 microseconds a call on average, over four times its budget of 50
-[15:14:32] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 488 microseconds a call on average, over four times its budget of 50
-[15:14:34] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
+Mem:            7931        7276         187          30         780         655
+Swap:           3071         564        2507
+ 15:14:51 up 8 min,  0 users,  load average: 7.88, 3.55, 1.45
+java MB 6653
+[15:14:51] [Thread-39/INFO] [EMI/]: [EMI] Reloaded plugin from chisel in 11ms
+[15:14:51] [Thread-39/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_core
+[15:14:51] [Thread-39/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 21ms
+[15:14:51] [Thread-39/INFO] [EMI/]: [EMI] Baking index
