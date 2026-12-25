@@ -1,7 +1,7 @@
-Mem:            7931        7667         201          23         353         264
+Mem:            7931        7694         166          23         362         237
 Swap:           3071         362        2709
- 09:54:38 up 35 min,  0 users,  load average: 5.81, 6.36, 5.15
-[09:54:38] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
-[09:54:38] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
-[09:54:38] [Server thread/INFO] [Puzzles Lib/]: Dispatching loading event for config sealife-server.toml
-[09:54:38] [Server thread/INFO] [Puzzles Lib/]: Dispatching loading event for config illagerinvasion-server.toml
+ 09:54:53 up 35 min,  0 users,  load average: 6.03, 6.38, 5.17
+[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:redwood_chest_boat
+[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:socotra_chest_boat
+[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:willow_chest_boat
+[09:54:52] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:wisteria_chest_boat
