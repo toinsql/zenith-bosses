@@ -212,3 +212,15 @@ de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgume
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 [10:45:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [10:45:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao dist 5
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao part 1
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule announceAdvancements false
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 4000
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode spectator Dev
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
+[10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 500
+[10:46:14] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.8 s | 41% IntegratedServer.saveEverything | 41% IntegratedServer.tickServer | 19% ServerLevel.save | 14% ModuleClassLoader.loadFromModule | 14% PlayerList.save | 14% ModuleClassLoader.loadClass | 14% ModuleClassLoader.readerToClass | 14% PlayerList.saveAll | 14% IntegratedPlayerList.save | 14% ModuleClassLoader.findClass | 12% EventBus.post | 12% PlayerAdvancements.save | 10% Encoder.encodeStart | 10% EventFactory.invokeMethod | 10% AbstractInvocationHandler.invoke | 10% ServerQuestFile.saveNow | 10% EventFactory$1.handleInvocation | 10% FTBQuestsEventHandler.worldSaved | 10% EventHandlerImplCommon.eventWorldEvent | 10% TeamData.saveIfChanged | 8% TeamData.serializeNBT | 8% BaseMapCodec.encode | 8% NbtIo.writeCompressed | 8% DataFixTypes$1.encode | 7% IOUtil.readIntoNativeBuffer | 7% UnboundedMapCodec.encode
