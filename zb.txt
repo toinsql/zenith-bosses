@@ -81,3 +81,34 @@ grava nome=zenith_zephyra_entrada_b q=168 borrao=2 aquece=16 orb=48,27,5,58;66,2
 espera 20
 grava nome=zenith_zephyra_giro q=144 borrao=2 aquece=16 orb=300,20,-1,56;340,14,1,54 alvo=zephyra mais=0,3,0 quadro=.5,.55 curva=leve mao=.5
 comoeu zenith clear
+corta
+comoeu zenith clear
+vai 1300 120 1700
+espera 20
+pronto 9 200
+op time set 2000
+espera 130
+comoeu zenith arena zephyra
+espera 60
+eu
+pose orb=45,30,3,60 alvo=1300,126,1700
+foto zeph_a
+pose orb=22,30,3,60 alvo=1300,126,1700
+foto zeph_b
+em 6 comoeu zenith awaken
+grava nome=zenith_zephyra_entrada_b q=168 borrao=2 aquece=16 orb=48,27,5,58;66,21,4,60 alvo=1300,127,1700 quadro=.5,.5 curva=leve mao=.4
+espera 20
+grava nome=zenith_zephyra_giro q=144 borrao=2 aquece=16 orb=300,20,-1,56;340,14,1,54 alvo=zephyra mais=0,3,0 quadro=.5,.55 curva=leve mao=.5
+comoeu zenith clear
+vai 1700 120 1700
+espera 20
+pronto 9 200
+op time set 13100
+espera 130
+comoeu zenith arena noctavar
+espera 60
+pose orb=10,17,2,64 alvo=1700,125,1700
+foto noct_a
+em 6 comoeu zenith awaken
+grava nome=zenith_noctavar_entrada_b q=180 borrao=2 aquece=16 orb=12,17,-2,62;-10,14,0,62 alvo=1700,126,1700 quadro=.5,.5 curva=leve mao=.4
+bichos
