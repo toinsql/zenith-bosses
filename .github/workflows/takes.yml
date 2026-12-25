@@ -1,0 +1,39 @@
+# Takes do trailer com o Zenith dentro do FLOODBORN. So existe na branch takes. Ordens em takes-ordens/<set>.txt, videos em takes-saida-<set>.
+name: takes
+on:
+  push:
+    branches: [takes]
+permissions:
+  contents: write
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs: { sets: "${{ steps.s.outputs.sets }}" }
+    steps:
+      - id: s
+        env: { MSG: "${{ github.event.head_commit.message }}" }
+        run: |
+          l=$(printf '%s' "$MSG" | tr '\n' ' ' | sed -n 's/.*\[sets:\([a-z0-9 ]*\)\].*/\1/p' | tr -s ' ' '\n' | jq -R . | jq -sc 'map(select(. != ""))')
+          echo "sets=$l" >> "$GITHUB_OUTPUT"
+  set:
+    needs: plano
+    if: needs.plano.outputs.sets != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: { set: "${{ fromJson(needs.plano.outputs.sets) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: toinsql/ToinPiratesWorldGen, ref: takes-trailer, path: principal }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: actions/cache@v4
+        with: { path: "lar\npacote\nshaders", key: palco-takes-v1 }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          for id in $(gh api "repos/toinsql/ToinPiratesWorldGen/actions/artifacts?name=jars&per_page=10" --jq '.artifacts[]|select(.expired|not)|.workflow_run.id'); do gh run download $id -R toinsql/ToinPiratesWorldGen -n jars -D jars && break; done; ls -l jars extra; free -m; nproc
+      - name: Filma
+        env: { SALA: "${{ matrix.set }}", TOKEN: "${{ github.token }}", FERR: "${{ github.workspace }}/principal", HEAP: 5g }
+        run: bash principal/tools/filme/sala.sh
