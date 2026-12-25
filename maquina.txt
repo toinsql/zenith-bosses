@@ -1,7 +1,7 @@
-Mem:            7930        7160         168          30         911         769
-Swap:           3071         235        2836
- 14:19:30 up 4 min,  0 users,  load average: 5.63, 2.66, 1.08
-[14:19:28] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: UnregisteredShipsManager loaded, ships: 0
-[14:19:28] [Server thread/INFO] [co.ma.ae.cl.ClaimManager/]: [AeroClaims] Using Open Parties and Claims for party permission checks.
-[14:19:28] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
-[14:19:28] [Worker-Main-3/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+Mem:            7930        7261         246          30         731         669
+Swap:           3071         236        2835
+ 14:19:44 up 5 min,  0 users,  load average: 6.02, 2.89, 1.18
+[14:19:44] [VoicechatSoundManagerThread/INFO] [Sound Physics - General/]: Aux slot 4 created
+[14:19:44] [VoicechatSoundManagerThread/INFO] [Sound Physics - General/]: EFX ready
+[14:19:44] [Render thread/INFO] [Supplementaries/]: Synced Captured Mobs settings
+[14:19:44] [Render thread/INFO] [Supplementaries/]: Synced Hourglass data
