@@ -1,8 +1,8 @@
-Mem:            7931        6450         204          33        1651        1480
-Swap:           3071        1214        1857
- 15:47:45 up 7 min,  0 users,  load average: 5.62, 2.84, 1.20
-java MB 5709
-[15:47:44] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:47:44] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:47:45] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[15:47:45] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+Mem:            7931        6511         179          35        1560        1419
+Swap:           3071        1212        1859
+ 15:48:00 up 7 min,  0 users,  load average: 6.12, 3.09, 1.31
+java MB 5806
+[15:47:52] [Server thread/INFO] [co.ma.ae.cl.ClaimManager/]: [AeroClaims] Using Open Parties and Claims for party permission checks.
+[15:47:52] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
+[15:47:53] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+[15:47:56] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpTown/]: SMP kingdom 68 built sites, 323 lamps and 377 trees
