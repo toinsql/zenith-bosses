@@ -1,7 +1,7 @@
-Mem:            7931        7392         207          37         646         538
+Mem:            7931        7518         216          37         509         413
 Swap:           3071          86        2985
- 09:13:36 up 6 min,  0 users,  load average: 6.25, 3.81, 1.76
-	at java.desktop/javax.sound.sampled.AudioSystem.getLine(AudioSystem.java:423) ~[?:?] {}
-	at TRANSFORMER/voicechat@1.21.1-2.6.28/de.maxhenkel.voicechat.voice.client.microphone.JavaxMicrophone.getDefaultDevice(JavaxMicrophone.java:131) ~[voicechat-neoforge-1.21.1-2.6.28.jar%23632!/:?] {re:classloading}
-	... 6 more
-[09:13:36] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
+ 09:13:51 up 6 min,  0 users,  load average: 6.39, 3.96, 1.84
+[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
+[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
+[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[09:13:50] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
