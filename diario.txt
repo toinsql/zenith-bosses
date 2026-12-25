@@ -317,3 +317,5 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [10:21:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2 ticks
 [10:21:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena noite
 [10:21:16] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio false deusas 1 lutaram 1 no fim 0 cena 138 ceu true fase 3 gesto leave vida 440/760 em zenith:veil 1, 81, -10 | eu zenith:veil 16, 81, 4 vida 20 estado 
+[10:21:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 95 ticks
+[10:21:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
