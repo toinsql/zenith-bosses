@@ -1,8 +1,8 @@
-Mem:            7931        7573         195          33         472         358
-Swap:           3071         386        2685
- 15:24:19 up 8 min,  0 users,  load average: 10.47, 5.91, 2.61
-java MB 6876
-[15:24:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
-[15:24:13] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 301 microseconds a call on average, over four times its budget of 50
-[15:24:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c2
-[15:24:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
+Mem:            7931        7587         168          34         485         344
+Swap:           3071         385        2686
+ 15:24:38 up 8 min,  0 users,  load average: 9.64, 6.01, 2.71
+java MB 6894
+[15:24:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c5
+[15:24:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 3413 MB, cena cpu 355 ms, tela 1280x720
+[15:24:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[15:24:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 400
