@@ -1,7 +1,7 @@
-Mem:            7931        7511         194          30         526         420
+Mem:            7931        7508         193          30         530         422
 Swap:           3071         211        2860
- 09:44:51 up 25 min,  0 users,  load average: 8.66, 6.66, 3.91
-[09:44:43] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6077, 260, -15047 vida 20 estado 
-[09:44:44] [Thread-72/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2135ms
-[09:44:44] [Thread-72/INFO] [EMI/]: [EMI] Baking search
-[09:44:47] [Thread-76/INFO] [EMI/]: [EMI] Baked recipes after reload in 2377ms
+ 09:45:05 up 26 min,  0 users,  load average: 8.47, 6.69, 3.95
+[09:44:55] [Render thread/INFO] [ModernFix/]: Cleared 0 unneeded book NBT tags
+[09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
+[09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
+[09:44:55] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7261 advancements
