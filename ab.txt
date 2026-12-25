@@ -1,0 +1,82 @@
+vivo
+cria 20261224
+dentro
+espera 100
+fecha
+espera 10
+fecha
+op gamerule sendCommandFeedback false
+op gamerule doMobSpawning false
+op gamemode survival Dev
+op effect give Dev resistance infinite 10 true
+op effect give Dev saturation infinite 1 true
+op time set 5000
+op weather clear 100000
+espera 200
+fecha
+peso
+teste divindade
+espera 200
+foto a0
+peso
+cena despertar
+cena despertar
+cena despertar
+z
+semcena
+z
+teste ato asas
+espera 300
+foto a1
+peso
+teste ato diluvio
+espera 300
+foto a2
+peso
+teste ato abismo
+espera 300
+foto a3
+peso
+teste ato fim_do_mundo
+espera 300
+foto a4
+peso
+teste ato espaco
+espera 300
+foto a5
+peso
+teste ato estrela
+espera 300
+foto a6
+peso
+teste ato juntos
+espera 300
+foto a7
+peso
+semcena
+z
+teste ato vence
+cena fim
+semcena
+espera 200
+espera 200
+foto n1
+peso
+espera 200
+foto n2
+espera 200
+foto n3
+peso
+espera 480
+z
+foto n4
+peso
+reis 15
+espera 600
+foto r1
+peso
+espera 900
+foto r2
+peso
+espera 400
+peso
