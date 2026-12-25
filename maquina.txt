@@ -1,7 +1,7 @@
-Mem:            7930        4963         167          52        3156        2966
+Mem:            7930        5559         155          52        2567        2371
 Swap:           3071           0        3071
- 10:42:48 up 3 min,  0 users,  load average: 3.01, 1.68, 0.70
-[10:42:48] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [searchables] Starting version check at https://updates.blamejared.com/get?n=searchables&gv=1.21.1&ml=neoforge
-[10:42:48] [Worker-ResourceReload-0/INFO] [sh.rs.ae.AeronauticsCompat/]: [AeronauticsCompat] Sable=true Etched=false WaterFrames=false Citadel=true
-[10:42:48] [Worker-ResourceReload-0/INFO] [fzzy_config/]: Loaded config simplyswords:loot in 1ms
-[10:42:48] [Worker-ResourceReload-0/WARN] [de.ex.cr.CreateFurnitureSeatsCompat/]: [CreateFurnitureSeatsCompat] Common setup start
+ 10:43:02 up 4 min,  0 users,  load average: 3.53, 1.86, 0.77
+[10:42:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[10:43:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[10:43:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[10:43:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
