@@ -279,3 +279,7 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [12:06:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 15
 [12:06:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1515
 [12:06:36] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 1.7 s | 100% IntegratedServer.saveEverything | 100% IntegratedServer.tickServer | 50% PlayerList.save | 50% PlayerList.saveAll | 50% IntegratedPlayerList.save | 27% LevelStorageSource$LevelStorageAccess.saveDataTag | 27% NbtIo.write | 22% Encoder.encodeStart | 22% BaseMapCodec.encode | 22% NbtIo.writeCompressed | 22% Encoder$1.encode | 22% EventBus.post | 22% LevelStorageSource$LevelStorageAccess.saveLevelData | 22% PlayerAdvancements.save | 22% ServerLevel.save | 22% Codec$2.encode | 16% UnboundedMapCodec.encode | 16% DelegateDataOutput.writeUTF | 16% InventoryManager.handleSaveToFile | 16% IOUtil.writeFromNativeBuffer | 16% ChannelOutputStream.writeFully | 16% EventHooks.firePlayerSavingEvent | 16% IOUtil.write | 16% InventoryManager.saveInventory | 16% ListTag.write | 16% PlayerDataStorage.save
+[12:07:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n6
+[12:07:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 4 memoria usada 2904 MB, cena cpu 1615 ms, tela 1280x720
+[12:07:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[12:07:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 330
