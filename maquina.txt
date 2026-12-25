@@ -1,7 +1,7 @@
-Mem:            7931        3559        3429          34        1254        4372
+Mem:            7931        3693        3295          35        1254        4238
 Swap:           3071         104        2967
- 10:14:02 up 17 min,  0 users,  load average: 5.07, 5.24, 3.26
-[10:14:02] [modloading-worker-0/WARN] [azurelib/IO]: Correcting config value 'floatArray[0]' from '135.32' to '500.0'
-[10:14:02] [modloading-worker-0/INFO] [azurelib/FileWatching]: Registered azurelib config for auto-sync function
-[10:14:02] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplyswords:unique_effects in 472ms
-[10:14:02] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplyswords:compatibility in 50ms
+ 10:14:16 up 18 min,  0 users,  load average: 4.52, 5.12, 3.24
+[10:14:15] [modloading-sync-worker/INFO] [co.pa.an.AnalogAudio/]: Registered radio arm interaction point for Create
+[10:14:16] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+[10:14:16] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+[10:14:16] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
