@@ -1,8 +1,8 @@
-Mem:            7931        7491         214          32         532         440
-Swap:           3071         500        2571
- 15:39:57 up 5 min,  0 users,  load average: 6.32, 2.92, 1.18
-java MB 6827
-[15:39:55] [Thread-41/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
-[15:39:56] [Thread-41/INFO] [extra_mod_integrations_core/]: Creating new exmi/irons_spellbooks.json config.
-[15:39:56] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
-[15:39:56] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class punchy.client.render.NoVertices does not support optimized vertex writing code paths, which may cause reduced rendering performance
+Mem:            7931        7529         214          32         494         402
+Swap:           3071         580        2491
+ 15:40:12 up 5 min,  0 users,  load average: 7.27, 3.30, 1.33
+java MB 6834
+[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -183, 33, 354)
+[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -178, 33, 361)
+[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -192, 33, 361)
+[15:40:07] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: -186, 33, 368)
