@@ -1,6 +1,6 @@
-Mem:            7931        7637         143          31         451         294
+Mem:            7931        7636         144          31         451         294
 Swap:           3071         211        2860
- 09:48:51 up 29 min,  0 users,  load average: 6.52, 7.15, 4.79
+ 09:49:05 up 30 min,  0 users,  load average: 5.91, 6.99, 4.77
 [09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 120
 [09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
 [09:48:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c04_rasgo
