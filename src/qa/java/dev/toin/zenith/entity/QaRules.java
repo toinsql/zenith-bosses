@@ -163,10 +163,10 @@ final class QaRules {
     static {
         LEFT.add(dodge("tide", 1, 58, 12, i -> hop(i, 34)));
         LEFT.add(dodge("scream", 1, 78, 12, i -> hop(i, 32, 44, 56)));
-        LEFT.add(dodge("hand", 1, 27, 9, i -> {
+        LEFT.add(dodge("hand", 1, 24, 9, i -> {
             if (i > 5) go(-8, 9);
         }));
-        LEFT.add(dodge("geyser", 1, 100, 12, i -> {
+        LEFT.add(dodge("geyser", 1, 70, 12, i -> {
             if (i > 21) go(i < 43 ? 5 : -2, 12);
         }));
         LEFT.add(dodge("charge", 1, 48, 12, i -> {
@@ -174,7 +174,7 @@ final class QaRules {
         }));
         LEFT.add(dodge("plunge", 1, 60, 12, i -> {
             if (i > 17) go(12, 12);
-            hop(i, 38);
+            hop(i, 36);
         }));
         LEFT.add(dodge("eruption", 1, 90, 13.3, i -> {
             if (i > 37) go(0, 11.3);

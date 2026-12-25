@@ -129,11 +129,11 @@ final class FloodArts {
                 if (t == 2) {
                     aim = target == null ? within(tp) : within(ZBoss.lead(target, 9));
                     if (aim.distanceTo(b.position()) > 16) aim = within(b.position().add(ZBoss.flat(aim.subtract(b.position())).scale(16)));
-                    b.warn(aim, 3.7, 13);
+                    b.warn(aim, 3.2, 17);
                 }
-                if (t >= 4 && t < 13) b.glide(aim.subtract(ZBoss.flat(aim.subtract(b.position())).scale(4.5)), .28);
-                if (t == 15) slam(aim, 3.7, 17, 0);
-                if (t == 22) again("hand");
+                if (t >= 4 && t < 17) b.glide(aim.subtract(ZBoss.flat(aim.subtract(b.position())).scale(4.5)), .28);
+                if (t == 19) slam(aim, 3.2, 17, 0);
+                if (t == 25) again("hand");
             }
             case "geyser" -> {
                 b.face(tp, 8);
@@ -291,7 +291,7 @@ final class FloodArts {
         if (t == 14) {
             LivingEntity v = any(target);
             aim = within(v == null ? tp : ZBoss.lead(v, 7));
-            b.warn(aim, 5.2, 20);
+            b.warn(aim, 4, 20);
             b.fx(Fx.Kind.PILLAR, aim, Vec3.ZERO, .7, 0, b.color(), 20);
         }
         // She is out of sight in the sky: only the mark on the ground is real.
@@ -299,7 +299,7 @@ final class FloodArts {
         if (t == 24) b.setPos(aim);
         if (t == 30) b.veiled(false);
         if (t == 34) {
-            slam(aim, 5.2, 20, 22);
+            slam(aim, 4, 20, 22);
             b.fx(Fx.Kind.NOVA, aim, Vec3.ZERO, 9, 0, b.color(), 14);
             for (int i = 0; i < 6; i++) b.fx(Fx.Kind.GEYSER, b.onGround(aim.add(ZBoss.dir(i * 60).scale(4.5))), Vec3.ZERO, 1.5, 8, b.color(), 24);
         }

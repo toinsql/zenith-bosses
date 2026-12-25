@@ -384,7 +384,7 @@ final class Qa {
         clip(n, "bubble", 13, a, new Vec3(0, 5, 3), false, 50, 90);
         clip(n, "beam", 16, b, new Vec3(0, 6, 4), false, 40, 60, 110);
         clip(n, "tide", 13, a, new Vec3(0, 5, 3), false, 32);
-        clip(n, "hand", 9, b, new Vec3(0, 4, 4), false, 12, 17);
+        clip(n, "hand", 9, b, new Vec3(0, 4, 4), false, 14, 21);
         clip(n, "geyser", 17, new Vec3(14, 8, 20), new Vec3(0, 4, 7), false, 38);
         clip(n, "charge", 16, new Vec3(16, 6, 14), new Vec3(0, 4, 8), false, 19, 27);
         clip(n, "scream", 14, a, new Vec3(0, 6, 3), false, 40);

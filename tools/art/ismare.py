@@ -125,7 +125,7 @@ def anims(m):
     for suf, W in (('', 0.), ('2', 1.)):
         kw = dict(wings=W, amp=12 if W else 0)
         c.seq('tide'+suf, 58, [(0, P()), (13, curl), (20, curl), (24, open_, 2), (42, open_), (58, P())], False, HI(16, 24, 58, 1.4), sea(58, 2, (-8, 0, 0), 14, spin=1, k=1.7, **kw))
-        c.seq('hand'+suf, 28, [(0, P()), (9, lh0), (12, lh0), (15, lh1, 2), (21, lh1), (28, P())], False, None, sea(28, 1, (-10, 0, 0), 12, spin=.5, k=1.6, **kw))
+        c.seq('hand'+suf, 32, [(0, P()), (11, lh0), (16, lh0), (19, lh1, 2), (25, lh1), (32, P())], False, None, sea(32, 1, (-10, 0, 0), 12, spin=.5, k=1.6, **kw))
         c.seq('geyser'+suf, 78, [(0, P()), (12, stab0), (17, stab1, 2), (25, stab1), (34, stab0), (39, stab1, 2), (47, stab1), (54, stab0), (59, stab1, 2), (66, stab1), (78, P())], False, None, sea(78, 3, (-10, 0, 0), 10, spin=1, k=1.6, **kw))
         c.seq('charge'+suf, 48, [(0, P()), (16, back), (20, back), (23, fly, 2), (34, fly), (48, P())], False, None, sea(48, 2, (-40, 0, 0), -16, spin=1, k=1.6, tw=(30, 0), **kw))
         c.seq('scream'+suf, 78, [(0, P()), (13, curl), (20, curl), (24, burst, 2)]+tr(burst, 28, 62)+[(78, P())], False, HI(20, 60, 78, 1.6), sea(78, 3, (-20, 0, 0), 16, spin=2, k=2.0, **kw))
