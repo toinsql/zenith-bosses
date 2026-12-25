@@ -1,8 +1,8 @@
-Mem:            7931        5807         126          83        2376        2124
+Mem:            7931        6238         133          83        1933        1692
 Swap:              0           0           0
- 15:08:37 up 3 min,  0 users,  load average: 4.14, 2.07, 0.85
-java MB 4671
-[15:08:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:08:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:08:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:08:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+ 15:08:52 up 4 min,  0 users,  load average: 4.01, 2.15, 0.90
+java MB 5105
+[15:08:52] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Getting Model Layer Location: minecraft:long_fall_boots#armor
+[15:08:52] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Getting Model Layer Location: minecraft:long_fall_boots#armor
+[15:08:52] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Getting Model Layer Location: minecraft:long_fall_boots#armor
+[15:08:52] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Getting Model Layer Location: minecraft:long_fall_boots#armor
