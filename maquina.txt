@@ -1,7 +1,7 @@
-Mem:            7931        7591         175          33         472         340
-Swap:           3071         352        2719
- 10:35:07 up 21 min,  0 users,  load average: 7.70, 3.66, 1.55
-[10:35:06] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 9ms
-[10:35:06] [Thread-40/INFO] [EMI/]: [EMI] Baking index
-[10:35:06] [Thread-40/INFO] [EMI/]: [EMI] Registering late recipes
-[10:35:06] [Thread-40/INFO] [EMI/]: [EMI] Baking recipes
+Mem:            7931        7610         181          31         445         320
+Swap:           3071         371        2700
+ 10:35:21 up 22 min,  0 users,  load average: 8.00, 3.93, 1.67
+[10:35:15] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.0 s | 42% IntegratedServer.tickServer | 40% IntegratedServer.saveEverything | 20% PlayerList.saveAll | 20% IntegratedPlayerList.save | 20% PlayerAdvancements.save | 20% PlayerList.save | 18% Encoder.encodeStart | 16% BaseMap
+[10:35:15] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 5, from 8
+[10:35:16] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 650561
+[10:35:19] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/create_extendo_grip is slow: 235 microseconds a call on average, over four times its budget of 50

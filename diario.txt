@@ -203,3 +203,17 @@ de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgume
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 [10:34:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [10:34:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok janela 960 540
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao dist 5
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao part 1
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule announceAdvancements false
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 4000
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode spectator Dev
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
+[10:35:14] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 500
+[10:35:15] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.0 s | 42% IntegratedServer.tickServer | 40% IntegratedServer.saveEverything | 20% PlayerList.saveAll | 20% IntegratedPlayerList.save | 20% PlayerAdvancements.save | 20% PlayerList.save | 18% Encoder.encodeStart | 16% BaseMapCodec.encode | 16% DataFixTypes$1.encode | 14% UnboundedMapCodec.encode | 14% Codec$2.encode | 14% Encoder$1.encode | 12% MapCodec$MapCodecCodec.encode | 12% LevelStorageSource$LevelStorageAccess.saveDataTag | 12% RecordCodecBuilder$2.encode | 10% ListTag.write | 10% NbtIo.writeUnnamedTag | 10% LevelStorageSource$LevelStorageAccess.saveLevelData | 10% NbtIo.writeCompressed | 10% NbtIo.write | 10% NbtIo.writeUnnamedTagWithFallback | 10% CompoundTag.write | 10% CompoundTag.writeNamedTag | 8% StringTag.write | 8% DelegateDataOutput.writeUTF | 8% MapCodec$2.encode
