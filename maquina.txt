@@ -1,6 +1,6 @@
-Mem:            7931        7164         225          36         858         767
+Mem:            7931        7163         227          36         858         768
 Swap:           3071        1306        1765
- 14:14:24 up 11 min,  0 users,  load average: 4.38, 4.99, 2.95
+ 14:14:38 up 11 min,  0 users,  load average: 4.23, 4.92, 2.96
 [14:12:46] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_nether
 [14:12:46] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/sableseas:belly
 [14:12:46] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
