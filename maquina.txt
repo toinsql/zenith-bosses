@@ -1,8 +1,8 @@
-Mem:            7931        2377         350          48        5564        5553
+Mem:            7931        3770         218          48        4303        4160
 Swap:           3071           0        3071
- 16:03:57 up 2 min,  0 users,  load average: 1.55, 0.74, 0.29
-java MB 1051
-[m[32m[16:03:56.164] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiling CustomSkinLoader transformation plan for official mappings 
-[m[32m[16:03:56.222] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiled 16 of 47 transformation rule(s) for 12 target class(es) 
-[m[32m[16:03:56.223] [main/INFO] [CustomSkinLoader Bootstrap/]: Created one ModLauncher transformer for 12 target class(es) 
-[m
+ 16:04:12 up 2 min,  0 users,  load average: 2.23, 0.93, 0.36
+java MB 2554
+[16:04:09] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[16:04:09] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+[16:04:09] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
+[16:04:11] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
