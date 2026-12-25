@@ -1,7 +1,7 @@
-Mem:            7930        6572         249          31        1425        1358
+Mem:            7930        7084         141          31        1018         846
 Swap:           3071         706        2365
- 11:57:52 up 8 min,  0 users,  load average: 4.65, 2.66, 1.16
-[11:57:49] [Server thread/INFO] [biolith/]: Ignoring world 'irons_spellbooks:pocket_dimension'; unknown dimension type: irons_spellbooks:pocket_dimension_type
-[11:57:49] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
-[11:57:49] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
-[11:57:50] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 11:58:06 up 8 min,  0 users,  load average: 5.60, 2.97, 1.29
+[11:58:05] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[11:58:05] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[11:58:05] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[11:58:06] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
