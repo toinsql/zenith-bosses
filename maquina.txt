@@ -1,7 +1,7 @@
-Mem:            7931        3206         172          47        4914        4725
+Mem:            7931        3636         151          47        4505        4295
 Swap:           3071           0        3071
- 09:09:20 up 2 min,  0 users,  load average: 4.18, 1.86, 0.71
-[m[33m[09:09:19.687] [main/WARN] [mixin/]: Error loading class: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults (java.lang.ClassNotFoundException: me.jellysquid.mods.lithium.common.ai.pathing.PathNodeDefaults) 
-[m[33m[09:09:19.844] [main/WARN] [mixin/]: Error loading class: com/javic/slimpatch/SlimPatch (java.lang.ClassNotFoundException: com.javic.slimpatch.SlimPatch) 
-[m[33m[09:09:19.847] [main/WARN] [mixin/]: Error loading class: com/javic/slimpatch/events/VanillaReplacementHandler (java.lang.ClassNotFoundException: com.javic.slimpatch.events.VanillaReplacementHandler) 
-[m
+ 09:09:34 up 2 min,  0 users,  load average: 4.13, 1.96, 0.77
+[09:09:29] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[09:09:30] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[09:09:30] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[09:09:31] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (37.06 s after launch)
