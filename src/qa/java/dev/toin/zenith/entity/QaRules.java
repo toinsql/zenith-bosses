@@ -36,7 +36,7 @@ final class QaRules {
     }
 
     private static void stand(double z) {
-        spot = boss.home().add(0, 0, z);
+        spot = boss.onGround(boss.home().add(0, 0, z));
         golem.setPos(spot);
         golem.setDeltaMovement(Vec3.ZERO);
         golem.setHealth(golem.getMaxHealth());
@@ -50,9 +50,9 @@ final class QaRules {
     /** The same blow twice: whoever stands still is struck, and whoever answers it the right way is not. */
     private static Rule dodge(String attack, int phase, int len, double z, IntConsumer move) {
         return new Rule("ismare", attack + " hits who stands still and misses who answers it", i -> {
-            if (i < 60) return;
+            if (i < 40) return;
             int a = 60, b = 100 + len;
-            if (i == a) {
+            if (i == 40) {
                 boss.tasksOff();
                 boss.setPhase(phase);
                 golem.discard();
@@ -63,6 +63,11 @@ final class QaRules {
                 golem.setItemSlot(net.minecraft.world.entity.EquipmentSlot.HEAD, net.minecraft.world.item.Items.IRON_HELMET.getDefaultInstance());
                 boss.level().addFreshEntity(golem);
                 boss.setTarget(golem);
+            }
+            // It stands still for a while first, so that nobody takes the way to its place for a run.
+            if (i == a - 20 || i == b - 20) {
+                boss.setNoAi(true);
+                stand(z);
             }
             if (i == a || i == b) {
                 boss.setNoAi(false);
@@ -171,10 +176,10 @@ final class QaRules {
             if (i > 17) go(12, 12);
             hop(i, 38);
         }));
-        LEFT.add(dodge("eruption", 1, 90, 12.1, i -> {
-            if (i > 38) go(0, 11.75);
+        LEFT.add(dodge("eruption", 1, 90, 13.3, i -> {
+            if (i > 37) go(0, 11.3);
         }));
-        LEFT.add(dodge("stare", 2, 205, 12, QaRules::behindStone));
+        LEFT.add(dodge("stare", 2, 205, 6, QaRules::behindStone));
         LEFT.add(new Rule("ismare", "no single blow skips the wings", i -> {
             if (i == 230) for (int k = 0; k < 40; k++) {
                 boss.invulnerableTime = 0;
