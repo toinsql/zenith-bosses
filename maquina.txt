@@ -1,8 +1,8 @@
-Mem:            7931        6165         493          33        1647        1766
+Mem:            7931        6335         321          33        1649        1596
 Swap:           3071        1214        1857
- 15:47:16 up 6 min,  0 users,  load average: 4.77, 2.41, 1.01
-java MB 5425
-[15:47:16] [Server thread/INFO] [biolith/]: Ignoring world 'spmovesets:abismo'; unknown dimension type: spmovesets:abismo
-[15:47:16] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / sableseas:belly] using RapierPhysicsPipelineProvider
-[2026-12-25T15:47:16.283350057Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
-[15:47:16] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+ 15:47:30 up 7 min,  0 users,  load average: 5.05, 2.59, 1.09
+java MB 5591
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23154!/:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+[15:47:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
