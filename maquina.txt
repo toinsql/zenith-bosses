@@ -1,8 +1,8 @@
-Mem:            7931        5661         231          51        2387        2270
+Mem:            7931        6083         194          51        1998        1847
 Swap:           3071           0        3071
- 15:45:48 up 5 min,  0 users,  load average: 2.80, 1.43, 0.59
-java MB 4548
-[15:45:48] [Worker-ResourceReload-1/ERROR] [minecraft/Util]: Invalid path in pack: knavesneeds:textures/item/soulsweapons/translucent/translucent_sword TEST.png, ignoring
-[15:45:48] [Worker-ResourceReload-1/ERROR] [minecraft/Util]: Invalid path in pack: knavesneeds:textures/item/soulsweapons/translucent/translucent_sword BASE.png, ignoring
-[15:45:48] [Worker-ResourceReload-1/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword TEST.png, ignoring
-[15:45:48] [Worker-ResourceReload-1/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword BASE.png, ignoring
+ 15:46:02 up 5 min,  0 users,  load average: 2.76, 1.49, 0.62
+java MB 4951
+[15:45:59] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [extensibleenums] Found status: BETA Current: 21.1.1 Target: null
+[15:46:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:46:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:46:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
