@@ -1,7 +1,7 @@
-Mem:            7930        7532         225          34         481         398
+Mem:            7930        7580         166          34         492         350
 Swap:           3071         841        2230
- 12:02:23 up 13 min,  0 users,  load average: 6.75, 5.49, 2.80
-[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
-[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
-[12:02:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
-[12:02:23] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 34, 170 vida 20 estado 
+ 12:02:37 up 13 min,  0 users,  load average: 7.00, 5.61, 2.88
+[12:02:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[12:02:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[12:02:33] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[12:02:37] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 120033ms or 2400 ticks behind
