@@ -1,7 +1,7 @@
-Mem:            7930        7596         136          33         505         334
-Swap:           3071         704        2367
- 12:00:01 up 10 min,  0 users,  load average: 9.03, 4.98, 2.22
-[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Constructing index
-[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
-[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 208ms
-[11:59:57] [Thread-37/INFO] [EMI/]: [EMI] Loading plugin from emi
+Mem:            7930        7600         142          33         496         329
+Swap:           3071         717        2354
+ 12:00:16 up 11 min,  0 users,  load average: 9.25, 5.23, 2.34
+[12:00:12] [Thread-37/INFO] [EMI/]: [EMI] Registering late recipes
+[12:00:12] [Thread-37/INFO] [EMI/]: [EMI] Baking recipes
+[12:00:14] [Thread-37/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2133ms
+[12:00:14] [Thread-37/INFO] [EMI/]: [EMI] Baking search
