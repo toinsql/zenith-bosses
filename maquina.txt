@@ -1,7 +1,7 @@
-Mem:            7930        7072         229          32         942         858
+Mem:            7930        7142         249          32         851         788
 Swap:           3071         420        2651
- 13:50:27 up 8 min,  0 users,  load average: 5.76, 3.13, 1.34
-[13:50:27] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/stage.toml
-[13:50:27] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/rules.toml
-[13:50:27] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: grandmaster/progression.toml
-[13:50:27] [Server thread/INFO] [co.en.pr.co.ta.StageTagRegistry/]: [ProgressiveStages] Built dynamic stage tags: 50 stages, 0 total items
+ 13:50:42 up 9 min,  0 users,  load average: 6.18, 3.30, 1.41
+[13:50:41] [Server thread/INFO] [co.co.to.tp.tp.FbPort/]: Porto: 3 navios fixos, 1 especiais
+[13:50:41] [Server thread/INFO] [co.pa.an.AnalogAudio/]: Bound Voicechat Server API.
+[13:50:41] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[13:50:41] [VoiceChatServerThread/INFO] [voicechat/]: [voicechat] Voice chat server started at port 50293
