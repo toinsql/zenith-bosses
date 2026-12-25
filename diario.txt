@@ -209,3 +209,21 @@ de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgume
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 [11:59:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
 [11:59:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[11:59:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[11:59:34] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, zenith:galaxy) : 0:181(12): error: operands of `==' must have the same type
+[11:59:35] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.1 s | 43% IntegratedServer.saveEverything | 43% IntegratedServer.tickServer | 22% PlayerList.save | 22% PlayerList.saveAll | 22% IntegratedPlayerList.save | 18% PlayerAdvancements.save | 15% Encoder.encodeStart | 15% DelegateDataOutput.writeUTF | 15% NbtIo.writeCompressed | 15% ListTag.write | 15% NbtIo.writeUnnamedTag | 15% StringTag.write | 15% NbtIo$StringFallbackDataOutput.writeUTF | 15% NbtIo.write | 15% NbtIo.writeUnnamedTagWithFallback | 15% CompoundTag.write | 15% CompoundTag.writeNamedTag | 13% BaseMapCodec.encode | 13% Encoder$1.encode | 13% LevelStorageSource$LevelStorageAccess.saveDataTag | 13% Codec$2.encode | 13% DataFixTypes$1.encode | 11% UnboundedMapCodec.encode | 11% MapCodec$MapCodecCodec.encode | 11% LevelStorageSource$LevelStorageAccess.saveLevelData | 11% MapCodec$2.encode
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[11:59:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 1 memoria usada 3378 MB, cena cpu 0 ms, tela 1280x720
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar

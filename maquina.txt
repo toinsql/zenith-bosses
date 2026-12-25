@@ -1,7 +1,7 @@
-Mem:            7930        7532         136          33         569         398
+Mem:            7930        7564         170          33         503         366
 Swap:           3071         704        2367
- 11:59:32 up 10 min,  0 users,  load average: 8.72, 4.50, 1.97
-[11:59:25] [Thread-37/INFO] [EMI/]: [EMI] Baked 67637 recipes in 4834ms
-[11:59:25] [Thread-37/INFO] [EMI/]: [EMI] Baking search
-[11:59:29] [Thread-42/INFO] [EMI/]: [EMI] Baked recipes after reload in 3866ms
-[11:59:32] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+ 11:59:47 up 10 min,  0 users,  load average: 8.95, 4.76, 2.10
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste divindade
+[11:59:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[11:59:46] [Render thread/WARN] [Punchy/]: Punchy API: the hideArms callback of punchy/invisibility is slow: 344 microseconds a call on average, over four times its budget of 50
