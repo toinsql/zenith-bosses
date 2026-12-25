@@ -1,8 +1,8 @@
-Mem:            7931        6705         150          24        1421        1226
-Swap:           3071         108        2963
- 16:06:10 up 4 min,  0 users,  load average: 4.47, 2.12, 0.86
-java MB 5990
-[16:06:08] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloading https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux ...
-[16:06:09] [Render thread/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/client/resources/SkinManager$CacheKey with [customskinloader:skin-manager-patch/skin-manager-cache-key.access]
-[16:06:09] [Render thread/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/resources/SkinManager$CacheKey with [customskinloader:skin-manager-patch/skin-manager-cache-key.access]
-[16:06:10] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 41443808 bytes from https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux
+Mem:            7931        6740         309          24        1188        1191
+Swap:           3071         258        2813
+ 16:06:25 up 4 min,  0 users,  load average: 4.14, 2.16, 0.90
+java MB 5900
+[16:06:25] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/supplementaries-generated_pack in 3.874 ms
+[16:06:25] [Render thread/INFO] [Moonlight/]: Regenerating Dynamic SERVER_DATA Resources Provider [amendments:generated_server_pack], requested by strategy REGEN_ON_EVERY_RELOAD
+[16:06:25] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack amendments:generated_server_pack in 2.751 ms
+[16:06:25] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 203.2 ms 
