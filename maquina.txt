@@ -1,6 +1,6 @@
-Mem:            7931        7533         262          30         436         398
+Mem:            7931        7543         251          30         437         388
 Swap:           3071         211        2860
- 09:45:50 up 26 min,  0 users,  load average: 8.45, 6.97, 4.18
+ 09:46:05 up 26 min,  0 users,  load average: 8.70, 7.10, 4.27
 [09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
 [09:44:55] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
 [09:44:55] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7261 advancements
