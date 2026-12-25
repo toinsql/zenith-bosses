@@ -1,8 +1,8 @@
-Mem:            7931        4543         176          52        3574        3388
+Mem:            7931        5566         240          52        2475        2364
 Swap:           3071           0        3071
- 15:29:50 up 10 min,  0 users,  load average: 3.36, 1.49, 0.61
-java MB 3394
-[15:29:50] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity alexsmobs:fly is using legacy invisible texture, please update it to use the new system!
-[15:29:50] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity alexsmobs:centipede_tail is using legacy invisible texture, please update it to use the new system!
-[15:29:50] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity alexsmobs:crow is using legacy invisible texture, please update it to use the new system!
-[15:29:50] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity upgrade_aquatic:perch is using legacy invisible texture, please update it to use the new system!
+ 15:30:05 up 10 min,  0 users,  load average: 4.15, 1.74, 0.71
+java MB 4435
+[15:30:05] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple linked cleanly with Aquaculture 2.
+[15:30:05] [Render thread/INFO] [br.co.to.re.ReelAndRippleMod/]: Reel & Ripple initialized! Tide2=true, Auto-Reel + 8 Challenges + 1:1 Physical Fish active.
+[15:30:05] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [sealife] Found status: UP_TO_DATE Current: 21.1.0 Target: null
+[15:30:05] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [fragmentum] Starting version check at https://raw.githubusercontent.com/ObscuriaLithium/modding/main/versions/fragmentum.json
