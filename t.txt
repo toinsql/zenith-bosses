@@ -17,10 +17,13 @@ fecha
 peso
 teste divindade
 cena despertar
+cena despertar
+cena despertar
+z
 semcena
 z
 teste ato espaco
-espera 500
+espera 900
 semcena
 z
 teste ato vence
