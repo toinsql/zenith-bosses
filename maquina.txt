@@ -1,7 +1,7 @@
-Mem:            7931        7463         177          33         597         467
+Mem:            7931        7469         169          33         600         462
 Swap:           3071         180        2891
- 10:18:39 up 22 min,  0 users,  load average: 9.11, 6.63, 4.25
-[10:18:26] [Thread-42/INFO] [EMI/]: [EMI] Baking recipes
-[10:18:30] [Thread-42/INFO] [EMI/]: [EMI] Baked 67637 recipes in 4458ms
-[10:18:30] [Thread-42/INFO] [EMI/]: [EMI] Baking search
-[10:18:34] [Thread-51/INFO] [EMI/]: [EMI] Baked recipes after reload in 3892ms
+ 10:18:53 up 22 min,  0 users,  load average: 9.29, 6.80, 4.35
+[10:18:48] [Server thread/INFO] [minecraft/MinecraftServer]: Regra do jogo doMobSpawning alterada para false
+[10:18:49] [Server thread/INFO] [minecraft/MinecraftServer]: Você matou 27 entidade(s)
+[10:18:52] [Thread-42/INFO] [EMI/]: [EMI] Finishing up
+[10:18:52] [Thread-42/INFO] [EMI/]: [EMI] Reloaded EMI in 51203ms
