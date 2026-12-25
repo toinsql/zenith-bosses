@@ -1,7 +1,7 @@
-Mem:            7930        7354         225          33         661         576
+Mem:            7930        7464         198          33         578         466
 Swap:           3071         420        2651
- 13:50:56 up 9 min,  0 users,  load average: 6.16, 3.45, 1.49
-[13:50:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT]  - GitHub (Source / Issues)
-[13:50:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT]  - ZAP-Hosting 20% off game servers with code Reggarf-1047
-[13:50:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] This is a one-time message.
-[13:50:56] [Render thread/INFO] [co.yy.gr.GrappleMod/]: Using server-provided common config.
+ 13:51:11 up 9 min,  0 users,  load average: 6.34, 3.62, 1.58
+[13:51:10] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
+[13:51:10] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
+[13:51:10] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[13:51:10] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
