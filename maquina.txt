@@ -1,7 +1,7 @@
-Mem:            7930        7632         132          35         474         298
-Swap:           3071        1037        2034
- 12:04:39 up 15 min,  0 users,  load average: 7.70, 6.40, 3.52
-[12:04:37] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40289, 21, 422)
-[12:04:37] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40307, 21, 430)
-[12:04:37] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: -40314, 21, 447)
-[12:04:38] [Worker-Main-1/WARN] [co.co.to.tp.tp.SmpChunkWait/]: [floodborn] com.google.common.collect.ImmutableList.forEach pediu um chunk pronto durante a geracao; respondi vazio para nao travar
+Mem:            7930        7651         139          35         460         279
+Swap:           3071        1137        1934
+ 12:04:56 up 15 min,  0 users,  load average: 8.63, 6.69, 3.68
+[12:04:49] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[12:04:49] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[12:04:49] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[12:04:49] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
