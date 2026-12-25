@@ -195,3 +195,26 @@ espera 300
 foto i07_depois
 z
 eu
+teste levantar
+teste divindade
+cena despertar
+quadro 24
+foto j01_grupo
+quadro 70
+foto j02_pessoa
+quadro 110
+foto j03_pessoa
+teste ato corpo
+espera 60
+z
+op effect clear Dev
+teste cair
+espera 40
+z
+foto k01_caido
+espera 1300
+z
+foto k02_perdeu
+teste levantar
+espera 20
+z
