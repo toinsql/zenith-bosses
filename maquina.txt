@@ -1,8 +1,8 @@
-Mem:            7931        7841         155          83         241          89
+Mem:            7931        7851         160          83         213          80
 Swap:              0           0           0
- 15:20:14 up 10 min,  0 users,  load average: 8.01, 6.10, 3.15
-java MB 7050
-[15:20:11] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[15:20:13] [Server thread/INFO] [minecraft/MinecraftServer]: Dev alcançou o progresso [Hybrid Aquatic]
-[15:20:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev alcançou o progresso [Hybrid Aquatic]
-[15:20:13] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7261 advancements
+ 15:20:32 up 11 min,  0 users,  load average: 9.17, 6.49, 3.34
+java MB 7057
+[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:attack_damage'
+[15:20:28] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
