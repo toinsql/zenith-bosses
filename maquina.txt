@@ -1,7 +1,7 @@
-Mem:            7930        7618         166          32         453         312
-Swap:           3071         293        2778
- 14:20:43 up 6 min,  0 users,  load average: 8.35, 4.09, 1.69
-[14:20:39] [Thread-40/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
-[14:20:39] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[14:20:40] [Thread-40/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 767ms
-[14:20:40] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from emi
+Mem:            7930        7596         200          33         441         333
+Swap:           3071         342        2729
+ 14:21:00 up 6 min,  0 users,  load average: 9.15, 4.55, 1.89
+[14:20:54] [Thread-40/INFO] [EMI/]: [EMI] Baking search
+[14:20:56] [Thread-49/INFO] [EMI/]: [EMI] Baked recipes after reload in 2228ms
+[14:20:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c3
+[14:20:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 104
