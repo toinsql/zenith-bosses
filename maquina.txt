@@ -1,8 +1,8 @@
-Mem:            7931        7576         177          35         487         355
+Mem:            7931        7558         194          35         488         373
 Swap:           3071         887        2184
- 15:45:58 up 11 min,  0 users,  load average: 2.96, 3.64, 2.20
-java MB 6875
-[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:cosmos
-[15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_nether
+ 15:46:13 up 11 min,  0 users,  load average: 3.27, 3.68, 2.23
+java MB 6878
 [15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
 [15:45:32] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:veil
+[15:46:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c5
+[15:46:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 330
