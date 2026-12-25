@@ -1,8 +1,8 @@
-Mem:            7931        7283         150          82         856         648
+Mem:            7931        7498         147          83         643         433
 Swap:              0           0           0
- 15:14:56 up 5 min,  0 users,  load average: 5.75, 2.84, 1.19
-java MB 6465
-[15:14:55] [Server thread/INFO] [biolith/]: Ignoring world 'minecraft:server_faucet_test_level'; unknown dimension type: tpirateswg:natural_overworld
-[15:14:56] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:server_projectile_test_level] using RapierPhysicsPipelineProvider
-[2026-12-25T15:14:56.239219570Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
-[15:14:56] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+ 15:15:11 up 5 min,  0 users,  load average: 6.17, 3.07, 1.29
+java MB 6670
+[15:15:10] [Render thread/WARN] [io.ne.bo.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0x26afd531]'
+[15:15:11] [Netty Server IO #1/INFO] [de.ry.sa.Sable/]: Server UDP channel active
+[15:15:11] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
+[15:15:11] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
