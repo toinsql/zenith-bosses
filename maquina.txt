@@ -1,8 +1,8 @@
-Mem:            7931        7493         205          33         542         438
+Mem:            7931        7515         283          33         441         416
 Swap:           3071         386        2685
- 15:23:03 up 7 min,  0 users,  load average: 7.60, 4.22, 1.83
-java MB 6804
-[15:22:57] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
-[15:22:57] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[15:22:57] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
-[15:23:01] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2001ms or 40 ticks behind
+ 15:23:17 up 7 min,  0 users,  load average: 9.11, 4.71, 2.03
+java MB 6826
+[15:23:06] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
+[15:23:06] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
+[15:23:06] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
+[15:23:06] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
