@@ -1,7 +1,7 @@
-Mem:            7931        4377         173          51        3742        3553
+Mem:            7931        4726         230          51        3332        3204
 Swap:           3071           0        3071
- 15:06:32 up 6 min,  0 users,  load average: 2.91, 1.10, 0.41
-[15:06:32] [modloading-worker-0/INFO] [azurelib/FileWatching]: Registered azurelib config for auto-sync function
-[15:06:32] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplyswords:weapon_attributes in 7ms
-[15:06:32] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplyswords:unique_effects in 0ms
-[15:06:32] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplyswords:compatibility in 1ms
+ 15:06:46 up 6 min,  0 users,  load average: 3.11, 1.23, 0.46
+[15:06:45] [Worker-ResourceReload-0/INFO] [Moonlight/]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [suppsquared:dynamic_assets], requested by strategy CACHED_FOLDER
+[15:06:46] [Worker-ResourceReload-0/INFO] [Moonlight/]: Generated runtime CLIENT_RESOURCES for pack suppsquared:dynamic_assets in 101.8 ms
+[15:06:46] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/suppsquared-dynamic_assets in 6.596 ms
+[15:06:46] [Worker-ResourceReload-0/INFO] [Moonlight/]: Finished runtime resources generation for 4 packs in a total of 766.4 ms 
