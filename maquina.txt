@@ -1,7 +1,7 @@
-Mem:            7931        7120         131          32         992         810
+Mem:            7931        7273         211          32         759         658
 Swap:           3071        1164        1907
- 15:08:59 up 9 min,  0 users,  load average: 5.66, 2.73, 1.11
-[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:socotra_hanging_sign
-[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:willow_hanging_sign
-[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:wisteria_hanging_sign
-[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:yellow_bioshroom_hanging_sign
+ 15:09:13 up 9 min,  0 users,  load average: 5.70, 2.87, 1.18
+[15:09:11] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/carryon is slow: 553 microseconds a call on average, over four times its budget of 50
+[15:09:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:09:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[15:09:13] [Render thread/INFO] [co.co.to.tp.tp.FbFruitStage/]: Desenhistas das frutas 73 por momento AFTER_SKY=5 AFTER_ENTITIES=8 AFTER_BLOCK_ENTITIES=1 AFTER_TRANSLUCENT_BLOCKS=2 AFTER_PARTICLES=65 AFTER_LEVEL=1
