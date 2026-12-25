@@ -1,7 +1,7 @@
-Mem:            7931        7482         254          33         502         449
+Mem:            7931        7491         244          33         502         439
 Swap:           3071         180        2891
- 10:19:21 up 23 min,  0 users,  load average: 8.20, 6.75, 4.40
-[10:18:48] [Server thread/INFO] [minecraft/MinecraftServer]: Regra do jogo doMobSpawning alterada para false
-[10:18:49] [Server thread/INFO] [minecraft/MinecraftServer]: Você matou 27 entidade(s)
-[10:18:52] [Thread-42/INFO] [EMI/]: [EMI] Finishing up
-[10:18:52] [Thread-42/INFO] [EMI/]: [EMI] Reloaded EMI in 51203ms
+ 10:19:36 up 23 min,  0 users,  load average: 8.02, 6.78, 4.44
+	at java.base@21.0.13.1/java.lang.Thread.runWith(Thread.java:1596)
+	at java.base@21.0.13.1/java.lang.Thread.run(Thread.java:1583)
+
+
