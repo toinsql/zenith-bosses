@@ -1,7 +1,7 @@
-Mem:            7931        7237         191          36         820         694
-Swap:           3071        1417        1654
- 12:07:43 up 9 min,  0 users,  load average: 7.96, 5.75, 2.69
-[12:07:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
-[12:07:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok teste ato espaco
-[12:07:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 900
-[12:07:41] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 0 cena 0 ceu false fase 1 gesto plunge vida 620/620 em minecraft:overworld -39999, 64, 186 | eu minecraft:overworld -40000, 64, 162 vida 20 estado 
+Mem:            7931        7244         189          36         813         686
+Swap:           3071        1445        1626
+ 12:07:57 up 10 min,  0 users,  load average: 7.88, 5.85, 2.77
+[12:07:44] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[12:07:44] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
+[12:07:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
+[12:07:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
