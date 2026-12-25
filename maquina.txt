@@ -1,8 +1,8 @@
-Mem:            7931        6907         491          82         890        1024
+Mem:            7931        7140         242          82         907         791
 Swap:              0           0           0
- 15:14:12 up 4 min,  0 users,  load average: 3.96, 2.16, 0.91
-java MB 6098
-[15:14:12] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:rocky_reef biome! Mobs should be added to biomes under the same mob category that the mob was r
-[15:14:12] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:rocky_reef biome! Mobs should be added to biomes under the same mob category that the mob was r
-[15:14:12] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for biomesoplenty:rocky_shrubland biome! Mobs should be added to biomes under the same mob category that the mob was r
-[15:14:12] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for biomesoplenty:rocky_shrubland biome! Mobs should be added to biomes under the same mob category that the mob was r
+ 15:14:27 up 4 min,  0 users,  load average: 4.37, 2.31, 0.97
+java MB 6326
+[15:14:19] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[15:14:19] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[15:14:19] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
+[15:14:20] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
