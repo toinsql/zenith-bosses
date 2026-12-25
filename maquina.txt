@@ -1,8 +1,8 @@
-Mem:            7775        5541        1212          32        1320        2234
-Swap:           3071         118        2953
- 15:46:41 up 34 min,  0 users,  load average: 4.57, 4.81, 2.56
-java MB 4867
-[15:46:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
-[15:46:41] [Worker-ResourceReload-1/INFO] [ne.mc.co.aerocopycats/]: HELLO FROM COMMON SETUP
-[15:46:41] [Worker-ResourceReload-1/INFO] [co.cf.sc.SchematicFixMod/]: Initializing Schematic Fix Mod
-[15:46:41] [Worker-ResourceReload-1/INFO] [co.cf.sc.SchematicNBTDetector/]: [94mLoaded 3 filter rules from config[0m
+Mem:            7775        5664        1084          32        1325        2110
+Swap:           3071         117        2954
+ 15:46:55 up 34 min,  0 users,  load average: 4.75, 4.83, 2.60
+java MB 5014
+[15:46:55] [Render thread/INFO] [Veil/]: Loaded 30 shaders from: pinwheel/shaders/program
+[15:46:55] [Worker-ResourceReload-0/INFO] [io.re.ir.IronsSpellbooks/]: Got IMC []
+[15:46:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:55] [Worker-ResourceReload-0/INFO] [quark/]: added [item.quark.moss_paste] to CompostManager with chance 0.5

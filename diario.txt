@@ -87,3 +87,49 @@ com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registe
 [15:46:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
 [15:46:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
 [15:46:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_11' referenced from: minecraft:compass_11: java.io.FileNotFoundException: minecraft:models/compass_11.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_10' referenced from: minecraft:compass_10: java.io.FileNotFoundException: minecraft:models/compass_10.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_09' referenced from: minecraft:compass_09: java.io.FileNotFoundException: minecraft:models/compass_09.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass' referenced from: minecraft:compass: java.io.FileNotFoundException: minecraft:models/compass.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_01' referenced from: minecraft:compass_01: java.io.FileNotFoundException: minecraft:models/compass_01.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_00' referenced from: minecraft:compass_00: java.io.FileNotFoundException: minecraft:models/compass_00.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_03' referenced from: minecraft:compass_03: java.io.FileNotFoundException: minecraft:models/compass_03.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_02' referenced from: minecraft:compass_02: java.io.FileNotFoundException: minecraft:models/compass_02.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_05' referenced from: minecraft:compass_05: java.io.FileNotFoundException: minecraft:models/compass_05.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_06' referenced from: minecraft:compass_06: java.io.FileNotFoundException: minecraft:models/compass_06.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_04' referenced from: minecraft:compass_04: java.io.FileNotFoundException: minecraft:models/compass_04.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_08' referenced from: minecraft:compass_08: java.io.FileNotFoundException: minecraft:models/compass_08.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_07' referenced from: minecraft:compass_07: java.io.FileNotFoundException: minecraft:models/compass_07.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_21' referenced from: minecraft:compass_21: java.io.FileNotFoundException: minecraft:models/compass_21.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_20' referenced from: minecraft:compass_20: java.io.FileNotFoundException: minecraft:models/compass_20.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_23' referenced from: minecraft:compass_23: java.io.FileNotFoundException: minecraft:models/compass_23.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_22' referenced from: minecraft:compass_22: java.io.FileNotFoundException: minecraft:models/compass_22.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_13' referenced from: minecraft:compass_13: java.io.FileNotFoundException: minecraft:models/compass_13.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_12' referenced from: minecraft:compass_12: java.io.FileNotFoundException: minecraft:models/compass_12.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_15' referenced from: minecraft:compass_15: java.io.FileNotFoundException: minecraft:models/compass_15.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_14' referenced from: minecraft:compass_14: java.io.FileNotFoundException: minecraft:models/compass_14.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_18' referenced from: minecraft:compass_18: java.io.FileNotFoundException: minecraft:models/compass_18.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_17' referenced from: minecraft:compass_17: java.io.FileNotFoundException: minecraft:models/compass_17.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_19' referenced from: minecraft:compass_19: java.io.FileNotFoundException: minecraft:models/compass_19.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_31' referenced from: minecraft:compass_31: java.io.FileNotFoundException: minecraft:models/compass_31.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_30' referenced from: minecraft:compass_30: java.io.FileNotFoundException: minecraft:models/compass_30.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_25' referenced from: minecraft:compass_25: java.io.FileNotFoundException: minecraft:models/compass_25.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_24' referenced from: minecraft:compass_24: java.io.FileNotFoundException: minecraft:models/compass_24.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_27' referenced from: minecraft:compass_27: java.io.FileNotFoundException: minecraft:models/compass_27.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_28' referenced from: minecraft:compass_28: java.io.FileNotFoundException: minecraft:models/compass_28.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_26' referenced from: minecraft:compass_26: java.io.FileNotFoundException: minecraft:models/compass_26.json
+[15:46:42] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:compass_29' referenced from: minecraft:compass_29: java.io.FileNotFoundException: minecraft:models/compass_29.json
+java.lang.NoSuchMethodException: com.simibubi.create.impl.registry.SimpleRegistryImpl$SingleImpl.register(net.minecraft.world.level.block.Block,com.simibubi.create.api.behaviour.movement.MovementBehaviour)
+[15:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:46] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:49] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:51] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
+[15:46:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok no_menu 
