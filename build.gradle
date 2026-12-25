@@ -24,6 +24,7 @@ neoForge {
             server(); programArgument '--nogui'
             if (project.hasProperty('qaserver')) systemProperty 'zenith.qa.server', 'true'
             if (project.hasProperty('qaparty')) systemProperty 'zenith.qa.party', 'server'
+            if (project.hasProperty('qashort')) systemProperty 'zenith.qa.party.short', 'true'
         }
         // Two real players on a dedicated server.
         ['Ana', 'Beto'].each { n ->

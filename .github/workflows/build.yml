@@ -104,7 +104,7 @@ jobs:
           git add -A && git commit -q -m "server log for ${GITHUB_SHA}"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" ci-server
   party:
-    if: ${{ contains(github.event.head_commit.message, '[party]') }}
+    if: ${{ contains(github.event.head_commit.message, '[party') }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
@@ -113,13 +113,15 @@ jobs:
         with: { distribution: temurin, java-version: '21' }
       - uses: gradle/actions/setup-gradle@v4
       - name: A dedicated server and two players
+        env:
+          SHORT: ${{ contains(github.event.head_commit.message, '[party:goddess]') && '-Pqashort' || '' }}
         run: |
           mkdir -p out/screenshots run/partyAna run/partyBeto && echo eula=true > run/eula.txt
           printf 'online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\nview-distance=7\nsimulation-distance=6\ngenerate-structures=false\ndifficulty=normal\n' > run/server.properties
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
           for n in Ana Beto; do printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\njoinedFirstServer:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:5\nmaxFps:15\nenableVsync:false\nrenderClouds:"false"\nlang:pt_br\nsoundCategory_master:0.0\n' > run/party$n/options.txt; done
           ./gradlew classes qaClasses prepareServerRun preparePartyAnaRun preparePartyBetoRun createLaunchScripts > out/prepare.log 2>&1 || true
-          (timeout 1500 ./gradlew runServer -Pqaparty --console=plain > out/party.log 2>&1 || echo "exit $?" >> out/party.log) &
+          (timeout 1500 ./gradlew runServer -Pqaparty $SHORT --console=plain > out/party.log 2>&1 || echo "exit $?" >> out/party.log) &
           for i in $(seq 1 60); do grep -q 'For help, type' out/party.log 2>/dev/null && break; sleep 3; done
           export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null LP_NUM_THREADS=2
           (timeout 1400 xvfb-run -a -s "-screen 0 800x600x24" ./gradlew runPartyAna --console=plain > out/ana.log 2>&1 || true) &

@@ -442,7 +442,7 @@ public abstract class ZBoss extends Monster {
         boolean down = "stagger".equals(attack);
         if (down) amount *= 1.5F;
         boolean hit = super.hurt(src, Math.min(amount, getMaxHealth() * hitCap()));
-        if (hit && !level().isClientSide && !down && maxPosture() > 0) addPosture(amount / maxPosture());
+        if (hit && !level().isClientSide && !down && !dying && getHealth() > 1 && maxPosture() > 0) addPosture(amount / maxPosture());
         return hit;
     }
 

@@ -28,6 +28,9 @@ import net.neoforged.neoforge.event.tick.ServerTickEvent;
 @EventBusSubscriber(modid = Zenith.ID)
 final class QaParty {
     private static final boolean ON = "server".equals(System.getProperty("zenith.qa.party"));
+    /** Only the goddess, and in a hurry. */
+    private static final boolean SHORT = Boolean.getBoolean("zenith.qa.party.short");
+    private static String was = "";
     private static final List<Step> STEPS = new ArrayList<>();
     private static int at = -1, age, turn;
     private static MinecraftServer s;
@@ -138,8 +141,10 @@ final class QaParty {
                 p.setItemSlot(EquipmentSlot.HEAD, (p == all().getFirst() ? Items.GOLDEN_HELMET : Items.DIAMOND_HELMET).getDefaultInstance());
             }
         }, () -> age > 100, 120);
-        fight(1, "mordrake", "captain_lantern");
-        fight(2, "noctavar", "mirror_rapier");
+        if (!SHORT) {
+            fight(1, "mordrake", "captain_lantern");
+            fight(2, "noctavar", "mirror_rapier");
+        }
         Vec3 m = spot(4);
         step("island", () -> {
             gather(m, 14);
@@ -154,7 +159,7 @@ final class QaParty {
             int ph = k;
             step("phase " + ph, () -> {}, () -> {
                 if (ph >= 3) spare();
-                if (age > 450) strike(80);
+                if (age > (SHORT ? 60 : 450)) strike(SHORT ? 400 : 80);
                 ZBoss b = boss();
                 return b != null && b.phase() > ph;
             }, 5000);
@@ -166,7 +171,7 @@ final class QaParty {
                 var want = ph == 2 ? Trial.VEIL : Trial.COSMOS;
                 for (ServerPlayer p : all()) check(p.getScoreboardName() + " crossed to phase " + (ph + 1), p.level().dimension() == want, p.level().dimension().location() + " " + p.position());
             }, () -> true, 5);
-            if (ph == 2) {
+            if (ph == 2 && !SHORT) {
                 step("one falls", () -> all().get(1).kill(), () -> all().size() > 1 && all().get(1).isAlive() && all().get(1).level().dimension() == Level.OVERWORLD, 800);
                 step("the rift", () -> all().get(1).teleportTo(s.overworld(), m.x, m.y + .5, m.z, 0, 0), () -> all().get(1).level().dimension() == Trial.VEIL || age > 300, 320);
                 step("back in", () -> check("the rift takes the fallen back", all().get(1).level().dimension() == Trial.VEIL, all().get(1).level().dimension().location() + ""), () -> true, 5);
@@ -184,7 +189,7 @@ final class QaParty {
         }
         step("phase 4", () -> {}, () -> {
             spare();
-            if (age > 700) strike(80);
+            if (age > (SHORT ? 60 : 700)) strike(80);
             ZBoss b = boss();
             return b == null || b.dying;
         }, 8000);
@@ -211,6 +216,11 @@ final class QaParty {
         }
         if (at >= STEPS.size()) return;
         age++;
+        ZBoss watch = boss();
+        String now = watch == null ? "none" : watch.phase() + ":" + watch.attack;
+        if (watch != null && ("silence".equals(watch.attack) && age % 40 == 0 || !now.equals(was) && watch.phase() == 4))
+            Zenith.LOGGER.info("[QA] {} t={} at step tick {}, health {} of {}, clip {}, target {}, party {}", now, watch.attackTick, age, watch.getHealth(), watch.getMaxHealth(), watch.animator.clip(), watch.getTarget(), watch.party().stream().map(p -> p.getScoreboardName() + p.position()).toList());
+        was = now;
         Step x = STEPS.get(at);
         boolean done;
         try {
