@@ -1,6 +1,6 @@
-Mem:            7931        7632         157          31         442         299
+Mem:            7931        7628         160          31         443         302
 Swap:           3071         211        2860
- 09:46:51 up 27 min,  0 users,  load average: 8.87, 7.39, 4.52
+ 09:47:06 up 28 min,  0 users,  load average: 8.74, 7.43, 4.58
 [09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
 [09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
 [09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
