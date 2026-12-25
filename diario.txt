@@ -251,3 +251,5 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:58:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
 [15:58:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
 [15:58:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 90
+[15:59:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n0
+[15:59:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
