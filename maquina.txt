@@ -1,8 +1,8 @@
-Mem:            7931        7567         177          34         496         364
-Swap:           3071         458        2613
- 15:35:10 up 15 min,  0 users,  load average: 9.02, 6.15, 2.87
-java MB 6906
-[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 158, 33, 809)
-[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 150, 33, 816)
-[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 144, 33, 809)
-[15:34:57] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: 156, 42, 789)
+Mem:            7931        7527         224          38         492         403
+Swap:           3071         540        2531
+ 15:35:26 up 16 min,  0 users,  load average: 9.02, 6.29, 2.97
+java MB 6856
+[15:35:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros mundo 1.30 por segundo
+[15:35:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros mundo
+[15:35:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 4
+[15:35:26] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 256
