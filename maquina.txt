@@ -1,7 +1,7 @@
-Mem:            7931        7323         245          33         672         608
-Swap:           3071         122        2949
- 09:42:14 up 23 min,  0 users,  load average: 5.84, 4.92, 2.91
-[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
-[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from accessories
-[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
-[09:42:13] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+Mem:            7931        7437         181          33         621         493
+Swap:           3071         124        2947
+ 09:42:29 up 23 min,  0 users,  load average: 7.35, 5.30, 3.07
+[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from chisel in 14ms
+[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_core
+[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 6ms
+[09:42:28] [Thread-41/INFO] [EMI/]: [EMI] Baking index
