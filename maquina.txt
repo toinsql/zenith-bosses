@@ -1,8 +1,8 @@
-Mem:            7775        4219         200          50        3708        3555
+Mem:            7775        4461         170          50        3494        3314
 Swap:           3071           0        3071
- 15:29:54 up 3 min,  0 users,  load average: 2.57, 1.12, 0.44
-java MB 3101
-[15:29:53] [modloading-worker-0/INFO] [STDOUT/]: [com.dups.musicregions.config.ResourcePackGenerator:generate:137]: [Music Regions] Generated external resource pack.
-[15:29:53] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config fzzy_config:keybinds in 29ms
-[15:29:54] [modloading-worker-0/INFO] [Collective/]: Loading Collective version 8.99.
-[15:29:54] [modloading-worker-0/INFO] [me.ju.sp.cl.SpyglassImprovementsClient/]: Spyglass Improvements Client Initialized
+ 15:30:09 up 4 min,  0 users,  load average: 2.78, 1.24, 0.49
+java MB 3334
+[15:30:08] [modloading-sync-worker/INFO] [co.pa.an.AnalogAudio/]: Registered radio arm interaction point for Create
+[15:30:09] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+[15:30:09] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+[15:30:09] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
