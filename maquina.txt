@@ -1,8 +1,8 @@
-Mem:            7931        6083         194          51        1998        1847
+Mem:            7931        6831         238          51        1198        1100
 Swap:           3071           0        3071
- 15:46:02 up 5 min,  0 users,  load average: 2.76, 1.49, 0.62
-java MB 4951
-[15:45:59] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [extensibleenums] Found status: BETA Current: 21.1.1 Target: null
-[15:46:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:46:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:46:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 15:46:16 up 5 min,  0 users,  load average: 3.53, 1.71, 0.70
+java MB 5743
+[15:46:16] [Render thread/INFO] [Veil/]: Enabled bloom pipeline
+[15:46:16] [Render thread/INFO] [Veil/]: Loaded 0 quasar particles
+[15:46:16] [Render thread/INFO] [Veil/]: Loaded 0 templates
+[15:46:16] [Render thread/INFO] [Veil/]: Loaded 0 modules
