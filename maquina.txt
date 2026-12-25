@@ -1,7 +1,7 @@
-Mem:            7931        3884         154          47        4253        4047
+Mem:            7931        4099         222          51        3974        3832
 Swap:           3071           0        3071
- 12:01:18 up 3 min,  0 users,  load average: 1.77, 0.67, 0.25
-[12:01:17] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[12:01:17] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[12:01:17] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[12:01:17] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+ 12:01:32 up 3 min,  0 users,  load average: 2.07, 0.79, 0.30
+[12:01:32] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
+[12:01:32] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/client/renderer/entity/player/PlayerRenderer with [customskinloader:render-patch/player-renderer.render-hand.v2]
+[12:01:32] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for sealife:client
+[12:01:32] [modloading-worker-0/WARN] [mixin/]: Method overwrite conflict for getChildren in accessories-common.mixins.json:client.ModelPartAccessor from mod accessories, previously written by io.github.kosmx.bendylib.mixin.IModelPartMixin. Skipping method.
