@@ -1,7 +1,7 @@
-Mem:            7930        4192         166          51        3936        3737
+Mem:            7930        4759         219          51        3309        3170
 Swap:           3071           0        3071
- 13:48:00 up 6 min,  0 users,  load average: 3.10, 1.38, 0.56
-[13:47:52] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableClientModule/]: [Grapple <-> Sable] Client sub-level tracking registered on ClientTickEvents.END_WORLD_TICK.
-[13:47:52] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableCompatNeoForgeEntrypoint/]: [Grapple <-> Sable] Client integration module loaded SUCCESSFULLY.
-[13:47:52] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[13:47:52] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 13:48:15 up 6 min,  0 users,  load average: 3.22, 1.49, 0.61
+[13:48:14] [Worker-ResourceReload-0/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: 	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+[13:48:14] [Worker-ResourceReload-0/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: 	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+[13:48:14] [Render thread/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword TEST.png, ignoring
+[13:48:14] [Render thread/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword BASE.png, ignoring
