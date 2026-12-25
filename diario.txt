@@ -249,3 +249,8 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [13:55:04] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha true ensaio true deusas 1 lutaram 1 no fim 1 cena 0 ceu true fase 4 gesto slam_l vida 900/900 em zenith:cosmos 0, 81, 0 | eu zenith:cosmos 23, 81, 14 vida 20 estado 
 [13:55:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 3 ticks
 [13:55:05] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[13:55:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 339 ticks
+[13:55:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[13:55:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 40
+[13:55:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
+[13:55:33] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 11.5 s | 99% IntegratedServer.tickServer | 99% ServerPlayer.doTick | 99% Player.tick | 99% ServerConnectionListener.tick | 99% ServerGamePacketListenerImpl.tick | 99% Connection.tick | 98% LevelReader.getChunk | 98% Level.getChunk | 98% ServerPlayer.travel | 98% Player.aiStep | 98% LivingEntity.tick | 98% ServerChunkCache.getChunk | 98% Entity.getBlockStateOn | 98% LivingEntity.travel | 98% Player.travel | 98% Level.getBlockState | 98% LivingEntity.aiStep | 98% ServerChunkCache$MainThreadExecutor.managedBlock | 98% LivingEntity.redirect$gde000$crittersandcompanions$redirectIsInWater | 22% ServerChunkCache$MainThreadExecutor.pollTask | 21% ServerChunkCache$MainThreadExecutor.doRunTask | 20% ChunkSerializer.read | 11% SectionStorage.readColumn | 11% PoiManager.checkConsistencyWithBlocks | 11% SectionStorage.getOrLoad
