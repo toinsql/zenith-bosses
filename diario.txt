@@ -337,3 +337,17 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:44:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
 [09:44:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena queda
 [09:44:43] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6077, 260, -15047 vida 20 estado 
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2400 ticks
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 98
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c01_queda
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 125
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto c02_queda
+[09:46:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[09:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[09:46:45] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6117, 34, -15075 vida 20 estado 
+[09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
+[09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
+[09:46:45] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6117, 34, -15075 vida 20 estado 

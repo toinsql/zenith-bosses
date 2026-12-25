@@ -1,7 +1,7 @@
-Mem:            7931        7629         163          31         439         302
+Mem:            7931        7632         157          31         442         299
 Swap:           3071         211        2860
- 09:46:34 up 27 min,  0 users,  load average: 8.80, 7.27, 4.42
-[09:44:55] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7261 advancements
-[09:45:49] [Worker-Main-2/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 140 private templates from smp-structures/outer_ilha_02.nbt
-[09:46:18] [Worker-Main-2/WARN] [co.co.to.tp.tp.SmpOuterSeas/]: SMP Outer landmark ilha_eletrica eletrica_marco x=-4355 y=113 z=-13341 turn=2
-[09:46:30] [Worker-Main-2/WARN] [co.co.to.tp.tp.SmpOuterSeas/]: SMP Outer ilha_eletrica placed 7/7 structures (anchor -4355,-13341)
+ 09:46:51 up 27 min,  0 users,  load average: 8.87, 7.39, 4.52
+[09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok zcai 
+[09:46:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena rasgo
+[09:46:45] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -6117, 34, -15075 vida 20 estado 
