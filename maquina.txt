@@ -1,7 +1,7 @@
-Mem:            7931        6628         241          32        1376        1303
-Swap:           3071        1163        1908
- 15:08:44 up 8 min,  0 users,  load average: 5.75, 2.59, 1.04
-[15:08:42] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: UnregisteredShipsManager loaded, ships: 0
-[15:08:42] [Server thread/INFO] [co.ma.ae.cl.ClaimManager/]: [AeroClaims] Using Open Parties and Claims for party permission checks.
-[15:08:42] [Server thread/INFO] [co.ma.ae.cl.AeroClaimManager/]: [AeroClaims] Using Open Parties and Claims as claim provider.
-[15:08:42] [Worker-Main-1/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 33 private templates from smp-structures/reino.nbt
+Mem:            7931        7120         131          32         992         810
+Swap:           3071        1164        1907
+ 15:08:59 up 9 min,  0 users,  load average: 5.66, 2.73, 1.11
+[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:socotra_hanging_sign
+[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:willow_hanging_sign
+[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:wisteria_hanging_sign
+[15:08:59] [Render thread/WARN] [Moonlight/]: Found an item that was in parent tab but not in search tab. This might be a bug? 1 regions_unexplored:yellow_bioshroom_hanging_sign
