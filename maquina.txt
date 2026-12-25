@@ -1,7 +1,7 @@
-Mem:            7931        7196         238          36         812         734
+Mem:            7931        7257         176          36         813         674
 Swap:           3071        1535        1536
- 12:08:27 up 10 min,  0 users,  load average: 7.16, 5.89, 2.88
-[12:07:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
-[12:08:18] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118584 contas soltas
-[12:08:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
-[12:08:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+ 12:08:41 up 10 min,  0 users,  load average: 6.09, 5.71, 2.87
+[12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena fim
+[12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[12:08:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[12:08:41] [Server thread/INFO] [minecraft/MinecraftServer]: O silêncio acabou. O mar ficou.
