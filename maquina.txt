@@ -1,8 +1,8 @@
-Mem:            7931        7560         171          33         507         370
-Swap:           3071         338        2733
- 15:33:13 up 13 min,  0 users,  load average: 8.65, 4.52, 1.95
-java MB 6888
-[15:33:11] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
-[15:33:11] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
-[15:33:11] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[15:33:11] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
+Mem:            7931        7501         242          33         495         430
+Swap:           3071         374        2697
+ 15:33:28 up 14 min,  0 users,  load average: 9.17, 4.84, 2.09
+java MB 6866
+[15:33:28] [Thread-40/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
+[15:33:28] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 0ms
+[15:33:28] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
+[15:33:28] [Thread-40/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
