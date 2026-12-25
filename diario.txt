@@ -202,3 +202,8 @@ java.lang.IllegalStateException: Failed to parse either. First: Not a string: nu
 [14:30:34] [Render thread/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe arsenal:shriek_bomb: com.google.gson.JsonParseException: Map entry 'E' : Failed to parse either. First: Not a json array: "minecraft:echo_shard"; Second: Not a JSON object: "minecraft:echo_shard"
 java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 7: Nenhum elemento "db_drinks:baddrink" encontrado do tipo "minecraft:damage_type" at position 30: ...s:baddrink<--[HERE]
 Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 7: Nenhum elemento "db_drinks:baddrink" encontrado do tipo "minecraft:damage_type" at position 30: ...s:baddrink<--[HERE]
+java.util.NoSuchElementException: No value present
+com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 103: ...on_round"}<--[HERE]
+com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]
+com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 103: ...on_round"}<--[HERE]
+com.mojang.brigadier.exceptions.CommandSyntaxException: Esperava-se "}" at position 101: ...on_round"}<--[HERE]

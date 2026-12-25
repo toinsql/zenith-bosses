@@ -1,7 +1,7 @@
-Mem:            7930        6931         596          52         730         999
+Mem:            7930        7037         473          52         748         893
 Swap:           3071          20        3051
- 14:30:34 up 9 min,  0 users,  load average: 3.96, 2.23, 0.96
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.ServerFunctionLibrary.lambda$reload$2(ServerFunctionLibrary.java:89) ~[client-1.21.1-20240808.144430-srg.jar%23411!/:?] {re:classloading}
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?] {}
-	... 6 more
-[14:30:34] [Render thread/INFO] [co.te.bl.co.Blueprint/]: Advancement Modification Manager has loaded 8 modifier groups
+ 14:30:48 up 10 min,  0 users,  load average: 4.50, 2.43, 1.04
+[14:30:48] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[14:30:48] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / spmovesets:empireo] using RapierPhysicsPipelineProvider
+[2026-12-25T14:30:48.643460630Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
+[14:30:48] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
