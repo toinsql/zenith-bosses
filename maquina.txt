@@ -1,6 +1,6 @@
-Mem:            7931        7244         189          36         813         686
-Swap:           3071        1445        1626
- 12:07:57 up 10 min,  0 users,  load average: 7.88, 5.85, 2.77
+Mem:            7931        7190         245          36         812         741
+Swap:           3071        1535        1536
+ 12:08:12 up 10 min,  0 users,  load average: 7.88, 5.95, 2.85
 [12:07:44] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
 [12:07:44] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
 [12:07:44] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
