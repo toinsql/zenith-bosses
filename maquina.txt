@@ -1,8 +1,8 @@
-Mem:            7931        6598         190          35        1462        1332
+Mem:            7931        7073         226          35         947         858
 Swap:           3071        1212        1859
- 15:48:14 up 7 min,  0 users,  load average: 5.94, 3.20, 1.37
-java MB 5942
-[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
-[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
-[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
-[15:48:13] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
+ 15:48:29 up 8 min,  0 users,  load average: 6.22, 3.40, 1.47
+java MB 6420
+[15:48:29] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=25, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:73(6): warning: `flw_material' used uninitialized'
+[15:48:29] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=26, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:75(13): warning: `flw_material' used uninitialized'
+[15:48:29] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=27, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:115(6): warning: `flw_material' used uninitialized'
+[15:48:29] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=28, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:121(6): warning: `flw_material' used uninitialized'
