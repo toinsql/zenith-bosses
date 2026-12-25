@@ -1,0 +1,2 @@
+15:29:02 VmRSS: 238 RssAnon: 215 VmSwap: 0  
+15:29:09 VmRSS: 872 RssAnon: 846 VmSwap: 0  
