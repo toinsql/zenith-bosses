@@ -1,7 +1,7 @@
-Mem:            7931        5279        1609          35        1354        2652
+Mem:            7931        5355        1531          35        1356        2576
 Swap:           3071         103        2968
- 10:15:00 up 18 min,  0 users,  load average: 4.37, 4.96, 3.27
-[10:14:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[10:14:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[10:14:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
-[10:15:00] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+ 10:15:14 up 19 min,  0 users,  load average: 4.59, 4.98, 3.30
+[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:levitation
+[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:mining_fatigue
+[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:water_breathing
+[10:15:14] [Worker-ResourceReload-0/INFO] [EMIffect/]: Added extra stack appender for effect with ID: minecraft:wither
