@@ -1,6 +1,6 @@
-Mem:            7931        7515         217          34         506         416
-Swap:           3071         179        2892
- 10:19:51 up 23 min,  0 users,  load average: 7.96, 6.82, 4.50
+Mem:            7931        7544         206          27         481         387
+Swap:           3071         187        2884
+ 10:20:06 up 23 min,  0 users,  load average: 7.62, 6.81, 4.53
 [10:19:46] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
 [10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 22 ticks
 [10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g01_grupo
