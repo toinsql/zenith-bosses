@@ -230,3 +230,9 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:18:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2400 ticks
 [15:18:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
 [15:18:53] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 104.0 s | 99% FbPatio.arena | 99% EventHooks.fireServerTickPost | 99% EventBus.post | 99% FbPatio.tick | 99% IntegratedServer.tickServer | 99% Level.setBlock | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChunkCache.getChunk | 99% ServerChunkCache$MainThreadExecutor.managedBlock | 60% Level.getChunkAt | 39% LevelChunk.setBlockState | 38% SubLevelPhysicsSystem.handleBlockChange | 38% SableCommonEvents.handleBlockChange | 38% LevelChunk.wrapOperation$ibm000$sable$setBlockState | 38% LevelAccelerator.getChunk | 38% VoxelNeighborhoodState.getState | 38% LevelAccelerator.getBlockState | 38% RapierPhysicsPipeline.handleBlockChange | 38% LevelAccelerator.grabChunkFast | 2% ServerChunkCache$MainThreadExecutor.pollTask | 2% ServerChunkCache$MainThreadExecutor.doRunTask | 1% ChunkResult$Success.ifSuccess | 1% Le
+[15:18:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 171 ticks
+[15:18:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[15:18:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 0 ticks
+[15:18:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok z 
+[15:18:59] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+[15:18:59] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | batalha false ensaio false deusas 0 lutaram 0 no fim 0 cena 0 ceu false sem ela | eu minecraft:overworld -40000, 64, 170 vida 20 estado 

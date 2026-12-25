@@ -1,8 +1,8 @@
-Mem:            7931        7805         172          83         279         125
+Mem:            7931        7803         165          83         297         128
 Swap:              0           0           0
- 15:18:55 up 9 min,  0 users,  load average: 6.30, 5.43, 2.69
-java MB 6994
-[15:18:34] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
-[15:18:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2400 ticks
-[15:18:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
-[15:18:53] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 104.0 s | 99% FbPatio.arena | 99% EventHooks.fireServerTickPost | 99% EventBus.post | 99% FbPatio.tick | 99% IntegratedServer.tickServer | 99% Level.setBlock | 99% LevelReader.getChunk | 99% Level.getChunk | 99% ServerChunkCac
+ 15:19:10 up 9 min,  0 users,  load average: 6.54, 5.53, 2.76
+java MB 7000
+[15:19:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:19:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:19:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
+[15:19:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'forge:entity_gravity'
