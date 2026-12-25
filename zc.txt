@@ -70,3 +70,27 @@ espera 100
 foto dv5
 bichos
 eu
+teste ato parar
+espera 60
+op time set 12700
+espera 100
+em 2 teste divindade
+grava nome=divindade_despertar_frente q=216 borrao=2 aquece=6 k=-39990,69,162,0,0,58;-39996,68,170,0,0,54 alvo=-40000,76,190 quadro=.5,.55 curva=leve mao=.4
+bichos
+espera 60
+grava nome=divindade_ismare_giro q=156 borrao=2 aquece=20 orb=150,20,-2,58;205,13,1,54 alvo=ismare mais=0,5,0 quadro=.5,.55 curva=leve mao=.4
+teste ato parar
+espera 60
+op time set 12900
+espera 100
+em 2 teste divindade
+grava nome=divindade_despertar_aereo q=216 borrao=2 aquece=6 orb=130,62,30,54;175,40,12,54 alvo=-40000,72,190 quadro=.5,.5 curva=leve mao=.4
+bichos
+teste ato diluvio
+espera 80
+bichos
+pose orb=150,40,14,60 alvo=-40000,72,190
+foto dl1
+espera 100
+foto dl2
+bichos
