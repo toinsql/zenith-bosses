@@ -220,3 +220,10 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [15:33:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 1.54 por segundo
 [15:33:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
 [15:33:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[15:33:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros mundo 1.58 por segundo
+[15:33:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros mundo
+[15:33:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok paciencia 1200
+[15:33:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 4
+[15:33:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 300
+[15:33:30] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em BlockPos{x=612, y=61, z=-23}, custo 261.6
+[15:33:42] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: espera 0 cena canhao: fila vazia true | 620, 67, 6 Block{minecraft:spruce_planks} montado false carregado true | pedacos 0/4 camera (617.5499877929688, 69.5999984741211, 4.049999237060547) | [Pools: Geometry 0/35 MiB, Index 0/2 MiB (8 buffers), Transfer Queue: Mapped (16/16 MiB), Chunk Builder: Schd=00 | Busy=00 (0000%) | Total=01, Tasks: N0=000 | N1=000 | Def=000, Recv=000, TS (N0,S) NL=00 TrN=00 TrS=G000/D000, N=00000 SNR=00000 STA=00000 DYN=00000 (DIR=00)]

@@ -1,8 +1,8 @@
-Mem:            7931        7501         242          33         495         430
+Mem:            7931        7554         184          33         501         377
 Swap:           3071         374        2697
- 15:33:28 up 14 min,  0 users,  load average: 9.17, 4.84, 2.09
-java MB 6866
-[15:33:28] [Thread-40/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
-[15:33:28] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 0ms
-[15:33:28] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
-[15:33:28] [Thread-40/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
+ 15:33:44 up 14 min,  0 users,  load average: 9.19, 5.06, 2.21
+java MB 6886
+[15:33:35] [Thread-40/INFO] [EMI/]: [EMI] Baking search
+[15:33:38] [Thread-48/INFO] [EMI/]: [EMI] Baked recipes after reload in 3002ms
+[15:33:42] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: espera 0 cena canhao: fila vazia true | 620, 67, 6 Block{minecraft:spruce_planks} montado false carregado true | pedacos 0/4 camera (617.5499877929688, 69.5999984741211, 4.049999237060547) | [Pools: Geometry 0/3
+[15:33:43] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3787ms or 75 ticks behind
