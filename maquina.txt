@@ -1,7 +1,7 @@
-Mem:            7931        3868        3125          33        1249        4063
+Mem:            7931        4632        2315          33        1293        3298
 Swap:           3071         113        2958
- 09:40:19 up 21 min,  0 users,  load average: 4.64, 4.66, 2.58
-[09:40:12] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableClientModule/]: [Grapple <-> Sable] Client sub-level tracking registered on ClientTickEvents.END_WORLD_TICK.
-[09:40:12] [modloading-worker-0/INFO] [co.we.gr.co.sa.SableCompatNeoForgeEntrypoint/]: [Grapple <-> Sable] Client integration module loaded SUCCESSFULLY.
-[09:40:12] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[09:40:12] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 09:40:34 up 21 min,  0 users,  load average: 4.29, 4.58, 2.59
+[09:40:33] [Render thread/INFO] [zeta/]: 'zeta' is enabling Zeta's piston structure resolver.
+[09:40:33] [Render thread/INFO] [zeta/]: zeta's config is now ready to accept filewatcher changes
+[09:40:33] [Render thread/INFO] [quark-zeta/]: Common setup: Performing initial refresh of quark's config on thread 'Render thread'
+[09:40:34] [Render thread/INFO] [quark-zeta/]: quark's config is now ready to accept filewatcher changes
