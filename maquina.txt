@@ -1,7 +1,7 @@
-Mem:            7931        7295         223          36         726         636
-Swap:           3071          87        2984
- 09:13:22 up 6 min,  0 users,  load average: 6.13, 3.66, 1.68
-[09:13:21] [Render thread/WARN] [io.ne.bo.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0xea6e8093]'
-[09:13:21] [Netty Server IO #1/INFO] [de.ry.sa.Sable/]: Server UDP channel active
-[09:13:21] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
-[09:13:21] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
+Mem:            7931        7392         207          37         646         538
+Swap:           3071          86        2985
+ 09:13:36 up 6 min,  0 users,  load average: 6.25, 3.81, 1.76
+	at java.desktop/javax.sound.sampled.AudioSystem.getLine(AudioSystem.java:423) ~[?:?] {}
+	at TRANSFORMER/voicechat@1.21.1-2.6.28/de.maxhenkel.voicechat.voice.client.microphone.JavaxMicrophone.getDefaultDevice(JavaxMicrophone.java:131) ~[voicechat-neoforge-1.21.1-2.6.28.jar%23632!/:?] {re:classloading}
+	... 6 more
+[09:13:36] [MicrophoneThread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Simple Voice Chat] Microfone indisponível
