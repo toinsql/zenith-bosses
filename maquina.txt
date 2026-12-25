@@ -1,7 +1,7 @@
-Mem:            7931        7090         270          32         885         841
-Swap:           3071         442        2629
- 12:04:01 up 6 min,  0 users,  load average: 6.23, 2.72, 1.08
-	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23154!/:?] {}
-	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23154!/:?] {}
-	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
-	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+Mem:            7931        7220         200          34         827         711
+Swap:           3071         448        2623
+ 12:04:16 up 6 min,  0 users,  load average: 5.80, 2.75, 1.11
+[12:04:14] [Server thread/INFO] [aeroclaims/UnregisteredShipsManager/]: New unregistered ship detected: id=c564865d-0b92-41f6-9d50-2d067f33302f name=ship
+[12:04:15] [Server thread/INFO] [minecraft/MinecraftServer]: Dev alcançou o progresso [To the Heights of Glory]
+[12:04:15] [Server thread/INFO] [minecraft/MinecraftServer]: Dev alcançou o progresso [Icy Crown]
+[12:04:15] [Server thread/INFO] [co.we.gr.co.sa.SableSubLevelIntegration/]: [Grapple <-> Sable] NEW sub-level tracked: uuid=c564865d-0b92-41f6-9d50-2d067f33302f level.isClient=false pose.pos=( 6.395E+2  6.662E+1  5.000E-1)
