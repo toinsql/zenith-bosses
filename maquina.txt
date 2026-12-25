@@ -1,8 +1,8 @@
-Mem:            7775        7541         162          19         354         233
-Swap:           3071         204        2867
- 15:49:32 up 37 min,  0 users,  load average: 8.00, 5.86, 3.31
-java MB 6940
-[15:48:56] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 219 microseconds a call on average, over four times its budget of 50
-[15:49:00] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2801ms or 56 ticks behind
-[15:49:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto mundo
-[15:49:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1200
+Mem:            7775        7543         175          19         339         232
+Swap:           3071         327        2744
+ 15:49:47 up 37 min,  0 users,  load average: 8.81, 6.15, 3.44
+java MB 6926
+[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:49:42] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
