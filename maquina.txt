@@ -1,8 +1,8 @@
-Mem:            7931        7258         216          32         771         673
-Swap:           3071         735        2336
- 15:15:36 up 9 min,  0 users,  load average: 9.41, 4.54, 1.88
-java MB 6620
-[15:15:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
-[15:15:28] [Thread-47/INFO] [EMI/]: [EMI] Baked recipes after reload in 2052ms
-[15:15:33] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 215 microseconds a call on average, over four times its budget of 50
-[15:15:33] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/create_extendo_grip is slow: 284 microseconds a call on average, over four times its budget of 50
+Mem:            7931        7264         219          32         762         667
+Swap:           3071         779        2292
+ 15:15:51 up 9 min,  0 users,  load average: 9.01, 4.67, 1.97
+java MB 6624
+[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 384, 33, -216)
+[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
+[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
+[15:15:51] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
