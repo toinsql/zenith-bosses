@@ -1,7 +1,7 @@
-Mem:            7931        7460         183          33         595         471
+Mem:            7931        7463         177          33         597         467
 Swap:           3071         180        2891
- 10:18:23 up 22 min,  0 users,  load average: 8.84, 6.46, 4.16
-[10:18:18] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2077ms or 41 ticks behind
-[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto a02_navio
-[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
-[10:18:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 500
+ 10:18:39 up 22 min,  0 users,  load average: 9.11, 6.63, 4.25
+[10:18:26] [Thread-42/INFO] [EMI/]: [EMI] Baking recipes
+[10:18:30] [Thread-42/INFO] [EMI/]: [EMI] Baked 67637 recipes in 4458ms
+[10:18:30] [Thread-42/INFO] [EMI/]: [EMI] Baking search
+[10:18:34] [Thread-51/INFO] [EMI/]: [EMI] Baked recipes after reload in 3892ms
