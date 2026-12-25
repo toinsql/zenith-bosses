@@ -1,7 +1,7 @@
-Mem:            7931        4112        2832          35        1297        3819
-Swap:           3071         104        2967
- 10:14:30 up 18 min,  0 users,  load average: 3.74, 4.92, 3.20
-[10:14:30] [Worker-ResourceReload-0/WARN] [GeckoLib/]: Unsupported geometry json version for model cataclysm_spellbooks:geo/codex_of_malice.geo.json. Supported versions: 1.12.0
-[10:14:30] [Worker-ResourceReload-0/WARN] [GeckoLib/]: Unsupported geometry json version: 1.21.0 for model treasures_of_the_dead:geo/dagger.geo.json. Supported versions: 1.12.0. Remove any rotated face UVs and re-export the model to fix
-[10:14:30] [Worker-ResourceReload-0/WARN] [GeckoLib/]: Unsupported geometry json version for model cataclysm_spellbooks:geo/hellfire_forge.geo.json. Supported versions: 1.12.0
-[10:14:30] [Worker-ResourceReload-0/WARN] [GeckoLib/]: Unsupported geometry json version for model cataclysm_spellbooks:geo/soul_brazier.geo.json. Supported versions: 1.12.0
+Mem:            7931        4894        2037          35        1310        3037
+Swap:           3071         103        2968
+ 10:14:45 up 18 min,  0 users,  load average: 4.16, 4.95, 3.24
+[10:14:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+[10:14:43] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:post' referenced from: heralds_luna:block/post: java.io.FileNotFoundException: minecraft:models/post.json
+[10:14:43] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:flag' referenced from: heralds_luna:block/flag_white: java.io.FileNotFoundException: minecraft:models/flag.json
+[10:14:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
