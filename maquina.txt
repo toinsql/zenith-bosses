@@ -1,8 +1,8 @@
-Mem:            7931        6526         318          84        1454        1405
+Mem:            7931        6526         317          84        1454        1405
 Swap:              0           0           0
- 15:17:25 up 12 min,  0 users,  load average: 2.24, 2.57, 1.73
+ 15:17:39 up 12 min,  0 users,  load average: 2.49, 2.61, 1.75
 java MB 5727
-[15:17:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:17:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:17:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[15:17:25] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:17:38] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:17:38] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:17:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[15:17:39] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
