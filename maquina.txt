@@ -1,7 +1,7 @@
-Mem:            7930        7586         211          32         440         344
+Mem:            7930        7618         166          32         453         312
 Swap:           3071         293        2778
- 14:20:28 up 5 min,  0 users,  load average: 8.31, 3.85, 1.57
-[14:20:23] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
-[14:20:23] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
-[14:20:23] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[14:20:23] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
+ 14:20:43 up 6 min,  0 users,  load average: 8.35, 4.09, 1.69
+[14:20:39] [Thread-40/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
+[14:20:39] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[14:20:40] [Thread-40/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 767ms
+[14:20:40] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from emi
