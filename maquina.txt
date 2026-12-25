@@ -1,8 +1,8 @@
-Mem:            7931        6803         511          52         950        1128
-Swap:           3071          44        3027
- 15:30:51 up 11 min,  0 users,  load average: 4.56, 2.19, 0.91
-java MB 5607
-[15:30:41] [Render thread/INFO] [Moonlight/]: Regenerating Dynamic SERVER_DATA Resources Provider [amendments:generated_server_pack], requested by strategy REGEN_ON_EVERY_RELOAD
-[15:30:41] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack amendments:generated_server_pack in 15.09 ms
-[15:30:41] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 657.8 ms 
-[15:30:50] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
+Mem:            7931        6920         268          52        1075        1011
+Swap:           3071          14        3057
+ 15:31:06 up 11 min,  0 users,  load average: 4.29, 2.24, 0.95
+java MB 6152
+[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for biomeswevegone:sierra_badlands biome! Mobs should be added to biomes under the same mob category that the mob was 
+[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for biomeswevegone:sierra_badlands biome! Mobs should be added to biomes under the same mob category that the mob was 
+[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:silver_birch_forest biome! Mobs should be added to biomes under the same mob category that the 
+[15:31:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:silver_birch_forest biome! Mobs should be added to biomes under the same mob category that the 
