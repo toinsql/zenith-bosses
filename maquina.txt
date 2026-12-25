@@ -1,7 +1,7 @@
-Mem:            7930        7647         200          35         391         283
-Swap:           3071         706        2365
- 13:56:22 up 14 min,  0 users,  load average: 9.08, 6.83, 3.60
-[13:55:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n2
-[13:55:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
-[13:56:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n3
-[13:56:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 480
+Mem:            7930        7580         268          35         390         350
+Swap:           3071         712        2359
+ 13:56:38 up 14 min,  0 users,  load average: 9.41, 7.01, 3.72
+[13:56:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=67, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:3(42): warning: `flw_vertexPos' used uninitialized'
+[13:56:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=68, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:4(40): warning: `flw_vertexNormal' used uninitialized'
+[13:56:35] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=69, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='11:8(47): warning: `flw_vertexLight' used uninitialized'
+[13:56:35] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.BufferBuilder does not support optimized vertex writing code paths, which may cause reduced rendering performance
