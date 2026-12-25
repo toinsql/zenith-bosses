@@ -1,0 +1,6 @@
+GOT sodium mc1.21.1-0.8.15-neoforge sodium-neoforge-0.8.15+mc1.21.1.jar https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar
+GOT iris 1.8.14-beta.1+1.21.1-neoforge iris-neoforge-1.8.14-beta.1+mc1.21.1.jar https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar
+GOT AANobbMI mc1.21.1-0.8.13-neoforge sodium-neoforge-0.8.13+mc1.21.1.jar https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar
+GOT l_enders-cataclysm 3.33 L_Ender's Cataclysm 1.21.1-3.33.jar https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar
+GOT FoVacERa 3.1 lionfishapi-3.1.jar https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar
+GOT vvuO3ImH 9.6.1+1.21.1 curios-neoforge-9.6.1+1.21.1.jar https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar
