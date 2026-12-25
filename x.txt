@@ -42,3 +42,4 @@ foto e4
 espera 60
 foto e5
 espera 400
+sai
