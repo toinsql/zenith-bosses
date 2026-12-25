@@ -1,7 +1,7 @@
-Mem:            7931        7304         196          37         747         627
-Swap:           3071        1545        1526
- 15:57:26 up 17 min,  0 users,  load average: 3.09, 4.47, 3.19
-java MB 6555
+Mem:            7931        7291         208          37         747         639
+Swap:           3071        1543        1528
+ 15:57:40 up 17 min,  0 users,  load average: 3.24, 4.43, 3.20
+java MB 6558
 [15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/zenith:cosmos
 [15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/minecraft:the_end
 [15:56:09] [Server thread/INFO] [de.ry.sa.Sable/]: Saving sub-levels for level 'ServerLevel[filme]'/irons_spellbooks:pocket_dimension
