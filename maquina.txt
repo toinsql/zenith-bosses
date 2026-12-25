@@ -1,7 +1,7 @@
-Mem:            7931        6562         726          30         954        1369
+Mem:            7931        6947         298          30         996         984
 Swap:           3071         354        2717
- 10:33:25 up 20 min,  0 users,  load average: 3.85, 1.91, 0.82
-	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) [?:?] {}
-	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) [?:?] {re:computing_frames}
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?] {re:computing_frames}
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?] {}
+ 10:33:39 up 20 min,  0 users,  load average: 4.22, 2.08, 0.89
+[10:33:39] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[10:33:39] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / irons_spellbooks:pocket_dimension] using RapierPhysicsPipelineProvider
+[2026-12-25T10:33:39.284359042Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
+[10:33:39] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
