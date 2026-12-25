@@ -1,7 +1,7 @@
-Mem:            7931        7396         154          35         695         535
-Swap:           3071        1540        1531
- 15:12:02 up 12 min,  0 users,  load average: 8.98, 5.72, 2.58
-[15:11:43] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: -680, 34, -112)
-[15:11:43] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: -674, 34, -105)
-[15:11:43] [Worker-Main-3/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: -681, 34, -98)
-[15:11:57] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 244 microseconds a call on average, over four times its budget of 50
+Mem:            7931        7349         198          35         697         582
+Swap:           3071        1535        1536
+ 15:12:17 up 12 min,  0 users,  load average: 8.86, 5.85, 2.67
+[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:12:05] [Worker-Main-3/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
