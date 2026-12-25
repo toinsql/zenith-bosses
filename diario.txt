@@ -224,3 +224,12 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
 [10:46:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 500
 [10:46:14] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 3.8 s | 41% IntegratedServer.saveEverything | 41% IntegratedServer.tickServer | 19% ServerLevel.save | 14% ModuleClassLoader.loadFromModule | 14% PlayerList.save | 14% ModuleClassLoader.loadClass | 14% ModuleClassLoader.readerToClass | 14% PlayerList.saveAll | 14% IntegratedPlayerList.save | 14% ModuleClassLoader.findClass | 12% EventBus.post | 12% PlayerAdvancements.save | 10% Encoder.encodeStart | 10% EventFactory.invokeMethod | 10% AbstractInvocationHandler.invoke | 10% ServerQuestFile.saveNow | 10% EventFactory$1.handleInvocation | 10% FTBQuestsEventHandler.worldSaved | 10% EventHandlerImplCommon.eventWorldEvent | 10% TeamData.saveIfChanged | 8% TeamData.serializeNBT | 8% BaseMapCodec.encode | 8% NbtIo.writeCompressed | 8% DataFixTypes$1.encode | 7% IOUtil.readIntoNativeBuffer | 7% UnboundedMapCodec.encode
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok acorda 
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[10:46:44] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 null
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 2 ticks
+[10:46:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 

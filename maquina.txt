@@ -1,7 +1,7 @@
-Mem:            7930        7594         179          32         463         336
-Swap:           3071         237        2834
- 10:46:41 up 7 min,  0 users,  load average: 8.76, 4.87, 2.18
-[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
-[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from accessories
-[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
-[10:46:41] [Thread-40/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+Mem:            7930        7598         180          33         458         332
+Swap:           3071         269        2802
+ 10:46:56 up 7 min,  0 users,  load average: 8.26, 4.96, 2.25
+[10:46:50] [Thread-40/INFO] [EMI/]: [EMI] Baking recipes
+[10:46:53] [Thread-40/INFO] [EMI/]: [EMI] Baked 67637 recipes in 2495ms
+[10:46:53] [Thread-40/INFO] [EMI/]: [EMI] Baking search
+[10:46:55] [Thread-50/INFO] [EMI/]: [EMI] Baked recipes after reload in 2063ms
