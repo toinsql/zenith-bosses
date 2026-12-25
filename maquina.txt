@@ -1,8 +1,8 @@
-Mem:            7931        7531         259          33         449         400
+Mem:            7931        7546         236          33         457         384
 Swap:           3071         386        2685
- 15:23:47 up 8 min,  0 users,  load average: 10.03, 5.35, 2.33
-java MB 6849
-[15:23:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 256
-[15:23:46] [Thread-48/INFO] [EMI/]: [EMI] Baked recipes after reload in 2548ms
-[15:23:46] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em null, custo 1500.0
-[15:23:46] [Render thread/WARN] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final dentro do jogo: sem mar livre carregado
+ 15:24:02 up 8 min,  0 users,  load average: 10.50, 5.68, 2.48
+java MB 6862
+[15:23:52] [Render thread/INFO] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final: navio em null, custo 1500.0
+[15:23:52] [Render thread/WARN] [co.co.to.tp.tp.FbStage/]: [floodborn] tela final dentro do jogo: sem mar livre carregado
+[15:23:57] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
+[15:23:58] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
