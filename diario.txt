@@ -260,3 +260,10 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [10:18:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op kill @e[type=!minecraft:player,distance=..200]
 [10:18:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok acorda 
 [10:18:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[10:19:45] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 null
+[10:19:45] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 55.9 s | 100% LevelReader.getChunk | 100% Level.getChunk | 100% ServerChunkCache.getChunk | 100% TickTask.run | 100% Level.getBlockState | 100% ServerChunkCache$MainThreadExecutor.managedBlock | 0% ServerChunkCache$MainThreadExecutor.pollTask | 0% ServerChunkCache$MainThreadExecutor.doRunTask | 0% ChunkMap.createEmptyChunk | 0% LevelChunkSection.<init> | 0% ServerChunkCache.runDistanceManagerUpdates | 0% SmpEcology.residents | 0% EventBus.post | 0% SmpSkyHell.onChunkLoad | 0% DistanceManager.runAllUpdates | 0% PalettedContainer.<init> | 0% ChunkAccess.<init> | 0% ProtoChunk.<init> | 0% ChunkAccess.replaceMissingSections
+[10:19:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 1136 ticks
+[10:19:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 24
+[10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 22 ticks
+[10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g01_grupo
+[10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 170

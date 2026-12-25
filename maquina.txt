@@ -1,7 +1,7 @@
-Mem:            7931        7491         244          33         502         439
-Swap:           3071         180        2891
- 10:19:36 up 23 min,  0 users,  load average: 8.02, 6.78, 4.44
-	at java.base@21.0.13.1/java.lang.Thread.runWith(Thread.java:1596)
-	at java.base@21.0.13.1/java.lang.Thread.run(Thread.java:1583)
-
-
+Mem:            7931        7515         217          34         506         416
+Swap:           3071         179        2892
+ 10:19:51 up 23 min,  0 users,  load average: 7.96, 6.82, 4.50
+[10:19:46] [Render thread/INFO] [pu.cl.an.AnimationLibrary/]: Loaded 268 animation clips; turn_in_place enabled=true, mode=STEPS, clip=directional steps, threshold=60.0, look_idle_seconds=0.25
+[10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 22 ticks
+[10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto g01_grupo
+[10:19:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadro 170
