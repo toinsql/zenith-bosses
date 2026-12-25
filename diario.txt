@@ -450,3 +450,11 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [09:51:44] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 20
 [09:51:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok prisao 
 [09:51:45] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 400
+[09:52:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (92961.5, 260.0, -7503.5) olhando 0.0 0.0 bioma tpirateswg:smp/afrodite hora 14435 fps 3
+[09:52:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
+[09:52:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto d00_prisao
+[09:52:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[09:52:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev resistance infinite 10 true
+[09:52:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok acorda 
+[09:52:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cena despertar
+[09:52:10] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 Ela já está acordada.

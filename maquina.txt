@@ -1,7 +1,7 @@
-Mem:            7931        7636         242          23         343         294
+Mem:            7931        7687         172          23         362         244
 Swap:           3071         273        2798
- 09:52:04 up 32 min,  0 users,  load average: 6.94, 6.57, 4.97
-[09:51:55] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 234 microseconds a call on average, over four times its budget of 50
-[09:52:02] [Thread-94/INFO] [EMI/]: [EMI] Finishing up
-[09:52:02] [Thread-94/INFO] [EMI/]: [EMI] Reloaded EMI in 29598ms
-[09:52:03] [Worker-Main-4/INFO] [co.co.to.tp.tp.SmpModels/]: SMP loaded 43 private templates from smp-structures/sky_hell.nbt
+ 09:52:20 up 33 min,  0 users,  load average: 6.95, 6.59, 5.00
+[09:52:10] [Server thread/INFO] [minecraft/MinecraftServer]: Não foi possível aplicar esse efeito (o alvo é imune a efeitos ou tem algo mais forte)
+[09:52:10] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | acorda em 92945, 141, -7520 Ela já está acordada.
+[09:52:11] [Render thread/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[09:52:17] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Vindicator['Iron scor Vindicador'/4224, l='ServerLevel[world]', x=92955.37, y=139.00, z=-7504.58] died: Iron scor Vindicador foi levado pelo dilúvio
