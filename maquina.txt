@@ -1,7 +1,7 @@
-Mem:            7930        7614         137          35         487         316
-Swap:           3071         901        2170
- 12:03:21 up 14 min,  0 users,  load average: 8.61, 6.23, 3.22
-[12:03:04] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+Mem:            7930        7597         169          35         472         332
+Swap:           3071         925        2146
+ 12:03:35 up 14 min,  0 users,  load average: 8.93, 6.41, 3.33
 [12:03:04] [Render thread/INFO] [co.en.pr.cl.ClientStageCache/]: [ProgressiveStages] Client cached 50 stage definitions
 [12:03:04] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [CAPABILITY] is synchronized
 [12:03:05] [Render thread/INFO] [co.al.pa.co.ne.ActionCapabilitiesPacket/]: ActionCapabilities [ENABLED_ACTIONS] is synchronized
+[12:03:34] [Server thread/INFO] [co.co.to.tp.tp.FbOldPieces/]: Conversor de estruturas antigas: 118584 contas soltas
