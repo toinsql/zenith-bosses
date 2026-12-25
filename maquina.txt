@@ -1,8 +1,8 @@
-Mem:            7931        4166         157          51        3972        3765
+Mem:            7931        4440         202          51        3650        3491
 Swap:           3071           0        3071
- 15:37:20 up 2 min,  0 users,  load average: 2.65, 0.98, 0.36
-java MB 2986
-[15:37:20] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
-[15:37:20] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
-[15:37:20] [modloading-worker-0/INFO] [CodecUI/]: Codec construction mixins inactive (Codec, MapCodec, RecordCodecBuilder) - expected on NeoForge; using reflective schema inference (numeric ranges recovered, optional-field defaults not).
-[15:37:20] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:common
+ 15:37:34 up 2 min,  0 users,  load average: 3.03, 1.11, 0.41
+java MB 3308
+[15:37:34] [Render thread/INFO] [Sodium/]: Block minecraft:water_cauldron had its color provider replaced with net.mehvahdjukaar.amendments.AmendmentsClient$$Lambda/0x00007f1c5c03fc48@4fd77259 and will not use per-vertex coloring
+[15:37:34] [Render thread/INFO] [co.gi.al.al.AlexsCaves/]: loaded in block colorizer
+[15:37:34] [Render thread/INFO] [co.gi.al.al.AlexsMobs/]: loaded in item colorizer
+[15:37:34] [Render thread/INFO] [co.gi.al.al.AlexsCaves/]: loaded in item colorizer
