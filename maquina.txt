@@ -1,7 +1,7 @@
-Mem:            7931        7275         171          35         800         656
-Swap:           3071        1176        1895
- 12:05:45 up 7 min,  0 users,  load average: 9.80, 4.87, 2.01
-[12:05:24] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3342ms or 66 ticks behind
-[12:05:26] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2774ms
-[12:05:38] [Thread-38/INFO] [EMI/]: [EMI] Finishing up
-[12:05:38] [Thread-38/INFO] [EMI/]: [EMI] Reloaded EMI in 32017ms
+Mem:            7931        7254         198          35         795         677
+Swap:           3071        1251        1820
+ 12:06:00 up 8 min,  0 users,  load average: 8.87, 4.91, 2.07
+[12:05:47] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 391, 33, -208)
+[12:05:47] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
+[12:05:47] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
+[12:05:54] [Render thread/WARN] [Punchy/]: Punchy API: the hideArms callback of punchy/invisibility is slow: 242 microseconds a call on average, over four times its budget of 50
