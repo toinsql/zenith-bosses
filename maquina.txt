@@ -1,7 +1,7 @@
-Mem:            7931        7492         179          33         567         438
-Swap:           3071         173        2898
- 09:43:30 up 24 min,  0 users,  load average: 8.38, 6.01, 3.46
-[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
-[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Loading plugin from accessories
-[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
-[09:43:28] [Thread-52/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+Mem:            7931        7492         171          32         574         438
+Swap:           3071         189        2882
+ 09:43:48 up 24 min,  0 users,  load average: 9.00, 6.31, 3.61
+[09:43:44] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2048ms or 40 ticks behind
+[09:43:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 43 ticks
+[09:43:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto b05_nome
+[09:43:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
