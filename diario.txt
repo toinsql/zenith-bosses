@@ -276,3 +276,5 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 [12:05:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 2 memoria usada 3029 MB, cena cpu 357 ms, tela 1280x720
 [12:05:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
 [12:05:29] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 780
+[12:06:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok reis 15
+[12:06:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 1515
