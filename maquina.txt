@@ -1,8 +1,8 @@
-Mem:            7931        7200         248          33         796         731
+Mem:            7931        7210         230          33         805         720
 Swap:           3071         977        2094
- 15:17:12 up 10 min,  0 users,  load average: 9.21, 5.75, 2.58
-java MB 6559
-[15:17:03] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 6, from 10
-[15:17:03] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
-[15:17:03] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
-[15:17:11] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 5 de 5 cenas, espera 1095
+ 15:17:27 up 11 min,  0 users,  load average: 9.38, 5.96, 2.70
+java MB 6578
+[15:17:21] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:movement_speed'
+[15:17:21] [Worker-Main-1/WARN] [minecraft/AttributeMap]: Ignoring unknown attribute 'minecraft:follow_range'
+[15:17:22] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 5 de 5 cenas, espera 16
+[15:17:25] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: cena canhao a 2.2826471 quadros por segundo
