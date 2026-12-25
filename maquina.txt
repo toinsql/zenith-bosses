@@ -1,8 +1,8 @@
-Mem:            7931        7274         195          32         775         656
-Swap:           3071         637        2434
- 15:15:07 up 8 min,  0 users,  load average: 8.50, 3.90, 1.60
-java MB 6658
-[15:15:00] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[15:15:00] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
-[15:15:01] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 650561
-[15:15:06] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2128ms or 42 ticks behind
+Mem:            7931        7232         242          32         770         699
+Swap:           3071         735        2336
+ 15:15:21 up 8 min,  0 users,  load average: 8.49, 4.12, 1.71
+java MB 6603
+[15:15:19] [Thread-39/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI integration enabled
+[15:15:19] [Thread-39/INFO] [EMI/]: [EMI] Reloaded plugin from progressivestages in 0ms
+[15:15:19] [Thread-39/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_irons_spellbooks
+[15:15:19] [Thread-39/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Iron's Spells 'n Spellbooks Integration...
