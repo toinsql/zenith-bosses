@@ -1,8 +1,8 @@
-Mem:            7931        7319         180          39         749         612
-Swap:           3071        1550        1521
- 16:00:47 up 20 min,  0 users,  load average: 4.08, 4.22, 3.34
-java MB 6565
-[15:59:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n0
-[15:59:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+Mem:            7931        7224         279          39         745         707
+Swap:           3071        1556        1515
+ 16:01:02 up 20 min,  0 users,  load average: 3.68, 4.13, 3.32
+java MB 6517
 [15:59:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n1
 [15:59:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
+[16:00:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n2
+[16:00:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 110
