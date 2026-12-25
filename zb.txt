@@ -1,0 +1,67 @@
+vivo
+cria 20261224
+dentro
+espera 60
+fecha
+espera 10
+fecha
+espera 40
+fecha
+op gamerule doDaylightCycle false
+op gamerule doMobSpawning false
+op gamerule doWeatherCycle false
+op gamerule announceAdvancements false
+op gamerule mobGriefing false
+op gamemode spectator Toin
+opcao part 0
+nuvens 1
+hud 0
+comoeu pirates clima limpo 120
+fecha
+opcao dist 11
+op time set 12600
+vai 1300 100 1300
+espera 20
+pronto 9 240
+espera 60
+!printf 'SH_SKYLIGHT=false\nENTITY_SHADOWS=true\nBLOCK_ENTITY_SHADOWS=true\nVL=true\nENVIRONMENT_REFLECTIONS=true\nSHADOW_COLOR=true\nshadowMapResolution=2048\nSHADER_AO=SHADER_AO_GTAO\nVANILLA_SUN=true\nVIGNETTE=false\n' > "shaderpacks/photon_v1.4.zip.txt"
+shader photon_v1.4
+espera 40
+nuvens 0
+comoeu pirates clima limpo 120
+op time set 12700
+comoeu zenith arena heliarch
+espera 60
+pose k=1300,112,1345,0,0,60 alvo=1300,104,1300
+espera 40
+foto heliarch_1
+em 6 comoeu zenith awaken
+grava nome=zenith_heliarch_entrada q=192 borrao=2 aquece=16 k=1306,101,1330,0,0,56;1303,100.4,1324,0,0,60 alvo=1300,107,1300 quadro=.5,.5 curva=leve mao=.4
+bichos
+comoeu zenith clear
+espera 40
+vai 1300 100 1300
+op time set 2000
+comoeu zenith arena zephyra
+espera 60
+pose k=1300,112,1345,0,0,60 alvo=1300,104,1300
+espera 40
+foto zephyra_1
+em 6 comoeu zenith awaken
+grava nome=zenith_zephyra_entrada q=192 borrao=2 aquece=16 k=1306,101,1330,0,0,56;1303,100.4,1324,0,0,60 alvo=1300,107,1300 quadro=.5,.5 curva=leve mao=.4
+bichos
+comoeu zenith clear
+espera 40
+vai 1300 100 1300
+op time set 15500
+comoeu zenith arena noctavar
+espera 60
+pose k=1300,112,1345,0,0,60 alvo=1300,104,1300
+espera 40
+foto noctavar_1
+em 6 comoeu zenith awaken
+grava nome=zenith_noctavar_entrada q=192 borrao=2 aquece=16 k=1306,101,1330,0,0,56;1303,100.4,1324,0,0,60 alvo=1300,107,1300 quadro=.5,.5 curva=leve mao=.4
+bichos
+comoeu zenith clear
+espera 40
+vai 1300 100 1300

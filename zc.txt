@@ -1,0 +1,49 @@
+vivo
+cria 20261224
+dentro
+espera 60
+fecha
+espera 10
+fecha
+espera 40
+fecha
+op gamerule doDaylightCycle false
+op gamerule doMobSpawning false
+op gamerule doWeatherCycle false
+op gamerule announceAdvancements false
+op gamerule mobGriefing false
+op gamemode spectator Toin
+opcao part 0
+nuvens 1
+hud 0
+comoeu pirates clima limpo 120
+fecha
+opcao dist 11
+vai 1300 100 1300
+espera 20
+pronto 9 240
+espera 60
+!printf 'SH_SKYLIGHT=false\nENTITY_SHADOWS=true\nBLOCK_ENTITY_SHADOWS=true\nVL=true\nENVIRONMENT_REFLECTIONS=true\nSHADOW_COLOR=true\nshadowMapResolution=2048\nSHADER_AO=SHADER_AO_GTAO\nVANILLA_SUN=true\nVIGNETTE=false\n' > "shaderpacks/photon_v1.4.zip.txt"
+shader photon_v1.4
+espera 40
+nuvens 0
+comoeu pirates clima limpo 120
+op time set 13000
+teste divindade
+espera 40
+bichos
+pose orb=20,60,10,60 alvo=divindade mais=0,10,0
+espera 60
+foto div1
+espera 100
+foto div2
+bichos
+teste ato asas
+espera 100
+foto div3
+teste ato diluvio
+espera 100
+foto div4
+teste ato fim_do_mundo
+espera 100
+foto div5
