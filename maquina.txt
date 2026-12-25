@@ -1,7 +1,7 @@
-Mem:            7930        4573         147          52        3570        3356
+Mem:            7930        4963         167          52        3156        2966
 Swap:           3071           0        3071
- 10:42:34 up 3 min,  0 users,  load average: 3.20, 1.67, 0.68
-[10:42:33] [modloading-sync-worker/INFO] [co.pa.an.AnalogAudio/]: Registered radio arm interaction point for Create
-[10:42:34] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
-[10:42:34] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
-[10:42:34] [modloading-sync-worker/WARN] [minecraft/SynchedEntityData]: defineId called for: class net.mrwilfis.treasures_of_the_dead.entity.custom.chestVariants.TreasureChestEntity from class net.mrwilfis.treasures_of_the_dead.entity.custom.AbstractChestEntity
+ 10:42:48 up 3 min,  0 users,  load average: 3.01, 1.68, 0.70
+[10:42:48] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [searchables] Starting version check at https://updates.blamejared.com/get?n=searchables&gv=1.21.1&ml=neoforge
+[10:42:48] [Worker-ResourceReload-0/INFO] [sh.rs.ae.AeronauticsCompat/]: [AeronauticsCompat] Sable=true Etched=false WaterFrames=false Citadel=true
+[10:42:48] [Worker-ResourceReload-0/INFO] [fzzy_config/]: Loaded config simplyswords:loot in 1ms
+[10:42:48] [Worker-ResourceReload-0/WARN] [de.ex.cr.CreateFurnitureSeatsCompat/]: [CreateFurnitureSeatsCompat] Common setup start
