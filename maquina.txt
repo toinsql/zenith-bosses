@@ -1,7 +1,7 @@
-Mem:            7930        6882         526          32         833        1048
-Swap:           3071          80        2991
- 10:44:17 up 5 min,  0 users,  load average: 4.71, 2.62, 1.13
-[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:muddy_river biome! Mobs should be added to biomes under the same mob category that the mob was 
-[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for regions_unexplored:muddy_river biome! Mobs should be added to biomes under the same mob category that the mob was 
-[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:stoneling that was registered with CREATURE mob category but was added under MONSTER mob category for minecraft:mushroom_fields biome! Mobs should be added to biomes under the same mob category that the mob was regis
-[10:44:17] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected quark:toretoise that was registered with CREATURE mob category but was added under MONSTER mob category for minecraft:mushroom_fields biome! Mobs should be added to biomes under the same mob category that the mob was regis
+Mem:            7930        6937         447          38         862         992
+Swap:           3071          74        2997
+ 10:44:31 up 5 min,  0 users,  load average: 5.73, 2.95, 1.26
+[10:44:23] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+[10:44:23] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[10:44:23] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[10:44:23] [Server thread/WARN] [mixin/]: Method overwrite conflict for removeIf in lithium.mixins.json:collections.chunk_tickets.SortedArraySetMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.bugfix.paper_chunk_patches.SortedArraySetMixin. Skipping method.
