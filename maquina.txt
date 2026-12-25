@@ -1,7 +1,7 @@
-Mem:            7931        7412         146          34         686         519
-Swap:           3071        1200        1871
- 15:09:43 up 9 min,  0 users,  load average: 7.91, 3.68, 1.50
-[15:09:39] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
-[15:09:39] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
-[15:09:39] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
-[15:09:39] [Render thread/INFO] [co.co.to.tp.tp.FbTrim/]: Moldes de modelos soltos: 650561
+Mem:            7931        7367         196          34         681         564
+Swap:           3071        1264        1807
+ 15:09:57 up 10 min,  0 users,  load average: 8.30, 3.98, 1.64
+[15:09:57] [Thread-41/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_rechiseled in 0ms
+[15:09:57] [Thread-41/INFO] [EMI/]: [EMI] Loading plugin from extra_mod_integrations_farmers_delight
+[15:09:57] [Thread-41/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Loading Farmer's Delight Integration...
+[15:09:57] [Thread-41/INFO] [extra_mod_integrations_core/]: [Extra Mod Integrations] Farmer's Delight Integration Loaded.
