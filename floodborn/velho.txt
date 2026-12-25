@@ -1,4 +1,6 @@
 no_menu
+espera 100
+foto menu
 abre velho
 espera 60
 tela
@@ -9,15 +11,9 @@ espera 200
 fecha
 fecha
 op gamemode creative Dev
-espera 20
-barco 1
-junto
-espera 200
-conves 5
-junto
-espera 60
-estado
-foto navio
-op give Dev fightingarts:nada 1
-espera 100
+opcao dist 6
+espera 600
+foto mundo
+espera 1200
+foto mundo2
 sai

@@ -23,6 +23,11 @@ sed -i '/earlyWindowControl/d' $P/config/fml.toml; sed -i '1i earlyWindowControl
 sed -i '/^renderDistance/d' $P/options.txt; printf 'renderDistance:6\nsimulationDistance:5\nmaxFps:20\nenableVsync:false\npauseOnLostFocus:false\nsoundCategory_master:0.0\n' >> $P/options.txt
 sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
 export MALLOC_ARENA_MAX=2 LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null MESA_GL_VERSION_OVERRIDE=4.6 MESA_GLSL_VERSION_OVERRIDE=460
+(while sleep 7; do
+  J=$(pgrep -f tpirateswg.roteiro | xargs -r ps -o pid=,comm= -p | awk '$2=="java"{print $1;exit}')
+  [ -n "$J" ] && echo "$(date +%T) $(awk '/VmRSS|RssAnon|VmSwap/{printf "%s %d ",$1,$2/1024}' /proc/$J/status) $(timeout 20 jcmd $J GC.heap_info 2>/dev/null | grep -aE 'garbage-first|Metaspace' | sed 's/  */ /g;s/\[.*//' | tr '\n' ' ')" >> $SAIDA/mem.txt
+done) &
+LOG=$!; trap 'kill $LOG' EXIT
 [ "${COMO_JOGADOR:-}" = 1 ] || export PIRATES_QA=zenith
 if [ "${VELHO:-}" = 1 ]; then
   # Mundo nascido e jogado no pacote publicado, para depois abrir com o novo.
@@ -41,8 +46,6 @@ timeout ${LIMITE:-4200} xvfb-run -a -s "-screen 0 1280x720x24" python3 floodborn
 JOGO=$!
 git init -q -b x controle; declare -A FEITO; n=0
 troca() {
-  J=$(pgrep -f tpirateswg.roteiro | xargs -r ps -o pid=,comm= -p | awk '$2=="java"{print $1;exit}')
-  [ -n "$J" ] && echo "$(date +%T) $(awk '/VmRSS|RssAnon|VmSwap/{printf "%s %d ",$1,$2/1024}' /proc/$J/status) $(timeout 20 jcmd $J GC.heap_info 2>/dev/null | grep -aE 'garbage-first|Metaspace' | sed 's/  */ /g;s/\[.*//' | tr '\n' ' ')" >> $SAIDA/mem.txt
   if git -C controle fetch -q --depth 1 "$REPO" telas-ordens 2>/dev/null; then
     git -C controle show FETCH_HEAD:$SALA.txt > novas.txt 2>/dev/null && [ $(wc -l < novas.txt) -gt $(wc -l < ordens.txt) ] && tail -n +$(($(wc -l < ordens.txt)+1)) novas.txt >> ordens.txt
   fi
