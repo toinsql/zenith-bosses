@@ -177,3 +177,53 @@ espera 700
 z
 eu
 foto f02_expulso
+espera 1400
+z
+eu
+teste levantar
+op effect give Dev resistance infinite 10 true
+espera 40
+acorda
+cena despertar
+quadro 24
+foto g01_grupo
+quadro 170
+foto g02_esfera
+quadro 235
+foto g03_nasce
+quadro 300
+foto g04_nome
+quadro 345
+foto g05_nome
+quadro 380
+foto g06_nome
+semcena
+z
+zcai
+cena queda
+semcena
+zcai
+cena rasgo
+cena fenda
+semcena
+zcai
+cena subida
+cena noite
+semcena
+z
+zcai
+espera 60
+zquebra
+cena fim
+quadro 300
+espera 60
+z
+espera 60
+eu
+espera 700
+fecha
+eu
+acorda
+z
+espera 40
+foto h01_fim
