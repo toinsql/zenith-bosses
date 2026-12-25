@@ -1,8 +1,8 @@
-Mem:            7931        7578         217          35         444         353
-Swap:           3071        1084        1987
- 16:14:23 up 12 min,  0 users,  load average: 6.31, 6.17, 3.51
-java MB 6935
-[16:14:00] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
+Mem:            7931        7616         178          35         445         315
+Swap:           3071        1115        1956
+ 16:14:38 up 12 min,  0 users,  load average: 5.72, 6.05, 3.51
+java MB 6919
 [16:14:00] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.BufferBuilder does not support optimized vertex writing code paths, which may cause reduced rendering performance
 [16:14:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto n0
 [16:14:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+[16:14:31] [Render thread/WARN] [co.co.to.tp.tp.FbKingsClient/]: [floodborn] tela final: navio montado em 2 de 2 cenas, espera 0
