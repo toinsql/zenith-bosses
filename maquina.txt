@@ -1,8 +1,8 @@
-Mem:            7931        7533         193          33         512         398
+Mem:            7931        7548         177          33         512         382
 Swap:           3071         469        2602
- 16:09:10 up 7 min,  0 users,  load average: 10.03, 5.06, 2.17
-java MB 6862
-[16:09:09] [Thread-38/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_core in 0ms
-[16:09:09] [Thread-38/INFO] [EMI/]: [EMI] Baking index
-[16:09:09] [Thread-38/INFO] [EMI/]: [EMI] Registering late recipes
-[16:09:09] [Thread-38/INFO] [EMI/]: [EMI] Baking recipes
+ 16:09:25 up 7 min,  0 users,  load average: 10.08, 5.32, 2.30
+java MB 6871
+[16:09:11] [Thread-38/INFO] [EMI/]: [EMI] Baked 67637 recipes in 1701ms
+[16:09:11] [Thread-38/INFO] [EMI/]: [EMI] Baking search
+[16:09:13] [Thread-46/INFO] [EMI/]: [EMI] Baked recipes after reload in 2244ms
+[16:09:19] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2898ms or 57 ticks behind
