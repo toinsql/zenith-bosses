@@ -1,8 +1,8 @@
-Mem:            7931        7063         154          51        1056         868
-Swap:           3071           2        3069
- 15:30:46 up 17 min,  0 users,  load average: 3.41, 1.66, 0.70
-java MB 5796
-[15:30:42] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 83.23 ms
-[15:30:42] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 59.66 ms
-[15:30:42] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 218.8 ms 
-[15:30:43] [NativeMediaBinaryManager-Downloader/INFO] [analoglib/]: Downloaded 65545188 bytes from https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+Mem:            7931        6718         672          52         881        1213
+Swap:           3071         284        2787
+ 15:31:01 up 17 min,  0 users,  load average: 3.47, 1.76, 0.75
+java MB 5770
+[15:31:00] [Worker-ResourceReload-1/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:baby_pheonix, que nao existe
+[15:31:00] [Worker-ResourceReload-1/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:pheonix, que nao existe
+[15:31:00] [Worker-ResourceReload-1/INFO] [minecraft/TagEntry]: Etiqueta segue sem luminousworld:wind_pheonix, que nao existe
+[15:31:01] [Worker-ResourceReload-1/WARN] [ne.ne.ne.re.DataMapLoader/]: Found data map file for non-existent data map type 'create_dragons_plus:fan_processing_catalysts/coloring' on registry 'minecraft:block'.
