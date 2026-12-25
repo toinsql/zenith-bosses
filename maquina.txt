@@ -1,7 +1,7 @@
-Mem:            7931        5265        1636          33        1340        2666
+Mem:            7931        5611        1282          33        1348        2320
 Swap:           3071         113        2958
- 09:40:48 up 21 min,  0 users,  load average: 4.35, 4.58, 2.62
-[09:40:47] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/glimmerstep/shimmer frame 57: 18
-[09:40:48] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Invalid frame index on sprite simplymore:item/uniques/stasis frame 236: 31
-[09:40:48] [Worker-ResourceReload-0/WARN] [minecraft/SpriteContents]: Unused frames in sprite relics:item/springy_boot_flawless: [21, 22, 23, 24, 25]
-[09:40:48] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok abre velho
+ 09:41:02 up 21 min,  0 users,  load average: 4.27, 4.56, 2.65
+[09:41:02] [Worker-ResourceReload-0/INFO] [wi.de.vi.cl.VisualHealthClient/]: Visual Health client initialization complete!
+[09:41:02] [Worker-ResourceReload-0/INFO] [wi.de.vi.cl.VisualHealthClient/]: Registering Visual Health emissive damage overlay layers to entity renderers
+[09:41:02] [Worker-ResourceReload-0/WARN] [wi.de.vi.cl.VisualHealthClient/]: Entity renderers map is empty, will retry later
+[09:41:02] [Worker-ResourceReload-0/INFO] [wi.de.vi.VisualHealth/]: NeoForge client initialization complete
