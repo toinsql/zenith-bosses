@@ -1,8 +1,8 @@
-Mem:            7931        7421         230          33         596         510
-Swap:           3071         484        2587
- 15:33:43 up 20 min,  0 users,  load average: 6.74, 3.96, 1.76
-java MB 6679
-[15:33:43] [Server thread/INFO] [minecraft/MinecraftServer]: Você definiu o tempo para limpo
-[15:33:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Você definiu o tempo para 5000 tiques]
-[15:33:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Você definiu o tempo para limpo]
-[15:33:43] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 26.9 s | 3% IntegratedServer.tickServer | 2% IntegratedServer.saveEverything | 1% Encoder.encodeStart | 1% BaseMapCodec.encode | 1% PlayerList.save | 1% PlayerList.saveAll | 1% IntegratedPlayerList.save | 1% PlayerAdvancements
+Mem:            7931        7435         214          33         598         496
+Swap:           3071         483        2588
+ 15:33:59 up 20 min,  0 users,  load average: 6.94, 4.14, 1.86
+java MB 6685
+[15:33:53] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
+[15:33:53] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
+[15:33:53] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[15:33:53] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
