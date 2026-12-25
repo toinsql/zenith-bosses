@@ -1,0 +1,8 @@
+Mem:            7931        2925         161          48        5221        5005
+Swap:           3071           0        3071
+ 15:36:52 up 1 min,  0 users,  load average: 1.75, 0.66, 0.24
+java MB 1651
+[m[33m[15:36:52.019] [main/WARN] [mixin/]: @Mixin target net/diebuddies/physics/PhysicsMod was not found visualhealth-compat.mixins.json:PhysicsModCompatMixin from mod visual_health 
+[m[33m[15:36:52.023] [main/WARN] [mixin/]: Error loading class: net/diebuddies/opengl/TextureHelper (java.lang.ClassNotFoundException: net.diebuddies.opengl.TextureHelper) 
+[m[33m[15:36:52.023] [main/WARN] [mixin/]: @Mixin target net/diebuddies/opengl/TextureHelper was not found visualhealth-compat.mixins.json:PhysicsTextureHelperMixin from mod visual_health 
+[m

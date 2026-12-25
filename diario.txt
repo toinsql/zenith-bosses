@@ -1,0 +1,3 @@
+[m[33m[15:36:52.018] [main/WARN] [mixin/]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource) 
+[m[33m[15:36:52.019] [main/WARN] [mixin/]: Error loading class: net/diebuddies/physics/PhysicsMod (java.lang.ClassNotFoundException: net.diebuddies.physics.PhysicsMod) 
+[m[33m[15:36:52.023] [main/WARN] [mixin/]: Error loading class: net/diebuddies/opengl/TextureHelper (java.lang.ClassNotFoundException: net.diebuddies.opengl.TextureHelper) 
