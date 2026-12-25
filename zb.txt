@@ -112,3 +112,4 @@ foto noct_a
 em 6 comoeu zenith awaken
 grava nome=zenith_noctavar_entrada_b q=180 borrao=2 aquece=16 orb=12,17,-2,62;-10,14,0,62 alvo=1700,126,1700 quadro=.5,.5 curva=leve mao=.4
 bichos
+sai
