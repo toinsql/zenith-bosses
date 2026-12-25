@@ -1,7 +1,7 @@
-Mem:            7930        3882         166          47        4241        4047
+Mem:            7930        3926         200          51        4167        4004
 Swap:           3071           0        3071
- 14:16:39 up 2 min,  0 users,  load average: 2.33, 0.81, 0.30
-[14:16:34] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[14:16:35] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[14:16:35] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/resources/ResourceLocation with [customskinloader:interface-patch/identifier.constructor]
-[14:16:38] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=1 on crittersandcompanions.mixins.json:LivingEntityMixin from mod crittersandcompanions::handler$gde000$crittersandcompanions$onDie exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+ 14:16:53 up 2 min,  0 users,  load average: 2.35, 0.87, 0.32
+[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Grab Chickens...
+[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Grate...
+[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Gravisand...
+[14:16:53] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Greener Grass...
