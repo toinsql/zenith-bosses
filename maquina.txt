@@ -1,7 +1,7 @@
-Mem:            7931        7492         171          32         574         438
-Swap:           3071         189        2882
- 09:43:48 up 24 min,  0 users,  load average: 9.00, 6.31, 3.61
-[09:43:44] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2048ms or 40 ticks behind
-[09:43:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 43 ticks
-[09:43:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto b05_nome
-[09:43:47] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok semcena 
+Mem:            7931        7467         259          30         505         464
+Swap:           3071         211        2860
+ 09:44:05 up 25 min,  0 users,  load average: 8.77, 6.40, 3.68
+[09:44:05] [Worker-ResourceReload-2/WARN] [minecraft/ReloadableServerRegistries]: Found loot table element validation problem in {minecraft:loot_table:f-crate:crate_contents/rare/1}.pools[0].entries[0]->{f-crate:crate_contents/rare/custom/1}.pools[0].entries[8]: Unknown loot table called t-trink:ite
+[09:44:05] [Worker-ResourceReload-2/INFO] [sp.sp.Spmovesets/]: [Party] Comandos de party registrados
+[09:44:05] [Worker-ResourceReload-2/INFO] [co.gi.al.al.AlexsMobs/]: Adding datapack listener capsid_recipes
+[09:44:05] [Worker-ResourceReload-2/INFO] [ResourceLocation-DFU-Hybrid/]: Datafixing hybrid-aquatic:fishing_net to hapi:creature_net
