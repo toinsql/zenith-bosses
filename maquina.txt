@@ -1,7 +1,7 @@
-Mem:            7930        7229         178          31         834         701
-Swap:           3071         706        2365
- 11:58:34 up 9 min,  0 users,  load average: 6.08, 3.30, 1.44
-[11:58:33] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
-[11:58:33] [Render thread/WARN] [minecraft/ShaderInstance]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
-[11:58:33] [VoiceChatServerThread/INFO] [voicechat/]: [voicechat] Voice chat server started at port 53288
-[11:58:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] DinoBriks Rum now loaded!
+Mem:            7930        7305         189          32         747         625
+Swap:           3071         704        2367
+ 11:58:49 up 9 min,  0 users,  load average: 6.28, 3.48, 1.53
+[11:58:49] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Dev (20)
+[11:58:49] [Thread-37/INFO] [EMI/]: [EMI] Constructing index
+[11:58:49] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Dev
+[11:58:49] [Thread-37/INFO] [EMI/]: [EMI] Reloading item groups on client thread...
