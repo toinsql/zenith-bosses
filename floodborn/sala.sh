@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Abre o pacote FLOODBORN inteiro, com os JARs de verdade, e obedece a floodborn/roteiro/<sala>.txt da branch fb-ordens ao vivo.
+# Abre o pacote FLOODBORN inteiro, com os JARs de verdade, e obedece a floodborn/roteiro/<sala>.txt da branch telas-ordens ao vivo.
 set -uo pipefail
 RAIZ=$PWD; SAIDA=$RAIZ/saida; P=$RAIZ/jogo; LAR=$RAIZ/lar; mkdir -p $SAIDA $P
 REPO=https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git
 cd $SAIDA; git init -q -b saida; git config user.name ci; git config user.email ci@users.noreply.github.com; cd $RAIZ
-manda() { cd $SAIDA; git add -A; if ! git diff --cached --quiet 2>/dev/null; then git commit -q -m "sala $SALA"; git push -q -f "$REPO" saida:refs/heads/fb-saida-$SALA; fi; cd $RAIZ; }
+manda() { cd $SAIDA; git add -A; if ! git diff --cached --quiet 2>/dev/null; then git commit -q -m "sala $SALA"; git push -q -f "$REPO" saida:refs/heads/telas-saida-$SALA; fi; cd $RAIZ; }
 diz() { echo "$(date +%T) $*" | tee -a $SAIDA/estado.txt; }
 diz baixando; manda
 (python3 floodborn/abrir.py instala $LAR > instala.log 2>&1; echo "saiu $?" >> instala.log) &
@@ -37,7 +37,7 @@ timeout ${LIMITE:-4200} xvfb-run -a -s "-screen 0 1280x720x24" python3 floodborn
 JOGO=$!
 git init -q -b x controle; declare -A FEITO; n=0
 troca() {
-  if git -C controle fetch -q --depth 1 "$REPO" fb-ordens 2>/dev/null; then
+  if git -C controle fetch -q --depth 1 "$REPO" telas-ordens 2>/dev/null; then
     git -C controle show FETCH_HEAD:$SALA.txt > novas.txt 2>/dev/null && [ $(wc -l < novas.txt) -gt $(wc -l < ordens.txt) ] && tail -n +$(($(wc -l < ordens.txt)+1)) novas.txt >> ordens.txt
   fi
   for f in $P/screenshots/*.png; do [ -f "$f" ] || continue; b=$(basename $f .png); [ -n "${FEITO[$b]:-}" ] && continue; sleep 1; convert "$f" -quality 90 $SAIDA/$b.jpg && FEITO[$b]=1; done
