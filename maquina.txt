@@ -1,8 +1,8 @@
-Mem:            7775        3386        3535          32        1152        4388
+Mem:            7775        3746        3110          32        1218        4029
 Swap:           3071         118        2953
- 15:45:46 up 33 min,  0 users,  load average: 6.12, 5.08, 2.50
-java MB 2701
-[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module Zombie Villagers On Normal...
-[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Constructing module More Stone Variants...
-[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Constructed 163 modules.
-[15:45:46] [modloading-worker-0/INFO] [quark-zeta/]: Doing super early config setup for quark
+ 15:46:00 up 34 min,  0 users,  load average: 5.50, 4.99, 2.51
+java MB 2954
+[15:45:57] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:client
+[15:45:58] [modloading-worker-0/INFO] [analoglib/]: AnalogLib initialized.
+[15:45:58] [modloading-worker-0/INFO] [STDOUT/]: [com.vayns_skywhaleship.neoforge.NeoForgeEntrypoint:<init>:9]: Sky Whale Ship load
+[15:45:59] [modloading-worker-0/INFO] [ew.mu.MusketMod/]: Configuration has been loaded
