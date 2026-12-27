@@ -1,8 +1,8 @@
-Mem:            7931        7393         207          32         641         538
+Mem:            7931        7409         190          32         642         521
 Swap:           3071         233        2838
- 15:37:05 up 7 min,  0 users,  load average: 10.09, 5.60, 2.47
-java MB 6716
-[15:37:01] [Render thread/INFO] [wi.de.vi.VisualHealth/]: Read texture from GL readback: citadel:patreon_space_station (64x32)
-[15:37:02] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.EntityMeshBoundsCache$BoundsCollector does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[15:37:02] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[15:37:02] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+ 15:37:20 up 7 min,  0 users,  load average: 10.28, 5.87, 2.60
+java MB 6732
+[15:37:11] [Thread-49/INFO] [EMI/]: [EMI] Baked recipes after reload in 4182ms
+[15:37:13] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 14594ms or 291 ticks behind
+[15:37:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op execute as Dev at Dev run zenith spawn kronvael
+[15:37:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
