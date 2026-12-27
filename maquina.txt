@@ -1,8 +1,8 @@
-Mem:            7931        3970         171          51        4153        3960
+Mem:            7931        4118         235          51        3942        3813
 Swap:           3071           0        3071
- 15:32:14 up 2 min,  0 users,  load average: 3.45, 1.45, 0.56
-java MB 2786
-	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) [?:?] {re:computing_frames}
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?] {re:computing_frames}
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?] {}
-[15:32:13] [modloading-worker-0/INFO] [macu_lib/]: RoleChecker initialized with cache refresh every 720 minutes.
+ 15:32:28 up 2 min,  0 users,  load average: 3.55, 1.53, 0.59
+java MB 2969
+[15:32:28] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
+[15:32:28] [modloading-worker-0/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/Resource with [customskinloader:interface-patch/resource.interfaces]
+[15:32:28] [modloading-worker-0/INFO] [CodecUI/]: Codec construction mixins inactive (Codec, MapCodec, RecordCodecBuilder) - expected on NeoForge; using reflective schema inference (numeric ranges recovered, optional-field defaults not).
+[15:32:28] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing components for illagerinvasion:common
