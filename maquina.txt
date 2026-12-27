@@ -1,8 +1,8 @@
-Mem:            7931        3453         181          47        4658        4478
+Mem:            7931        3842         229          47        4225        4089
 Swap:           3071           0        3071
- 15:31:45 up 1 min,  0 users,  load average: 2.63, 1.11, 0.42
-java MB 2189
-[m[33m[15:31:45.340] [main/WARN] [mixin/]: Error loading class: net/strobel/inventive_inventory/features/sorting/SortingHandler (java.lang.ClassNotFoundException: net.strobel.inventive_inventory.features.sorting.SortingHandler) 
-[m[33m[15:31:45.342] [main/WARN] [mixin/]: Error loading class: de/rubixdev/inventorio/player/InventorioScreenHandler (java.lang.ClassNotFoundException: de.rubixdev.inventorio.player.InventorioScreenHandler) 
-[m[33m[15:31:45.343] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/trashslot/client/deletion/DefaultDeletionProvider (java.lang.ClassNotFoundException: net.blay09.mods.trashslot.client.deletion.DefaultDeletionProvider) 
-[m
+ 15:32:00 up 2 min,  0 users,  load average: 3.10, 1.28, 0.49
+java MB 2576
+[15:31:55] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[15:31:55] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[15:31:56] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (38.03 s after launch)
+[15:32:00] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getTemperature in lithium.mixins.json:world.temperature_cache.BiomeMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.perf.remove_biome_temperature_cache.BiomeMixin. Skipping method.
