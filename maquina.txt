@@ -1,8 +1,8 @@
-Mem:            7931        7410         286          33         545         521
+Mem:            7931        7433         256          33         552         498
 Swap:           3071         233        2838
- 15:37:51 up 8 min,  0 users,  load average: 10.58, 6.37, 2.88
-java MB 6742
-[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
-[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
-[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
-[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
+ 15:38:07 up 8 min,  0 users,  load average: 10.21, 6.50, 2.98
+java MB 6768
+[15:37:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | luta parado em 160 ticks: perdeu 23.0 em 2 golpes, 0 golpes anulados, deu 0.0 em 0 golpes, fps 2
+[15:37:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 159 ticks
+[15:37:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto kungfu_parado
+[15:37:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 golpes
