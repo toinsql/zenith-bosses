@@ -36,6 +36,16 @@ neoForge {
                 jvmArgument '-Xmx2G'
             }
         }
+        // A fight against every boss with the jars that lie in run/compat/mods.
+        compat {
+            client()
+            gameDirectory = project.file('run/compat')
+            systemProperty 'zenith.qa.compat', providers.gradleProperty('style').getOrElse('none')
+            systemProperty 'zenith.qa.bosses', providers.gradleProperty('bosses').getOrElse('')
+            systemProperty 'zenith.qa.ticks', providers.gradleProperty('ticks').getOrElse('')
+            programArguments.addAll('--username', 'Toin', '--width', '960', '--height', '540')
+            jvmArgument '-Xmx4G'
+        }
         shots {
             client()
             gameDirectory = project.file('run/shots')

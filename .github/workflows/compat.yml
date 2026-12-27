@@ -1,0 +1,92 @@
+# Test runs with the other mods of the same server. Only on branches named compat-*. Nothing here enters the jar.
+#   [compat:santoryu/none]   one machine per name: a style of Fighting Arts, or none for the plain fight
+#   [bosses:vesper,titan]    which bosses, all of them by default
+#   [fa:branch]              branch or commit of fighting-arts-mod, main by default
+#   [ticks:300]              length of each stage
+# The results go to branches named compat-out-<name>.
+name: compat
+on:
+  push:
+    branches: ['compat-*', '!compat-out-*']
+permissions:
+  contents: write
+concurrency:
+  group: compat-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      jobs: ${{ steps.plan.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          pick() { printf '%s' "$MSG" | tr '\n' ' ' | sed -n "s/.*\[$1:\([A-Za-z0-9_,./-]*\)\].*/\1/p"; }
+          pick compat | tr '/' '\n' | grep . | jq -R . | jq -sc . | sed 's/^/jobs=/' >> "$GITHUB_OUTPUT"
+          FA=$(pick fa); echo "fa=${FA:-main}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with: { repository: toinsql/fighting-arts-mod, ref: '${{ steps.plan.outputs.fa }}', path: other/fa }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { cache-read-only: false }
+      - name: Build
+        run: |
+          mkdir -p out jars
+          set -o pipefail
+          ./gradlew build qaClasses --stacktrace 2>&1 | tee out/build.log
+          (cd other/fa && chmod +x gradlew && ./gradlew :build --console=plain 2>&1 | tail -5 | tee ../../out/fa.log)
+          cp build/libs/*.jar out/; cp other/fa/build/libs/*.jar jars/
+      - uses: actions/upload-artifact@v4
+        with: { name: jars, path: jars, retention-days: 1 }
+      - name: Hand the build over
+        if: ${{ !cancelled() }}
+        run: |
+          cd out && git init -q && git checkout -q -b out
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "build for ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" out:refs/heads/compat-out-build
+  play:
+    needs: build
+    if: ${{ needs.build.outputs.jobs != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJSON(needs.build.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/download-artifact@v4
+        with: { name: jars, path: run/compat/mods }
+      - name: Play
+        env:
+          JOB: ${{ matrix.job }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          mkdir -p out/screenshots run/compat/config
+          pick() { printf '%s' "$MSG" | tr '\n' ' ' | sed -n "s/.*\[$1:\([A-Za-z0-9_,./-]*\)\].*/\1/p"; }
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
+          export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null
+          echo 'earlyWindowControl = false' > run/compat/config/fml.toml
+          ( until grep -q "COMPAT. DONE" out/run.log 2>/dev/null; do sleep 5; done; sleep 40; pkill -f runCompat; pkill java ) &
+          timeout 1900 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runCompat -Pstyle="$JOB" -Pbosses="$(pick bosses)" -Pticks="$(pick ticks)" --console=plain > out/run.log 2>&1 || echo "exit $?" >> out/run.log
+          for f in run/compat/screenshots/*.png; do convert "$f" -quality 92 "out/screenshots/$(basename "$f" .png).jpg"; done || true
+          cp -r run/compat/crash-reports out/ 2>/dev/null || true
+          grep -E 'COMPAT' out/run.log | tail -200 || true
+      - name: Hand the results over
+        if: ${{ !cancelled() }}
+        env:
+          JOB: ${{ matrix.job }}
+        run: |
+          cd out && git init -q && git checkout -q -b out
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "$JOB for ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" "out:refs/heads/compat-out-$JOB"
