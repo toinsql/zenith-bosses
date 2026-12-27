@@ -117,7 +117,7 @@ public final class Zenith {
     private static void dodge(ServerPlayer p) {
         long now = p.level().getGameTime();
         Long last = DODGING.get(p.getUUID());
-        if (!ZenithConfig.dodge() || Styles.fighting(p) || last != null && now - last < DODGE_COOLDOWN - 2 || bossNear(p.level(), p.position(), 128) == null) return;
+        if (!ZenithConfig.dodge() || last != null && now - last < DODGE_COOLDOWN - 2 || bossNear(p.level(), p.position(), 128) == null) return;
         DODGING.put(p.getUUID(), now);
         p.causeFoodExhaustion(.25F);
         Fx.send(p.serverLevel(), Fx.Kind.AFTERIMAGE, p.getId(), p.position(), Vec3.ZERO, Vec3.ZERO, 0, 0, 0xbfd8ff, 12);
@@ -146,7 +146,7 @@ public final class Zenith {
         }
         if (!(e.getEntity() instanceof Player p) || !(e.getSource().getEntity() instanceof ZBoss)) return;
         Long t = DODGING.get(p.getUUID());
-        if (t != null && !Styles.fighting(p) && p.level().getGameTime() - t <= DODGE_TICKS) e.setCanceled(true);
+        if (t != null && p.level().getGameTime() - t <= DODGE_TICKS) e.setCanceled(true);
     }
 
     /** Falling off the colossus hurts, but it is part of the climb and should not end the fight by itself. */
