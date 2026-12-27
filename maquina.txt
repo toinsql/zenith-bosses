@@ -1,8 +1,8 @@
-Mem:            7931        7516         206          34         519         415
+Mem:            7931        7558         163          34         520         373
 Swap:           3071         238        2833
- 15:39:27 up 9 min,  0 users,  load average: 9.92, 7.37, 3.58
-java MB 6827
-[15:39:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 159 ticks
+ 15:39:42 up 9 min,  0 users,  load average: 9.70, 7.45, 3.67
+java MB 6848
 [15:39:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto esgrima_parado
 [15:39:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 golpes
 [15:39:27] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2045ms or 40 ticks behind
+[15:39:34] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 7307 advancements
