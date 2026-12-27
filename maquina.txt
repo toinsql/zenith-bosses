@@ -1,8 +1,8 @@
-Mem:            7931        7545         187          34         509         386
-Swap:           3071         293        2778
- 15:40:43 up 10 min,  0 users,  load average: 9.02, 7.69, 3.99
-java MB 6874
-[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok estilo santoryu
-[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
-[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tecla key.fightingarts.toggle
-[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 130
+Mem:            7931        7544         191          34         505         387
+Swap:           3071         318        2753
+ 15:40:59 up 11 min,  0 users,  load average: 8.99, 7.76, 4.09
+java MB 6873
+[15:40:50] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | barco Chalupa 242 blocos, montou true
+[15:40:50] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 23.3 s | 100% FbPort.qa | 100% TickTask.run | 98% FbPort.stamp | 98% Level.setBlock | 98% ServerChunkCache.getChunk | 98% LevelReader.getChunk | 98% Level.getChunk | 98% ServerChunkCache$MainThreadExecutor.managedBlock | 52% L
+[15:40:51] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | conves em 639 72 0
+[15:40:51] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | estilo santoryu
