@@ -1,8 +1,8 @@
-Mem:            7931        7356         250          32         635         574
+Mem:            7931        7393         207          32         641         538
 Swap:           3071         233        2838
- 15:36:50 up 7 min,  0 users,  load average: 9.70, 5.31, 2.32
-java MB 6693
-[15:36:46] [Thread-44/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
-[15:36:46] [Thread-44/INFO] [EMI/]: [EMI] Loading plugin from accessories
-[15:36:46] [Thread-44/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
-[15:36:46] [Thread-44/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+ 15:37:05 up 7 min,  0 users,  load average: 10.09, 5.60, 2.47
+java MB 6716
+[15:37:01] [Render thread/INFO] [wi.de.vi.VisualHealth/]: Read texture from GL readback: citadel:patreon_space_station (64x32)
+[15:37:02] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.EntityMeshBoundsCache$BoundsCollector does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[15:37:02] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[15:37:02] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
