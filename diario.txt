@@ -55,3 +55,34 @@ java.io.FileNotFoundException: https://raw.githubusercontent.com/macuguita/macug
 [15:33:02] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 [15:33:03] [Worker-ResourceReload-0/INFO] [STDERR/]: [java.lang.Throwable:printStackTrace:651]: Geckolib.CompoundException: Unable to parse animation: sit
 [15:33:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:10] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+com.google.gson.JsonParseException: Invalid rotation 40.0 found, only -45/-22.5/0/22.5/45 allowed
+com.google.gson.JsonParseException: Invalid rotation 42.5 found, only -45/-22.5/0/22.5/45 allowed
+com.google.gson.JsonParseException: Model loader 'forge:item' not found. Registered loaders: supplementaries:extra_rotation, supplementaries:blackboard, neoforge:item_layers, amendments:waterlogged_lily, supplementaries:flower_box, amendments:hanging_pot, neoforge:fluid_container, neoforge:composite, supplementaries:rope_knot, supplementaries:jar, supplementaries:book_pile, amendments:carpet_overlay, supplementaries:faucet, supplementaries:random_rotation, amendments:cauldron, neoforge:empty, amendments:tool_hook, supplementaries:goblet, neoforge:separate_transforms, supplementaries:frame_block, neoforge:elements, amendments:wall_lantern, neoforge:obj, supplementaries:way_sign, supplementaries:rope_bunting
+[15:33:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:16] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:17] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:post' referenced from: heralds_luna:block/post: java.io.FileNotFoundException: minecraft:models/post.json
+[15:33:17] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:flag' referenced from: heralds_luna:block/flag_white: java.io.FileNotFoundException: minecraft:models/flag.json
+[15:33:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/runefused_carver' referenced from: simplymore:item/runefused_carver: java.io.FileNotFoundException: simplymore:models/item/runefused_carver.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/soul_foreseer' referenced from: simplymore:item/soul_foreseer: java.io.FileNotFoundException: simplymore:models/item/soul_foreseer.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_boots' referenced from: aces_spell_utils:item/example_armor_boots: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_boots.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'treasures_of_the_dead:item/bicorn_test' referenced from: treasures_of_the_dead:item/bicorn_test: java.io.FileNotFoundException: treasures_of_the_dead:models/item/bicorn_test.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/scarab_roller' referenced from: simplymore:item/scarab_roller: java.io.FileNotFoundException: simplymore:models/item/scarab_roller.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_helmet' referenced from: aces_spell_utils:item/example_armor_helmet: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_helmet.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/netherfused_carver' referenced from: simplymore:item/netherfused_carver: java.io.FileNotFoundException: simplymore:models/item/netherfused_carver.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/molten_flare' referenced from: simplymore:item/molten_flare: java.io.FileNotFoundException: simplymore:models/item/molten_flare.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_chestplate' referenced from: aces_spell_utils:item/example_armor_chestplate: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_chestplate.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'aces_spell_utils:item/example_armor_leggings' referenced from: aces_spell_utils:item/example_armor_leggings: java.io.FileNotFoundException: aces_spell_utils:models/item/example_armor_leggings.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/mimicry' referenced from: simplymore:item/mimicry: java.io.FileNotFoundException: simplymore:models/item/mimicry.json
+[15:33:23] [Worker-ResourceReload-0/WARN] [minecraft/ModelBakery]: Unable to load model: 'simplymore:item/exedrill' referenced from: simplymore:item/exedrill: java.io.FileNotFoundException: simplymore:models/item/exedrill.json
+[15:33:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
