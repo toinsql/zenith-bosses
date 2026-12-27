@@ -367,3 +367,16 @@ java.io.IOException: Couldn't compile dynamic fragment program (relics:astral_ne
 [15:42:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 1.86 por segundo
 [15:42:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
 [15:42:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[15:42:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros mar 2.97 por segundo
+[15:42:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros mar
+[15:42:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | figuras: 338 MB viraram 40 MB, 1 MB voltaram; estruturas antigas: 356 prontas, 0 convertidas na hora; passos de fisica guardados 60660
+[15:42:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | peso fps 3 memoria usada 2833 MB, cena cpu 0 ms, tela 1280x720
+[15:42:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok peso 
+[15:42:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | estado fps 3 mspt 26.094715 chunks 1483 entidades 24 em BlockPos{x=635, y=64, z=-10} chao Block{minecraft:sand} vida 1004.32477 [seadwellers:mermorph=10, reel_and_ripple:fishing_hotspot=5, minecraft:turtle=3, minecraft:drowned=2, minecraft:skeleton=1, minecraft:player=1, minecraft:falling_block=1, sableseas:krakhul=1]
+[15:42:33] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok estado 
+[15:42:38] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | fim do roteiro
+[15:42:39] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+java.lang.NullPointerException: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+[15:42:39] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+java.lang.NullPointerException: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
+java.lang.NullPointerException: Cannot invoke "de.maxhenkel.voicechat.voice.client.MicThread.close()" because "this.micThread" is null
