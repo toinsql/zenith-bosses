@@ -1,8 +1,8 @@
-Mem:            7931        7433         256          33         552         498
+Mem:            7931        7456         227          33         558         475
 Swap:           3071         233        2838
- 15:38:07 up 8 min,  0 users,  load average: 10.21, 6.50, 2.98
-java MB 6768
-[15:37:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | luta parado em 160 ticks: perdeu 23.0 em 2 golpes, 0 golpes anulados, deu 0.0 em 0 golpes, fps 2
-[15:37:54] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 159 ticks
-[15:37:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto kungfu_parado
-[15:37:55] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 golpes
+ 15:38:24 up 8 min,  0 users,  load average: 10.75, 6.89, 3.18
+java MB 6778
+[15:38:20] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 150, 33, 816)
+[15:38:20] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 144, 33, 809)
+[15:38:20] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: 156, 42, 789)
+[15:38:21] [Worker-Main-1/INFO] [co.co.to.tp.tp.FbTrim/]: Mixins ja aplicados: 0 soltos, 140 ainda esperam a classe
