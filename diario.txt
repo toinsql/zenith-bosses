@@ -356,3 +356,6 @@ java.io.IOException: Couldn't compile dynamic fragment program (relics:astral_ne
 [15:41:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op execute as Dev at Dev run sableseas giant spawn krakhul 24
 [15:41:50] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
 [15:42:01] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 parado
+[15:42:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | luta parado em 200 ticks: perdeu 0.0 em 0 golpes, 0 golpes anulados, deu 0.0 em 0 golpes, fps 4
+[15:42:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 199 ticks
+[15:42:12] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 300 golpes
