@@ -1,8 +1,8 @@
-Mem:            7931        5639         174          51        2468        2292
+Mem:            7931        5752         155          51        2372        2179
 Swap:           3071           0        3071
- 15:33:38 up 3 min,  0 users,  load average: 3.97, 2.05, 0.84
-java MB 4496
-[15:33:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:33:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:33:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:33:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 15:33:53 up 4 min,  0 users,  load average: 4.33, 2.22, 0.92
+java MB 4611
+[15:33:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:cinnamon_leaves had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f8ecf04f7d8@32021bb2 and will not use per-vertex coloring
+[15:33:52] [Worker-ResourceReload-0/INFO] [co.en.pr.Progressivestages/]: ProgressiveStages client setup
+[15:33:52] [Worker-ResourceReload-0/INFO] [obese_crops/]: Initializing obese_crops Client
+[15:33:52] [Render thread/INFO] [STDOUT/]: [com.dups.musicregions.config.ResourcePackGenerator:generate:137]: [Music Regions] Generated external resource pack.
