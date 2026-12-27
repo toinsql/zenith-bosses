@@ -1,8 +1,8 @@
-Mem:            7931        7404         194          32         643         526
+Mem:            7931        7410         286          33         545         521
 Swap:           3071         233        2838
- 15:37:35 up 7 min,  0 users,  load average: 10.59, 6.15, 2.75
-java MB 6739
-[15:37:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op execute as Dev at Dev run zenith spawn kronvael
-[15:37:13] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
-[15:37:29] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/playeranimator is slow: 255 microseconds a call on average, over four times its budget of 50
-[15:37:34] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 6424ms or 128 ticks behind
+ 15:37:51 up 8 min,  0 users,  load average: 10.58, 6.37, 2.88
+java MB 6742
+[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
+[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
+[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[15:37:48] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
