@@ -1,8 +1,8 @@
-Mem:            7931        7461         222          33         558         470
+Mem:            7931        7469         213          33         560         462
 Swap:           3071         233        2838
- 15:38:39 up 8 min,  0 users,  load average: 10.71, 7.07, 3.30
-java MB 6782
-[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 119 ticks
-[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 1.06 por segundo
-[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
-[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
+ 15:38:55 up 9 min,  0 users,  load average: 10.35, 7.17, 3.39
+java MB 6801
+[15:38:50] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 391, 33, -222)
+[15:38:50] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
+[15:38:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op execute as Dev at Dev run zenith spawn ismare
+[15:38:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
