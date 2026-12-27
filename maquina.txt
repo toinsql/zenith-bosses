@@ -1,6 +1,6 @@
-Mem:            7931        7278         449          32         511         653
+Mem:            7931        7285         442          32         511         646
 Swap:           3071         401        2670
- 15:47:21 up 17 min,  0 users,  load average: 0.37, 3.31, 3.44
+ 15:47:34 up 17 min,  0 users,  load average: 0.35, 3.17, 3.39
 java MB 6569
 [15:42:41] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 [15:42:41] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
