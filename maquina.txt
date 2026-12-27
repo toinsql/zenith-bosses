@@ -1,9 +1,8 @@
-Mem:            7931        6921         237          31        1087        1010
+Mem:            7931        6973         178          31        1093         957
 Swap:           3071         233        2838
- 15:35:19 up 5 min,  0 users,  load average: 6.73, 3.55, 1.51
-java MB 6222
-[15:35:19] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: wildspeaker/progression.toml
-[15:35:19] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: pathfinder/stage.toml
-[15:35:19] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: pathfinder/rules.toml
-[15:35:19] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: pathfinder/progression.toml
-[15:35:19] [Server thread/INFO] [co.en.pr.se.lo.StageFileLoader/]: Generated showcase stage file: spellblade/stage.toml
+ 15:35:33 up 5 min,  0 users,  load average: 6.98, 3.71, 1.58
+java MB 6292
+[15:35:32] [Render thread/WARN] [io.ne.bo.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0xa4d9e2f1]'
+[15:35:32] [Netty Server IO #1/INFO] [de.ry.sa.Sable/]: Server UDP channel active
+[15:35:32] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
+[15:35:32] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
