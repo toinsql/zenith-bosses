@@ -41,6 +41,8 @@ jobs:
           ./gradlew build qaClasses --stacktrace 2>&1 | tee out/build.log
           (cd other/fa && chmod +x gradlew && ./gradlew :build --console=plain 2>&1 | tail -5 | tee ../../out/fa.log)
           cp build/libs/*.jar out/; cp other/fa/build/libs/*.jar jars/
+          # Outside a launcher that mod asks for its own test commands, which its jar leaves out.
+          (cd other/fa/build/classes/java/main && jar uf "$(ls $GITHUB_WORKSPACE/jars/fighting-arts-*.jar)" fightingarts/DebugCommands.class)
       - uses: actions/upload-artifact@v4
         with: { name: jars, path: jars, retention-days: 1 }
       - name: Hand the build over
@@ -76,8 +78,9 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
           export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null
           echo 'earlyWindowControl = false' > run/compat/config/fml.toml
-          ( until grep -q "COMPAT. DONE" out/run.log 2>/dev/null; do sleep 5; done; sleep 40; pkill -f runCompat; pkill java ) &
-          timeout 1900 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runCompat -Pstyle="$JOB" -Pbosses="$(pick bosses)" -Pticks="$(pick ticks)" --console=plain > out/run.log 2>&1 || echo "exit $?" >> out/run.log
+          ( until grep -qE "COMPAT. DONE|Failed to create mod instance|Preparing crash report|crash report has been saved" out/run.log 2>/dev/null; do sleep 5; done; sleep 20; pkill -f runCompat; pkill java ) &
+          ( while sleep 60; do grep -aE 'COMPAT|FAIL' out/run.log | tail -40 | cut -c1-300; done ) &
+          timeout 1500 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runCompat -Pstyle="$JOB" -Pbosses="$(pick bosses)" -Pticks="$(pick ticks)" --console=plain > out/run.log 2>&1 || echo "exit $?" >> out/run.log
           for f in run/compat/screenshots/*.png; do convert "$f" -quality 92 "out/screenshots/$(basename "$f" .png).jpg"; done || true
           cp -r run/compat/crash-reports out/ 2>/dev/null || true
           grep -E 'COMPAT' out/run.log | tail -200 || true
