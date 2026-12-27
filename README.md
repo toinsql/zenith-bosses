@@ -59,7 +59,7 @@ Para o mod do SMP (câmera, funções, Reis dos Mares, coroa, 7 dias), o Zenith 
 
 ## Jogar
 
-- **Esquiva:** `Alt` esquerdo perto de um boss. Muda em Controles.
+- **Esquiva:** `Alt` esquerdo perto de um boss. Muda em Controles. Com o Fighting Arts instalado, some: vale só o dash dele.
 - **Colosso:** ande por cima dele como se fosse chão. No pelo, segure para frente ou pulo para subir. Segure agachar quando ele se sacudir.
 - Os bosses ignoram quem está no criativo ou espectador.
 - Vida cresce com o número de jogadores; cada um que lutou recebe a sua parte dos itens.

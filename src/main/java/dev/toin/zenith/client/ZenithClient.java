@@ -2,6 +2,7 @@ package dev.toin.zenith.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.toin.zenith.Zenith;
+import dev.toin.zenith.ZenithConfig;
 import dev.toin.zenith.ZenithRegistry;
 import dev.toin.zenith.entity.Heliarch;
 import dev.toin.zenith.entity.Orogath;
@@ -51,7 +52,7 @@ public final class ZenithClient {
 
     @SubscribeEvent
     static void keys(RegisterKeyMappingsEvent e) {
-        e.register(DODGE);
+        if (ZenithConfig.hasDodge()) e.register(DODGE);
     }
 
     @SubscribeEvent
