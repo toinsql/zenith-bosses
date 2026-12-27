@@ -1,8 +1,8 @@
-Mem:            7931        6973         178          31        1093         957
+Mem:            7931        7284         163          31         796         646
 Swap:           3071         233        2838
- 15:35:33 up 5 min,  0 users,  load average: 6.98, 3.71, 1.58
-java MB 6292
-[15:35:32] [Render thread/WARN] [io.ne.bo.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0xa4d9e2f1]'
-[15:35:32] [Netty Server IO #1/INFO] [de.ry.sa.Sable/]: Server UDP channel active
-[15:35:32] [Render thread/INFO] [de.ry.sa.Sable/]: Starting local client UDP channel future
-[15:35:32] [Netty Local Client IO #1/INFO] [de.ry.sa.Sable/]: Client UDP channel active
+ 15:35:48 up 5 min,  0 users,  load average: 7.60, 4.00, 1.71
+java MB 6596
+[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=23, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:73(6): warning: `flw_material' used uninitialized'
+[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=24, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:75(13): warning: `flw_material' used uninitialized'
+[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=25, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:115(6): warning: `flw_material' used uninitialized'
+[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=26, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:121(6): warning: `flw_material' used uninitialized'
