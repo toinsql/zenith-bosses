@@ -1,8 +1,8 @@
-Mem:            7931        6947         169          51        1152         984
-Swap:           3071           0        3071
- 15:34:07 up 4 min,  0 users,  load average: 4.75, 2.42, 1.00
-java MB 5804
-[15:34:06] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
-[15:34:06] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
-[15:34:06] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
-[15:34:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+Mem:            7931        7013         346          51         905         918
+Swap:           3071           9        3062
+ 15:34:22 up 4 min,  0 users,  load average: 6.09, 2.83, 1.16
+java MB 6032
+	at TRANSFORMER/veil@4.3.2/foundry.veil.impl.client.render.dynamicbuffer.VanillaShaderCompiler.lambda$reload$2(VanillaShaderCompiler.java:127) ~[veil-neoforge-1.21.1-4.3.2.jar%23809!/:4.3.2] {re:mixin,re:classloading}
+	at TRANSFORMER/veil@4.3.2/foundry.veil.impl.ThreadTaskScheduler.run(ThreadTaskScheduler.java:89) ~[veil-neoforge-1.21.1-4.3.2.jar%23809!/:4.3.2] {re:classloading}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
+[15:34:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224

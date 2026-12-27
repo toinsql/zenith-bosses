@@ -153,3 +153,5 @@ java.lang.NoSuchMethodException: com.simibubi.create.impl.registry.SimpleRegistr
 [15:33:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
 java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
 [15:34:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.value" is null
+[15:34:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
