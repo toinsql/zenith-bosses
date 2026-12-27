@@ -1,8 +1,8 @@
-Mem:            7931        7013         346          51         905         918
-Swap:           3071           9        3062
- 15:34:22 up 4 min,  0 users,  load average: 6.09, 2.83, 1.16
-java MB 6032
-	at TRANSFORMER/veil@4.3.2/foundry.veil.impl.client.render.dynamicbuffer.VanillaShaderCompiler.lambda$reload$2(VanillaShaderCompiler.java:127) ~[veil-neoforge-1.21.1-4.3.2.jar%23809!/:4.3.2] {re:mixin,re:classloading}
-	at TRANSFORMER/veil@4.3.2/foundry.veil.impl.ThreadTaskScheduler.run(ThreadTaskScheduler.java:89) ~[veil-neoforge-1.21.1-4.3.2.jar%23809!/:4.3.2] {re:classloading}
-	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
-[15:34:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+Mem:            7931        6635         608          28         999        1296
+Swap:           3071         236        2835
+ 15:34:36 up 4 min,  0 users,  load average: 5.93, 2.95, 1.23
+java MB 5965
+[15:34:35] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_abyss:blocks/geothermal_vent - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_abyss:geothermal_vent
+[15:34:36] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_verdant_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_de
+[15:34:36] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_beige_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depo
+[15:34:36] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:stabilized:blocks/stabilizer_bearing - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: simulated:stabilizer_bearing
