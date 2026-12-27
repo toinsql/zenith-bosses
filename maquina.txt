@@ -1,8 +1,8 @@
-Mem:            7931        7458         265          34         517         473
+Mem:            7931        7516         206          34         519         415
 Swap:           3071         238        2833
- 15:39:10 up 9 min,  0 users,  load average: 10.10, 7.27, 3.49
-java MB 6801
-[15:38:50] [Worker-Main-2/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 398, 33, -215)
-[15:38:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op execute as Dev at Dev run zenith spawn ismare
-[15:38:53] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
-[15:39:06] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 160 parado
+ 15:39:27 up 9 min,  0 users,  load average: 9.92, 7.37, 3.58
+java MB 6827
+[15:39:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 159 ticks
+[15:39:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto esgrima_parado
+[15:39:23] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 golpes
+[15:39:27] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2045ms or 40 ticks behind
