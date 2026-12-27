@@ -1,0 +1,100 @@
+cria 20261224
+dentro
+espera 100
+fecha
+espera 10
+fecha
+op gamerule sendCommandFeedback false
+op gamerule doMobSpawning false
+op gamerule keepInventory true
+op gamemode survival Dev
+op op Dev
+op effect give Dev saturation infinite 1 true
+op time set 5000
+op weather clear 100000
+opcao dist 6
+espera 200
+fecha
+eu
+estado
+quadros x
+espera 100
+quadros mundo
+peso
+estilo kungfu
+espera 10
+tecla key.fightingarts.toggle
+espera 130
+op execute as Dev at Dev run zenith spawn kronvael
+espera 200
+luta 160 parado
+foto kungfu_parado
+luta 200 golpes
+foto kungfu_golpes
+luta 200 golpes
+luta 120 alt
+quadros x
+espera 60
+quadros kungfu_kronvael
+peso
+op execute as Dev at Dev run zenith clear
+espera 10
+tecla key.fightingarts.toggle
+espera 80
+estilo esgrima
+espera 10
+tecla key.fightingarts.toggle
+espera 130
+op execute as Dev at Dev run zenith spawn ismare
+espera 200
+luta 160 parado
+foto esgrima_parado
+luta 200 golpes
+foto esgrima_golpes
+luta 200 golpes
+luta 120 alt
+quadros x
+espera 60
+quadros esgrima_ismare
+peso
+op execute as Dev at Dev run zenith clear
+espera 10
+tecla key.fightingarts.toggle
+espera 80
+barco 0
+espera 200
+conves
+espera 60
+pegadas
+estilo santoryu
+espera 10
+tecla key.fightingarts.toggle
+espera 130
+pegadas
+foto conves
+aperta 342
+espera 20
+pegadas
+aperta 342
+espera 20
+pegadas
+op execute as Dev at Dev run zenith spawn mordrake
+espera 200
+luta 200 parado
+foto mar_parado
+luta 300 golpes
+foto mar_golpes
+pegadas
+op execute as Dev at Dev run zenith clear
+espera 20
+op execute as Dev at Dev run sableseas giant spawn krakhul 24
+espera 200
+luta 200 parado
+luta 300 golpes
+foto gigante
+pegadas
+quadros x
+espera 100
+quadros mar
+peso
+estado
