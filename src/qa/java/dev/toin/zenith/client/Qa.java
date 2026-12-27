@@ -211,9 +211,10 @@ final class Qa {
         if (all || WANT.contains("soak")) for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (!b.equals("ismare")) soak(b);
         for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (WANT.contains("soak_" + b)) soak(b);
         if (WANT.contains("echoes")) echoes();
-        for (String q : WANT) if (q.startsWith("shade_") || q.startsWith("packs_")) {
+        for (String q : WANT) if (q.startsWith("shade_") || q.startsWith("packs_") || q.startsWith("more_")) {
             free = true;
             if (q.startsWith("shade_")) shade(q.substring(6));
+            else if (q.startsWith("more_")) more(q.substring(5));
             else packs(q.substring(6));
             free = false;
         }
@@ -315,10 +316,30 @@ final class Qa {
         still("titan", "portrait", new Vec3(5, 4, 27), new Vec3(0, 20, -20), false, 230);
     }
 
-    /** One boss under every pack. */
+    /** What is not a boss: relics, the dragon and her second sky, ships, crystals, and a boss still asleep. */
+    private static void more(String p) {
+        pack(p);
+        step("only ignaroth", () -> only = "ignaroth", () -> true, 5);
+        placeIn("ignaroth", -60);
+        still("ignaroth", "asleep", new Vec3(-7, 3.2, 20), new Vec3(0, 3.5, 0), false, 40);
+        step("any", () -> only = null, () -> true, 5);
+        relics();
+        hold("mordrake");
+        clip("mordrake", "barrage", 14, new Vec3(12, 8, 22), new Vec3(0, 4, 2), false, 40, 70);
+        clip("mordrake", "keelhaul", 14, new Vec3(14, 10, 22), new Vec3(0, 4, 0), false, 122);
+        step("any", () -> only = null, () -> true, 5);
+        veil();
+        sky(4, "titan");
+        still("titan", "portrait", new Vec3(5, 4, 27), new Vec3(0, 20, -20), false, 230);
+        clip("titan", "planets", 10, new Vec3(-24, 12, 34), new Vec3(0, 22, -16), false, 60, 120);
+        clip("titan", "ember", 14, new Vec3(16, 5, 27), new Vec3(0, 14, -12), false, 60);
+    }
+
+    /** One boss under every pack, with a creature of the plain game beside it to compare. */
     private static void packs(String n) {
         pack("none");
         hold(n);
+        step("golem", () -> cmd("summon iron_golem 4 " + (Y + .1) + " 2 {NoAI:1b}", 0, Y, 0), () -> ++wait > 5, 20);
         for (String p : PACKS) {
             pack(p);
             portrait(n);

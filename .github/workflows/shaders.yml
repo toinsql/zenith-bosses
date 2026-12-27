@@ -42,6 +42,8 @@ jobs:
           ./gradlew build qaClasses > out/build.log 2>&1 || { tail -60 out/build.log; exit 1; }
           cp build/libs/*.jar out/
           export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe ALSOFT_DRIVERS=null
+          # Aurora asks for the compatibility profile, which the software renderer only gives when told to.
+          case "$SCENES" in *aurora*) export MESA_GL_VERSION_OVERRIDE=4.5COMPAT MESA_GLSL_VERSION_OVERRIDE=450;; esac
           timeout 2700 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runShots -Pscenes="$SCENES" > out/shots.log 2>&1 || echo "exit $?" >> out/shots.log
           for f in run/shots/screenshots/*.png; do convert "$f" -quality 92 "out/screenshots/$(basename "$f" .png).jpg"; done || true
           cp -r run/shots/crash-reports out/ 2>/dev/null || true

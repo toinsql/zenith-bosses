@@ -13,6 +13,7 @@ import dev.toin.zenith.entity.ZBoss;
 import dev.toin.zenith.rig.Rig;
 import java.util.function.IntPredicate;
 import net.minecraft.client.renderer.LevelRenderer;
+import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.culling.Frustum;
 import net.minecraft.client.renderer.entity.EntityRenderer;
@@ -110,9 +111,12 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
             }
             default -> {}
         }
+        if (rig.name.equals("heliarch")) light = 0xF000F0;
+        // Packs turn full light into something far brighter than white, and pale skins lose their drawing.
+        if (Packs.active() && light == 0xF000F0) light = LightTexture.pack(rig.name.equals("titan") ? 5 : 11, rig.name.equals("titan") ? 7 : 15);
         if (e.isCopy()) strength *= .8F;
         if (e.dormant()) strength *= .25F + .1F * (float) beat;
-        draw.body(rig, pose, local, stack, buffers, hidden, rig.name.equals("heliarch") ? 0xF000F0 : light, e.hurtTime > 6, alpha, (float) beat * strength, bloom);
+        draw.body(rig, pose, local, stack, buffers, hidden, light, e.hurtTime > 6, alpha, (float) beat * strength, bloom);
         float power = strength;
         FxWorld.late(p -> light(e, p, rig, pose, at, yaw, local, e.tickCount - 1 + partial, power));
     }
