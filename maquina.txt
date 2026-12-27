@@ -1,8 +1,8 @@
-Mem:            7931        5752         155          51        2372        2179
+Mem:            7931        6947         169          51        1152         984
 Swap:           3071           0        3071
- 15:33:53 up 4 min,  0 users,  load average: 4.33, 2.22, 0.92
-java MB 4611
-[15:33:51] [Worker-ResourceReload-0/INFO] [Sodium/]: Block croptopia:cinnamon_leaves had its color provider replaced with com.epherical.croptopia.client.ClientFunctions$$Lambda/0x00007f8ecf04f7d8@32021bb2 and will not use per-vertex coloring
-[15:33:52] [Worker-ResourceReload-0/INFO] [co.en.pr.Progressivestages/]: ProgressiveStages client setup
-[15:33:52] [Worker-ResourceReload-0/INFO] [obese_crops/]: Initializing obese_crops Client
-[15:33:52] [Render thread/INFO] [STDOUT/]: [com.dups.musicregions.config.ResourcePackGenerator:generate:137]: [Music Regions] Generated external resource pack.
+ 15:34:07 up 4 min,  0 users,  load average: 4.75, 2.42, 1.00
+java MB 5804
+[15:34:06] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 parcool:textures/atlas/action_icons.png-atlas
+[15:34:06] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 parcool:textures/atlas/gui.png-atlas
+[15:34:06] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 parcool:textures/atlas/parcool_guide_img.png-atlas
+[15:34:07] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
