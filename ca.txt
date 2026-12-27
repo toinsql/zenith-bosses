@@ -9,6 +9,8 @@ op gamerule doMobSpawning false
 op gamerule keepInventory true
 op gamemode survival Dev
 op op Dev
+op attribute Dev minecraft:generic.max_health base set 1000
+op effect give Dev regeneration infinite 60 true
 op effect give Dev saturation infinite 1 true
 op time set 5000
 op weather clear 100000
@@ -57,6 +59,9 @@ quadros x
 espera 60
 quadros enxada_noctavar
 peso
+op effect clear Dev
+op attribute Dev minecraft:generic.max_health base set 20
+espera 10
 op damage Dev 100000 minecraft:generic
 espera 30
 guardas
