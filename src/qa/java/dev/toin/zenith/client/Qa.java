@@ -197,6 +197,7 @@ final class Qa {
 
     private static void script() {
         boolean all = WANT.contains("all");
+        for (String q : WANT) if (q.startsWith("on_")) pack(q.substring(3));
         if (all || WANT.stream().anyMatch(s -> s.startsWith("vesper"))) vesper();
         if (all || WANT.stream().anyMatch(s -> s.startsWith("heliarch"))) heliarch();
         if (all || WANT.stream().anyMatch(s -> s.startsWith("orogath"))) orogath();
@@ -338,6 +339,14 @@ final class Qa {
     /** One boss under every pack, with a creature of the plain game beside it to compare. */
     private static void packs(String n) {
         pack("none");
+        if (n.equals("titan")) {
+            sky(4, "titan");
+            for (String p : PACKS) {
+                pack(p);
+                still("titan", "portrait", new Vec3(5, 4, 27), new Vec3(0, 20, -20), false, p.equals("none") ? 230 : 14);
+            }
+            return;
+        }
         hold(n);
         step("golem", () -> cmd("summon iron_golem 4 " + (Y + .1) + " 2 {NoAI:1b}", 0, Y, 0), () -> ++wait > 5, 20);
         for (String p : PACKS) {

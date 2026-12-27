@@ -113,7 +113,7 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
         }
         if (rig.name.equals("heliarch")) light = 0xF000F0;
         // Packs turn full light into something far brighter than white, and pale skins lose their drawing.
-        if (Packs.active() && light == 0xF000F0) light = LightTexture.pack(rig.name.equals("titan") ? 5 : 11, rig.name.equals("titan") ? 7 : 15);
+        if (Packs.active() && light == 0xF000F0) light = LightTexture.pack(11, rig.name.equals("titan") ? 12 : 15);
         if (e.isCopy()) strength *= .8F;
         if (e.dormant()) strength *= .25F + .1F * (float) beat;
         draw.body(rig, pose, local, stack, buffers, hidden, light, e.hurtTime > 6, alpha, (float) beat * strength, bloom);
