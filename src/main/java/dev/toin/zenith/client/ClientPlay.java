@@ -1,6 +1,7 @@
 package dev.toin.zenith.client;
 
 import dev.toin.zenith.Footing;
+import dev.toin.zenith.Styles;
 import dev.toin.zenith.Zenith;
 import dev.toin.zenith.ZenithConfig;
 import dev.toin.zenith.entity.ColossusShape;
@@ -65,7 +66,7 @@ public final class ClientPlay {
         if (dodgeCooldown > 0) dodgeCooldown--;
         boolean pressed = false;
         while (ZenithClient.DODGE.consumeClick()) pressed = true;
-        if (pressed && boss != null && dodgeCooldown == 0 && ZenithConfig.dodge() && mc.screen == null && !p.isPassenger() && !p.isSpectator() && p.getFoodData().getFoodLevel() > 0) dodge(p);
+        if (pressed && boss != null && dodgeCooldown == 0 && ZenithConfig.dodge() && !Styles.fighting(p) && mc.screen == null && !p.isPassenger() && !p.isSpectator() && p.getFoodData().getFoodLevel() > 0) dodge(p);
         ride(p);
     }
 
