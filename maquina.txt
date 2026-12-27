@@ -1,8 +1,8 @@
-Mem:            7931        5284         222          51        2777        2647
+Mem:            7931        5639         174          51        2468        2292
 Swap:           3071           0        3071
- 15:33:24 up 3 min,  0 users,  load average: 3.79, 1.95, 0.79
-java MB 4115
-[15:33:23] [Worker-ResourceReload-1/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword TEST.png, ignoring
-[15:33:23] [Worker-ResourceReload-1/ERROR] [minecraft/Util]: Invalid path in pack: integrated_simply_swords:textures/item/knavesneeds/soulsweapons/translucent/translucent_sword BASE.png, ignoring
-[15:33:24] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[15:33:24] [Worker-ResourceReload-1/INFO] [co.co.to.tp.tp.FbAtlas/]: Folha dos blocos: 3027 peles de bicho ficam, 2673 saem (96 milhoes de pontos)
+ 15:33:38 up 3 min,  0 users,  load average: 3.97, 2.05, 0.84
+java MB 4496
+[15:33:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:35] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+[15:33:37] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
