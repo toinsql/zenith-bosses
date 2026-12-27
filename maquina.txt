@@ -1,8 +1,8 @@
-Mem:            7931        2211         312          47        5768        5719
+Mem:            7931        3453         181          47        4658        4478
 Swap:           3071           0        3071
- 15:31:31 up 1 min,  0 users,  load average: 2.42, 0.99, 0.37
-java MB 876
-[m[32m[15:31:29.449] [main/INFO] [Configured Defaults/]: Created fresh 'jogo/configureddefaults/README.md' file 
-[m[32m[15:31:29.454] [main/INFO] [loading.LanguageProviderLoader/]: PreloadingTricks calling PreloadingTricksCallbacks#SETUP_LANGUAGE_ADAPTER in `LanguageLoadingProvider#<init>` 
-[m[32m[15:31:30.369] [main/INFO] [loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [openpartiesandclaims] 
+ 15:31:45 up 1 min,  0 users,  load average: 2.63, 1.11, 0.42
+java MB 2189
+[m[33m[15:31:45.340] [main/WARN] [mixin/]: Error loading class: net/strobel/inventive_inventory/features/sorting/SortingHandler (java.lang.ClassNotFoundException: net.strobel.inventive_inventory.features.sorting.SortingHandler) 
+[m[33m[15:31:45.342] [main/WARN] [mixin/]: Error loading class: de/rubixdev/inventorio/player/InventorioScreenHandler (java.lang.ClassNotFoundException: de.rubixdev.inventorio.player.InventorioScreenHandler) 
+[m[33m[15:31:45.343] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/trashslot/client/deletion/DefaultDeletionProvider (java.lang.ClassNotFoundException: net.blay09.mods.trashslot.client.deletion.DefaultDeletionProvider) 
 [m
