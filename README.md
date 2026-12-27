@@ -67,11 +67,20 @@ Para o mod do SMP (câmera, funções, Reis dos Mares, coroa, 7 dias), o Zenith 
 
 Comandos de teste (precisa de OP): `/zenith awaken` acorda o boss mais perto, `/zenith spawn <boss>`, `/zenith goddess phase <3|4>`, `/zenith attack <golpe>`, `/zenith break <0-4>`, `/zenith clear`.
 
+## Com shader (Iris)
+
+Shader não é obrigatório, e sem ele nada muda. Com um pacote de shader ligado:
+
+- A pele, as sombras e a luz dos bosses seguem o pacote. O brilho, os ataques e o céu de cada luta são desenhados por cima do quadro pronto, então ficam iguais em qualquer pacote.
+- Muitos pacotes trocam a pele pela camada de brilho em vez de somar as duas. Por isso existem as `*_lit.png`, com buracos onde nada brilha. Ao mudar uma `*_glow.png`, rode `python3 tools/gen_lit.py`.
+- Correção só do lado do jogador: a 2.1.1 e a 2.1.0 conversam entre si, mas só vê os bosses certos quem tem a 2.1.1.
+
 ## Código
 
 - `tools/art`: modelos, texturas e animações, gerados em Python para `assets/zenith/rig` e `textures`.
 - `tools/shaders`: GLSL dos efeitos; `tools/gen_shaders.py` monta os arquivos do jogo.
 - `tools/audio/synth.py`: todos os sons e as dezesseis músicas.
 - `tools/gen_data.py`: textos, receitas, estruturas, dimensões, conquistas.
+- `.github/workflows/shaders.yml`: na branch `zenith-shaders`, `[shade:shade_photon/packs_vesper/more_photon]` no commit fotografa os bosses com os shaders do Floodborn.
 - `src/qa`: testes automáticos com fotos do jogo (`./gradlew runShots -Pscenes=maravel`). Não vai no `.jar`.
 - `./gradlew build` gera o `.jar` em `build/libs`; `./gradlew runClient` abre o jogo.

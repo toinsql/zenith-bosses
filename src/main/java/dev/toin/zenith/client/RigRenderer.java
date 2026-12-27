@@ -50,8 +50,9 @@ final class RigRenderer {
         }
     }
 
-    static void entity(Rig rig, Matrix4f root, Matrix4f[] pose, IntPredicate hidden, VertexConsumer vc, int color, int overlay, int light) {
-        walk(rig, root, pose, 0, Rig.GALAXY, hidden, (x, y, z, u, v, nx, ny, nz, fu, fv) -> vc.addVertex(x, y, z).setColor(color).setUv(u, v).setOverlay(overlay).setLight(light).setNormal(nx, ny, nz));
+    /** whole also draws the boxes that are windows into something else, which only have a shape here. */
+    static void entity(Rig rig, Matrix4f root, Matrix4f[] pose, IntPredicate hidden, VertexConsumer vc, int color, int overlay, int light, boolean whole) {
+        walk(rig, root, pose, 0, whole ? 0 : Rig.GALAXY, hidden, (x, y, z, u, v, nx, ny, nz, fu, fv) -> vc.addVertex(x, y, z).setColor(color).setUv(u, v).setOverlay(overlay).setLight(light).setNormal(nx, ny, nz));
     }
 
     static Matrix4f root(float yaw) {

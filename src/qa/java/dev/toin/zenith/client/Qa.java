@@ -89,13 +89,13 @@ final class Qa {
     }
 
     private static ZBoss boss() {
-        for (Entity e : mc().level.entitiesForRendering()) if (e instanceof ZBoss b && !b.isCopy()) return b;
+        for (Entity e : mc().level.entitiesForRendering()) if (e instanceof ZBoss b && !b.isCopy() && (only == null || only.equals(b.animator.rig.name))) return b;
         return null;
     }
 
     private static void onBoss(Consumer<ZBoss> c) {
         server(w -> {
-            for (Entity e : w.getAllEntities()) if (e instanceof ZBoss b && !b.isCopy()) {
+            for (Entity e : w.getAllEntities()) if (e instanceof ZBoss b && !b.isCopy() && (only == null || only.equals(b.animator.rig.name))) {
                 c.accept(b);
                 return;
             }
@@ -116,7 +116,7 @@ final class Qa {
     }
 
     private static boolean want(String group, String name) {
-        return WANT.contains("all") || WANT.contains(group) || WANT.contains(group + "_" + name);
+        return free || WANT.contains("all") || WANT.contains(group) || WANT.contains(group + "_" + name);
     }
 
     private static void rate(int r) {
@@ -197,6 +197,7 @@ final class Qa {
 
     private static void script() {
         boolean all = WANT.contains("all");
+        for (String q : WANT) if (q.startsWith("on_")) pack(q.substring(3));
         if (all || WANT.stream().anyMatch(s -> s.startsWith("vesper"))) vesper();
         if (all || WANT.stream().anyMatch(s -> s.startsWith("heliarch"))) heliarch();
         if (all || WANT.stream().anyMatch(s -> s.startsWith("orogath"))) orogath();
@@ -211,7 +212,147 @@ final class Qa {
         if (all || WANT.contains("soak")) for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (!b.equals("ismare")) soak(b);
         for (String b : dev.toin.zenith.shrine.Sites.NAMES) if (WANT.contains("soak_" + b)) soak(b);
         if (WANT.contains("echoes")) echoes();
+        for (String q : WANT) if (q.startsWith("shade_") || q.startsWith("packs_") || q.startsWith("more_")) {
+            free = true;
+            if (q.startsWith("shade_")) shade(q.substring(6));
+            else if (q.startsWith("more_")) more(q.substring(5));
+            else packs(q.substring(6));
+            free = false;
+        }
         if (WANT.contains("trial")) trial();
+    }
+
+    // ---- shader packs ----
+    private static final List<String> PACKS = List.of("none", "photon", "vanilletix", "sdv", "aurora", "bloop", "mello", "mellow", "mellowedited", "noobie", "elite", "complementary", "bsl");
+    /** Every picture is wanted, and its name starts with the pack. */
+    private static boolean free;
+    private static String prefix = "";
+    /** The one boss that counts, when an earlier one may still sleep nearby. */
+    private static String only;
+
+    private static void pack(String p) {
+        step("pack " + p, () -> {
+            prefix = p + "_";
+            QaIris.use(p);
+        }, () -> ++wait > 12, 40);
+    }
+
+    /** Wakes a boss and holds it still. */
+    private static void hold(String n) {
+        step("only " + n, () -> only = n, () -> true, 5);
+        if (n.equals("ismare")) {
+            placeIn(n, 40);
+            step("goddess", () -> {
+                rate(40);
+                cmd("zenith goddess here 40", 0, Y, 0);
+                cmd("zenith goddess awaken", 0, Y, 0);
+            }, () -> boss() != null, 200);
+        } else {
+            placeIn(n, n.equals("maravel") || n.equals("mordrake") ? 20 : -60);
+            wakeIn(n);
+        }
+        step(n + " settles", () -> {
+            rate(40);
+            me(p -> p.teleportTo(0, Y, n.equals("orogath") ? 34 : 16));
+        }, () -> boss() != null && !boss().dormant() && !boss().animator.clip().equals("spawn") && !boss().animator.clip().equals("wake"), 700);
+        step(n + " stands", () -> {
+            onBoss(b -> {
+                b.setYRot(0);
+                b.teleportTo(0, Y, 0);
+                b.forceAttack("idle");
+                b.setNoAi(true);
+            });
+            rate(8);
+        }, () -> ++wait > 20, 40);
+    }
+
+    private static void portrait(String n) {
+        Vec3 c = switch (n) {
+            case "vesper", "noctavar" -> new Vec3(4, 2.6, 7.5);
+            case "heliarch" -> new Vec3(6, 5, 20);
+            case "orogath" -> new Vec3(8, 7, 52);
+            case "maravel" -> new Vec3(14, 8, 24);
+            case "sylvaris" -> new Vec3(9, 8, 14);
+            case "mordrake" -> new Vec3(4.5, 3, 8);
+            case "ismare" -> new Vec3(4.5, 4, 13);
+            default -> new Vec3(8, 5, 13);
+        }, t = new Vec3(0, switch (n) {
+            case "vesper", "noctavar", "mordrake" -> 2.4;
+            case "heliarch", "maravel" -> 7.5;
+            case "orogath" -> 23;
+            case "ismare" -> 5;
+            default -> 4.6;
+        }, 0);
+        still(n, "portrait", c, t, false, 14);
+    }
+
+    private static void art(String n) {
+        switch (n) {
+            case "vesper" -> clip(n, "gravity", 13, new Vec3(9, 3.5, 20), new Vec3(0, 6, 0), false, 60);
+            case "heliarch" -> clip(n, "pillars", 16, new Vec3(-14, 9, 30), new Vec3(0, 6, 6), false, 68);
+            case "orogath" -> clip(n, "gaze", 34, new Vec3(-17, 6, 64), new Vec3(0, 20, 12), false, 60);
+            case "maravel" -> clip(n, "beam", 20, new Vec3(20, 9, 30), new Vec3(0, 8, 4), false, 95);
+            case "ignaroth" -> clip(n, "breath", 12, new Vec3(-13, 7, 16), new Vec3(0, 3, 5), false, 80);
+            case "zephyra" -> clip(n, "lightning", 13, new Vec3(13, 6, 18), new Vec3(0, 7, 2), false, 64);
+            case "sylvaris" -> clip(n, "petals", 15, new Vec3(17, 11, 24), new Vec3(0, 5, 0), false, 60);
+            case "noctavar" -> clip(n, "split", 9, new Vec3(10, 6, 15), new Vec3(0, 2, 0), false, 64);
+            case "kronvael" -> clip(n, "hands", 12, new Vec3(14, 15, 21), new Vec3(0, 1, 0), false, 50);
+            case "mordrake" -> clip(n, "crew", 11, new Vec3(10, 6, 16), new Vec3(0, 2, 0), false, 60);
+            default -> clip(n, "wings=lift", "echoes", 17, new Vec3(17, 3, 21), new Vec3(11, 2.4, 11), false, 110);
+        }
+    }
+
+    /** All bosses under one pack: held still, then in one attack each. */
+    private static void shade(String p) {
+        pack(p);
+        for (String n : dev.toin.zenith.shrine.Sites.NAMES) {
+            hold(n);
+            portrait(n);
+            art(n);
+        }
+        step("any", () -> only = null, () -> true, 5);
+        sky(3, "ismare");
+        still("veil", "sky", new Vec3(4, 3, 26), new Vec3(0, 12, -20), false, 60);
+        sky(4, "titan");
+        still("titan", "portrait", new Vec3(5, 4, 27), new Vec3(0, 20, -20), false, 230);
+    }
+
+    /** What is not a boss: relics, the dragon and her second sky, ships, crystals, and a boss still asleep. */
+    private static void more(String p) {
+        pack(p);
+        step("only ignaroth", () -> only = "ignaroth", () -> true, 5);
+        placeIn("ignaroth", -60);
+        still("ignaroth", "asleep", new Vec3(-7, 3.2, 20), new Vec3(0, 3.5, 0), false, 40);
+        step("any", () -> only = null, () -> true, 5);
+        relics();
+        hold("mordrake");
+        clip("mordrake", "barrage", 14, new Vec3(12, 8, 22), new Vec3(0, 4, 2), false, 40, 70);
+        clip("mordrake", "keelhaul", 14, new Vec3(14, 10, 22), new Vec3(0, 4, 0), false, 122);
+        step("any", () -> only = null, () -> true, 5);
+        veil();
+        sky(4, "titan");
+        still("titan", "portrait", new Vec3(5, 4, 27), new Vec3(0, 20, -20), false, 230);
+        clip("titan", "planets", 10, new Vec3(-24, 12, 34), new Vec3(0, 22, -16), false, 60, 120);
+        clip("titan", "ember", 14, new Vec3(16, 5, 27), new Vec3(0, 14, -12), false, 60);
+    }
+
+    /** One boss under every pack, with a creature of the plain game beside it to compare. */
+    private static void packs(String n) {
+        pack("none");
+        if (n.equals("titan")) {
+            sky(4, "titan");
+            for (String p : PACKS) {
+                pack(p);
+                still("titan", "portrait", new Vec3(5, 4, 27), new Vec3(0, 20, -20), false, p.equals("none") ? 230 : 14);
+            }
+            return;
+        }
+        hold(n);
+        step("golem", () -> cmd("summon iron_golem 4 " + (Y + .1) + " 2 {NoAI:1b}", 0, Y, 0), () -> ++wait > 5, 20);
+        for (String p : PACKS) {
+            pack(p);
+            portrait(n);
+        }
     }
 
     // ---- round two ----
@@ -1070,7 +1211,7 @@ final class Qa {
     static void frame(RenderFrameEvent.Post e) {
         frames++;
         if (shot == null || mc().level == null) return;
-        String n = shot;
+        String n = prefix + shot;
         shot = null;
         Screenshot.grab(mc().gameDirectory, n + ".png", mc().getMainRenderTarget(), c -> {});
     }

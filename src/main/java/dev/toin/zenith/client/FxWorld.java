@@ -35,6 +35,8 @@ public final class FxWorld {
     private static final List<Effect> LIST = new ArrayList<>();
     /** Extra draws of the current frame, added by the boss renderers. */
     private static final List<Consumer<Pen>> LATE = new ArrayList<>();
+    /** Bodies that go over the picture of a shader pack. */
+    private static final List<Runnable> OVER = new ArrayList<>();
     private static final List<Glow> GLOWS = new ArrayList<>();
     private static TextureTarget scene, mask;
     private static final TextureTarget[] A = new TextureTarget[3], B = new TextureTarget[3];
@@ -106,11 +108,15 @@ public final class FxWorld {
     }
 
     static void late(Consumer<Pen> c) {
-        LATE.add(c);
+        if (!Packs.shadow()) LATE.add(c);
+    }
+
+    static void over(Runnable r) {
+        OVER.add(r);
     }
 
     static void glow(Rig rig, Matrix4f root, Matrix4f[] pose, ResourceLocation tex, IntPredicate hidden, float power) {
-        GLOWS.add(new Glow(rig, root, pose, tex, hidden, power));
+        if (!Packs.shadow()) GLOWS.add(new Glow(rig, root, pose, tex, hidden, power));
     }
 
     static void bindScene(ShaderInstance s) {
@@ -129,8 +135,10 @@ public final class FxWorld {
 
     static void render(RenderLevelStageEvent e) {
         Minecraft mc = Minecraft.getInstance();
+        if (Packs.active()) SkyFx.behind(e);
         boolean busy = !LIST.isEmpty() || Sparks.count() > 0 || !LATE.isEmpty() || !GLOWS.isEmpty();
         if (!busy && flash <= 0 && ripple >= 2 || mc.level == null) {
+            OVER.clear();
             LATE.clear();
             GLOWS.clear();
             return;
@@ -146,6 +154,17 @@ public final class FxWorld {
             RenderSystem.setProjectionMatrix(e.getProjectionMatrix(), VertexSorting.DISTANCE_TO_ORIGIN);
             RenderSystem.setShaderColor(1, 1, 1, 1);
             Pen pen = pen(e);
+            if (!OVER.isEmpty()) {
+                main.bindWrite(true);
+                float fog = RenderSystem.getShaderFogStart();
+                RenderSystem.setShaderFogStart(Float.MAX_VALUE);
+                RenderSystem.enablePolygonOffset();
+                RenderSystem.polygonOffset(-1, -2);
+                for (Runnable r : OVER) r.run();
+                RenderSystem.polygonOffset(0, 0);
+                RenderSystem.disablePolygonOffset();
+                RenderSystem.setShaderFogStart(fog);
+            }
             if (busy) {
                 copy(main, scene);
                 main.bindWrite(true);
@@ -172,6 +191,7 @@ public final class FxWorld {
             if (!broken) Zenith.LOGGER.error("Zenith effects failed to draw", x);
             broken = true;
         } finally {
+            OVER.clear();
             LATE.clear();
             GLOWS.clear();
             main.bindWrite(true);

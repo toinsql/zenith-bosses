@@ -2,6 +2,7 @@ package dev.toin.zenith.client;
 
 import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
+import com.mojang.blaze3d.vertex.VertexSorting;
 import dev.toin.zenith.ZenithConfig;
 import dev.toin.zenith.entity.ZBoss;
 import dev.toin.zenith.trial.Trial;
@@ -10,6 +11,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import net.neoforged.neoforge.client.event.ViewportEvent;
+import org.lwjgl.opengl.GL11;
 
 /** The sky of the running fight, with fog and daylight to match. */
 public final class SkyFx {
@@ -103,7 +105,23 @@ public final class SkyFx {
         e.setBlue(Mth.lerp(f, e.getBlue(), c[2]));
     }
 
+    /** While a pack draws the world it lets nobody else paint, so the sky goes in afterwards, behind everything that has a depth. */
+    static void behind(RenderLevelStageEvent e) {
+        if (fade() <= .003F) return;
+        Minecraft.getInstance().getMainRenderTarget().bindWrite(true);
+        RenderSystem.backupProjectionMatrix();
+        RenderSystem.setProjectionMatrix(e.getProjectionMatrix(), VertexSorting.DISTANCE_TO_ORIGIN);
+        GL11.glDepthRange(1, 1);
+        draw(e, true);
+        GL11.glDepthRange(0, 1);
+        RenderSystem.restoreProjectionMatrix();
+    }
+
     static void render(RenderLevelStageEvent e) {
+        if (!Packs.active()) draw(e, false);
+    }
+
+    private static void draw(RenderLevelStageEvent e, boolean behind) {
         float f = fade();
         if (f <= .003F || FxShaders.sky == null) return;
         Pen p = FxWorld.pen(e);
@@ -111,7 +129,10 @@ public final class SkyFx {
         stack.pushMatrix();
         stack.identity().mul(e.getModelViewMatrix());
         RenderSystem.applyModelViewMatrix();
-        RenderSystem.disableDepthTest();
+        if (behind) {
+            RenderSystem.enableDepthTest();
+            RenderSystem.depthFunc(GL11.GL_LEQUAL);
+        } else RenderSystem.disableDepthTest();
         RenderSystem.depthMask(false);
         RenderSystem.disableCull();
         RenderSystem.enableBlend();
