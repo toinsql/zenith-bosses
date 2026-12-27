@@ -1,0 +1,8 @@
+Mem:            7931        2211         312          47        5768        5719
+Swap:           3071           0        3071
+ 15:31:31 up 1 min,  0 users,  load average: 2.42, 0.99, 0.37
+java MB 876
+[m[32m[15:31:29.449] [main/INFO] [Configured Defaults/]: Created fresh 'jogo/configureddefaults/README.md' file 
+[m[32m[15:31:29.454] [main/INFO] [loading.LanguageProviderLoader/]: PreloadingTricks calling PreloadingTricksCallbacks#SETUP_LANGUAGE_ADAPTER in `LanguageLoadingProvider#<init>` 
+[m[32m[15:31:30.369] [main/INFO] [loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [openpartiesandclaims] 
+[m
