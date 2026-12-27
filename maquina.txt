@@ -1,8 +1,8 @@
-Mem:            7931        7466         273          34         501         465
+Mem:            7931        7502         234          34         505         429
 Swap:           3071         293        2778
- 15:39:58 up 10 min,  0 users,  load average: 9.54, 7.53, 3.76
-java MB 6826
-[15:39:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | luta golpes em 200 ticks: perdeu 105.0 em 7 golpes, 0 golpes anulados, deu 162.6 em 19 golpes, fps 1
-[15:39:42] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 199 ticks
-[15:39:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto esgrima_golpes
-[15:39:43] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 golpes
+ 15:40:14 up 10 min,  0 users,  load average: 9.41, 7.63, 3.87
+java MB 6832
+[15:40:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 119 ticks
+[15:40:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 1.32 por segundo
+[15:40:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[15:40:11] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
