@@ -1,8 +1,8 @@
-Mem:            7931        7542         190          34         509         389
-Swap:           3071         324        2747
- 15:41:15 up 11 min,  0 users,  load average: 9.21, 7.87, 4.19
-java MB 6877
-[15:40:51] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | conves em 639 72 0
-[15:40:51] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | estilo santoryu
-[15:41:00] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 28500ms or 570 ticks behind
-[15:41:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 parado
+Mem:            7931        7557         178          34         506         374
+Swap:           3071         340        2731
+ 15:41:31 up 11 min,  0 users,  load average: 9.85, 8.07, 4.31
+java MB 6873
+[15:41:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 300 golpes
+[15:41:22] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2482ms or 49 ticks behind
+[15:41:23] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/mowziesmobs is slow: 330 microseconds a call on average, over four times its budget of 50
+[15:41:29] [Render thread/WARN] [Punchy/]: Punchy API: the leaveHandsToMinecraft callback of punchy/mowziesmobs is slow: 1023 microseconds a call on average, over four times its budget of 50

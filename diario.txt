@@ -342,3 +342,7 @@ java.io.IOException: Couldn't compile dynamic fragment program (relics:astral_ne
 [15:40:51] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | conves em 639 72 0
 [15:40:51] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | estilo santoryu
 [15:41:04] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 parado
+[15:41:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | luta parado em 200 ticks: perdeu 102.0 em 8 golpes, 0 golpes anulados, deu 0.0 em 0 golpes, fps 1
+[15:41:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 199 ticks
+[15:41:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto mar_parado
+[15:41:20] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 300 golpes
