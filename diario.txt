@@ -218,3 +218,20 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 de.maxhenkel.voicechat.voice.client.MicrophoneException: Failed to open microphone
 de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
+[15:36:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:36:30] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+java.io.IOException: Couldn't compile dynamic fragment program (relics:astral_nebula, relics:astral_nebula) : 0:78(18): error: operands to arithmetic operators must be numeric
+[15:36:30] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 2.7 s | 60% IntegratedServer.saveEverything | 60% IntegratedServer.tickServer | 40% PlayerList.saveAll | 40% IntegratedPlayerList.save | 40% PlayerList.save | 27% PlayerAdvancements.save | 25% ListTag.write | 25% NbtIo.writeUnnamedTag | 25% FbDisk.later | 25% DelegateDataOutput.writeUTF | 25% NbtIo$StringFallbackDataOutput.writeUTF | 25% NbtIo.writeCompressed | 25% NbtIo.write | 25% NbtIo.writeUnnamedTagWithFallback | 25% CompoundTag.write | 25% CompoundTag.writeNamedTag | 22% StringTag.write | 17% Encoder.encodeStart | 17% DataFixTypes$1.encode | 15% UnboundedMapCodec.encode | 15% BaseMapCodec.encode | 15% Codec$2.encode | 15% Encoder$1.encode | 12% PlayerDataStorage.save | 12% LevelStorageSource$LevelStorageAccess.saveLevelData | 12% LevelStorageSource$LevelStorageAccess.handler$hfk000$tpirateswg$later
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule keepInventory true
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op op Dev
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op attribute Dev minecraft:generic.max_health base set 1000
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev regeneration infinite 60 true
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev saturation infinite 1 true
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao dist 6
+[15:36:31] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200

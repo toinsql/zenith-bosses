@@ -1,8 +1,8 @@
-Mem:            7931        7272         250          32         722         659
+Mem:            7931        7352         254          32         635         578
 Swap:           3071         233        2838
- 15:36:18 up 6 min,  0 users,  load average: 8.66, 4.58, 1.98
-java MB 6621
-[15:36:13] [Thread-44/INFO] [EMI/]: [EMI] Reloaded plugin from extra_mod_integrations_chipped in 0ms
-[15:36:13] [Thread-44/INFO] [EMI/]: [EMI] Loading plugin from accessories
-[15:36:13] [Thread-44/INFO] [EMI/]: [EMI] Reloaded plugin from accessories in 0ms
-[15:36:13] [Thread-44/INFO] [EMI/]: [EMI] Loading plugin from emiffect
+ 15:36:34 up 6 min,  0 users,  load average: 9.36, 5.01, 2.18
+java MB 6709
+[15:36:31] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Scheduling EMI reload due to stage/lock change...
+[15:36:31] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] Triggering EMI reload. Current stages: []
+[15:36:31] [Render thread/INFO] [EMI/]: [EMI] Starting Reload
+[15:36:31] [Render thread/INFO] [co.en.pr.cl.em.ProgressiveStagesEMIPlugin/]: [ProgressiveStages] EMI reload triggered successfully
