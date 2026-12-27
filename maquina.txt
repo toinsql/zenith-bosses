@@ -1,8 +1,8 @@
-Mem:            7931        4508         161          51        3623        3422
+Mem:            7931        4972         209          51        3106        2959
 Swap:           3071           0        3071
- 15:32:56 up 3 min,  0 users,  load average: 3.37, 1.69, 0.68
-java MB 3359
-[15:32:56] [Render thread/INFO] [quark/]: Registering model layer quark:quark_boat#main
-[15:32:56] [Render thread/INFO] [quark/]: Registering model layer quark:foxhound#main
-[15:32:56] [Render thread/INFO] [quark/]: Registering model layer quark:shiba_armor#main
-[15:32:56] [Render thread/INFO] [quark/]: Registering model layer quark:backpack#main
+ 15:33:10 up 3 min,  0 users,  load average: 3.35, 1.77, 0.72
+java MB 3825
+[15:33:05] [Worker-ResourceReload-0/ERROR] [de.ft.mo.ft.ic.EntityIconLoader/]: Entity artifacts:mimic is using legacy invisible texture, please update it to use the new system!
+[15:33:06] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[15:33:07] [Worker-ResourceReload-0/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[15:33:09] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
