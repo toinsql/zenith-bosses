@@ -112,11 +112,13 @@ final class BossRenderer<T extends ZBoss> extends EntityRenderer<T> {
             default -> {}
         }
         if (rig.name.equals("heliarch")) light = 0xF000F0;
+        // Among the stars every pack has its own idea of air: some bury her in fog, others burn her white. There she keeps her own light.
+        boolean own = rig.name.equals("titan") && Packs.active();
         // Packs turn full light into something far brighter than white, and pale skins lose their drawing.
-        if (Packs.active() && light == 0xF000F0) light = LightTexture.pack(11, rig.name.equals("titan") ? 12 : 15);
+        if (!own && Packs.active() && light == 0xF000F0) light = LightTexture.pack(11, 15);
         if (e.isCopy()) strength *= .8F;
         if (e.dormant()) strength *= .25F + .1F * (float) beat;
-        draw.body(rig, pose, local, stack, buffers, hidden, light, e.hurtTime > 6, alpha, (float) beat * strength, bloom);
+        draw.body(rig, pose, local, stack, buffers, hidden, light, e.hurtTime > 6, alpha, (float) beat * strength, bloom, own);
         float power = strength;
         FxWorld.late(p -> light(e, p, rig, pose, at, yaw, local, e.tickCount - 1 + partial, power));
     }

@@ -63,7 +63,7 @@ final class PropRenderer<T extends Entity> extends EntityRenderer<T> {
         boolean ghost = rig.name.equals("ship") || rig.name.equals("crew");
         int color = e instanceof ZProp p ? p.color() : ((Minion) e).color();
         float beat = (float) (.8 + .2 * Math.sin((e.tickCount + partial) * .15)), life = e instanceof ZProp p ? .45F + .55F * p.life() : 1;
-        d.body(rig, pose, local, stack, buffers, b -> false, Packs.active() ? LightTexture.pack(11, 15) : 0xF000F0, e instanceof Minion m && m.hurtTime > 6, ghost ? .72F : 1, beat * life, .5F);
+        d.body(rig, pose, local, stack, buffers, b -> false, Packs.active() ? LightTexture.pack(11, 15) : 0xF000F0, e instanceof Minion m && m.hurtTime > 6, ghost ? .72F : 1, beat * life, .5F, false);
         FxWorld.late(p -> {
             RigDraw.matter(p, rig, pose, at, local, color, 1);
             if (e instanceof Minion m && m.kind == 2) {
