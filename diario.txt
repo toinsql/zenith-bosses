@@ -264,3 +264,11 @@ java.io.IOException: Couldn't compile dynamic fragment program (relics:astral_ne
 [15:38:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 199 ticks
 [15:38:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto kungfu_golpes
 [15:38:15] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 200 golpes
+[15:38:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | luta golpes em 200 ticks: perdeu 8.0 em 1 golpes, 0 golpes anulados, deu 0.0 em 0 golpes, fps 2
+[15:38:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 199 ticks
+[15:38:28] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok luta 120 alt
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | luta alt em 120 ticks: perdeu 28.0 em 2 golpes, 0 golpes anulados, deu 0.0 em 0 golpes, fps 1
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 119 ticks
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 1.06 por segundo
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60

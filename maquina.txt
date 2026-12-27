@@ -1,8 +1,8 @@
-Mem:            7931        7456         227          33         558         475
+Mem:            7931        7461         222          33         558         470
 Swap:           3071         233        2838
- 15:38:24 up 8 min,  0 users,  load average: 10.75, 6.89, 3.18
-java MB 6778
-[15:38:20] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 150, 33, 816)
-[15:38:20] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 144, 33, 809)
-[15:38:20] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_fish_pool (Jigsaw block location: 156, 42, 789)
-[15:38:21] [Worker-Main-1/INFO] [co.co.to.tp.tp.FbTrim/]: Mixins ja aplicados: 0 soltos, 140 ainda esperam a classe
+ 15:38:39 up 8 min,  0 users,  load average: 10.71, 7.07, 3.30
+java MB 6782
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | chegou em 119 ticks
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | quadros x 1.06 por segundo
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok quadros x
+[15:38:36] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 60
