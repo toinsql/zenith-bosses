@@ -1,8 +1,8 @@
-Mem:            7931        6635         608          28         999        1296
+Mem:            7931        6795         378          28        1068        1135
 Swap:           3071         236        2835
- 15:34:36 up 4 min,  0 users,  load average: 5.93, 2.95, 1.23
-java MB 5965
-[15:34:35] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_abyss:blocks/geothermal_vent - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_abyss:geothermal_vent
-[15:34:36] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_verdant_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_de
-[15:34:36] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_beige_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depo
-[15:34:36] [Worker-ResourceReload-0/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:stabilized:blocks/stabilizer_bearing - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: simulated:stabilizer_bearing
+ 15:34:50 up 5 min,  0 users,  load average: 5.52, 3.01, 1.27
+java MB 6115
+[15:34:50] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:overworld] using RapierPhysicsPipelineProvider
+[15:34:50] [Server thread/INFO] [de.ry.sa.Sable/]: Using game directory relative Sable Rapier native directory /home/runner/work/zenith-bosses/zenith-bosses/jogo/.sable/natives
+[2026-12-27T15:34:50.512244643Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
+[15:34:50] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
