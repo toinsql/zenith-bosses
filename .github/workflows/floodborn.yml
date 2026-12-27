@@ -1,19 +1,31 @@
-# Testa o Zenith dentro do pacote FLOODBORN. So existe na branch floodborn-telas.
+# Testa os nossos mods juntos dentro do pacote FLOODBORN. So existe na branch compat-pacote.
 name: floodborn
 on:
   push:
-    branches: [floodborn-telas]
+    branches: [compat-pacote]
 permissions:
   contents: write
 jobs:
+  # [salas:ca,cb] abre uma maquina para cada sala.
+  plano:
+    runs-on: ubuntu-latest
+    outputs: { salas: "${{ steps.p.outputs.salas }}" }
+    steps:
+      - id: p
+        env: { MSG: "${{ github.event.head_commit.message }}" }
+        run: printf '%s' "$MSG" | tr '\n' ' ' | sed -n 's/.*\[salas:\([a-z0-9,]*\)\].*/\1/p' | tr ',' '\n' | grep . | jq -R . | jq -sc . | sed 's/^/salas=/' >> "$GITHUB_OUTPUT"
   sala:
-    if: contains(github.event.head_commit.message, '[sala:')
+    needs: plano
+    if: contains(github.event.head_commit.message, '[salas:')
+    strategy:
+      fail-fast: false
+      matrix: { sala: "${{ fromJSON(needs.plano.outputs.salas) }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        with: { repository: toinsql/ToinPiratesWorldGen, ref: telas-ao-vivo, path: principal }
+        with: { repository: toinsql/ToinPiratesWorldGen, ref: compat-mods, path: principal }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '21' }
       - uses: actions/cache@v4
@@ -21,12 +33,12 @@ jobs:
       - name: JAR do mod principal
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          id=$(gh api "repos/toinsql/ToinPiratesWorldGen/actions/runs?branch=telas-ao-vivo&per_page=20" --jq '[.workflow_runs[]|select(.conclusion=="success")][0].id')
+          id=$(gh api "repos/toinsql/ToinPiratesWorldGen/actions/runs?branch=compat-mods&per_page=20" --jq '[.workflow_runs[]|select(.conclusion=="success")][0].id')
           gh run download $id -R toinsql/ToinPiratesWorldGen -n tpirateswg -D tp && ls -l tp
       - name: Joga
         env: { TOKEN: "${{ github.token }}", MSG: "${{ github.event.head_commit.message }}" }
         run: |
-          export SALA=$(printf '%s' "$MSG" | sed -n 's/.*\[sala:\([a-z0-9]*\)\].*/\1/p' | head -1)
+          export SALA=${{ matrix.sala }}
           printf '%s' "$MSG" | grep -q '\[sem_zenith\]' && export SEM_ZENITH=1
           printf '%s' "$MSG" | grep -q '\[jogador\]' && export COMO_JOGADOR=1
           printf '%s' "$MSG" | grep -q '\[velho\]' && export VELHO=1
@@ -41,7 +53,7 @@ jobs:
     steps:
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          id=$(gh api "repos/toinsql/ToinPiratesWorldGen/actions/runs?branch=telas-ao-vivo&per_page=20" --jq '[.workflow_runs[]|select(.conclusion=="success")][0].id')
+          id=$(gh api "repos/toinsql/ToinPiratesWorldGen/actions/runs?branch=compat-mods&per_page=20" --jq '[.workflow_runs[]|select(.conclusion=="success")][0].id')
           gh run download $id -R toinsql/ToinPiratesWorldGen -n tpirateswg -D tp; cd tp; gh api repos/toinsql/ToinPiratesWorldGen/actions/runs/$id --jq .head_sha > origem.txt
           git init -q -b x; git config user.name ci; git config user.email ci@users.noreply.github.com; git add -A; git commit -qm jar
           git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" x:refs/heads/telas-jar
