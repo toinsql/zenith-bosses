@@ -89,13 +89,13 @@ final class Qa {
     }
 
     private static ZBoss boss() {
-        for (Entity e : mc().level.entitiesForRendering()) if (e instanceof ZBoss b && !b.isCopy()) return b;
+        for (Entity e : mc().level.entitiesForRendering()) if (e instanceof ZBoss b && !b.isCopy() && (only == null || only.equals(b.animator.rig.name))) return b;
         return null;
     }
 
     private static void onBoss(Consumer<ZBoss> c) {
         server(w -> {
-            for (Entity e : w.getAllEntities()) if (e instanceof ZBoss b && !b.isCopy()) {
+            for (Entity e : w.getAllEntities()) if (e instanceof ZBoss b && !b.isCopy() && (only == null || only.equals(b.animator.rig.name))) {
                 c.accept(b);
                 return;
             }
@@ -225,6 +225,8 @@ final class Qa {
     /** Every picture is wanted, and its name starts with the pack. */
     private static boolean free;
     private static String prefix = "";
+    /** The one boss that counts, when an earlier one may still sleep nearby. */
+    private static String only;
 
     private static void pack(String p) {
         step("pack " + p, () -> {
@@ -235,6 +237,7 @@ final class Qa {
 
     /** Wakes a boss and holds it still. */
     private static void hold(String n) {
+        step("only " + n, () -> only = n, () -> true, 5);
         if (n.equals("ismare")) {
             placeIn(n, 40);
             step("goddess", () -> {
@@ -265,9 +268,9 @@ final class Qa {
         Vec3 c = switch (n) {
             case "vesper", "noctavar" -> new Vec3(4, 2.6, 7.5);
             case "heliarch" -> new Vec3(6, 5, 20);
-            case "orogath" -> new Vec3(24, 7, 58);
+            case "orogath" -> new Vec3(8, 7, 52);
             case "maravel" -> new Vec3(14, 8, 24);
-            case "sylvaris" -> new Vec3(10, 6, 16);
+            case "sylvaris" -> new Vec3(9, 8, 14);
             case "mordrake" -> new Vec3(4.5, 3, 8);
             case "ismare" -> new Vec3(4.5, 4, 13);
             default -> new Vec3(8, 5, 13);
@@ -305,6 +308,7 @@ final class Qa {
             portrait(n);
             art(n);
         }
+        step("any", () -> only = null, () -> true, 5);
         sky(3, "ismare");
         still("veil", "sky", new Vec3(4, 3, 26), new Vec3(0, 12, -20), false, 60);
         sky(4, "titan");

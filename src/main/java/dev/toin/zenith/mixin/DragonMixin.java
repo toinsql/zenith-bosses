@@ -2,6 +2,7 @@ package dev.toin.zenith.mixin;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import dev.toin.zenith.Zenith;
+import dev.toin.zenith.client.Packs;
 import dev.toin.zenith.trial.Trial;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
@@ -21,6 +22,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(EnderDragonRenderer.class)
 public abstract class DragonMixin {
     private static final RenderType ZENITH_VEINS = RenderType.eyes(Zenith.id("textures/entity/dragon_veins.png"));
+    // Shader packs may put a glowing layer in place of the body, so theirs has holes.
+    private static final RenderType ZENITH_LIT = RenderType.eyes(Zenith.id("textures/entity/dragon_veins_lit.png"));
 
     @Shadow @Final private EnderDragonRenderer.DragonModel model;
 
@@ -29,8 +32,8 @@ public abstract class DragonMixin {
     @Inject(method = "render(Lnet/minecraft/world/entity/boss/enderdragon/EnderDragon;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V",
             at = @At(value = "INVOKE", target = "Lcom/mojang/blaze3d/vertex/PoseStack;popPose()V", ordinal = 1), require = 0)
     private void zenith$veins(EnderDragon d, float yaw, float partial, PoseStack pose, MultiBufferSource buffers, int light, CallbackInfo ci) {
-        if (!Trial.sky(d.level()) || d.dragonDeathTime > 0) return;
+        if (!Trial.sky(d.level()) || d.dragonDeathTime > 0 || Packs.shadow()) return;
         float k = .72F + .28F * Mth.sin((d.tickCount + partial) * .09F);
-        model.renderToBuffer(pose, buffers.getBuffer(ZENITH_VEINS), light, OverlayTexture.NO_OVERLAY, FastColor.ARGB32.colorFromFloat(1, k, k, k));
+        model.renderToBuffer(pose, buffers.getBuffer(Packs.active() ? ZENITH_LIT : ZENITH_VEINS), light, OverlayTexture.NO_OVERLAY, FastColor.ARGB32.colorFromFloat(1, k, k, k));
     }
 }

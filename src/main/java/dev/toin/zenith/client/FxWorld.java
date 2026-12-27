@@ -106,11 +106,11 @@ public final class FxWorld {
     }
 
     static void late(Consumer<Pen> c) {
-        LATE.add(c);
+        if (!Packs.shadow()) LATE.add(c);
     }
 
     static void glow(Rig rig, Matrix4f root, Matrix4f[] pose, ResourceLocation tex, IntPredicate hidden, float power) {
-        GLOWS.add(new Glow(rig, root, pose, tex, hidden, power));
+        if (!Packs.shadow()) GLOWS.add(new Glow(rig, root, pose, tex, hidden, power));
     }
 
     static void bindScene(ShaderInstance s) {
@@ -129,6 +129,7 @@ public final class FxWorld {
 
     static void render(RenderLevelStageEvent e) {
         Minecraft mc = Minecraft.getInstance();
+        if (Packs.active()) SkyFx.behind(e);
         boolean busy = !LIST.isEmpty() || Sparks.count() > 0 || !LATE.isEmpty() || !GLOWS.isEmpty();
         if (!busy && flash <= 0 && ripple >= 2 || mc.level == null) {
             LATE.clear();

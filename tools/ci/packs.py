@@ -15,3 +15,5 @@ for slug, key in (('complementary-reimagined', 'complementary'), ('bsl-shaders',
         f = next((x for x in v[0]['files'] if x['primary']), v[0]['files'][0]); b = get(f['url'])
         if hashlib.sha512(b).hexdigest() == f['hashes']['sha512']: put(f'shaderpacks/{key}.zip', b); print(slug, v[0]['version_number'])
     except Exception as e: print('FAIL', slug, e)
+# The software renderer of the test machine has too little shared memory for this one compute pass, so the pack's own switch turns it off.
+open(os.path.join(OUT, 'shaderpacks/photon.zip.txt'), 'w').write('SH_SKYLIGHT=false\n')

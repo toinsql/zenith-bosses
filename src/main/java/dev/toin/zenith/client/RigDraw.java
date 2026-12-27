@@ -15,10 +15,13 @@ import org.joml.Matrix4f;
 /** Skin, light and living material of one rig, for bosses, minions and props alike. */
 final class RigDraw {
     final ResourceLocation skin, glow;
+    /** The glow with holes where nothing shines, for shader packs. */
+    private final ResourceLocation lit;
 
     RigDraw(String name) {
         skin = Zenith.id("textures/entity/" + name + ".png");
         glow = Zenith.id("textures/entity/" + name + "_glow.png");
+        lit = Zenith.id("textures/entity/" + name + "_lit.png");
     }
 
     /** alpha below 1 draws a ghost. */
@@ -26,9 +29,14 @@ final class RigDraw {
         Matrix4f root = new Matrix4f(stack.last().pose()).mul(local);
         int overlay = OverlayTexture.pack(OverlayTexture.u(0), OverlayTexture.v(hurt));
         RenderType type = alpha < 1 ? RenderType.entityTranslucent(skin) : RenderType.entityCutoutNoCull(skin);
-        RigRenderer.entity(rig, root, pose, hidden, buffers.getBuffer(type), (int) (alpha * 255) << 24 | 0xffffff, overlay, light);
+        boolean shadow = Packs.shadow();
+        RigRenderer.entity(rig, root, pose, hidden, buffers.getBuffer(type), (int) (alpha * 255) << 24 | 0xffffff, overlay, light, shadow);
+        // Light throws no shadow.
+        if (shadow) return;
         int g = Math.clamp((int) (power * 235), 0, 255);
-        RigRenderer.entity(rig, root, pose, hidden, buffers.getBuffer(RenderType.eyes(glow)), 0xFF000000 | g << 16 | g << 8 | g, OverlayTexture.NO_OVERLAY, 0xF000F0);
+        // A pack may put this layer in place of the skin, so there it is either full light or nothing. The pulse stays in the glow around it.
+        if (!Packs.active()) RigRenderer.entity(rig, root, pose, hidden, buffers.getBuffer(RenderType.eyes(glow)), 0xFF000000 | g << 16 | g << 8 | g, OverlayTexture.NO_OVERLAY, 0xF000F0, false);
+        else if (g > 100) RigRenderer.entity(rig, root, pose, hidden, buffers.getBuffer(RenderType.eyes(lit)), -1, OverlayTexture.NO_OVERLAY, 0xF000F0, false);
         FxWorld.glow(rig, root, pose, glow, hidden, power * bloom);
     }
 
