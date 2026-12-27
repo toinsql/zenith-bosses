@@ -1,0 +1,16 @@
+GOT mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar 2540723
+GOT mods/sodium-neoforge-0.8.13+mc1.21.1.jar 1292934
+GOT shaderpacks/aurora.zip 12033598
+GOT shaderpacks/bloop.zip 4728538
+GOT shaderpacks/mello.zip 97798
+GOT shaderpacks/mellowedited.zip 629605
+GOT shaderpacks/mellow.zip 1973313
+GOT shaderpacks/noobie.zip 1144321
+GOT shaderpacks/photon.zip 3857333
+GOT shaderpacks/sdv.zip 3757719
+GOT shaderpacks/vanilletix.zip 448053
+GOT shaderpacks/elite.zip 548995
+GOT shaderpacks/complementary.zip 567666
+complementary-reimagined r5.10.1
+GOT shaderpacks/bsl.zip 1137708
+bsl-shaders 10.1.10
