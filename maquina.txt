@@ -1,8 +1,8 @@
-Mem:            7931        7284         163          31         796         646
+Mem:            7931        7192         249          31         803         739
 Swap:           3071         233        2838
- 15:35:48 up 5 min,  0 users,  load average: 7.60, 4.00, 1.71
-java MB 6596
-[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=23, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:73(6): warning: `flw_material' used uninitialized'
-[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=24, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:75(13): warning: `flw_material' used uninitialized'
-[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=25, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:115(6): warning: `flw_material' used uninitialized'
-[15:35:48] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=26, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='20:121(6): warning: `flw_material' used uninitialized'
+ 15:36:03 up 6 min,  0 users,  load average: 7.62, 4.18, 1.81
+java MB 6531
+[15:36:03] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 53.40 μs
+[15:36:03] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 51.30 μs
+[15:36:03] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 46.45 μs
+[15:36:03] [Render thread/INFO] [ModernFix/]: Cleared 0 unneeded book NBT tags
