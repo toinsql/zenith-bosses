@@ -1,8 +1,8 @@
-Mem:            7931        3842         229          47        4225        4089
+Mem:            7931        3970         171          51        4153        3960
 Swap:           3071           0        3071
- 15:32:00 up 2 min,  0 users,  load average: 3.10, 1.28, 0.49
-java MB 2576
-[15:31:55] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:31:55] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
-[15:31:56] [pool-4-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (38.03 s after launch)
-[15:32:00] [pool-4-thread-1/WARN] [mixin/]: Method overwrite conflict for getTemperature in lithium.mixins.json:world.temperature_cache.BiomeMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.perf.remove_biome_temperature_cache.BiomeMixin. Skipping method.
+ 15:32:14 up 2 min,  0 users,  load average: 3.45, 1.45, 0.56
+java MB 2786
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?] {}
+[15:32:13] [modloading-worker-0/INFO] [macu_lib/]: RoleChecker initialized with cache refresh every 720 minutes.
