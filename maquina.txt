@@ -1,8 +1,8 @@
-Mem:            7931        7520         212          34         509         411
+Mem:            7931        7545         187          34         509         386
 Swap:           3071         293        2778
- 15:40:29 up 10 min,  0 users,  load average: 9.27, 7.66, 3.92
-java MB 6841
-[15:40:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tecla key.fightingarts.toggle
-[15:40:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 80
-[15:40:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok barco 0
-[15:40:27] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+ 15:40:43 up 10 min,  0 users,  load average: 9.02, 7.69, 3.99
+java MB 6874
+[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok estilo santoryu
+[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tecla key.fightingarts.toggle
+[15:40:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 130
