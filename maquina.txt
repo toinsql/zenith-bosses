@@ -1,8 +1,8 @@
-Mem:            7931        6795         378          28        1068        1135
-Swap:           3071         236        2835
- 15:34:50 up 5 min,  0 users,  load average: 5.52, 3.01, 1.27
-java MB 6115
-[15:34:50] [Server thread/INFO] [de.ry.sa.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:overworld] using RapierPhysicsPipelineProvider
-[15:34:50] [Server thread/INFO] [de.ry.sa.Sable/]: Using game directory relative Sable Rapier native directory /home/runner/work/zenith-bosses/zenith-bosses/jogo/.sable/natives
-[2026-12-27T15:34:50.512244643Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
-[15:34:50] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
+Mem:            7931        6842         325          28        1075        1089
+Swap:           3071         235        2836
+ 15:35:05 up 5 min,  0 users,  load average: 6.18, 3.28, 1.39
+java MB 6182
+[15:35:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:35:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:35:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[15:35:04] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
