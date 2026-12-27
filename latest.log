@@ -1,0 +1,582 @@
+[27Dec2026 15:17:27.514] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientdev, --version, 21.1.265, --assetIndex, 17, --assetsDir, /home/runner/.gradle/caches/neoformruntime/assets, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.265, --fml.neoFormVersion, 20240808.144430, --username, Toin, --width, 960, --height, 540]
+[27Dec2026 15:17:27.518] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[27Dec2026 15:17:27.521] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1024-azure
+[27Dec2026 15:17:27.671] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Searching for graphics cards...
+[27Dec2026 15:17:27.673] [main/WARN] [Sodium-GraphicsAdapterProbe/]: Could not find any graphics adapters! Probably the device is not on a bus we can probe, or there are no devices supporting 3D acceleration.
+[27Dec2026 15:17:27.679] [main/WARN] [Sodium-Workarounds/]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [NO_ERROR_CONTEXT_UNSUPPORTED]
+[27Dec2026 15:17:27.679] [main/WARN] [Sodium-Workarounds/]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.
+[27Dec2026 15:17:27.679] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[27Dec2026 15:17:28.087] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[27Dec2026 15:17:28.249] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.5
+[27Dec2026 15:17:29.105] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.5 got version 4.5
+[27Dec2026 15:17:29.201] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%23126!/ Service=ModLauncher Env=CLIENT
+[27Dec2026 15:17:29.299] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: llvmpipe (LLVM 22.1.2, 256 bits) GL version 4.5 (Compatibility Profile) Mesa 26.2.4-1ubuntu1~26.04.1, Mesa
+[27Dec2026 15:17:29.693] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_rendering_data_attachment_v1. Using Mod File: 
+[27Dec2026 15:17:29.694] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_renderer_api_v1. Using Mod File: 
+[27Dec2026 15:17:29.695] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_api_base. Using Mod File: 
+[27Dec2026 15:17:29.695] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_block_view_api_v2. Using Mod File: 
+[27Dec2026 15:17:29.695] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 4 dependencies adding them to mods collection
+[27Dec2026 15:17:29.699] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Forgified Fabric API Base 0.4.42+d1308ded19 (fabric_api_base)
+		Forgified Fabric BlockView API (v2) 1.0.10+9afaaf8c19 (fabric_block_view_api_v2)
+		Forgified Fabric Renderer API (v1) 3.4.1+9125b6dc19 (fabric_renderer_api_v1)
+		Forgified Fabric Rendering Data Attachment (v1) 0.3.48+73761d2e19 (fabric_rendering_data_attachment_v1)
+		Iris 1.8.14-beta.1+mc1.21.1 (iris)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.265 (neoforge)
+		Sodium 0.8.13+mc1.21.1 (sodium)
+		Zenith 2.1.1 (zenith)
+[27Dec2026 15:17:30.363] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[27Dec2026 15:17:30.370] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[27Dec2026 15:17:30.401] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientdev' with arguments [--version, 21.1.265, --gameDir, ., --assetsDir, /home/runner/.gradle/caches/neoformruntime/assets, --assetIndex, 17, --username, Toin, --width, 960, --height, 540]
+[27Dec2026 15:17:30.516] [main/INFO] [Sodium/]: Loaded configuration file for Sodium: 45 options available, 1 override(s) found
+[27Dec2026 15:17:30.519] [main/WARN] [mixin/]: Reference map 'iris.refmap.json' for mixins.iris.json could not be read. If this is a development environment you can ignore this message
+[27Dec2026 15:17:30.519] [main/WARN] [mixin/]: Reference map 'iris.refmap.json' for mixins.iris.fantastic.json could not be read. If this is a development environment you can ignore this message
+[27Dec2026 15:17:30.521] [main/WARN] [mixin/]: Reference map 'iris.refmap.json' for mixins.iris.vertexformat.json could not be read. If this is a development environment you can ignore this message
+[27Dec2026 15:17:30.521] [main/WARN] [mixin/]: Reference map 'iris.refmap.json' for iris-batched-entity-rendering.mixins.json could not be read. If this is a development environment you can ignore this message
+[27Dec2026 15:17:30.524] [main/WARN] [mixin/]: Reference map 'iris.refmap.json' for mixins.iris.compat.sodium.json could not be read. If this is a development environment you can ignore this message
+[27Dec2026 15:17:30.797] [main/WARN] [Sodium/]: Force-disabling mixin 'features.render.world.sky.ClientLevelMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[27Dec2026 15:17:30.800] [main/WARN] [Sodium/]: Force-disabling mixin 'features.render.world.sky.FogRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[27Dec2026 15:17:30.804] [main/WARN] [Sodium/]: Force-disabling mixin 'features.render.world.sky.LevelRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[27Dec2026 15:17:31.465] [main/WARN] [mixin/]: Error loading class: com/portingdeadmods/cable_facades/events/GameClientEvents$2 (java.lang.ClassNotFoundException: com.portingdeadmods.cable_facades.events.GameClientEvents$2)
+[27Dec2026 15:17:31.467] [main/WARN] [mixin/]: Error loading class: com/direwolf20/justdirethings/client/renderers/OurRenderTypes (java.lang.ClassNotFoundException: com.direwolf20.justdirethings.client.renderers.OurRenderTypes)
+[27Dec2026 15:17:31.468] [main/WARN] [mixin/]: Error loading class: mekanism/client/render/entity/RenderFlame (java.lang.ClassNotFoundException: mekanism.client.render.entity.RenderFlame)
+[27Dec2026 15:17:31.470] [main/WARN] [mixin/]: Error loading class: mekanism/client/render/armor/MekaSuitArmor (java.lang.ClassNotFoundException: mekanism.client.render.armor.MekaSuitArmor)
+[27Dec2026 15:17:31.471] [main/WARN] [mixin/]: Error loading class: mekanism/client/render/lib/effect/BillboardingEffectRenderer (java.lang.ClassNotFoundException: mekanism.client.render.lib.effect.BillboardingEffectRenderer)
+[27Dec2026 15:17:31.476] [main/WARN] [mixin/]: Error loading class: blusunrize/immersiveengineering/client/utils/IEGLShaders (java.lang.ClassNotFoundException: blusunrize.immersiveengineering.client.utils.IEGLShaders)
+[27Dec2026 15:17:31.723] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[27Dec2026 15:17:34.203] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 457 milliseconds
+[27Dec2026 15:17:40.945] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Dec2026 15:17:40.952] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Dec2026 15:17:40.956] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[27Dec2026 15:17:40.961] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[27Dec2026 15:17:40.963] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Dec2026 15:17:41.254] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar%23180!/assets/.mcassetsroot' uses unexpected schema
+[27Dec2026 15:17:41.255] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar%23180!/data/.mcassetsroot' uses unexpected schema
+[27Dec2026 15:17:41.282] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[27Dec2026 15:17:41.297] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Toin
+[27Dec2026 15:17:41.495] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[27Dec2026 15:17:41.567] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Vendor: Mesa
+[27Dec2026 15:17:41.569] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Renderer: llvmpipe (LLVM 22.1.2, 256 bits)
+[27Dec2026 15:17:41.569] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Version: 4.5 (Compatibility Profile) Mesa 26.2.4-1ubuntu1~26.04.1
+[27Dec2026 15:17:42.009] [Render thread/INFO] [Iris/]: Debug functionality is disabled.
+[27Dec2026 15:17:42.018] [Render thread/INFO] [Iris/]: OpenGL 4.5 detected, enabling DSA.
+[27Dec2026 15:17:42.098] [Render thread/INFO] [Iris/]: Shaders are disabled because no valid shaderpack is selected
+[27Dec2026 15:17:42.113] [Thread-2/WARN] [Iris/]: [Iris Update Check] This version doesn't have an update index, skipping.
+[27Dec2026 15:17:42.693] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[27Dec2026 15:17:43.749] [Render thread/INFO] [Iris/]: Hardware information:
+[27Dec2026 15:17:43.750] [Render thread/INFO] [Iris/]: CPU: 2x Intel(R) Xeon(R) 6973P-C
+[27Dec2026 15:17:43.751] [Render thread/INFO] [Iris/]: GPU: llvmpipe (LLVM 22.1.2, 256 bits) (Supports OpenGL 4.5 (Compatibility Profile) Mesa 26.2.4-1ubuntu1~26.04.1)
+[27Dec2026 15:17:43.752] [Render thread/INFO] [Iris/]: OS: Linux (7.0.0-1024-azure)
+[27Dec2026 15:17:43.956] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: []
+[27Dec2026 15:17:44.297] [Render thread/ERROR] [com.mojang.text2speech.Narrator/]: Error while loading the narrator
+com.mojang.text2speech.Narrator$InitializeException: Failed to load library flite
+	at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:69) ~[text2speech-1.17.9.jar%23110!/:?]
+	at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18) ~[text2speech-1.17.9.jar%23110!/:?]
+	at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.Narrator.getNarrator(Narrator.java:41) ~[text2speech-1.17.9.jar%23110!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.GameNarrator.<init>(GameNarrator.java:21) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.<init>(Minecraft.java:609) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:214) ~[neoforge-21.1.265.jar%23180!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.NeoForgeClientDevLaunchHandler.runService(NeoForgeClientDevLaunchHandler.java:23) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23114!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?]
+Caused by: java.lang.UnsatisfiedLinkError: Unable to load library 'flite':
+libflite.so: cannot open shared object file: No such file or directory
+libflite.so: cannot open shared object file: No such file or directory
+Native library (linux-x86-64/libflite.so) not found in resource path (/home/runner/work/zenith-bosses/zenith-bosses/build/classes/java/main:/home/runner/work/zenith-bosses/zenith-bosses/build/resources/main:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265-client-extra-aka-minecraft-resources.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/DevLaunch/1.0.2/2e0e9a67793d5bfdedee4f9ea00934dbf3f2e22d/DevLaunch-1.0.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/4.0.45/dc7a8b1370054dd0e2d70c1db4ddf4092793c115/earlydisplay-4.0.45.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/4.0.45/4a0968c2ec6234d58e0a9ed97acafc08cc8f33b5/loader-4.0.45.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.accesstransformers/at-modlauncher/10.0.1/5aba50202aceead086bc09fbc2751c9f05cb4890/at-modlauncher-10.0.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/accesstransformers/10.0.1/fd83b5725f76eae9115e9355fa1c456a6a441400/accesstransformers-10.0.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/bus/8.0.5/5b2d33285ab5d1554e9798ad98c40d6ea3868bd5/bus-8.0.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/coremods/7.0.3/9147e6f638b4272b3bd5fc8f92ad37802512c6c/coremods-7.0.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/cpw.mods/modlauncher/11.0.5/b8f0d49294f733fdb6173931b263553e943dc950/modlauncher-11.0.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/mergetool/2.0.0/52fe1949be64e3303aabaaa21e315f551db9c9f4/mergetool-2.0.0-api.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.electronwill.night-config/toml/3.8.3/90b2fd6efcb4a7d5b9810cf78f9d824994d717f2/toml-3.8.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.electronwill.night-config/core/3.8.3/b442a95f09e349927f5a945ecb594455870fcf4f/core-3.8.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarSelector/0.4.1/fb3cc7a58af22ad2880adb98af6d518128c47dae/JarJarSelector-0.4.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarMetadata/0.4.1/f8da03683dc81694556dc3e177c5e3bb77ae6fcb/JarJarMetadata-0.4.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.maven/maven-artifact/3.8.5/4433f50c07debefaed0553bd0068f4f48d449313/maven-artifact-3.8.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.jodah/typetools/0.6.3/a01aaa6ddaea9ec07ec4f209487b7a46a526283a/typetools-0.6.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.minecrell/terminalconsoleappender/1.3.0/b562e9bb61235c9520e26282cdee71f8f802d1fc/terminalconsoleappender-1.3.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.openjdk.nashorn/nashorn-core/15.4/f67f5ffaa5f5130cf6fb9b133da00c7df3b532a5/nashorn-core-15.4.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.14.0/1ed471194b02f2c6cb734a0cd6f6f107c673afae/commons-lang3-3.14.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/cpw.mods/bootstraplauncher/2.0.2/1a2d076cbc33b0520cbacd591224427b2a20047d/bootstraplauncher-2.0.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/cpw.mods/securejarhandler/3.0.8/c0ef95cecd8699a0449053ac7d9c160748d902cd/securejarhandler-3.0.8.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.10.1/4229e4c55fd8e01c23f9fe9884075cc628aacc50/asm-commons-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.10.1/7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15/asm-util-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.10.1/8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b/asm-analysis-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.10.1/e244332a17564c1d1572449399a842de35881be2/asm-tree-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.10.1/ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236/asm-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarFileSystems/0.4.1/78f59f89defcd032ed788b151ca6a0d40ace796a/JarJarFileSystems-0.4.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.sf.jopt-simple/jopt-simple/5.0.4/4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c/jopt-simple-5.0.4.jar:/home/runner/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/logging/1.2.7/24cb95ffb0e3433fd6e844c04e68009e504ca1c0/logging-1.2.7.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-slf4j2-impl/2.22.1/d7e6693c2606cb7e7335047d7bb96dec52db5665/log4j-slf4j2-impl-2.22.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-core/2.22.1/7183a25510a02ad00cc6a95d3b3d2a7d3c5a8dc4/log4j-core-2.22.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-api/2.22.1/bea6fede6328fabafd7e68363161a7ea6605abd1/log4j-api-2.22.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/32.1.2-jre/5e64ec7e056456bef3a4bc4c6fdaef71e8ab6318/guava-32.1.2-jre.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.9/7cf2726fdcfbc8610f9a71fb3ed639871f315340/slf4j-api-2.0.9.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.antlr/antlr4-runtime/4.13.1/17125bae1d965624e265ef49552f6465a2bfa307/antlr4-runtime-4.13.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.minecraftforge/srgutils/0.4.15/ca408b131759478f164e010fae0d73997e125fb5/srgutils-0.4.15.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.codehaus.plexus/plexus-utils/3.3.0/cf43b5391de623b36fe066a21127baef82c64022/plexus-utils-3.3.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jline/jline-reader/3.20.0/8f15415b022a25b473e8e16c28ae913186ffb9c4/jline-reader-3.20.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.machinezoo.noexception/noexception/1.7.1/b65330c98e38a1f915fa54a6e5eca496505e3f0a/noexception-1.7.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.github.oshi/oshi-core/6.4.10/b1d8ab82d11d92fd639b56d639f8f46f739dd5fa/oshi-core-6.4.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.1/1dcf1de382a0bf95a3d8b0849546c88bac1292c9/failureaccess-1.0.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.ibm.icu/icu4j/73.2/61ad4ef7f9131fcf6d25c34b817f90d6da06c9e9/icu4j-73.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/authlib/6.0.54/de8bc95660e1b2fe8793fd427a7a10dcec5b3ea7/authlib-6.0.54.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/blocklist/1.0.10/5c685c5ffa94c4cd39496c7184c1d122e515ecef/blocklist-1.0.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/brigadier/1.3.10/d15b53a14cf20fdcaa98f731af5dda654452c010/brigadier-1.3.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/datafixerupper/8.0.16/67d4de6d7f95d89bcf5862995fb854ebaec02a34/datafixerupper-8.0.16.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/patchy/2.2.10/da05971b07cbb379d002cf7eaec6a2048211fefc/patchy-2.2.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/text2speech/1.17.9/3cad216e3a7f0c19b4b394388bc9ffc446f13b14/text2speech-1.17.9.jar:/home/runner/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.16.0/4e3eb3d79888d76b54e28b350915b5dc3919c9de/commons-codec-1.16.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/commons-logging/commons-logging/1.2/4bfc12adfe4842bf07b657f0369c4cb522955686/commons-logging-1.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.1.97.Final/f8f3d8644afa5e6e1a40a3a6aeb9d9aa970ecb4f/netty-buffer-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec/4.1.97.Final/384ba4d75670befbedb45c4d3b497a93639c206d/netty-codec-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.1.97.Final/7cceacaf11df8dc63f23d0fb58e9d4640fc88404/netty-common-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.1.97.Final/abb86c6906bf512bf2b797a41cd7d2e8d3cd7c36/netty-handler-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.1.97.Final/cec8348108dc76c47cf87c669d514be52c922144/netty-resolver-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.1.97.Final/795da37ded759e862457a82d9d92c4d39ce8ecee/netty-transport-classes-epoll-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.1.97.Final/d469d84265ab70095b01b40886cabdd433b6e664/netty-transport-native-unix-common-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.1.97.Final/f37380d23c9bb079bc702910833b2fd532c9abd0/netty-transport-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/it.unimi.dsi/fastutil/8.5.12/c24946d46824bd528054bface3231d2ecb7e95e8/fastutil-8.5.12.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna-platform/5.14.0/28934d48aed814f11e4c584da55c49fa7032b31b/jna-platform-5.14.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna/5.14.0/67bf3eaea4f0718cb376a181a629e5f88fa1c9dd/jna-5.14.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-compress/1.26.0/659feffdd12280201c8aacb8f7be94f9a883c824/commons-compress-1.26.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient/4.5.13/e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada/httpclient-4.5.13.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore/4.4.16/51cf043c87253c9f58b539c9f7e44c8894223850/httpcore-4.4.16.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jcraft/jorbis/0.0.17/8872d22b293e8f5d7d56ff92be966e6dc28ebdc6/jorbis-0.0.17.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.5/22566d58af70ad3d72308bab63b8339906deb649/joml-1.10.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.3.3/a0db6c84a8becc8ca05f9dbfa985edc348a824c7/lwjgl-freetype-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.3.3/149070a5480900347071b7074779531f25a6e3dc/lwjgl-freetype-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.3.3/efa1eb78c5ccd840e9f329717109b5e892d72f8e/lwjgl-glfw-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.3.3/a03684c5e4b1b1dbbe0d29dbbdc27b985b6840f2/lwjgl-glfw-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.3.3/b543467b7ff3c6920539a88ee602d34098628be5/lwjgl-jemalloc-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.3.3/4f86728bf449b1dd61251c4e0ac01df1389cb51e/lwjgl-jemalloc-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.3.3/daada81ceb5fc0c291fbfdd4433cb8d9423577f2/lwjgl-openal-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.3.3/3037360cc4595079bea240af250b6d1a527e0905/lwjgl-openal-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.3.3/2f6b0147078396a58979125a4c947664e98293a/lwjgl-opengl-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.3.3/62c70a4b00ca5391882b0f4b787c1588d24f1c86/lwjgl-opengl-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.3.3/25dd6161988d7e65f71d5065c99902402ee32746/lwjgl-stb-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.3.3/fd1271ccd9d85eff2fa31f3fd543e02ccfaf5041/lwjgl-stb-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.3.3/82d755ca94b102e9ca77283b9e2dc46d1b15fbe5/lwjgl-tinyfd-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.3.3/d8d58daa0c3e5fd906fee96f5fddbcbc07cc308b/lwjgl-tinyfd-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.3.3/29589b5f87ed335a6c7e7ee6a5775f81f97ecb84/lwjgl-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.3.3/1713758e3660ba66e1e954396fd18126038b33c0/lwjgl-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lz4/lz4-java/1.8.0/4b986a99445e49ea5fbf5d149c4b63f6ed6c6780/lz4-java-1.8.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jline/jline-terminal/3.20.0/d0ddcc708ddf527a3454c941b7b9225cc83a15ff/jline-terminal-3.20.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.97.Final/5514744c588190ffda076b35a9b8c9f24946a960/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.97.Final/54188f271e388e7f313aea995e82f58ce2cdb809/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.checkerframework/checker-qual/3.33.0/de2b60b62da487644fc11f734e73c8b0b431238f/checker-qual-3.33.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.18.0/89b684257096f548fa39a7df9fdaa409d4d4df91/error_prone_annotations-2.18.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.j2objc/j2objc-annotations/2.8/c85270e307e7b822f1086b93689124b89768e273/j2objc-annotations-2.8.jar)
+	at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:325) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+	at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:481) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+	at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:423) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+	at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:67) ~[text2speech-1.17.9.jar%23110!/:?]
+	... 23 more
+	Suppressed: java.lang.UnsatisfiedLinkError: libflite.so: cannot open shared object file: No such file or directory
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.Native.open(Native Method) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:213) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:481) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:423) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:67) ~[text2speech-1.17.9.jar%23110!/:?]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18) ~[text2speech-1.17.9.jar%23110!/:?]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.Narrator.getNarrator(Narrator.java:41) ~[text2speech-1.17.9.jar%23110!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.GameNarrator.<init>(GameNarrator.java:21) ~[neoforge-21.1.265.jar%23180!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.<init>(Minecraft.java:609) ~[neoforge-21.1.265.jar%23180!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:214) ~[neoforge-21.1.265.jar%23180!/:?]
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.NeoForgeClientDevLaunchHandler.runService(NeoForgeClientDevLaunchHandler.java:23) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23114!/:?]
+		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+		at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?]
+	Suppressed: java.lang.UnsatisfiedLinkError: libflite.so: cannot open shared object file: No such file or directory
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.Native.open(Native Method) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:226) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:481) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:423) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:67) ~[text2speech-1.17.9.jar%23110!/:?]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18) ~[text2speech-1.17.9.jar%23110!/:?]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.Narrator.getNarrator(Narrator.java:41) ~[text2speech-1.17.9.jar%23110!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.GameNarrator.<init>(GameNarrator.java:21) ~[neoforge-21.1.265.jar%23180!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.<init>(Minecraft.java:609) ~[neoforge-21.1.265.jar%23180!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:214) ~[neoforge-21.1.265.jar%23180!/:?]
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.NeoForgeClientDevLaunchHandler.runService(NeoForgeClientDevLaunchHandler.java:23) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23114!/:?]
+		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+		at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?]
+	Suppressed: java.io.IOException: Native library (linux-x86-64/libflite.so) not found in resource path (/home/runner/work/zenith-bosses/zenith-bosses/build/classes/java/main:/home/runner/work/zenith-bosses/zenith-bosses/build/resources/main:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265.jar:/home/runner/work/zenith-bosses/zenith-bosses/build/moddev/artifacts/neoforge-21.1.265-client-extra-aka-minecraft-resources.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/DevLaunch/1.0.2/2e0e9a67793d5bfdedee4f9ea00934dbf3f2e22d/DevLaunch-1.0.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/4.0.45/dc7a8b1370054dd0e2d70c1db4ddf4092793c115/earlydisplay-4.0.45.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/4.0.45/4a0968c2ec6234d58e0a9ed97acafc08cc8f33b5/loader-4.0.45.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.accesstransformers/at-modlauncher/10.0.1/5aba50202aceead086bc09fbc2751c9f05cb4890/at-modlauncher-10.0.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/accesstransformers/10.0.1/fd83b5725f76eae9115e9355fa1c456a6a441400/accesstransformers-10.0.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/bus/8.0.5/5b2d33285ab5d1554e9798ad98c40d6ea3868bd5/bus-8.0.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/coremods/7.0.3/9147e6f638b4272b3bd5fc8f92ad37802512c6c/coremods-7.0.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/cpw.mods/modlauncher/11.0.5/b8f0d49294f733fdb6173931b263553e943dc950/modlauncher-11.0.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/mergetool/2.0.0/52fe1949be64e3303aabaaa21e315f551db9c9f4/mergetool-2.0.0-api.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.electronwill.night-config/toml/3.8.3/90b2fd6efcb4a7d5b9810cf78f9d824994d717f2/toml-3.8.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.electronwill.night-config/core/3.8.3/b442a95f09e349927f5a945ecb594455870fcf4f/core-3.8.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarSelector/0.4.1/fb3cc7a58af22ad2880adb98af6d518128c47dae/JarJarSelector-0.4.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarMetadata/0.4.1/f8da03683dc81694556dc3e177c5e3bb77ae6fcb/JarJarMetadata-0.4.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.maven/maven-artifact/3.8.5/4433f50c07debefaed0553bd0068f4f48d449313/maven-artifact-3.8.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.jodah/typetools/0.6.3/a01aaa6ddaea9ec07ec4f209487b7a46a526283a/typetools-0.6.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.minecrell/terminalconsoleappender/1.3.0/b562e9bb61235c9520e26282cdee71f8f802d1fc/terminalconsoleappender-1.3.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.openjdk.nashorn/nashorn-core/15.4/f67f5ffaa5f5130cf6fb9b133da00c7df3b532a5/nashorn-core-15.4.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.14.0/1ed471194b02f2c6cb734a0cd6f6f107c673afae/commons-lang3-3.14.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/cpw.mods/bootstraplauncher/2.0.2/1a2d076cbc33b0520cbacd591224427b2a20047d/bootstraplauncher-2.0.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/cpw.mods/securejarhandler/3.0.8/c0ef95cecd8699a0449053ac7d9c160748d902cd/securejarhandler-3.0.8.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.10.1/4229e4c55fd8e01c23f9fe9884075cc628aacc50/asm-commons-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.10.1/7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15/asm-util-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.10.1/8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b/asm-analysis-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.10.1/e244332a17564c1d1572449399a842de35881be2/asm-tree-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.10.1/ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236/asm-9.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarFileSystems/0.4.1/78f59f89defcd032ed788b151ca6a0d40ace796a/JarJarFileSystems-0.4.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.sf.jopt-simple/jopt-simple/5.0.4/4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c/jopt-simple-5.0.4.jar:/home/runner/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/logging/1.2.7/24cb95ffb0e3433fd6e844c04e68009e504ca1c0/logging-1.2.7.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-slf4j2-impl/2.22.1/d7e6693c2606cb7e7335047d7bb96dec52db5665/log4j-slf4j2-impl-2.22.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-core/2.22.1/7183a25510a02ad00cc6a95d3b3d2a7d3c5a8dc4/log4j-core-2.22.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-api/2.22.1/bea6fede6328fabafd7e68363161a7ea6605abd1/log4j-api-2.22.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/32.1.2-jre/5e64ec7e056456bef3a4bc4c6fdaef71e8ab6318/guava-32.1.2-jre.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.9/7cf2726fdcfbc8610f9a71fb3ed639871f315340/slf4j-api-2.0.9.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.antlr/antlr4-runtime/4.13.1/17125bae1d965624e265ef49552f6465a2bfa307/antlr4-runtime-4.13.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.minecraftforge/srgutils/0.4.15/ca408b131759478f164e010fae0d73997e125fb5/srgutils-0.4.15.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.codehaus.plexus/plexus-utils/3.3.0/cf43b5391de623b36fe066a21127baef82c64022/plexus-utils-3.3.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jline/jline-reader/3.20.0/8f15415b022a25b473e8e16c28ae913186ffb9c4/jline-reader-3.20.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.machinezoo.noexception/noexception/1.7.1/b65330c98e38a1f915fa54a6e5eca496505e3f0a/noexception-1.7.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.github.oshi/oshi-core/6.4.10/b1d8ab82d11d92fd639b56d639f8f46f739dd5fa/oshi-core-6.4.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.1/1dcf1de382a0bf95a3d8b0849546c88bac1292c9/failureaccess-1.0.1.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.ibm.icu/icu4j/73.2/61ad4ef7f9131fcf6d25c34b817f90d6da06c9e9/icu4j-73.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/authlib/6.0.54/de8bc95660e1b2fe8793fd427a7a10dcec5b3ea7/authlib-6.0.54.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/blocklist/1.0.10/5c685c5ffa94c4cd39496c7184c1d122e515ecef/blocklist-1.0.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/brigadier/1.3.10/d15b53a14cf20fdcaa98f731af5dda654452c010/brigadier-1.3.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/datafixerupper/8.0.16/67d4de6d7f95d89bcf5862995fb854ebaec02a34/datafixerupper-8.0.16.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/patchy/2.2.10/da05971b07cbb379d002cf7eaec6a2048211fefc/patchy-2.2.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.mojang/text2speech/1.17.9/3cad216e3a7f0c19b4b394388bc9ffc446f13b14/text2speech-1.17.9.jar:/home/runner/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.16.0/4e3eb3d79888d76b54e28b350915b5dc3919c9de/commons-codec-1.16.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/commons-logging/commons-logging/1.2/4bfc12adfe4842bf07b657f0369c4cb522955686/commons-logging-1.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.1.97.Final/f8f3d8644afa5e6e1a40a3a6aeb9d9aa970ecb4f/netty-buffer-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec/4.1.97.Final/384ba4d75670befbedb45c4d3b497a93639c206d/netty-codec-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.1.97.Final/7cceacaf11df8dc63f23d0fb58e9d4640fc88404/netty-common-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.1.97.Final/abb86c6906bf512bf2b797a41cd7d2e8d3cd7c36/netty-handler-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.1.97.Final/cec8348108dc76c47cf87c669d514be52c922144/netty-resolver-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.1.97.Final/795da37ded759e862457a82d9d92c4d39ce8ecee/netty-transport-classes-epoll-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.1.97.Final/d469d84265ab70095b01b40886cabdd433b6e664/netty-transport-native-unix-common-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.1.97.Final/f37380d23c9bb079bc702910833b2fd532c9abd0/netty-transport-4.1.97.Final.jar:/home/runner/.gradle/caches/modules-2/files-2.1/it.unimi.dsi/fastutil/8.5.12/c24946d46824bd528054bface3231d2ecb7e95e8/fastutil-8.5.12.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna-platform/5.14.0/28934d48aed814f11e4c584da55c49fa7032b31b/jna-platform-5.14.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna/5.14.0/67bf3eaea4f0718cb376a181a629e5f88fa1c9dd/jna-5.14.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-compress/1.26.0/659feffdd12280201c8aacb8f7be94f9a883c824/commons-compress-1.26.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient/4.5.13/e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada/httpclient-4.5.13.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore/4.4.16/51cf043c87253c9f58b539c9f7e44c8894223850/httpcore-4.4.16.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jcraft/jorbis/0.0.17/8872d22b293e8f5d7d56ff92be966e6dc28ebdc6/jorbis-0.0.17.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.5/22566d58af70ad3d72308bab63b8339906deb649/joml-1.10.5.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.3.3/a0db6c84a8becc8ca05f9dbfa985edc348a824c7/lwjgl-freetype-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.3.3/149070a5480900347071b7074779531f25a6e3dc/lwjgl-freetype-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.3.3/efa1eb78c5ccd840e9f329717109b5e892d72f8e/lwjgl-glfw-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.3.3/a03684c5e4b1b1dbbe0d29dbbdc27b985b6840f2/lwjgl-glfw-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.3.3/b543467b7ff3c6920539a88ee602d34098628be5/lwjgl-jemalloc-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.3.3/4f86728bf449b1dd61251c4e0ac01df1389cb51e/lwjgl-jemalloc-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.3.3/daada81ceb5fc0c291fbfdd4433cb8d9423577f2/lwjgl-openal-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.3.3/3037360cc4595079bea240af250b6d1a527e0905/lwjgl-openal-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.3.3/2f6b0147078396a58979125a4c947664e98293a/lwjgl-opengl-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.3.3/62c70a4b00ca5391882b0f4b787c1588d24f1c86/lwjgl-opengl-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.3.3/25dd6161988d7e65f71d5065c99902402ee32746/lwjgl-stb-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.3.3/fd1271ccd9d85eff2fa31f3fd543e02ccfaf5041/lwjgl-stb-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.3.3/82d755ca94b102e9ca77283b9e2dc46d1b15fbe5/lwjgl-tinyfd-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.3.3/d8d58daa0c3e5fd906fee96f5fddbcbc07cc308b/lwjgl-tinyfd-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.3.3/29589b5f87ed335a6c7e7ee6a5775f81f97ecb84/lwjgl-3.3.3.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.3.3/1713758e3660ba66e1e954396fd18126038b33c0/lwjgl-3.3.3-natives-linux.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.lz4/lz4-java/1.8.0/4b986a99445e49ea5fbf5d149c4b63f6ed6c6780/lz4-java-1.8.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jline/jline-terminal/3.20.0/d0ddcc708ddf527a3454c941b7b9225cc83a15ff/jline-terminal-3.20.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.97.Final/5514744c588190ffda076b35a9b8c9f24946a960/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.97.Final/54188f271e388e7f313aea995e82f58ce2cdb809/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.checkerframework/checker-qual/3.33.0/de2b60b62da487644fc11f734e73c8b0b431238f/checker-qual-3.33.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.18.0/89b684257096f548fa39a7df9fdaa409d4d4df91/error_prone_annotations-2.18.0.jar:/home/runner/.gradle/caches/modules-2/files-2.1/com.google.j2objc/j2objc-annotations/2.8/c85270e307e7b822f1086b93689124b89768e273/j2objc-annotations-2.8.jar)
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.Native.extractFromResourcePath(Native.java:1141) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:297) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:481) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/com.sun.jna@5.14.0/com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:423) ~[jna-5.14.0.jar%23128!/:5.14.0 (b0)]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:67) ~[text2speech-1.17.9.jar%23110!/:?]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18) ~[text2speech-1.17.9.jar%23110!/:?]
+		at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.Narrator.getNarrator(Narrator.java:41) ~[text2speech-1.17.9.jar%23110!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.GameNarrator.<init>(GameNarrator.java:21) ~[neoforge-21.1.265.jar%23180!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.<init>(Minecraft.java:609) ~[neoforge-21.1.265.jar%23180!/:?]
+		at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:214) ~[neoforge-21.1.265.jar%23180!/:?]
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.NeoForgeClientDevLaunchHandler.runService(NeoForgeClientDevLaunchHandler.java:23) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23134!/:4.0]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23114!/:?]
+		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23114!/:?]
+		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+		at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?]
+[27Dec2026 15:17:44.340] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/sodium, mod/fabric_rendering_data_attachment_v1, mod/iris, mod/fabric_api_base, mod/fabric_renderer_api_v1, mod/zenith, mod/neoforge, mod/fabric_block_view_api_v2
+[27Dec2026 15:17:44.834] [Worker-Main-1/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[27Dec2026 15:17:45.095] [Worker-Main-1/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[27Dec2026 15:17:48.466] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[27Dec2026 15:17:48.466] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[27Dec2026 15:17:48.489] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device No Output
+[27Dec2026 15:17:48.492] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[27Dec2026 15:17:48.798] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[27Dec2026 15:17:48.860] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[27Dec2026 15:17:48.861] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[27Dec2026 15:17:48.867] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[27Dec2026 15:17:48.873] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[27Dec2026 15:17:48.895] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[27Dec2026 15:17:48.895] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[27Dec2026 15:17:48.898] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[27Dec2026 15:17:48.899] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[27Dec2026 15:17:49.128] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[27Dec2026 15:17:49.131] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[27Dec2026 15:17:49.135] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[27Dec2026 15:17:49.136] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[27Dec2026 15:17:49.139] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[27Dec2026 15:17:49.238] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[27Dec2026 15:17:49.536] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
+[27Dec2026 15:17:49.954] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader zenith:screen could not find uniform named Time in the specified shader program.
+[27Dec2026 15:17:49.978] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[27Dec2026 15:17:52.171] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/sodium, mod/fabric_rendering_data_attachment_v1, mod/iris, mod/fabric_api_base, mod/fabric_renderer_api_v1, mod/zenith, mod/neoforge, mod/fabric_block_view_api_v2
+[27Dec2026 15:17:52.233] [Worker-Main-1/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[27Dec2026 15:17:52.365] [Worker-Main-1/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[27Dec2026 15:17:53.809] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[27Dec2026 15:17:53.810] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[27Dec2026 15:17:53.820] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device No Output
+[27Dec2026 15:17:53.821] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[27Dec2026 15:17:54.089] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[27Dec2026 15:17:54.109] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[27Dec2026 15:17:54.110] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[27Dec2026 15:17:54.111] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[27Dec2026 15:17:54.112] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[27Dec2026 15:17:54.117] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[27Dec2026 15:17:54.118] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[27Dec2026 15:17:54.118] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[27Dec2026 15:17:54.118] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[27Dec2026 15:17:54.131] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[27Dec2026 15:17:54.132] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[27Dec2026 15:17:54.132] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[27Dec2026 15:17:54.134] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[27Dec2026 15:17:54.135] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[27Dec2026 15:17:54.177] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[27Dec2026 15:17:54.335] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader zenith:blackhole_glow could not find uniform named Time in the specified shader program.
+[27Dec2026 15:17:54.467] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader zenith:screen could not find uniform named Time in the specified shader program.
+[27Dec2026 15:17:54.517] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[27Dec2026 15:17:57.861] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1291 recipes
+[27Dec2026 15:17:58.050] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1412 advancements
+[27Dec2026 15:17:58.598] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[27Dec2026 15:17:58.598] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[27Dec2026 15:17:59.613] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[27Dec2026 15:17:59.892] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparando área de nascimento: 2%
+[27Dec2026 15:18:00.115] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[27Dec2026 15:18:00.143] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 9, from 10
+[27Dec2026 15:18:00.144] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 8, from 0
+[27Dec2026 15:18:00.685] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1011 ms
+[27Dec2026 15:18:01.326] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Toin[local:E:9e33a270] logged in with entity id 1 at (-5.5, -60.0, -0.5)
+[27Dec2026 15:18:01.470] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Toin entrou no jogo
+[27Dec2026 15:18:01.736] [Render thread/INFO] [Iris/]: Reloading pipeline on dimension change: null => minecraft:overworld
+[27Dec2026 15:18:01.737] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[27Dec2026 15:18:02.008] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:18:02.165] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 15 advancements
+[27Dec2026 15:18:04.137] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] world open, 85 steps
+[27Dec2026 15:18:04.145] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step pack aurora at 7 s, frame 216
+[27Dec2026 15:18:04.157] [Render thread/INFO] [Iris/]: Destroying pipeline minecraft:overworld
+[27Dec2026 15:18:04.169] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 1000 tiques
+[27Dec2026 15:18:04.546] [Render thread/INFO] [Iris/]: Profile: BALANCED (+0 options changed by user)
+[27Dec2026 15:18:05.294] [Render thread/INFO] [Iris/]: Using shaderpack: aurora.zip
+[27Dec2026 15:18:05.297] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[27Dec2026 15:18:05.858] [Render thread/WARN] [Iris/]: Failed to resolve uniform pale_garden, reason: Unknown variable: BIOME_PALE_GARDEN ( = FunctionCall{smooth {[FunctionCall{if {[FunctionCall{in {[Id{biome}, Id{BIOME_PALE_GARDEN}]} }, Number{1}, Number{0}]} }, Number{60}, Number{60}]} })
+java.lang.RuntimeException: Unknown variable: BIOME_PALE_GARDEN
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:225) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpressionInternal(ExpressionResolver.java:81) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:140) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:196) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpressionInternal(ExpressionResolver.java:81) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:140) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:127) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:196) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpressionInternal(ExpressionResolver.java:81) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:140) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:196) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpression(ExpressionResolver.java:50) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.uniforms.custom.CustomUniforms.<init>(CustomUniforms.java:60) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.uniforms.custom.CustomUniforms$Builder.build(CustomUniforms.java:332) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.uniforms.custom.CustomUniforms$Builder.build(CustomUniforms.java:343) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.pipeline.IrisRenderingPipeline.<init>(IrisRenderingPipeline.java:282) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.Iris.createPipeline(Iris.java:642) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.pipeline.PipelineManager.preparePipeline(PipelineManager.java:33) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.Iris.reload(Iris.java:569) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at TRANSFORMER/zenith@2.1.1/dev.toin.zenith.client.QaIris.use(QaIris.java:18) ~[%23188!/:?]
+	at TRANSFORMER/zenith@2.1.1/dev.toin.zenith.client.Qa.lambda$pack$17(Qa.java:235) ~[%23188!/:?]
+	at TRANSFORMER/zenith@2.1.1/dev.toin.zenith.client.Qa.next(Qa.java:1305) ~[%23188!/:?]
+	at TRANSFORMER/zenith@2.1.1/dev.toin.zenith.client.Qa.tick(Qa.java:1273) ~[%23188!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23138!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23138!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.fireClientTickPost(ClientHooks.java:1077) ~[neoforge-21.1.265.jar%23181!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.tick(Minecraft.java:1915) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1161) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:230) ~[neoforge-21.1.265.jar%23180!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.NeoForgeClientDevLaunchHandler.runService(NeoForgeClientDevLaunchHandler.java:23) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23114!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?]
+[27Dec2026 15:18:10.923] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:18:10.947] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:18:10.961] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] pack aurora is aurora.zip after 6805 ms
+[27Dec2026 15:18:10.987] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:18:10.990] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:18:11.297] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.BufferBuilder does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[27Dec2026 15:18:14.205] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 19 advancements
+[27Dec2026 15:18:15.282] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.VertexMultiConsumer$Double does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[27Dec2026 15:18:15.343] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only vesper at 18 s, frame 218
+[27Dec2026 15:18:15.345] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step vesper place at 18 s, frame 218
+[27Dec2026 15:18:15.347] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:18:15.742] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:18:15.794] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 18000 tiques
+[27Dec2026 15:18:21.756] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step vesper wake at 25 s, frame 227
+[27Dec2026 15:18:21.760] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:18:22.204] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step vesper settles at 25 s, frame 228
+[27Dec2026 15:18:22.210] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:18:25.069] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step vesper stands at 28 s, frame 233
+[27Dec2026 15:18:25.075] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:18:26.545] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step vesper portrait at 29 s, frame 236
+[27Dec2026 15:18:28.594] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step vesper gravity 60 at 31 s, frame 241
+[27Dec2026 15:18:28.598] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:18:36.656] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only heliarch at 40 s, frame 259
+[27Dec2026 15:18:36.658] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step heliarch place at 40 s, frame 259
+[27Dec2026 15:18:36.662] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:18:37.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:18:37.075] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:18:41.690] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step heliarch wake at 45 s, frame 271
+[27Dec2026 15:18:41.695] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:18:42.023] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step heliarch settles at 45 s, frame 272
+[27Dec2026 15:18:42.024] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:18:45.146] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step heliarch stands at 48 s, frame 279
+[27Dec2026 15:18:45.148] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:18:46.058] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step heliarch portrait at 49 s, frame 281
+[27Dec2026 15:18:48.156] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step heliarch pillars 68 at 51 s, frame 286
+[27Dec2026 15:18:48.158] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:18:57.075] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only orogath at 60 s, frame 308
+[27Dec2026 15:18:57.080] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step orogath place at 60 s, frame 308
+[27Dec2026 15:18:57.081] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:18:57.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:18:57.507] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:19:03.330] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step orogath wake at 66 s, frame 318
+[27Dec2026 15:19:03.334] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:03.866] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step orogath settles at 67 s, frame 319
+[27Dec2026 15:19:03.874] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:19:09.173] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step orogath stands at 72 s, frame 327
+[27Dec2026 15:19:09.174] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:10.165] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step orogath portrait at 73 s, frame 329
+[27Dec2026 15:19:12.412] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step orogath gaze 60 at 75 s, frame 334
+[27Dec2026 15:19:12.414] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:20.486] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only maravel at 83 s, frame 352
+[27Dec2026 15:19:20.492] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step maravel place at 83 s, frame 352
+[27Dec2026 15:19:20.494] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:19:20.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:19:20.861] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:19:27.248] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step maravel wake at 90 s, frame 362
+[27Dec2026 15:19:27.251] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:27.711] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step maravel settles at 91 s, frame 363
+[27Dec2026 15:19:27.712] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:19:31.726] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step maravel stands at 95 s, frame 369
+[27Dec2026 15:19:31.727] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:32.657] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step maravel portrait at 96 s, frame 371
+[27Dec2026 15:19:34.749] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step maravel beam 95 at 98 s, frame 375
+[27Dec2026 15:19:34.750] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:47.324] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only ignaroth at 110 s, frame 406
+[27Dec2026 15:19:47.326] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ignaroth place at 110 s, frame 406
+[27Dec2026 15:19:47.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:19:47.437] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:19:47.454] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:19:52.409] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ignaroth wake at 115 s, frame 418
+[27Dec2026 15:19:52.411] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:52.791] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ignaroth settles at 116 s, frame 419
+[27Dec2026 15:19:52.792] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:19:56.762] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ignaroth stands at 120 s, frame 428
+[27Dec2026 15:19:56.763] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:19:57.925] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ignaroth portrait at 121 s, frame 431
+[27Dec2026 15:20:00.537] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ignaroth breath 80 at 123 s, frame 437
+[27Dec2026 15:20:00.538] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:10.994] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only zephyra at 134 s, frame 464
+[27Dec2026 15:20:10.995] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step zephyra place at 134 s, frame 464
+[27Dec2026 15:20:10.996] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:20:11.077] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:20:11.083] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:20:16.095] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step zephyra wake at 139 s, frame 477
+[27Dec2026 15:20:16.096] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:16.455] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step zephyra settles at 139 s, frame 478
+[27Dec2026 15:20:16.456] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:20:19.801] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step zephyra stands at 143 s, frame 486
+[27Dec2026 15:20:19.803] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:20.947] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step zephyra portrait at 144 s, frame 489
+[27Dec2026 15:20:23.663] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step zephyra lightning 64 at 147 s, frame 496
+[27Dec2026 15:20:23.665] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:32.336] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only sylvaris at 155 s, frame 517
+[27Dec2026 15:20:32.337] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step sylvaris place at 155 s, frame 517
+[27Dec2026 15:20:32.338] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:20:32.464] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:20:32.487] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:20:37.793] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step sylvaris wake at 161 s, frame 527
+[27Dec2026 15:20:37.796] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:38.261] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step sylvaris settles at 161 s, frame 528
+[27Dec2026 15:20:38.263] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:20:42.110] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step sylvaris stands at 165 s, frame 535
+[27Dec2026 15:20:42.111] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:43.095] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step sylvaris portrait at 166 s, frame 537
+[27Dec2026 15:20:45.165] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step sylvaris petals 60 at 168 s, frame 541
+[27Dec2026 15:20:45.167] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:53.663] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only noctavar at 177 s, frame 556
+[27Dec2026 15:20:53.664] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step noctavar place at 177 s, frame 556
+[27Dec2026 15:20:53.668] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:20:53.734] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:20:53.734] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 18000 tiques
+[27Dec2026 15:20:59.041] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step noctavar wake at 182 s, frame 566
+[27Dec2026 15:20:59.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:20:59.518] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step noctavar settles at 182 s, frame 567
+[27Dec2026 15:20:59.520] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:21:02.028] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step noctavar stands at 185 s, frame 572
+[27Dec2026 15:21:02.031] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:03.018] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step noctavar portrait at 186 s, frame 574
+[27Dec2026 15:21:05.261] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step noctavar split 64 at 188 s, frame 579
+[27Dec2026 15:21:05.261] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:14.000] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only kronvael at 197 s, frame 599
+[27Dec2026 15:21:14.001] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step kronvael place at 197 s, frame 599
+[27Dec2026 15:21:14.003] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:21:14.087] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:21:14.108] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:21:19.087] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step kronvael wake at 202 s, frame 611
+[27Dec2026 15:21:19.088] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:19.466] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step kronvael settles at 202 s, frame 612
+[27Dec2026 15:21:19.467] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:21:23.042] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step kronvael stands at 206 s, frame 620
+[27Dec2026 15:21:23.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:24.222] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step kronvael portrait at 207 s, frame 623
+[27Dec2026 15:21:26.932] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step kronvael hands 50 at 210 s, frame 630
+[27Dec2026 15:21:26.934] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:33.633] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only mordrake at 216 s, frame 645
+[27Dec2026 15:21:33.634] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step mordrake place at 216 s, frame 645
+[27Dec2026 15:21:33.636] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:21:33.717] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:21:33.728] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 18000 tiques
+[27Dec2026 15:21:38.864] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step mordrake wake at 222 s, frame 656
+[27Dec2026 15:21:38.865] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:39.317] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step mordrake settles at 222 s, frame 657
+[27Dec2026 15:21:39.318] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:21:42.772] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step mordrake stands at 226 s, frame 664
+[27Dec2026 15:21:42.775] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:43.755] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step mordrake portrait at 227 s, frame 666
+[27Dec2026 15:21:45.804] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step mordrake crew 60 at 229 s, frame 670
+[27Dec2026 15:21:45.806] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:21:53.804] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step only ismare at 237 s, frame 689
+[27Dec2026 15:21:53.809] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ismare place at 237 s, frame 689
+[27Dec2026 15:21:53.811] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 20.0 por segundo
+[27Dec2026 15:21:54.347] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Arena construída
+[27Dec2026 15:21:54.370] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu o tempo para 3000 tiques
+[27Dec2026 15:21:59.906] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step goddess at 243 s, frame 702
+[27Dec2026 15:21:59.908] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:21:59.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: A divindade vai despertar aqui, num espaço aberto de raio 40
+[27Dec2026 15:22:00.310] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ismare settles at 243 s, frame 703
+[27Dec2026 15:22:00.311] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 40.0 por segundo
+[27Dec2026 15:22:05.293] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ismare stands at 248 s, frame 716
+[27Dec2026 15:22:05.295] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:22:06.755] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ismare portrait at 250 s, frame 720
+[27Dec2026 15:22:09.317] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step ismare echoes 110 at 252 s, frame 727
+[27Dec2026 15:22:09.318] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:22:23.551] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step any at 266 s, frame 763
+[27Dec2026 15:22:23.553] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step phase 3 at 266 s, frame 763
+[27Dec2026 15:22:23.555] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:22:23.555] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step slow at 266 s, frame 763
+[27Dec2026 15:22:24.354] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step veil sky at 267 s, frame 764
+[27Dec2026 15:22:26.260] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:22:26.780] [Render thread/INFO] [Iris/]: Reloading pipeline on dimension change: minecraft:overworld => minecraft:the_end
+[27Dec2026 15:22:26.781] [Render thread/INFO] [Iris/]: Destroying pipeline minecraft:overworld
+[27Dec2026 15:22:26.857] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:the_end
+[27Dec2026 15:22:27.346] [Render thread/WARN] [Iris/]: Failed to resolve uniform pale_garden, reason: Unknown variable: BIOME_PALE_GARDEN ( = FunctionCall{smooth {[FunctionCall{if {[FunctionCall{in {[Id{biome}, Id{BIOME_PALE_GARDEN}]} }, Number{1}, Number{0}]} }, Number{60}, Number{60}]} })
+java.lang.RuntimeException: Unknown variable: BIOME_PALE_GARDEN
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:225) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpressionInternal(ExpressionResolver.java:81) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:140) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:196) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpressionInternal(ExpressionResolver.java:81) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:140) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:127) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:196) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpressionInternal(ExpressionResolver.java:81) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveCallExpression(ExpressionResolver.java:140) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpressionInternal(ExpressionResolver.java:196) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/kroppeb.stareval.resolver.ExpressionResolver.resolveExpression(ExpressionResolver.java:50) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.uniforms.custom.CustomUniforms.<init>(CustomUniforms.java:60) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.uniforms.custom.CustomUniforms$Builder.build(CustomUniforms.java:332) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.uniforms.custom.CustomUniforms$Builder.build(CustomUniforms.java:343) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.pipeline.IrisRenderingPipeline.<init>(IrisRenderingPipeline.java:282) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.Iris.createPipeline(Iris.java:642) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/iris@1.8.14-beta.1+mc1.21.1/net.irisshaders.iris.pipeline.PipelineManager.preparePipeline(PipelineManager.java:33) ~[iris-neoforge-1.8.14-beta.1+mc1.21.1.jar%23187!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.handler$zff000$iris$resetPipeline(Minecraft.java:5043) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.updateLevelInEngines(Minecraft.java) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.setLevel(Minecraft.java:2117) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleRespawn(ClientPacketListener.java:1132) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundRespawnPacket.handle(ClientboundRespawnPacket.java:44) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundRespawnPacket.handle(ClientboundRespawnPacket.java:9) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[neoforge-21.1.265.jar%23180!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:230) ~[neoforge-21.1.265.jar%23180!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.NeoForgeClientDevLaunchHandler.runService(NeoForgeClientDevLaunchHandler.java:23) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23134!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23114!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23114!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?]
+[27Dec2026 15:22:31.535] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:22:31.544] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:22:31.563] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:22:31.569] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:22:31.593] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:22:31.597] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:22:31.703] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:22:31.709] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:22:36.921] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step phase 4 at 280 s, frame 782
+[27Dec2026 15:22:36.922] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:22:38.079] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:22:38.091] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:22:38.111] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[27Dec2026 15:22:38.115] [Render thread/INFO] [ChunkBuilder/]: Started 1 worker threads
+[27Dec2026 15:22:38.171] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step slow at 281 s, frame 785
+[27Dec2026 15:22:38.173] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] step titan portrait at 281 s, frame 785
+[27Dec2026 15:22:38.196] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Você definiu a taxa de tiques para 8.0 por segundo
+[27Dec2026 15:23:07.343] [Render thread/INFO] [dev.toin.zenith.Zenith/]: [QA] DONE in 310 s, 868 frames
+[27Dec2026 15:23:07.683] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[27Dec2026 15:23:07.699] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Toin lost connection: Desconectado
+[27Dec2026 15:23:07.700] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Toin saiu do jogo
+[27Dec2026 15:23:07.718] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[27Dec2026 15:23:07.819] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[27Dec2026 15:23:07.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[27Dec2026 15:23:07.822] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[27Dec2026 15:23:08.679] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[qa]'/minecraft:overworld
+[27Dec2026 15:23:08.716] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[qa]'/zenith:cosmos
+[27Dec2026 15:23:08.797] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[qa]'/zenith:veil
+[27Dec2026 15:23:08.800] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[qa]'/minecraft:the_end
+[27Dec2026 15:23:08.805] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[qa]'/minecraft:the_nether
+[27Dec2026 15:23:08.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (qa1798384676667): All chunks are saved
+[27Dec2026 15:23:08.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (cosmos): All chunks are saved
+[27Dec2026 15:23:08.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (veil): All chunks are saved
+[27Dec2026 15:23:08.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[27Dec2026 15:23:08.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[27Dec2026 15:23:08.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[27Dec2026 15:23:08.951] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
