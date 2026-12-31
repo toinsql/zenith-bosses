@@ -1,8 +1,8 @@
-Mem:           15983        8459        1236          49        6681        7523
+Mem:           15983        8324        1369          50        6683        7658
 Swap:           3071           0        3071
- 11:50:04 up 7 min,  0 users,  load average: 5.92, 2.66, 1.06
-java MB 7159
-[11:50:02] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[11:50:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[11:50:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
-[11:50:04] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+ 11:50:18 up 7 min,  0 users,  load average: 6.43, 2.94, 1.18
+java MB 7062
+[11:50:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
+[11:50:17] [Server thread/INFO] [STDOUT/]: [net.caffeinemc.mods.lithium.common.block.TrackedBlockStatePredicate:<clinit>:13]: Lithium Cached BlockState Flags are disabled!
+[11:50:18] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:c7fa6661] logged in with entity id 1909 at (641.5, 66.0, 8.5)
+[11:50:18] [Server thread/INFO] [de.ry.sa.Sable/]: Beginning attempted authentication with player Dev
