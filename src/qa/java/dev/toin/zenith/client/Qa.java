@@ -223,7 +223,7 @@ final class Qa {
     }
 
     // ---- shader packs ----
-    private static final List<String> PACKS = List.of("none", "photon", "vanilletix", "sdv", "aurora", "bloop", "mello", "mellow", "mellowedited", "noobie", "elite", "complementary", "bsl");
+    private static final List<String> PACKS = List.of("none", "photon", "vanilletix", "sdv", "aurora", "bloop", "mello", "mellow", "mellowedited", "noobie", "elite", "kappa", "unbound", "complementary", "bsl");
     /** Every picture is wanted, and its name starts with the pack. */
     private static boolean free;
     private static String prefix = "";
