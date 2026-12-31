@@ -1,8 +1,8 @@
-Mem:           15983        2883        7254          45        6234       13099
+Mem:           15983        3838        6292          46        6243       12144
 Swap:           3071           0        3071
- 11:47:32 up 4 min,  0 users,  load average: 1.84, 0.62, 0.25
-java MB 1293
-[m[32m[11:47:31.948] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiling CustomSkinLoader transformation plan for official mappings 
-[m[32m[11:47:32.004] [main/INFO] [CustomSkinLoader Bootstrap/]: Compiled 16 of 47 transformation rule(s) for 12 target class(es) 
-[m[32m[11:47:32.004] [main/INFO] [CustomSkinLoader Bootstrap/]: Created one ModLauncher transformer for 12 target class(es) 
-[m
+ 11:47:46 up 4 min,  0 users,  load average: 2.44, 0.82, 0.32
+java MB 2241
+[11:47:44] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[11:47:44] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[11:47:44] [main/INFO] [CustomSkinLoader Bootstrap/]: Transformed ModLauncher target net/minecraft/server/packs/resources/ResourceManager with [customskinloader:interface-patch/resource-manager.interfaces]
+[11:47:45] [pool-6-thread-1/INFO] [minecraft/Bootstrap]: ModernFix reached bootstrap stage (21.74 s after launch)
