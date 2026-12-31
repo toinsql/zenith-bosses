@@ -20,6 +20,7 @@ fecha
 eu
 estado
 espera 100
+op attribute Dev minecraft:generic.fall_damage_multiplier base set 0
 estilo santoryu
 espera 10
 op gamemode creative Dev
@@ -35,91 +36,117 @@ espera 20
 barco 1 4
 junto
 espera 20
-barco 1 1
-junto
-espera 20
-op gamemode survival Dev
-tecla key.fightingarts.toggle
-espera 130
-vai 19450 78 -9050
+op gamemode creative Dev
+vai 19450 90 -9050
 espera 10
 junto
-conves 5
+conves 6
+op gamemode survival Dev
+op effect give Dev instant_health 1 20 true
+espera 30
+eu
+tecla key.fightingarts.toggle
+espera 130
+conves 6
 espera 25
-casco
-pegadas
+eu
 aperta 342
 espera 12
-pegadas
-foto mar_dash
+eu
+foto mar_dash0
 op execute as Dev at Dev run zenith spawn mordrake
 espera 90
-conves 5
+conves 6
 espera 15
-pegadas
-luta 200 golpes
-pegadas
+luta 120 parado
+eu
+estado
+conves 6
+espera 5
+luta 160 golpes
+eu
 foto mar_luta0
 op execute as Dev at Dev run zenith clear
 espera 5
-vai 19380 78 -8965
+op gamemode creative Dev
+vai 19380 90 -8965
 espera 10
 junto
-conves 5
-espera 25
-casco
-pegadas
+conves 6
+op gamemode survival Dev
+op effect give Dev instant_health 1 20 true
+espera 30
+eu
 aperta 342
 espera 12
-pegadas
+eu
+foto mar_dash1
+op execute as Dev at Dev run sableseas giant spawn krakhul 24
+espera 60
+conves 6
+espera 15
+luta 120 parado
+eu
+estado
+conves 6
+espera 5
+luta 160 golpes
+eu
+foto mar_luta1
+op execute as Dev at Dev run zenith clear
+espera 5
+op gamemode creative Dev
+vai 19475 90 -9160
+espera 10
+junto
+conves 6
+op gamemode survival Dev
+op effect give Dev instant_health 1 20 true
+espera 30
+eu
+aperta 342
+espera 12
+eu
+foto mar_dash2
 op execute as Dev at Dev run zenith spawn mordrake
 espera 90
-conves 5
+conves 6
 espera 15
-pegadas
-luta 200 golpes
-pegadas
+luta 120 parado
+eu
+estado
+conves 6
+espera 5
+luta 160 golpes
+eu
 foto mar_luta2
 op execute as Dev at Dev run zenith clear
 espera 5
-vai 19475 78 -9160
+op gamemode creative Dev
+vai 19450 90 -9050
 espera 10
 junto
-conves 5
-espera 25
-casco
-pegadas
+conves 6
+op gamemode survival Dev
+op effect give Dev instant_health 1 20 true
+espera 30
+eu
 aperta 342
 espera 12
-pegadas
-op execute as Dev at Dev run zenith spawn mordrake
-espera 90
-conves 5
+eu
+foto mar_dash3
+op execute as Dev at Dev run sableseas giant spawn krakhul 24
+espera 60
+conves 6
 espera 15
-pegadas
-luta 200 golpes
-pegadas
-foto mar_luta4
-op execute as Dev at Dev run zenith clear
+luta 120 parado
+eu
+estado
+conves 6
 espera 5
-vai 19545 78 -9010
-espera 10
-junto
-conves 5
-espera 25
-casco
-pegadas
-aperta 342
-espera 12
-pegadas
-op execute as Dev at Dev run zenith spawn mordrake
-espera 90
-conves 5
-espera 15
-pegadas
-luta 200 golpes
-pegadas
-foto mar_luta1
+luta 160 golpes
+eu
+foto mar_luta3
 op execute as Dev at Dev run zenith clear
 espera 5
 peso
