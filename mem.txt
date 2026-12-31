@@ -1,0 +1,1 @@
+11:47:25 VmRSS: 333 RssAnon: 310 VmSwap: 0   garbage-first heap total 1052672K, used 202440K   Metaspace used 17128K, committed 17600K, reserved 1114112K 
