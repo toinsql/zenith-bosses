@@ -30,43 +30,50 @@ espera 130
 op execute as Dev at Dev run zenith spawn vesper
 espera 200
 luta 160 parado
-foto santoryu_parado
 luta 200 golpes
-foto santoryu_golpes
-luta 200 golpes
+foto final_vesper
 luta 120 alt
-quadros x
-espera 60
-quadros santoryu_vesper
-peso
-op execute as Dev at Dev run zenith clear
-espera 10
 tecla key.fightingarts.toggle
 espera 80
-estilo enxada
-espera 10
+foto final_fora_do_modo
+luta 120 alt
 tecla key.fightingarts.toggle
 espera 130
-op execute as Dev at Dev run zenith spawn noctavar
-espera 200
-luta 160 parado
-foto enxada_parado
-luta 200 golpes
-foto enxada_golpes
-luta 200 golpes
-luta 120 alt
-quadros x
-espera 60
-quadros enxada_noctavar
-peso
-op effect clear Dev
-op attribute Dev minecraft:generic.max_health base set 20
-espera 10
-op damage Dev 100000 minecraft:generic
-espera 30
-guardas
-foto caido
-luta 100 golpes
-guardas
 op execute as Dev at Dev run zenith clear
+espera 20
+vai 1300 100 1300
+espera 200
+barco 0
+espera 300
+casco
+conves 5
+espera 60
+pegadas
+eu
+foto final_conves
+aperta 342
+espera 20
+pegadas
+foto final_deslize
+espera 40
+aperta 342
+espera 20
+pegadas
+casco
+op execute as Dev at Dev run zenith spawn mordrake
+espera 200
+conves 5
+espera 20
+luta 160 parado
+foto final_mar_parado
+conves 5
+luta 200 golpes
+foto final_mar_golpes
+pegadas
+op execute as Dev at Dev run zenith clear
+espera 20
+quadros x
+espera 100
+quadros final_mar
+peso
 estado
