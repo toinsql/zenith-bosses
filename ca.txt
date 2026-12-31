@@ -19,61 +19,108 @@ espera 200
 fecha
 eu
 estado
-quadros x
 espera 100
-quadros mundo
-peso
 estilo santoryu
 espera 10
-tecla key.fightingarts.toggle
-espera 130
-op execute as Dev at Dev run zenith spawn vesper
-espera 200
-luta 160 parado
-luta 200 golpes
-foto final_vesper
-luta 120 alt
-tecla key.fightingarts.toggle
-espera 80
-foto final_fora_do_modo
-luta 120 alt
-tecla key.fightingarts.toggle
-espera 130
-op execute as Dev at Dev run zenith clear
-espera 20
-vai 1300 100 1300
-espera 200
-barco 0
-espera 300
-casco
-conves 5
+op gamemode creative Dev
+pilares 1
+junto
 espera 60
-pegadas
-eu
-foto final_conves
-aperta 342
+barco 1 0
+junto
 espera 20
-pegadas
-foto final_deslize
-espera 40
-aperta 342
+barco 1 2
+junto
 espera 20
-pegadas
+barco 1 4
+junto
+espera 20
+barco 1 1
+junto
+espera 20
+op gamemode survival Dev
+tecla key.fightingarts.toggle
+espera 130
+vai 19450 78 -9050
+espera 10
+junto
+conves 5
+espera 25
 casco
-op execute as Dev at Dev run zenith spawn mordrake
-espera 200
-conves 5
-espera 20
-luta 160 parado
-foto final_mar_parado
-conves 5
-luta 200 golpes
-foto final_mar_golpes
 pegadas
+aperta 342
+espera 12
+pegadas
+foto mar_dash
+op execute as Dev at Dev run zenith spawn mordrake
+espera 90
+conves 5
+espera 15
+pegadas
+luta 200 golpes
+pegadas
+foto mar_luta0
 op execute as Dev at Dev run zenith clear
-espera 20
-quadros x
-espera 100
-quadros final_mar
+espera 5
+vai 19380 78 -8965
+espera 10
+junto
+conves 5
+espera 25
+casco
+pegadas
+aperta 342
+espera 12
+pegadas
+op execute as Dev at Dev run zenith spawn mordrake
+espera 90
+conves 5
+espera 15
+pegadas
+luta 200 golpes
+pegadas
+foto mar_luta2
+op execute as Dev at Dev run zenith clear
+espera 5
+vai 19475 78 -9160
+espera 10
+junto
+conves 5
+espera 25
+casco
+pegadas
+aperta 342
+espera 12
+pegadas
+op execute as Dev at Dev run zenith spawn mordrake
+espera 90
+conves 5
+espera 15
+pegadas
+luta 200 golpes
+pegadas
+foto mar_luta4
+op execute as Dev at Dev run zenith clear
+espera 5
+vai 19545 78 -9010
+espera 10
+junto
+conves 5
+espera 25
+casco
+pegadas
+aperta 342
+espera 12
+pegadas
+op execute as Dev at Dev run zenith spawn mordrake
+espera 90
+conves 5
+espera 15
+pegadas
+luta 200 golpes
+pegadas
+foto mar_luta1
+op execute as Dev at Dev run zenith clear
+espera 5
 peso
 estado
