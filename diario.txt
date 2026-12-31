@@ -265,3 +265,18 @@ java.io.IOException: Couldn't compile dynamic fragment program (zenith:galaxy, z
 de.maxhenkel.voicechat.voice.client.MicrophoneException: Failed to open microphone
 de.maxhenkel.voicechat.voice.client.MicrophoneException: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
 Caused by: java.lang.IllegalArgumentException: No line matching interface TargetDataLine supporting format PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian is supported.
+[11:50:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[11:50:40] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[11:50:40] [vigia/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | parada de 1.6 s | 59% IntegratedServer.saveEverything | 59% IntegratedServer.tickServer | 27% Encoder.encodeStart | 27% PlayerList.saveAll | 27% MapCodec$MapCodecCodec.encode | 27% IntegratedPlayerList.save | 27% PlayerAdvancements.save | 27% BaseMapCodec.encode | 27% PlayerList.save | 27% RecordCodecBuilder$2.encode | 22% UnboundedMapCodec.encode | 22% LevelStorageSource$LevelStorageAccess.saveDataTag | 22% Codec$2.encode | 22% Encoder$1.encode | 22% DataFixTypes$1.encode | 18% ListTag.write | 18% NbtIo.writeUnnamedTag | 18% StringTag.write | 18% FbDisk.later | 18% LevelStorageSource$LevelStorageAccess.saveLevelData | 18% DelegateDataOutput.writeUTF | 18% MapCodec$2.encode | 18% OptionalFieldCodec.encode | 18% NbtIo$StringFallbackDataOutput.writeUTF | 18% LevelStorageSource$LevelStorageAccess.handler$hfn000$tpirateswg$later | 18% NbtIo.writeCompressed
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule sendCommandFeedback false
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule doMobSpawning false
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamerule keepInventory true
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op gamemode survival Dev
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op op Dev
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op attribute Dev minecraft:generic.max_health base set 1000
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op effect give Dev regeneration infinite 60 true
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op time set 5000
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao dist 6
+[11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
