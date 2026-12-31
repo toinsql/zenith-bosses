@@ -1,8 +1,8 @@
-Mem:           15983        8644        1051          49        6681        7338
+Mem:           15983        8459        1236          49        6681        7523
 Swap:           3071           0        3071
- 11:49:50 up 6 min,  0 users,  load average: 5.06, 2.34, 0.93
-java MB 7144
-[2026-12-31T11:49:49.668832379Z] [[32mINFO[0m] (sable_rapier) Rapier scene initialized
-[11:49:49] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_step
-[11:49:49] [Server thread/ERROR] [de.ry.sa.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
-[11:49:49] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+ 11:50:04 up 7 min,  0 users,  load average: 5.92, 2.66, 1.06
+java MB 7159
+[11:50:02] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[11:50:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[11:50:03] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
+[11:50:04] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparando área de nascimento: 0%
