@@ -1,8 +1,8 @@
-Mem:           15983        4182        5912          49        6282       11800
+Mem:           15983        4479        5599          49        6299       11503
 Swap:           3071           0        3071
- 11:48:13 up 5 min,  0 users,  load average: 2.98, 1.08, 0.42
-java MB 2844
-[11:48:07] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplymore:unique_effect in 0ms
-[11:48:07] [modloading-worker-0/INFO] [fzzy_config/]: Loaded config simplymore:client in 0ms
-[11:48:10] [modloading-sync-worker/INFO] [Tide/]: Registering fishing conditions
-[11:48:10] [modloading-sync-worker/INFO] [Tide/]: Registering fishing modifiers
+ 11:48:27 up 5 min,  0 users,  load average: 2.99, 1.17, 0.46
+java MB 3122
+[11:48:25] [Worker-ResourceReload-0/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-resource-pack-cache/amendments-generated_pack in 16.60 ms
+[11:48:25] [Worker-ResourceReload-0/INFO] [Moonlight/]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [moonlight:dynamic_resources], requested by strategy REGEN_ON_EVERY_RELOAD
+[11:48:25] [Worker-ResourceReload-0/INFO] [Moonlight/]: Generated runtime CLIENT_RESOURCES for pack moonlight:dynamic_resources in 541.1 μs
+[11:48:25] [Worker-ResourceReload-0/INFO] [Moonlight/]: Finished runtime resources generation for 4 packs in a total of 794.0 ms 
