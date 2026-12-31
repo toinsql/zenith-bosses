@@ -1,8 +1,8 @@
-Mem:           15983        8024        1660          50        6692        7958
+Mem:           15983        8063        1616          50        6698        7919
 Swap:           3071           0        3071
- 11:51:01 up 8 min,  0 users,  load average: 9.60, 4.29, 1.72
-java MB 7116
-[11:50:59] [Thread-36/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 543ms
-[11:50:59] [Thread-36/INFO] [EMI/]: [EMI] Loading plugin from emi
-[11:51:01] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.EntityMeshBoundsCache$BoundsCollector does not support optimized vertex writing code paths, which may cause reduced rendering performance
-[11:51:01] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
+ 11:51:22 up 8 min,  0 users,  load average: 10.93, 4.94, 1.99
+java MB 7149
+[11:51:19] [Thread-36/INFO] [EMI/]: [EMI] Finishing up
+[11:51:19] [Thread-36/INFO] [EMI/]: [EMI] Reloaded EMI in 20946ms
+[11:51:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | fim do roteiro
+[11:51:22] [CullThread/INFO] [STDOUT/]: [dev.tr7zw.entityculling.CullTask:run:94]: Shutting down culling task!
