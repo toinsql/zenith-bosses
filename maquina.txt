@@ -1,8 +1,8 @@
-Mem:           15983        8143        1780          49        6453        7839
+Mem:           15983        8558        1180          49        6638        7424
 Swap:           3071           0        3071
- 11:49:22 up 6 min,  0 users,  load average: 5.58, 2.19, 0.85
-java MB 6839
-[11:49:18] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[11:49:19] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[11:49:21] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
-[11:49:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok cria 20261224
+ 11:49:36 up 6 min,  0 users,  load average: 5.08, 2.25, 0.89
+java MB 7086
+[11:49:34] [Render thread/INFO] [Moonlight/]: Generated runtime SERVER_DATA for pack suppsquared:dynamic_assets in 76.73 ms
+[11:49:34] [Render thread/INFO] [Moonlight/]: Populated search tree for pack at /home/runner/work/zenith-bosses/zenith-bosses/jogo/dynamic-data-pack-cache/suppsquared-dynamic_assets in 3.454 ms
+[11:49:34] [Render thread/INFO] [Moonlight/]: Finished runtime resources generation for 3 packs in a total of 210.9 ms 
+[11:49:36] [Render thread/INFO] [co.co.to.tp.tp.SmpOuterSeas/]: SMP loaded 109 outer-sea island profiles
