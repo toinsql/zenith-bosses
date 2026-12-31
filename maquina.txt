@@ -1,8 +1,8 @@
-Mem:           15983        8324        1369          50        6683        7658
+Mem:           15983        8069        1622          50        6685        7913
 Swap:           3071           0        3071
- 11:50:18 up 7 min,  0 users,  load average: 6.43, 2.94, 1.18
-java MB 7062
-[11:50:17] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok dentro 
-[11:50:17] [Server thread/INFO] [STDOUT/]: [net.caffeinemc.mods.lithium.common.block.TrackedBlockStatePredicate:<clinit>:13]: Lithium Cached BlockState Flags are disabled!
-[11:50:18] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:c7fa6661] logged in with entity id 1909 at (641.5, 66.0, 8.5)
-[11:50:18] [Server thread/INFO] [de.ry.sa.Sable/]: Beginning attempted authentication with player Dev
+ 11:50:32 up 7 min,  0 users,  load average: 8.00, 3.45, 1.38
+java MB 7169
+[11:50:32] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_4_pool (Jigsaw block location: 905, 33, 34)
+[11:50:32] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_3_pool (Jigsaw block location: 896, 33, 41)
+[11:50:32] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_1_pool (Jigsaw block location: 910, 33, 41)
+[11:50:32] [Worker-Main-1/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft:seadwellers_additions_2_pool (Jigsaw block location: 902, 33, 48)
