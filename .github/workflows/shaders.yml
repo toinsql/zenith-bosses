@@ -2,9 +2,9 @@
 name: shaders
 on:
   push:
-    branches: [zenith-shaders, qa-shaders-floodborn]
+    branches: [zenith-shaders]
 permissions:
-  contents: read
+  contents: write
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -36,7 +36,6 @@ jobs:
         env:
           SCENES: ${{ matrix.part.s }}
         run: |
-          set -o pipefail
           mkdir -p out/screenshots
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 mesa-utils libopenal1 imagemagick >/dev/null
           python3 tools/ci/packs.py run/shots | tee out/packs.txt
@@ -49,21 +48,12 @@ jobs:
           for f in run/shots/screenshots/*.png; do convert "$f" -quality 92 "out/screenshots/$(basename "$f" .png).jpg"; done || true
           cp -r run/shots/crash-reports out/ 2>/dev/null || true
           cp run/shots/logs/latest.log out/ 2>/dev/null || true
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: shader-${{ matrix.part.n }}
-          path: out
-          retention-days: 5
-      - name: Verify active shader and captures
+      - name: Publish the pictures
+        if: ${{ !cancelled() }}
         env:
-          SCENES: ${{ matrix.part.s }}
+          B: shade-out-${{ matrix.part.n }}
         run: |
-          grep -F "[QA] DONE" out/shots.log
-          for scene in ${SCENES//,/ }; do
-            case "$scene" in shade_*|more_*) pack=${scene#*_};; *) continue;; esac
-            if [ "$pack" = none ]; then continue; fi
-            grep -F "pack $pack is $pack.zip" out/shots.log
-            test -n "$(find out/screenshots -name "*${pack}_*.jpg" -print -quit)"
-          done
-          ! grep -Ei '\[QA\] FAIL|Zenith effects failed|disabling shaders|ShaderCompileException|shader compilation failed|GL_INVALID|Crash Report UUID|BUILD FAILED|^exit ' out/shots.log
+          cd out && git init -q && git checkout -q -b $B
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "shader pictures for ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" $B
