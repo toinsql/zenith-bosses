@@ -23,131 +23,33 @@ espera 100
 op attribute Dev minecraft:generic.fall_damage_multiplier base set 0
 estilo santoryu
 espera 10
-op gamemode creative Dev
-pilares 1
-junto
-espera 60
-barco 1 0
-junto
-espera 20
-barco 1 2
-junto
-espera 20
-barco 1 4
-junto
-espera 20
-op gamemode creative Dev
-vai 19450 90 -9050
-espera 10
-junto
-conves 6
-op gamemode survival Dev
-op effect give Dev instant_health 1 20 true
-espera 30
-eu
 tecla key.fightingarts.toggle
 espera 130
-conves 6
-espera 25
-eu
+foto fim_hud_parado
 aperta 342
-espera 12
-eu
-foto mar_dash0
-op execute as Dev at Dev run zenith spawn mordrake
-espera 90
-conves 6
-espera 15
-luta 120 parado
-eu
-estado
-conves 6
-espera 5
-luta 160 golpes
-eu
-foto mar_luta0
-op execute as Dev at Dev run zenith clear
-espera 5
-op gamemode creative Dev
-vai 19380 90 -8965
 espera 10
-junto
-conves 6
-op gamemode survival Dev
-op effect give Dev instant_health 1 20 true
+foto fim_hud_dash
 espera 30
-eu
-aperta 342
-espera 12
-eu
-foto mar_dash1
-op execute as Dev at Dev run sableseas giant spawn krakhul 24
-espera 60
-conves 6
-espera 15
-luta 120 parado
-eu
-estado
-conves 6
-espera 5
+op execute as Dev at Dev run zenith spawn ismare
+espera 220
+luta 160 parado
 luta 160 golpes
-eu
-foto mar_luta1
+foto fim_ismare
+luta 100 alt
 op execute as Dev at Dev run zenith clear
-espera 5
-op gamemode creative Dev
-vai 19475 90 -9160
 espera 10
-junto
-conves 6
-op gamemode survival Dev
-op effect give Dev instant_health 1 20 true
-espera 30
-eu
-aperta 342
-espera 12
-eu
-foto mar_dash2
-op execute as Dev at Dev run zenith spawn mordrake
-espera 90
-conves 6
-espera 15
-luta 120 parado
-eu
-estado
-conves 6
-espera 5
-luta 160 golpes
-eu
-foto mar_luta2
-op execute as Dev at Dev run zenith clear
-espera 5
-op gamemode creative Dev
-vai 19450 90 -9050
+tecla key.fightingarts.toggle
+espera 80
+estilo highwood
 espera 10
-junto
-conves 6
-op gamemode survival Dev
-op effect give Dev instant_health 1 20 true
-espera 30
-eu
-aperta 342
-espera 12
-eu
-foto mar_dash3
-op execute as Dev at Dev run sableseas giant spawn krakhul 24
-espera 60
-conves 6
-espera 15
-luta 120 parado
-eu
-estado
-conves 6
-espera 5
-luta 160 golpes
-eu
-foto mar_luta3
+tecla key.fightingarts.toggle
+espera 130
+op execute as Dev at Dev run zenith spawn heliarch
+espera 220
+luta 160 parado
+luta 260 golpes
+foto fim_heliarch
 op execute as Dev at Dev run zenith clear
-espera 5
+espera 20
 peso
 estado
