@@ -73,6 +73,7 @@ Shader não é obrigatório, e sem ele nada muda. Com um pacote de shader ligado
 
 - A pele, as sombras e a luz dos bosses seguem o pacote. O brilho, os ataques e o céu de cada luta são desenhados por cima do quadro pronto, então ficam iguais em qualquer pacote.
 - Muitos pacotes trocam a pele pela camada de brilho em vez de somar as duas. Por isso existem as `*_lit.png`, com buracos onde nada brilha. Ao mudar uma `*_glow.png`, rode `python3 tools/gen_lit.py`.
+- Na fase 4 a Ismaré gigante é desenhada por cima do quadro pronto, com luz própria, porque pacotes como o E-LITE a deixavam escura.
 - Correção só do lado do jogador: a 2.1.1 e a 2.1.0 conversam entre si, mas só vê os bosses certos quem tem a 2.1.1.
 
 ## Código
