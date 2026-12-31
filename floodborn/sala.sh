@@ -18,6 +18,7 @@ fora() { mkdir -p fora; for j in "$@"; do if [ -f "$j" ]; then mv "$j" fora/; fi
 novos() { fora $P/mods/{fighting-arts,tpirateswg,zenith,Toin-Pirate-Sable-Seas,pirate_maps,reel_and_ripple}-*.jar
 grep -E 'mods/(fighting-arts|tpirateswg|zenith-bosses|Toin-Pirate-Sable-Seas|pirate_maps|reel_and_ripple)-' fb/downloads.tsv | cut -f4,5 | while IFS=$'\t' read -r onde url; do curl -sSfL --retry 5 --retry-all-errors "$url" -o "$P/$onde" || diz "nao baixou $onde"; done
 if ls floodborn/extra/zenith-*.jar >/dev/null 2>&1; then fora $P/mods/zenith-*.jar; cp floodborn/extra/zenith-*.jar $P/mods/; fi
+if [ -f floodborn/extra/fighting-arts-0.1.0.jar ]; then fora $P/mods/fighting-arts-*.jar; cp floodborn/extra/fighting-arts-*.jar $P/mods/; fi
 if [ "${SEM_ZENITH:-}" = 1 ]; then fora $P/mods/zenith-*.jar; fi
 (cd $P/mods; ls -l fighting* tpir* zenith* Toin* pirate_maps* reel_and* | awk '{print $5,$9}') | tee -a $SAIDA/estado.txt
 diz "mods $(ls $P/mods | wc -l)"; }
