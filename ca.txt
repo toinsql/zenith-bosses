@@ -11,7 +11,6 @@ op gamemode survival Dev
 op op Dev
 op attribute Dev minecraft:generic.max_health base set 1000
 op effect give Dev regeneration infinite 60 true
-op effect give Dev saturation infinite 1 true
 op time set 5000
 op weather clear 100000
 opcao dist 6
@@ -20,36 +19,28 @@ fecha
 eu
 estado
 espera 100
-op attribute Dev minecraft:generic.fall_damage_multiplier base set 0
 estilo santoryu
 espera 10
+foto hud_normal
 tecla key.fightingarts.toggle
 espera 130
-foto fim_hud_parado
+foto hud_parado
 aperta 342
-espera 10
-foto fim_hud_dash
-espera 30
-op execute as Dev at Dev run zenith spawn ismare
-espera 220
-luta 160 parado
-luta 160 golpes
-foto fim_ismare
-luta 100 alt
-op execute as Dev at Dev run zenith clear
-espera 10
-tecla key.fightingarts.toggle
-espera 80
-estilo highwood
-espera 10
-tecla key.fightingarts.toggle
-espera 130
-op execute as Dev at Dev run zenith spawn heliarch
-espera 220
-luta 160 parado
-luta 260 golpes
-foto fim_heliarch
-op execute as Dev at Dev run zenith clear
+espera 8
+foto hud_dash0
+espera 15
+aperta 342
+espera 14
+foto hud_dash1
+espera 15
+aperta 342
 espera 20
-peso
-estado
+foto hud_dash2
+espera 15
+aperta 342
+espera 26
+foto hud_dash3
+espera 15
+tecla key.fightingarts.toggle
+espera 60
+foto hud_volta
