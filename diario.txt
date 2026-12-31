@@ -280,3 +280,15 @@ Caused by: java.lang.IllegalArgumentException: No line matching interface Target
 [11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok op weather clear 100000
 [11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok opcao dist 6
 [11:50:41] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 200
+[11:50:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok fecha 
+[11:50:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | eu (650.5, 67.0, 0.5) olhando 90.0 0.0 bioma biomeswevegone:rainbow_beach hora 5225 fps 3
+[11:50:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok eu 
+[11:50:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | estado fps 3 mspt 37.232178 chunks 3007 entidades 26 em BlockPos{x=650, y=67, z=0} chao Block{minecraft:sand} vida 245.5 [minecraft:tropical_fish=23, minecraft:turtle=2, minecraft:player=1]
+[11:50:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok estado 
+[11:50:52] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 100
+[11:50:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok estilo santoryu
+[11:50:57] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 10
+[11:50:57] [Server thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | estilo santoryu
+[11:50:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok foto hud_normal
+[11:50:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok tecla key.fightingarts.toggle
+[11:50:58] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | ok espera 130

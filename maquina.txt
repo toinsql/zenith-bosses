@@ -1,8 +1,8 @@
-Mem:           15983        7991        1696          50        6689        7991
+Mem:           15983        8024        1660          50        6692        7958
 Swap:           3071           0        3071
- 11:50:46 up 7 min,  0 users,  load average: 9.08, 3.83, 1.52
-java MB 7092
-[11:50:43] [Worker-Main-3/INFO] [co.co.to.tp.tp.FbTrim/]: Mixins ja aplicados: 3988 soltos, 142 ainda esperam a classe
-[11:50:44] [Thread-36/INFO] [EMI/]: [EMI] Baked 67670 recipes in 2692ms
-[11:50:44] [Thread-36/INFO] [EMI/]: [EMI] Baking search
-[11:50:45] [Thread-40/INFO] [EMI/]: [EMI] Baked recipes after reload in 1514ms
+ 11:51:01 up 8 min,  0 users,  load average: 9.60, 4.29, 1.72
+java MB 7116
+[11:50:59] [Thread-36/INFO] [EMI/]: [EMI] Reloading item groups on client thread took 543ms
+[11:50:59] [Thread-36/INFO] [EMI/]: [EMI] Loading plugin from emi
+[11:51:01] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.EntityMeshBoundsCache$BoundsCollector does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[11:51:01] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class br.com.toin.reelandripple.client.render.PhysicalFishRenderer$SolidShadowVertexConsumer does not support optimized vertex writing code paths, which may cause reduced rendering performance
