@@ -34,7 +34,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           id=$(gh api "repos/toinsql/ToinPiratesWorldGen/actions/runs?branch=compat-mods&per_page=20" --jq '[.workflow_runs[]|select(.conclusion=="success" and .name=="Build")][0].id')
-          gh run download $id -R toinsql/ToinPiratesWorldGen -n tpirateswg -D tp && ls -l tp
+          gh run download $id -R toinsql/ToinPiratesWorldGen -n tpirateswg -D tp || true
       - name: Joga
         env: { TOKEN: "${{ github.token }}", MSG: "${{ github.event.head_commit.message }}" }
         run: |

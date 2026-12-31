@@ -13,9 +13,13 @@ for i in 1 2 3 4 5 6; do (cd principal && bash tools/nuvem/preparar.sh tudo $RAI
 [ $(ls pacote/mods | wc -l) -gt 200 ] || { diz "pacote incompleto"; manda; exit 1; }
 wait; tail -3 instala.log
 cp -rl pacote/. $P/; cp -r fb/arquivos/. $P/
-novos() { rm -f $P/mods/fighting-arts-*.jar $P/mods/tpirateswg-*.jar $P/mods/zenith-*.jar
-cp floodborn/jars/*.jar tp/tpirateswg-2.0.0.jar $P/mods/
-[ "${SEM_ZENITH:-}" = 1 ] && rm -f $P/mods/zenith-*.jar
+# Os nossos JARs saem da lista publicada (o que os jogadores tem); os de floodborn/extra entram por cima.
+fora() { mkdir -p fora; for j in "$@"; do if [ -f "$j" ]; then mv "$j" fora/; fi; done; }
+novos() { fora $P/mods/{fighting-arts,tpirateswg,zenith,Toin-Pirate-Sable-Seas,pirate_maps,reel_and_ripple}-*.jar
+grep -E 'mods/(fighting-arts|tpirateswg|zenith-bosses|Toin-Pirate-Sable-Seas|pirate_maps|reel_and_ripple)-' fb/downloads.tsv | cut -f4,5 | while IFS=$'\t' read -r onde url; do curl -sSfL --retry 5 --retry-all-errors "$url" -o "$P/$onde" || diz "nao baixou $onde"; done
+if ls floodborn/extra/zenith-*.jar >/dev/null 2>&1; then fora $P/mods/zenith-*.jar; cp floodborn/extra/zenith-*.jar $P/mods/; fi
+if [ "${SEM_ZENITH:-}" = 1 ]; then fora $P/mods/zenith-*.jar; fi
+(cd $P/mods; ls -l fighting* tpir* zenith* Toin* pirate_maps* reel_and* | awk '{print $5,$9}') | tee -a $SAIDA/estado.txt
 diz "mods $(ls $P/mods | wc -l)"; }
 [ "${VELHO:-}${PUBLICADO:-}" = "" ] && novos
 cp pacote/mods/Toin-Pirate-Sable-Seas-0.5.0.jar fb_velho.jar
