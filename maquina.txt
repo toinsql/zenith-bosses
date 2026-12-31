@@ -1,8 +1,7 @@
-Mem:           15983        8063        1616          50        6698        7919
+Mem:           15983         983        8773          47        6618       14999
 Swap:           3071           0        3071
- 11:51:22 up 8 min,  0 users,  load average: 10.93, 4.94, 1.99
-java MB 7149
-[11:51:19] [Thread-36/INFO] [EMI/]: [EMI] Finishing up
-[11:51:19] [Thread-36/INFO] [EMI/]: [EMI] Reloaded EMI in 20946ms
-[11:51:22] [Render thread/WARN] [co.co.to.tp.tp.FbRemoteQa/]: ROTEIRO | fim do roteiro
-[11:51:22] [CullThread/INFO] [STDOUT/]: [dev.tr7zw.entityculling.CullTask:run:94]: Shutting down culling task!
+ 11:51:31 up 8 min,  0 users,  load average: 10.43, 5.04, 2.06
+[11:51:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:51:28] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config sealife-server.toml
+[11:51:28] [Server thread/INFO] [Puzzles Lib/]: Dispatching unloading event for config illagerinvasion-server.toml
+[11:51:28] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
