@@ -9,7 +9,7 @@ for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'shaderpa
     name, sha, url = l.rstrip('\n').split('\t'); b = get(url)
     if hashlib.sha512(b).hexdigest() != sha: raise ValueError(name)
     put(name, b)
-for slug, key in (('bsl-shaders', 'bsl')):
+for slug, key in (('bsl-shaders', 'bsl'),):
     try:
         v = json.loads(get(f'https://api.modrinth.com/v2/project/{slug}/version?' + urllib.parse.urlencode({'game_versions': '["1.21.1"]'})))
         f = next((x for x in v[0]['files'] if x['primary']), v[0]['files'][0]); b = get(f['url'])
