@@ -112,9 +112,12 @@ public final class SkyFx {
         RenderSystem.backupProjectionMatrix();
         RenderSystem.setProjectionMatrix(e.getProjectionMatrix(), VertexSorting.DISTANCE_TO_ORIGIN);
         GL11.glDepthRange(1, 1);
-        draw(e, true);
-        GL11.glDepthRange(0, 1);
-        RenderSystem.restoreProjectionMatrix();
+        try {
+            draw(e, true);
+        } finally {
+            GL11.glDepthRange(0, 1);
+            RenderSystem.restoreProjectionMatrix();
+        }
     }
 
     static void render(RenderLevelStageEvent e) {
@@ -123,31 +126,34 @@ public final class SkyFx {
 
     private static void draw(RenderLevelStageEvent e, boolean behind) {
         float f = fade();
-        if (f <= .003F || FxShaders.sky == null) return;
+        if (f <= .003F || FxShaders.sky == null || FxShaders.sky2 == null) return;
         Pen p = FxWorld.pen(e);
         var stack = RenderSystem.getModelViewStack();
         stack.pushMatrix();
         stack.identity().mul(e.getModelViewMatrix());
         RenderSystem.applyModelViewMatrix();
-        if (behind) {
+        try {
+            if (behind) {
+                RenderSystem.enableDepthTest();
+                RenderSystem.depthFunc(GL11.GL_LEQUAL);
+            } else RenderSystem.disableDepthTest();
+            RenderSystem.depthMask(false);
+            RenderSystem.disableCull();
+            RenderSystem.enableBlend();
+            RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ZERO, GlStateManager.DestFactor.ONE);
+            for (var s : new net.minecraft.client.renderer.ShaderInstance[] {FxShaders.sky, FxShaders.sky2}) s.safeGetUniform("Dir").set((float) SUN.x, (float) SUN.y, (float) SUN.z);
+            float k = turn();
+            if (k < 1) box(p, before, f);
+            box(p, mode, f * k);
+        } finally {
+            stack.popMatrix();
+            RenderSystem.applyModelViewMatrix();
             RenderSystem.enableDepthTest();
-            RenderSystem.depthFunc(GL11.GL_LEQUAL);
-        } else RenderSystem.disableDepthTest();
-        RenderSystem.depthMask(false);
-        RenderSystem.disableCull();
-        RenderSystem.enableBlend();
-        RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ZERO, GlStateManager.DestFactor.ONE);
-        for (var s : new net.minecraft.client.renderer.ShaderInstance[] {FxShaders.sky, FxShaders.sky2}) s.safeGetUniform("Dir").set((float) SUN.x, (float) SUN.y, (float) SUN.z);
-        float k = turn();
-        if (k < 1) box(p, before, f);
-        box(p, mode, f * k);
-        stack.popMatrix();
-        RenderSystem.applyModelViewMatrix();
-        RenderSystem.enableDepthTest();
-        RenderSystem.depthMask(true);
-        RenderSystem.enableCull();
-        RenderSystem.defaultBlendFunc();
-        RenderSystem.disableBlend();
+            RenderSystem.depthMask(true);
+            RenderSystem.enableCull();
+            RenderSystem.defaultBlendFunc();
+            RenderSystem.disableBlend();
+        }
     }
 
     private static void box(Pen p, int mode, float fade) {

@@ -58,9 +58,11 @@ jobs:
         env:
           SCENES: ${{ matrix.part.s }}
         run: |
+          grep -F "[QA] DONE" out/shots.log
           for scene in ${SCENES//,/ }; do
-            pack=${scene#*_}
+            case "$scene" in shade_*|more_*) pack=${scene#*_};; *) continue;; esac
+            if [ "$pack" = none ]; then continue; fi
             grep -F "pack $pack is $pack.zip" out/shots.log
             test -n "$(find out/screenshots -name "*${pack}_*.jpg" -print -quit)"
           done
-          ! grep -Ei 'FAIL pack|shader compilation failed|GL_INVALID|Crash Report UUID|BUILD FAILED|^exit ' out/shots.log
+          ! grep -Ei '\[QA\] FAIL|Zenith effects failed|disabling shaders|ShaderCompileException|shader compilation failed|GL_INVALID|Crash Report UUID|BUILD FAILED|^exit ' out/shots.log
