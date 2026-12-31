@@ -60,3 +60,4 @@ troca() {
 while kill -0 $JOGO 2>/dev/null; do sleep 6; n=$((n+1)); troca; [ $((n % 2)) = 0 ] && manda; done
 troca; diz "jogo fechou"; if [ "${VELHO:-}" = 1 ]; then rm -rf srv/world; cp -r $P/saves/velho srv/world; bash floodborn/servidor.sh novo; fi; gzip -c $P/logs/latest.log > $SAIDA/latest.log.gz; tail -40 jogo.log | cut -c1-500 > $SAIDA/fim.txt; cp $P/crash-reports/*.txt $SAIDA/ 2>/dev/null; manda
 # rodada 2
+# rodada 3
